@@ -21,3 +21,12 @@ Thumbs.db
 # Editor
 .vscode/
 .idea/
+
+# Blender autosave backups
+*.blend1
+
+# Blender backups & Python cache
+*.blend1
+*.blend2
+__pycache__/
+*.pyc

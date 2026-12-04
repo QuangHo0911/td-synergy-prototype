@@ -1,0 +1,111 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "prop_pyro_vulcan_proj_2star",
+    "displayName": "Vulcan Projectile (2-Star Iron-Caged Molten Shell)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "prop",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/props/prop_pyro_vulcan_proj_2star.blend",
+    "exportedGlbPath": "public/assets/models/prop_pyro_vulcan_proj_2star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/hero_pyro_vulcan/projectile_2star_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_pyro_vulcan/crops/prop_pyro_vulcan_proj_2star/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/hero_pyro_vulcan/crops/prop_pyro_vulcan_proj_2star/ref_side.png",
+      "top": "assets/references/hero_pyro_vulcan/crops/prop_pyro_vulcan_proj_2star/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 0.575,
+      "depth": 1.125,
+      "height": 0.525
+    },
+    "voxelGridSizeMeters": 0.025,
+    "voxelCount": 5079,
+    "triangleCount": 6314,
+    "triangleBudgetMax": 6800,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_prop_pyro_vulcan_proj_2star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_Prop_PyroVulcanProj_2Star_RockSmoke",
+        "surfaceType": "stone",
+        "roughness": 0.88,
+        "metallic": 0.04,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Prop_PyroVulcanProj_2Star_Metal",
+        "surfaceType": "metal",
+        "roughness": 0.34,
+        "metallic": 0.7,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Prop_PyroVulcanProj_2Star_FlameBody",
+        "surfaceType": "emissive",
+        "roughness": 0.45,
+        "metallic": 0.0,
+        "emissiveHex": "#F56014"
+      },
+      {
+        "name": "Mat_Prop_PyroVulcanProj_2Star_FlameCore",
+        "surfaceType": "emissive",
+        "roughness": 0.16,
+        "metallic": 0.0,
+        "emissiveHex": "#FFFAC8"
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

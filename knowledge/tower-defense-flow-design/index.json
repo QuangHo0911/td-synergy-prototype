@@ -1,0 +1,1099 @@
+[
+  {
+    "id": "flow-channel-challenge-skill-balance",
+    "path": "claims/flow-channel-challenge-skill-balance.md",
+    "sha256": "f97105c5d15206f74a9f066c11ff173d000d98dffaa91731316fa94510125a22",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-jenovachen-com-flowingames-introduction-htm"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "gamedesignconcepts-wordpress-com-2009-07-20-level-7-decision"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-flow-psychology"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "flow-channel-and-dynamic-difficulty"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-flow-rules-and-map-application"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "flow-paradox-of-control",
+    "path": "claims/flow-paradox-of-control.md",
+    "sha256": "b8ccc5abb2d1d594e88a8ccaef977b96bf5f762969059d59bc0ba27e1f4fd331",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "gamedesignconcepts-wordpress-com-2009-07-20-level-7-decision"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "flow-channel-and-dynamic-difficulty"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "fm-static-difficulty-loses-flow",
+    "path": "claims/fm-static-difficulty-loses-flow.md",
+    "sha256": "405f6e34b90c9154269f980404dbfefb46053ae55023479cbbe12ee15ec3c9ec",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "gamedesignconcepts-wordpress-com-2009-07-20-level-7-decision"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "flow-channel-and-dynamic-difficulty"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "fm-td-lock-and-key-enemies",
+    "path": "claims/fm-td-lock-and-key-enemies.md",
+    "sha256": "cc5872f5bf944ce978796aabd5f238f0ae1322aa146f394cbbed9fd29c92172b",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-fortressofdoors-com-optimizing-tower-defense-for-focus"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "difficulty-curves-pacing-and-failure-modes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "fm-td-pointless-tower-bloat",
+    "path": "claims/fm-td-pointless-tower-bloat.md",
+    "sha256": "72510f44e5d9f797768b09da3a7fa5b0a001d970f5deb5c4bafc69a2b35d30cf",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-fortressofdoors-com-optimizing-tower-defense-for-focus"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "difficulty-curves-pacing-and-failure-modes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "fm-td-range-dominance-weak-melee",
+    "path": "claims/fm-td-range-dominance-weak-melee.md",
+    "sha256": "4eb45098a9fc5e1030bddc7e0a0236f9b911e17bb751e46471c12e027be8c1bb",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-fortressofdoors-com-optimizing-tower-defense-for-focus"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "difficulty-curves-pacing-and-failure-modes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "fm-uninteresting-decisions-waste-time",
+    "path": "claims/fm-uninteresting-decisions-waste-time.md",
+    "sha256": "f2c8a0fb9f8e92385fc9ecea3cbc94935b4f52d59e51d55e44fd92714076ce80",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "gamedesignconcepts-wordpress-com-2009-07-20-level-7-decision"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "difficulty-curves-pacing-and-failure-modes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "interesting-decisions-no-dominant-strategy",
+    "path": "claims/interesting-decisions-no-dominant-strategy.md",
+    "sha256": "e14f0a6dc5a5e090e4d2573de741dce475dc5aa8114c94e69b5f367637f29da3",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "gamedesignconcepts-wordpress-com-2009-07-20-level-7-decision"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-sirlin-net-articles-balancing-multiplayer-games-part-1"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "td-core-design-rules-and-interesting-decisions"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "intransitive-counterplay-mechanics",
+    "path": "claims/intransitive-counterplay-mechanics.md",
+    "sha256": "fd0e962ade51c524182cdddfc5ddd661a02dfb4871555605c429b3204df129e5",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "gamebalanceconcepts-wordpress-com-2010-09-01-level-9"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-flow-rules-and-map-application"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "td-core-design-rules-and-interesting-decisions"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "player-centric-dda-embedded-choices",
+    "path": "claims/player-centric-dda-embedded-choices.md",
+    "sha256": "c32a08226bf96d70037ec6d3de96d4e12b681b6b69660a2eaeb84e263be2808c",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-jenovachen-com-flowingames-flowing-htm"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "flow-channel-and-dynamic-difficulty"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-flow-rules-and-map-application"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "sawtooth-pacing-tension-and-release",
+    "path": "claims/sawtooth-pacing-tension-and-release.md",
+    "sha256": "be50c261032a8c872786979c01b0bcf252a7799f7379964b3a724cb2b0c399c3",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "book-leveldesignbook-com-process-preproduction-pacing"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "difficulty-curves-pacing-and-failure-modes"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-flow-rules-and-map-application"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "td-combines-intransitive-and-transitive",
+    "path": "claims/td-combines-intransitive-and-transitive.md",
+    "sha256": "6818053f57d0ad38ee34cbe164bf3239419c8cc97fb44af18945e83e25defc2b",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "gamebalanceconcepts-wordpress-com-2010-07-21-level-3"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "td-core-design-rules-and-interesting-decisions"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "td-focus-over-frantic-stress",
+    "path": "claims/td-focus-over-frantic-stress.md",
+    "sha256": "f2f4bce86effcda207719a554ba9d2e76457f8741983d9bdb223fd8f69125741",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-fortressofdoors-com-optimizing-tower-defense-for-focus"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "td-core-design-rules-and-interesting-decisions"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "td-teach-test-twist-pacing",
+    "path": "claims/td-teach-test-twist-pacing.md",
+    "sha256": "1a73dfb71e88c62654dac343c30120fe87d97c4a204fab47ffa5bfaef8f0a0e9",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "book-leveldesignbook-com-process-preproduction-pacing"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "difficulty-curves-pacing-and-failure-modes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "td-total-information-for-thinking",
+    "path": "claims/td-total-information-for-thinking.md",
+    "sha256": "e48c89e6abc95975823c724b2ced89667541986eff58c38d0908aaee6c4470a0",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-fortressofdoors-com-optimizing-tower-defense-for-focus"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-flow-rules-and-map-application"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "td-core-design-rules-and-interesting-decisions"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "td-total-time-control-fairness",
+    "path": "claims/td-total-time-control-fairness.md",
+    "sha256": "532f97d8e95752dfcb235b106cd2cdad470dbb10f2798f21fd21a55ffa5a0ee9",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-fortressofdoors-com-optimizing-tower-defense-for-focus"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "td-core-design-rules-and-interesting-decisions"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "difficulty-curves-pacing-and-failure-modes",
+    "path": "difficulty-curves-pacing-and-failure-modes.md",
+    "sha256": "aa1c0fbde306ed4fd8c47cf29417825b169cde8f23741aba0cfe75e81de0b67e",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "td-game-design",
+    "trust_tier": "draft",
+    "when": [
+      "planning wave sequences, multi-map difficulty curves, or auditing TD mechanics for frustration and boredom traps"
+    ],
+    "description": "How to structure tension-and-release pacing (sawtooth curves, teach-test-twist) and avoid classic TD Flow-breakers (lock-and-key enemies, range dominance, tower bloat, static difficulty).",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "sawtooth-pacing-tension-and-release"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "td-teach-test-twist-pacing"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-uninteresting-decisions-waste-time"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-td-lock-and-key-enemies"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-td-range-dominance-weak-melee"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-td-pointless-tower-bloat"
+      },
+      {
+        "link_type": "about",
+        "target_id": "sawtooth-pacing-curve"
+      },
+      {
+        "link_type": "about",
+        "target_id": "td-counterplay-and-economy"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-flow-rules-and-map-application"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "csikszentmihalyi-flow-channel",
+    "path": "entities/csikszentmihalyi-flow-channel.md",
+    "sha256": "7d2bf10816e7744451870665c883ce5658035af6f9fa8e5b37800a98b61c246a",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "design-framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "flow-channel-and-dynamic-difficulty"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-flow-rules-and-map-application"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "interesting-decisions-framework",
+    "path": "entities/interesting-decisions-framework.md",
+    "sha256": "66041d6dad531919204fdb92e268a0ade1b5a242938d4d88a4c7434a83ba0532",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "design-framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "td-core-design-rules-and-interesting-decisions"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "jenova-chen-game-flow",
+    "path": "entities/jenova-chen-game-flow.md",
+    "sha256": "d95557068b8d49d5a4e85577daaeefeaf1c167b6714bcaad22436b997410f3dc",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "design-framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "flow-channel-and-dynamic-difficulty"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-flow-rules-and-map-application"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "sawtooth-pacing-curve",
+    "path": "entities/sawtooth-pacing-curve.md",
+    "sha256": "a742249cde0429dfec825889be295311d19920479b510d1630fc8c63debfcf6e",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "design-framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "difficulty-curves-pacing-and-failure-modes"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-flow-rules-and-map-application"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "td-counterplay-and-economy",
+    "path": "entities/td-counterplay-and-economy.md",
+    "sha256": "3cf247c10a0e69af6f9c37183ad2ca7d79e34101fda2b82e4eb626a3a99b7467",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "design-framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "difficulty-curves-pacing-and-failure-modes"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-flow-rules-and-map-application"
+      },
+      {
+        "link_type": "about",
+        "source_id": "td-core-design-rules-and-interesting-decisions"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "flow-channel-and-dynamic-difficulty",
+    "path": "flow-channel-and-dynamic-difficulty.md",
+    "sha256": "e4bc2f3bb7a77b6061cc92bee2a56d33c27bcdad01cb99e203a7500c1f5f1f90",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "concept",
+    "superseded_by": null,
+    "domain": "td-game-design",
+    "trust_tier": "draft",
+    "when": [
+      "designing difficulty progression or diagnosing why a game feels boring or anxiety-inducing"
+    ],
+    "description": "Explains Mihaly Csikszentmihalyi's Flow Channel (Skills vs Challenges, Boredom vs Anxiety, A1->A4 progression) and Jenova Chen's player-centric DDA for keeping players in Flow.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "flow-channel-challenge-skill-balance"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "flow-paradox-of-control"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "player-centric-dda-embedded-choices"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fm-static-difficulty-loses-flow"
+      },
+      {
+        "link_type": "about",
+        "target_id": "csikszentmihalyi-flow-channel"
+      },
+      {
+        "link_type": "about",
+        "target_id": "jenova-chen-game-flow"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-flow-rules-and-map-application"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "book-leveldesignbook-com-process-preproduction-pacing",
+    "path": "sources/book-leveldesignbook-com-process-preproduction-pacing.md",
+    "sha256": "8602df4c84000c0702767cafe46eed4c353d46d90446d03b6320eea90202368c",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "sawtooth-pacing-tension-and-release"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "td-teach-test-twist-pacing"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "en-wikipedia-org-wiki-flow-psychology",
+    "path": "sources/en-wikipedia-org-wiki-flow-psychology.md",
+    "sha256": "63aaf0049144ca6d7d6662e1f91ba7d8ba89e4c609c7f0848e51342e8921203c",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "flow-channel-challenge-skill-balance"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gamebalanceconcepts-wordpress-com-2010-07-21-level-3",
+    "path": "sources/gamebalanceconcepts-wordpress-com-2010-07-21-level-3.md",
+    "sha256": "816ca4b210ea3b994cb746697b1ed8fdf62ea9cdf4983868f31523cb2b050bc4",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "td-combines-intransitive-and-transitive"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gamebalanceconcepts-wordpress-com-2010-09-01-level-9",
+    "path": "sources/gamebalanceconcepts-wordpress-com-2010-09-01-level-9.md",
+    "sha256": "5ac78b51c1d91f663b873f8f3f9a11bdbc4c517f208004e8e964fcf4bfe37a49",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "intransitive-counterplay-mechanics"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gamedesignconcepts-wordpress-com-2009-07-20-level-7-decision",
+    "path": "sources/gamedesignconcepts-wordpress-com-2009-07-20-level-7-decision.md",
+    "sha256": "5dfbb51c83d32b7cc8d7db73a71ae4f464029df97a82eb4254a86264e847a10b",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "flow-channel-challenge-skill-balance"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "flow-paradox-of-control"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "fm-static-difficulty-loses-flow"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "fm-uninteresting-decisions-waste-time"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "interesting-decisions-no-dominant-strategy"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 5
+  },
+  {
+    "id": "www-fortressofdoors-com-optimizing-tower-defense-for-focus",
+    "path": "sources/www-fortressofdoors-com-optimizing-tower-defense-for-focus.md",
+    "sha256": "3697a6322516d99212368d22153913951f65c4f82c446fa8ee4249b61936fa14",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "fm-td-lock-and-key-enemies"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "fm-td-pointless-tower-bloat"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "fm-td-range-dominance-weak-melee"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "td-focus-over-frantic-stress"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "td-total-information-for-thinking"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "td-total-time-control-fairness"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 6
+  },
+  {
+    "id": "www-jenovachen-com-flowingames-flowing-htm",
+    "path": "sources/www-jenovachen-com-flowingames-flowing-htm.md",
+    "sha256": "4ab9ebac21008d6030284254ffd8f78daa5758d458f35bbdcf5aa0b29f73ae5b",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "player-centric-dda-embedded-choices"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-jenovachen-com-flowingames-introduction-htm",
+    "path": "sources/www-jenovachen-com-flowingames-introduction-htm.md",
+    "sha256": "0365587c3f65b109658518a9ffcc227b53fa6ed1b23bd2c9f2447993dbc5e745",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "flow-channel-challenge-skill-balance"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-sirlin-net-articles-balancing-multiplayer-games-part-1",
+    "path": "sources/www-sirlin-net-articles-balancing-multiplayer-games-part-1.md",
+    "sha256": "83a5345b504a26dc6ddb675113955c64674526dbadd57e1e40a435caa15ebdfe",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "interesting-decisions-no-dominant-strategy"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "synergy-td-flow-rules-and-map-application",
+    "path": "synergy-td-flow-rules-and-map-application.md",
+    "sha256": "c87f85e9ac3aeb4793396cfe5ef08d946730f7c071b229bdf562ea2c6c7115e6",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "decision-record",
+    "superseded_by": null,
+    "domain": "synergy-td",
+    "trust_tier": "draft",
+    "when": [
+      "designing or balancing Synergy TD's 10 maps, wave hpScale, shop economy, or trait counterplay"
+    ],
+    "description": "Concrete design decisions mapping Flow Channel, Interesting Decisions, Total Information, and Sawtooth Pacing onto Synergy TD's 3x4 Trait matrix, economy/interest loop, and 10-map progression.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "flow-channel-challenge-skill-balance"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "player-centric-dda-embedded-choices"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "td-total-information-for-thinking"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "intransitive-counterplay-mechanics"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "sawtooth-pacing-tension-and-release"
+      },
+      {
+        "link_type": "about",
+        "target_id": "csikszentmihalyi-flow-channel"
+      },
+      {
+        "link_type": "about",
+        "target_id": "jenova-chen-game-flow"
+      },
+      {
+        "link_type": "about",
+        "target_id": "td-counterplay-and-economy"
+      },
+      {
+        "link_type": "about",
+        "target_id": "sawtooth-pacing-curve"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "flow-channel-and-dynamic-difficulty"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "td-core-design-rules-and-interesting-decisions"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "difficulty-curves-pacing-and-failure-modes"
+      }
+    ],
+    "links_in": [],
+    "source_count": 5,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "td-core-design-rules-and-interesting-decisions",
+    "path": "td-core-design-rules-and-interesting-decisions.md",
+    "sha256": "7439c20ddff2e132afc0585c21192201b0803c5186148917c6bb244ac7b3e53c",
+    "ontology_sha256": "f3cb6fb48c9a1e31c4b2c72125dba8084cb56d9e4cad1f666e2914eaa9ac01ab",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "td-game-design",
+    "trust_tier": "draft",
+    "when": [
+      "designing Tower Defense rules, tower archetypes, enemy counters, economy tradeoffs, or UI controls"
+    ],
+    "description": "Actionable rules for making Tower Defense genuinely strategic and engaging: focus over stress, total information, time control, interesting tradeoffs, and intransitive vs transitive balance.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "td-focus-over-frantic-stress"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "td-total-information-for-thinking"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "td-total-time-control-fairness"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "interesting-decisions-no-dominant-strategy"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "intransitive-counterplay-mechanics"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "td-combines-intransitive-and-transitive"
+      },
+      {
+        "link_type": "about",
+        "target_id": "interesting-decisions-framework"
+      },
+      {
+        "link_type": "about",
+        "target_id": "td-counterplay-and-economy"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-flow-rules-and-map-application"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  }
+]

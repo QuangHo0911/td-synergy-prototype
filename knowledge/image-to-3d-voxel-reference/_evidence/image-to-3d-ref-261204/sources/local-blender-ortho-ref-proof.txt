@@ -1,0 +1,8 @@
+Command: /Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup --python-exit-code 1 --python /Users/apple/.gemini/antigravity/brain/0d9ea784-1bcf-4baa-b441-8985d0877091/scratch/verify_blender_ortho_refs.py
+Exit: 0
+Ran: 2026-12-04T10:18:10+00:00
+
+BLENDER_ORTHO_REF_PROOF_OK version=5.3.0 views=4 ortho_only=True depth=BACK side=FRONT size_m=1.50 alpha=0.35 elapsed_ms=2
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

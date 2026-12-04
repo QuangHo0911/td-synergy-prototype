@@ -1,0 +1,289 @@
+Source-URL: https://devblogs.microsoft.com/typescript/typescript-native-port/
+Fetched: 2026-12-04T03:34:50+00:00
+
+Skip to main content
+Dev Blogs
+AI
+All .NET posts
+.NET MAUI
+ASP.NET Core
+Blazor
+Entity Framework
+C++
+C#
+F#
+TypeScript
+NuGet
+Servicing
+.NET Blog in Chinese
+Microsoft for Developers
+Agent Framework
+Develop from the cloud
+Xcode
+Frontier Engineering
+TypeScript
+PowerShell
+Python
+Java
+Java Blog in Chinese
+Go
+Microsoft Edge Dev
+Microsoft 365 Developer
+Microsoft Entra Identity Developer
+Microsoft Entra PowerShell
+Visual Studio
+Visual Studio Code
+Aspire
+All things Azure
+Azure SDK
+Azure VM Runtime Team
+Microsoft Azure
+Azure Cosmos DB
+Azure DocumentDB
+Azure Data Studio
+Azure SQL
+DevOps
+DirectX
+Microsoft Foundry
+Power Platform
+OData
+Unified Data Model (IDEAs)
+Windows Command Line
+#ifdef Windows
+Inside MSIX
+MIDI and music
+React Native
+The Old New Thing
+Foundry on Windows Windows Developer
+Dev Blogs
+TypeScript
+A 10x Faster TypeScript
+March 11th, 2025
+192 reactions
+A 10x Faster TypeScript
+Anders Hejlsberg
+Show more
+Today I’m excited to announce the next steps we’re taking to radically improve TypeScript performance.
+A 10x Faster TypeScript
+The core value proposition of TypeScript is an excellent developer experience.
+As your codebase grows, so does the value of TypeScript itself, but in many cases TypeScript has not been able to scale up to the very largest codebases.
+Developers working in large projects can experience long load and check times, and have to choose between reasonable editor startup time or getting a complete view of their source code.
+We know developers love when they can rename variables with confidence, find all references to a particular function, easily navigate their codebase, and do all of those things without delay.
+New experiences powered by AI benefit from large windows of semantic information that need to be available with tighter latency constraints.
+We also want fast command-line builds to validate that your entire codebase is in good shape.
+To meet those goals, we’ve begun work on a native port of the TypeScript compiler and tools.
+The native implementation will drastically improve editor startup, reduce most build times by 10x, and substantially reduce memory usage.
+By porting the current codebase, we expect to be able to preview a native implementation of tsc capable of command-line typechecking by mid-2025, with a feature-complete solution for project builds and a language service by the end of the year.
+You can build and run the Go code from our new working repo, which is offered under the same license as the existing TypeScript codebase.
+Check the README for instructions on how to build and run tsc and the language server, and to see a summary of what’s implemented so far.
+We’ll be posting regular updates as new functionality becomes available for testing.
+How Much Faster?
+Our native implementation is already capable of loading many popular TypeScript projects, including the TypeScript compiler itself.
+Here are times to run tsc on some popular codebases on GitHub of varying sizes:
+Codebase
+Size (LOC)
+Current
+Native
+Speedup
+VS Code
+1,505,000
+77.8s
+7.5s
+10.4x
+Playwright
+356,000
+11.1s
+1.1s
+10.1x
+TypeORM
+270,000
+17.5s
+1.3s
+13.5x
+date-fns
+104,000
+6.5s
+0.7s
+9.5x
+tRPC (server + client)
+18,000
+5.5s
+0.6s
+9.1x
+rxjs (observable)
+2,100
+1.1s
+0.1s
+11.0x
+While we’re not yet feature-complete, these numbers are representative of the order of magnitude performance improvement you’ll see checking most codebases.
+We’re incredibly excited about the opportunities that this massive speed boost creates. Features that once seemed out of reach are now within grasp.
+This native port will be able to provide instant, comprehensive error listings across an entire project, support more advanced refactorings, and enable deeper insights that were previously too expensive to compute.
+This new foundation goes beyond today’s developer experience and will enable the next generation of AI tools to enhance development, powering new tools that will learn, adapt, and improve the coding experience.
+Editor Speed
+Most developer time is spent in editors, and it’s where performance is most important.
+We want editors to load large projects quickly, and respond quickly in all situations.
+Modern editors like Visual Studio and Visual Studio Code have excellent performance as long as the underlying language services are also fast.
+With our native implementation, we’ll be able to provide incredibly fast editor experiences.
+Again using the Visual Studio Code codebase as a benchmark, the current time to load the entire project in the editor on a fast computer is about 9.6 seconds.
+This drops down to about 1.2 seconds with the native language service, an 8x improvement in project load time in editor scenarios.
+What this translates to is a faster working experience from the time you open your editor to your first keystroke in any TypeScript codebase.
+We expect all projects to see this level of improvement in load time.
+Overall memory usage also appears to be roughly half of the current implementation, though we haven’t actively investigated optimizing this yet and expect to realize further improvements.
+Editor responsiveness for all language service operations (including completion lists, quick info, go to definition, and find all references) will also see significant speed gains.
+We’ll also be moving to the Language Server Protocol (LSP), a longstanding infrastructural work item to better align our implementation with other languages.
+Versioning Roadmap
+Our most recent TypeScript release was TypeScript 5.8, with TypeScript 5.9 coming soon.
+The JS-based codebase will continue development into the 6.x series, and TypeScript 6.0 will introduce some deprecations and breaking changes to align with the upcoming native codebase.
+When the native codebase has reached sufficient parity with the current TypeScript, we’ll be releasing it as TypeScript 7.0.
+This is still in development and we’ll be announcing stability and feature milestones as they occur.
+For the sake of clarity, we’ll refer to them simply as TypeScript 6 (JS) and TypeScript 7 (native), since this will be the nomenclature for the foreseeable future.
+You may also see us refer to “Strada” (the original TypeScript codename) and “Corsa” (the codename for this effort) in internal discussions or code comments.
+While some projects may be able to switch to TypeScript 7 upon release, others may depend on certain API features, legacy configurations, or other constraints that necessitate using TypeScript 6.
+Recognizing TypeScript’s critical role in the JS development ecosystem, we’ll still be maintaining the JS codebase in the 6.x line until TypeScript 7+ reaches sufficient maturity and adoption.
+Our long-term goal is to keep these versions as closely aligned as possible so that you can upgrade to TypeScript 7 as soon as it meets your requirements, or fall back to TypeScript 6 if necessary.
+Next Steps
+In the coming months we’ll be sharing more about this exciting effort, including deeper looks into performance, a new compiler API, LSP, and more.
+We’ve written up some FAQs on the GitHub repo to address some questions we expect you might have.
+We also invite you to join us for an AMA at the TypeScript Community Discord at 10 AM PDT | 5 PM UTC on March 13th.
+A 10x performance improvement represents a massive leap in the TypeScript and JavaScript development experience, so we hope you are as enthusiastic as we are for this effort!
+192
+84
+204
+Share on Facebook
+Share on X
+Share on Linkedin
+Category
+TypeScript
+Share
+Author
+Anders Hejlsberg
+Microsoft Technical Fellow and lead architect of TypeScript. Original designer of C#, Delphi, and Turbo Pascal.
+84 comments
+Discussion is closed. Login to edit/delete existing comments.
+Code of Conduct
+Sort by :
+Newest
+Newest
+Popular
+Oldest
+Alucard
+May 3, 2025
+1
+Copy link to comment by Alucard
+Collapse comment by Alucard
+Amazing !
+Georgi Hadzhigeorgiev
+April 23, 2025
+2
+Copy link to comment by Georgi Hadzhigeorgiev
+Collapse comment by Georgi Hadzhigeorgiev
+Fabulous!
+Alireza Haghshenas
+April 20, 2025
+2
+Copy link to comment by Alireza Haghshenas
+Collapse comment by Alireza Haghshenas
+This is crazy in all the good ways.
+When would we be able to npm/yarn/etc install this to more easily test it on our repos?
+Calla Zhang
+April 3, 2025
+2
+Copy link to comment by Calla Zhang
+Collapse comment by Calla Zhang
+What a boost! Impressive
+Load more comments
+Read next
+May 22, 2025
+Announcing TypeScript Native Previews
+Daniel Rosenwasser
+July 8, 2025
+Announcing TypeScript 5.9 Beta
+Daniel Rosenwasser
+Stay informed
+Get notified when new posts are published.
+Email *
+Country/Region *
+Select...United StatesAfghanistanÅland IslandsAlbaniaAlgeriaAmerican SamoaAndorraAngolaAnguillaAntarcticaAntigua and BarbudaArgentinaArmeniaArubaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBermudaBhutanBoliviaBonaireBosnia and HerzegovinaBotswanaBouvet IslandBrazilBritish Indian Ocean TerritoryBritish Virgin IslandsBruneiBulgariaBurkina FasoBurundiCabo VerdeCambodiaCameroonCanadaCayman IslandsCentral African RepublicChadChileChinaChristmas IslandCocos (Keeling) IslandsColombiaComorosCongoCongo (DRC)Cook IslandsCosta RicaCôte dIvoireCroatiaCuraçaoCyprusCzechiaDenmarkDjiboutiDominicaDominican RepublicEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEswatiniEthiopiaFalkland IslandsFaroe IslandsFijiFinlandFranceFrench GuianaFrench PolynesiaFrench Southern TerritoriesGabonGambiaGeorgiaGermanyGhanaGibraltarGreeceGreenlandGrenadaGuadeloupeGuamGuatemalaGuernseyGuineaGuinea-BissauGuyanaHaitiHeard Island and McDonald IslandsHondurasHong Kong SARHungaryIcelandIndiaIndonesiaIraqIrelandIsle of ManIsraelItalyJamaicaJan MayenJapanJerseyJordanKazakhstanKenyaKiribatiKoreaKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacau SARMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMartiniqueMauritaniaMauritiusMayotteMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMontserratMoroccoMozambiqueMyanmarNamibiaNauruNepalNetherlandsNew CaledoniaNew ZealandNicaraguaNigerNigeriaNiueNorfolk IslandNorth MacedoniaNorthern Mariana IslandsNorwayOmanPakistanPalauPalestinian AuthorityPanamaPapua New GuineaParaguayPeruPhilippinesPitcairn IslandsPolandPortugalPuerto RicoQatarRéunionRomaniaRwandaSabaSaint BarthélemySaint Kitts and NevisSaint LuciaSaint MartinSaint Pierre and MiquelonSaint Vincent and the GrenadinesSamoaSan MarinoSão Tomé and PríncipeSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSint EustatiusSint MaartenSlovakiaSloveniaSolomon IslandsSomaliaSouth AfricaSouth Georgia and South Sandwich IslandsSouth SudanSpainSri LankaSt HelenaAscensionTristan da CunhaSurinameSvalbardSwedenSwitzerlandTaiwanTajikistanTanzaniaThailandTimor-LesteTogoTokelauTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTurks and Caicos IslandsTuvaluU.S. Outlying IslandsU.S. Virgin IslandsUgandaUkraineUnited Arab EmiratesUnited KingdomUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamWallis and FutunaYemenZambiaZimbabwe
+I would like to receive the TypeScript Newsletter. Privacy Statement.
+Subscribe
+Follow this blog
+Are you sure you wish to delete this
+comment?
+OK
+Cancel
+Sign in
+Theme
+Insert/edit link
+Close
+Enter the destination URL
+URL
+Link Text
+Open link in a new tab
+Or link to existing content
+Search
+No search term specified. Showing recent items.
+Search or use up and down arrow keys to select an item.
+Cancel
+Code Block
+×
+Paste your code snippet
+Ok
+Cancel
+Surface Laptop Ultra
+Surface Pro
+Surface Laptop
+Surface RTX Spark Dev Box
+Explore Copilot
+Explore Microsoft products
+Windows 11 apps
+Account profile
+Download Center
+Microsoft Store support
+Returns
+Order tracking
+Certified Refurbished
+Why buy from Microsoft Store
+Flexible Payments
+Microsoft in education
+Devices for education
+Microsoft Teams for Education
+Microsoft 365 Education
+How to buy for your school
+Educator training and development
+Deals for students and parents
+AI for education
+Microsoft AI
+Microsoft Security
+Dynamics 365
+Microsoft 365
+Microsoft Power Platform
+Microsoft Teams
+Microsoft Copilot
+Small Business
+Azure
+Microsoft Developer
+Microsoft Learn
+Support for AI marketplace apps
+Microsoft Tech Community
+Microsoft Marketplace
+Software companies
+Visual Studio
+Careers
+About Microsoft
+Company news
+Privacy at Microsoft
+Investors
+Diversity and inclusion
+Accessibility
+Sustainability
+Your Privacy Choices
+Consumer Health Privacy
+Sitemap
+Contact Microsoft
+Privacy
+Manage cookies
+Terms of use
+Trademarks
+Safety & eco
+Recycling
+About our ads

@@ -1,0 +1,101 @@
+{
+  "reviewer_runtime": "antigravity-gemini-flash",
+  "verdict": "pass",
+  "note": "Independent audit by antigravity-gemini-flash verified all 3 docs, 19 claims, 7 external publishers + 1 Blender 5.3.0 local proof.",
+  "reviewed_at": "2026-12-04T10:25:26+00:00",
+  "ledger_sha256": "83f87325cd3bd466b0d705b218eb7045b7b659edd16311ecee418a51865a297d",
+  "captures_sha256": "2c93aa99aadbaf6200f927601d7b31cebd1906efad2c4dc09cbf944f8853efa1",
+  "claims_sha256": "f20fd6b5adeb089d906ec13bbcffd43282512a6612d080acbee4f6756cb69187",
+  "confirm_version_na": false,
+  "confirm_execution_na": false,
+  "sources": [
+    {
+      "url": "https://docs.blender.org/manual/en/latest/modeling/empties.html",
+      "path": "_evidence/image-to-3d-ref-261204/sources/blender-empties.txt",
+      "status": "ok",
+      "quotes_found": 5,
+      "quotes_total": 5,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://docs.blender.org/manual/en/latest/editors/3dview/navigate/projections.html",
+      "path": "_evidence/image-to-3d-ref-261204/sources/blender-projections.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Multiview_orthographic_projection",
+      "path": "_evidence/image-to-3d-ref-261204/sources/wiki-multiview-orthographic.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Model_sheet",
+      "path": "_evidence/image-to-3d-ref-261204/sources/wiki-model-sheet.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://docs.blender.org/manual/en/latest/render/cameras.html",
+      "path": "_evidence/image-to-3d-ref-261204/sources/blender-cameras.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/html/2403.02151v1",
+      "path": "_evidence/image-to-3d-ref-261204/sources/triposr-paper-html.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "path": "_evidence/image-to-3d-ref-261204/sources/khronos-gltf2-spec.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Orthographic_projection",
+      "path": "_evidence/image-to-3d-ref-261204/sources/wiki-orthographic-projection.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://colmap.github.io/tutorial.html",
+      "path": "_evidence/image-to-3d-ref-261204/sources/colmap-tutorial.txt",
+      "status": "ok",
+      "quotes_found": 4,
+      "quotes_total": 4,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.15110",
+      "path": "_evidence/image-to-3d-ref-261204/sources/zero123pp-arxiv-abs.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.15008",
+      "path": "_evidence/image-to-3d-ref-261204/sources/wonder3d-arxiv-abs.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    }
+  ]
+}

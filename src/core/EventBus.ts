@@ -1,7 +1,8 @@
-import type { GameSnapshot, HeroInstance, StarLevel } from './types';
+import type { GameSnapshot, HeroInstance, MapConfig, StarLevel } from './types';
 
 export interface GameEventMap {
   'state:changed': GameSnapshot;
+  'map:changed': { map: MapConfig };
   'wave:start': { waveNumber: number };
   'wave:ended': { waveNumber: number; waveReward: number; interest: number };
   'hero:merged': { hero: HeroInstance; newStar: StarLevel };

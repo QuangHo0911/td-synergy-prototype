@@ -1,0 +1,132 @@
+{
+  "$contract": "voxel-3d-model-output-contract",
+  "$version": "1.0.0",
+  "$knowledgePacks": [
+    "knowledge/blender-voxel-asset-pipeline",
+    "knowledge/threejs-webgl2-ts-coding"
+  ],
+  "meta": {
+    "assetId": "string (required, kebab-case/snake_case) — ID duy nhất của asset, VD: 'hero_pyro_striker', 'tile_grass_01'",
+    "displayName": "string (required) — Tên hiển thị của model 3D",
+    "assetClass": "enum (required): 'rigged_character' | 'static_prop_or_terrain' | 'rigid_weapon_prop' — Phân loại quyết định có bắt buộc Skeleton/Rig/Animation hay không",
+    "gameRole": "enum (required): 'hero' | 'enemy' | 'boss' | 'weapon' | 'terrain' | 'prop'",
+    "authoringTool": "string (required) — VD: 'Blender 5.3.0'",
+    "sourceBlendPath": "string (required) — Đường dẫn file .blend nguồn trong repo, VD: 'assets/blender/heroes/hero_pyro_striker.blend'",
+    "exportedGlbPath": "string (required) — Đường dẫn file .glb xuất ra cho Three.js, VD: 'public/assets/models/hero_pyro_striker.glb'",
+    "lastUpdated": "string (required, ISO-8601 date) — VD: '2026-12-04'"
+  },
+  "meshAndTopology": {
+    "shadingMode": "const (required): 'Shade Flat' — Mọi mặt voxel bắt buộc dùng Shade Flat để giữ cạnh sắc nét [claim: blender-shade-flat-voxel-hard-edges]",
+    "coordinateSystem": "const (required): 'glTF2_RightHanded_YUp_Meters' — Hệ tọa độ tay phải glTF 2.0, đơn vị mét, +Y lên, +Z hướng trước [claim: gltf2-right-handed-yup-meters]",
+    "blenderForwardAxis": "const (required): '-Y' — Mặt trước nhân vật quay về -Y trong Blender để xuất glTF chuẩn +Z",
+    "originAtGroundCenter": "boolean (required, must be true) — Gốc tọa độ đặt tại đáy giữa (X=0, Y=0, Z_min=0)",
+    "dimensionsMeters": {
+      "width": "number (required, > 0) — Chiều rộng theo mét (trục X)",
+      "depth": "number (required, > 0) — Chiều sâu theo mét (trục Y Blender / Z glTF)",
+      "height": "number (required, > 0) — Chiều cao theo mét (trục Z Blender / Y glTF; Hero TD khuyến nghị 1.1–1.8m khớp ô 1.15m)"
+    },
+    "voxelGridSizeMeters": "number (required, > 0) — Kích thước 1 voxel chuẩn, VD: 0.025 hoặc 0.05",
+    "triangleCount": "integer (required, > 0) — Tổng số tam giác thực tế sau khi export",
+    "triangleBudgetMax": "integer (required, > 0) — Trần tam giác cho phép (khuyến nghị <= 2500 cho hero/enemy tự dựng, <= 500 cho prop/tile)",
+    "transformsAppliedBeforeRigging": "boolean (required, must be true) — Đã Ctrl+A Apply Rotation & Scale về (0,0,0)/(1,1,1) TRƯỚC khi tạo weight/anim [claim: blender-apply-transforms-before-rigging]",
+    "negativeScaleFreeAndNormalsOutward": "boolean (required, must be true) — Không còn negative scale; normal hướng ra ngoài (không lộn mặt WebGL2) [claim: blender-negative-scale-inverted-normals]",
+    "uniformRootScale": "boolean (required, must be true) — Scale trên root đồng nhất để Object3D.lookAt() trong Three.js luôn hợp lệ [claim: threejs-lookat-nonuniform-scale-failure]"
+  },
+  "texture": {
+    "paletteMode": "enum (required): 'pixel_palette_atlas' | 'vertex_color' | 'flat_bsdf_color'",
+    "texturePath": "string (required if paletteMode == 'pixel_palette_atlas', else null) — Đường dẫn ảnh palette PNG",
+    "blenderInterpolation": "const (required if paletteMode == 'pixel_palette_atlas'): 'Closest' — Bắt buộc Closest để không lem màu [claim: voxel-nearest-neighbor-texture-sampling]",
+    "gltfMagFilter": "const (required if paletteMode == 'pixel_palette_atlas'): 'NEAREST' — Mã glTF 2.0 sampler magFilter = 9728",
+    "threeJsMagFilter": "const (required if paletteMode == 'pixel_palette_atlas'): 'NearestFilter' — Ghi đè mặc định LinearFilter của Three.js [claim: threejs-texture-magfilter-linear-default]",
+    "colorSpace": "const (required if paletteMode == 'pixel_palette_atlas'): 'sRGB'",
+    "packedInBlend": "boolean (required if paletteMode == 'pixel_palette_atlas', must be true) — Đã pack ảnh vào .blend để tránh mất link",
+    "uvCleanNoBleed": "boolean (required, must be true) — UV chấm đúng tâm ô màu palette, không bị tràn biên"
+  },
+  "material": {
+    "shaderModel": "const (required): 'Principled BSDF' — Bắt buộc dùng Principled BSDF [claim: pbr-metallic-roughness-material-model]",
+    "gltfMaterialModel": "const (required): 'pbrMetallicRoughness'",
+    "cyclesOnlyNodesForbidden": "boolean (required, must be true) — Cấm Shader To RGB, OSL, procedural noise tree chỉ chạy ở Cycles",
+    "noDeprecatedUseNodesInScripts": "boolean (required, must be true) — Script Blender 5.3+ không gọi mat.use_nodes = True [claim: blender-53-material-use-nodes-deprecation]",
+    "materials": [
+      {
+        "name": "string (required, array min 1) — Tên material duy nhất (tránh trùng tên 'palette' chung chung)",
+        "surfaceType": "enum (required): 'matte' | 'metal' | 'emissive' | 'stone' | 'cloth' | 'wood' | 'gem'",
+        "roughness": "number (required, 0.0..1.0) — Hiệu chuẩn độ nhám tách khối dưới ánh sáng game [claim: blender-principled-roughness-metallic-range]",
+        "metallic": "number (required, 0.0..1.0) — Độ kim loại PBR",
+        "emissiveHex": "string (optional, '#RRGGBB' hoặc null) — Màu phát sáng nếu là mắt/lõi năng lượng"
+      }
+    ]
+  },
+  "baseSkeleton": {
+    "_condition": "REQUIRED object when meta.assetClass == 'rigged_character'; MUST be null for 'static_prop_or_terrain' and 'rigid_weapon_prop'",
+    "armatureName": "string (required) — Tên Armature object trong Blender, VD: 'Armature_Hero'",
+    "requiredJoints": [
+      "string (required) — Bắt buộc chứa đủ các khớp lõi Synergy TD: 'root', 'pelvis', 'torso', 'head', 'leftArm', 'rightArm', 'leftLeg', 'rightLeg' (tùy chọn thêm 'weapon' hoặc xương phụ)"
+    ],
+    "hierarchyEdges": [
+      "string (required) — Quan hệ cha->con, bắt buộc chứa: 'root->pelvis', 'pelvis->torso', 'pelvis->leftLeg', 'pelvis->rightLeg', 'torso->head', 'torso->leftArm', 'torso->rightArm'"
+    ],
+    "armatureTransformsApplied": "boolean (required, must be true) — Đã Apply Rotation & Scale trên Armature trước khi skin",
+    "skinnedMeshIdentityTransformAtArmatureOrigin": "boolean (required, must be true) — Mesh đặt tại đúng gốc Armature (location=0, rot=0, scale=1) vì glTF 2.0 bỏ qua transform riêng của node SkinnedMesh [claim: gltf-skinned-mesh-node-transform-ignored]"
+  },
+  "riggingAndProps": {
+    "_condition": "REQUIRED object when meta.assetClass == 'rigged_character' (hoặc chỉ trường rigidPropAttachment khi 'rigid_weapon_prop'); MUST be null for 'static_prop_or_terrain'",
+    "bindingMethod": "const (required for rigged_character): 'With Empty Groups' — Bắt buộc Armature Deform > With Empty Groups [claim: blender-armature-empty-groups-explicit-assignment]",
+    "automaticWeightsForbidden": "boolean (required for rigged_character, must be true) — Cấm With Automatic Weights gây méo khối voxel [claim: rigid-voxel-empty-groups-vs-automatic-weights]",
+    "rigidWeightExactOne": "boolean (required for rigged_character, must be true) — Mỗi vertex thuộc đúng 1 xương với weight = 1.0",
+    "limbAssignments": [
+      {
+        "partName": "string (required, array min 1) — Tên bộ phận voxel, VD: 'head', 'torso', 'leftArm'",
+        "boneName": "string (required) — Phải trùng tên 1 xương trong baseSkeleton.requiredJoints",
+        "weight": "number (required, must be 1.0)"
+      }
+    ],
+    "modularProps": [
+      {
+        "propName": "string (optional) — Vũ khí / khiên / mũ rời",
+        "attachToJoint": "string (required if prop present) — Khớp gắn cứng, VD: 'weapon' hoặc 'rightArm' hoặc 'head'",
+        "unskinned": "boolean (required, must be true) — Prop cứng gắn thẳng vào joint node, không skin [claim: gltf-rigid-prop-attached-to-joint-node]"
+      }
+    ]
+  },
+  "animationAndMoves": {
+    "_condition": "REQUIRED object when meta.assetClass == 'rigged_character'; MUST be null for 'static_prop_or_terrain' and 'rigid_weapon_prop'",
+    "discreteActions": [
+      {
+        "name": "string (required, array min 1) — Tên Action nguyên tử dùng lại được, VD: 'action_idle', 'action_windup', 'action_strike', 'action_recoil', 'action_recover' [claim: reusable-action-segments-for-move-composition]",
+        "phase": "enum (required): 'idle' | 'move' | 'aim' | 'windup' | 'strike' | 'recoil' | 'recover' | 'hit' | 'die' | 'cast'",
+        "frameStart": "integer (required, >= 0)",
+        "frameEnd": "integer (required, > frameStart)",
+        "loop": "boolean (required)",
+        "slotTargetIdType": "const (required): 'OBJECT' — Blender 5.x Slotted Action phải đúng kiểu OBJECT/Armature [claim: blender-slotted-action-type-mismatch]"
+      }
+    ],
+    "nlaMoves": [
+      {
+        "trackName": "string (required, array min 1) — Tên NLA Move Track, VD: 'move_basic_attack', 'move_heavy_slash' [claim: blender-nla-tracks-compose-action-strips]",
+        "strips": [
+          "string (required, min 1) — Danh sách tên Action trích từ discreteActions xếp theo thứ tự thời gian"
+        ]
+      }
+    ],
+    "keyframeScopeTrsOrMorphOnly": "boolean (required, must be true) — Chỉ keyframe Transform (TRS) / Morph target; không keyframe màu shader hoặc custom property vì glTF 2.0 sẽ bỏ qua [claim: gltf2-animation-transform-and-morph-scope]"
+  },
+  "exportAndRuntimeContract": {
+    "format": "const (required): 'glb' — glTF 2.0 Binary",
+    "gltfVersion": "const (required): '2.0'",
+    "renderStrategy": "enum (required): 'SkinnedMesh' (for rigged_character) | 'InstancedMesh' (for static_prop_or_terrain) | 'JointAttachedMesh' (for rigid_weapon_prop) [claim: gltf-threejs-skinned-mesh-joints-weights, threejs-instancedmesh-batching]",
+    "runtimeMoveSequencing": {
+      "_condition": "REQUIRED object for 'rigged_character'; null otherwise",
+      "owner": "const (required): 'Three.js AnimationMixer' [claim: gltf2-runtime-owns-move-playback-sequencing]",
+      "oneMixerPerUnit": "boolean (required, must be true)",
+      "transitionMethod": "const (required): 'crossFadeTo' [claim: threejs-animationaction-crossfade-and-schedule]"
+    },
+    "skinnedMeshCullingPolicy": "enum (required for rigged_character, else null): 'recompute_bounding_sphere_per_frame' | 'padded_bounding_sphere' | 'frustum_culled_false' [claim: threejs-skinnedmesh-bounding-sphere-culling-drift]",
+    "vramDisposalChecklist": {
+      "disposeGeometry": "boolean (required, must be true) [claim: webgl-explicit-vram-disposal]",
+      "disposeMaterial": "boolean (required, must be true)",
+      "disposeTextureAndImageBitmap": "boolean (required, must be true) [claim: gltf-image-bitmap-disposal-leak]",
+      "noInPlaceTextureOrMorphMutationAfterRender": "boolean (required, must be true) [claim: threejs-texture-immutable-after-use, threejs-buffergeometry-morph-immutable]"
+    }
+  }
+}

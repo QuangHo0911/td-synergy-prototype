@@ -1,0 +1,1464 @@
+[
+  {
+    "id": "threejs-buffergeometry-morph-immutable",
+    "path": "claims/threejs-buffergeometry-morph-immutable.md",
+    "sha256": "bea6f84afb386615d201f8703f03bdf337b2b641b00d656d930c1e1246ed0fcf",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-buffergeometry-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-geometry-materials-batching"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-instancedmesh-batching",
+    "path": "claims/threejs-instancedmesh-batching.md",
+    "sha256": "bea7379d1ff23246b0e982615e3b91ba8d8f4f858debed38885f899dfb33dbae",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-instancedmesh-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "webgl2fundamentals-org-webgl-lessons-webgl-instanced-drawing"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-geometry-materials-batching"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-lookat-nonuniform-scale-failure",
+    "path": "claims/threejs-lookat-nonuniform-scale-failure.md",
+    "sha256": "117f3a438cc13e7422e106a55ba3d7072bb387fb38a6412295871bd04fc22d83",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-object3d-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "rigging-and-move-sequence-architecture"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-object3d-world-matrix-hierarchy",
+    "path": "claims/threejs-object3d-world-matrix-hierarchy.md",
+    "sha256": "6dd3425a5bce201d60351c2431ce99a3582b43b53b14af569781e71b122bce8b",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-object3d-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "rigging-and-move-sequence-architecture"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-texture-immutable-after-use",
+    "path": "claims/threejs-texture-immutable-after-use.md",
+    "sha256": "1c2675cd6581be014d14086b5a1b9a784a9708fe9387b45417b84d0fd53f27fb",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-texture-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-geometry-materials-batching"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-texture-magfilter-linear-default",
+    "path": "claims/threejs-texture-magfilter-linear-default.md",
+    "sha256": "b1d54bc3d6cc72957df9e962eb555e6cc6232877ab7b2581f344016ed50166ce",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-texture-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-geometry-materials-batching"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-webglrenderer-drawingbuffer-pixelratio",
+    "path": "claims/threejs-webglrenderer-drawingbuffer-pixelratio.md",
+    "sha256": "8f34ccfc12200d3961a07886c08df8770161f1129d79299a079ca0055feb8232",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-webglrenderer-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "threejs-webgl2-renderer-setup"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-webglrenderer-setanimationloop",
+    "path": "claims/threejs-webglrenderer-setanimationloop.md",
+    "sha256": "b444778f13912f7b4951faa8d648ae66d9295adda6ce71b7a854c34d2cdcb7b0",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-webglrenderer-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "threejs-webgl2-renderer-setup"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "typescript-7-native-port-10x-benchmark",
+    "path": "claims/typescript-7-native-port-10x-benchmark.md",
+    "sha256": "da52ae65c2eb332c19d30b2f31584466e39bdb6f12e098d2324a26124869d15b",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "devblogs-microsoft-com-typescript-typescript-native-port"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "typescript-7-vite-threejs-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "typescript-bundler-module-resolution",
+    "path": "claims/typescript-bundler-module-resolution.md",
+    "sha256": "abab262587c08dbd76f423e056232a6e86010c4870811256d55be8b070ba8144",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-typescriptlang-org-tsconfig-moduleresolution-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "typescript-7-vite-threejs-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "typescript-import-elision-side-effects",
+    "path": "claims/typescript-import-elision-side-effects.md",
+    "sha256": "5ed2fed5665b3cbc59eff190dce3d460670e5f9d44cbd8c476bafc4161a2366f",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-typescriptlang-org-tsconfig-verbatimmodulesyntax-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "typescript-7-vite-threejs-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "typescript-strict-flag-guarantees",
+    "path": "claims/typescript-strict-flag-guarantees.md",
+    "sha256": "5de8d3ae1667ed0fe356cfcc28056fd67e6b0efccb1a90b7be1fc93ba1c48778",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-typescriptlang-org-tsconfig-strict-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "typescript-7-vite-threejs-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "typescript-vite-isolated-modules-transpile-only",
+    "path": "claims/typescript-vite-isolated-modules-transpile-only.md",
+    "sha256": "75bf01b9f4f011fd1119333126a224a147b2e59d0acf3131ec7a39af91b7c1d0",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-typescriptlang-org-tsconfig-isolatedmodules-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "vite-dev-guide-features-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "typescript-7-vite-threejs-patterns"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "vite-bare-import-prebundling",
+    "path": "claims/vite-bare-import-prebundling.md",
+    "sha256": "a59a7c6d3ca7469c2df48ac47a39cef9101f0aef35438809d6d02795fd3fc378",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "vite-dev-guide-features-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "typescript-7-vite-threejs-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "vite-type-only-imports-bundling-guard",
+    "path": "claims/vite-type-only-imports-bundling-guard.md",
+    "sha256": "14bce97be10a078d649fdb47a9c90fecb55bb0b208574d748ae61c0570ab8470",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "vite-dev-guide-features-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "typescript-7-vite-threejs-patterns"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "webgl-batching-draw-calls",
+    "path": "claims/webgl-batching-draw-calls.md",
+    "sha256": "a4fc023ef8dca2f9269cf2f56e8807bd48adfa6cca98f627166b199c5e7cd5bf",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-api-webgl-api-webgl"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-geometry-materials-batching"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "webgl-context-lost-handling",
+    "path": "claims/webgl-context-lost-handling.md",
+    "sha256": "61488c97ac45f40190c5074d7df74a1ada7bda06e00586937ab5e13fbde02684",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-api-webgl-api-webgl"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "threejs-webgl2-renderer-setup"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "webgl-explicit-vram-disposal",
+    "path": "claims/webgl-explicit-vram-disposal.md",
+    "sha256": "feb9cd7ea831157de247f36b60bdb4ddce8ddaed2120c74a377035489278272c",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-api-webgl-api-webgl"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-webglrenderer-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "threejs-webgl2-renderer-setup"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "webgl-opaque-canvas-alpha-false",
+    "path": "claims/webgl-opaque-canvas-alpha-false.md",
+    "sha256": "a7b234cd6c1444a883503474a8d173096e099f130fd2465a8a1d3f3d1623b319",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-api-webgl-api-webgl"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "threejs-webgl2-renderer-setup"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "webgl2-canvas-drawingbuffer-vs-css-size",
+    "path": "claims/webgl2-canvas-drawingbuffer-vs-css-size.md",
+    "sha256": "a733959c2aee08724a6dc99045834ca77a548ca20cb083f0aae51bfef335c444",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "webgl2fundamentals-org-webgl-lessons-webgl-resizing-the"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "threejs-webgl2-renderer-setup"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "webgl2-es3-context",
+    "path": "claims/webgl2-es3-context.md",
+    "sha256": "311479217e77c4dee6c6c70fe2292fb1279089c3f6f72a8de5c98feb67864df8",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-api"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-webglrenderer-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "threejs-webgl2-renderer-setup"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "workspace-ts7-vite-build-verified",
+    "path": "claims/workspace-ts7-vite-build-verified.md",
+    "sha256": "7b1178ef3ad2981d03d5dac7c2f31241aeba39fda360ea9a5a89a4214c09955f",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-threejs-webgl2-ts-261204-sources-local-ts7"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "typescript-7-vite-threejs-patterns"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "workspace-ts7-vite6-verified",
+    "path": "claims/workspace-ts7-vite6-verified.md",
+    "sha256": "056aea7a46dc092db80cd25059bdedb38a349dde90aa578b5cf9d3fbbd09c384",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-threejs-webgl2-ts-261204-sources-local-stack"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "typescript-7-vite-threejs-patterns"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "workspace-vitest-core-suite-verified",
+    "path": "claims/workspace-vitest-core-suite-verified.md",
+    "sha256": "c6f9868c7dd0518a79188b6fb3bb9c39245f13d46c9b99bc35bb4e5e444f27a2",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-threejs-webgl2-ts-261204-sources-local-vitest"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "typescript-7-vite-threejs-patterns"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "three-js",
+    "path": "entities/three-js.md",
+    "sha256": "5e9a76463e79ec7053d710439ff3cbc3f17e0959f8f516b201b7971684a96d58",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "technology",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "rigging-and-move-sequence-architecture"
+      },
+      {
+        "link_type": "about",
+        "source_id": "threejs-webgl2-renderer-setup"
+      },
+      {
+        "link_type": "about",
+        "source_id": "typescript-7-vite-threejs-patterns"
+      },
+      {
+        "link_type": "about",
+        "source_id": "voxel-geometry-materials-batching"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 4
+  },
+  {
+    "id": "typescript-7",
+    "path": "entities/typescript-7.md",
+    "sha256": "14a8f4b8322514df73cf0d7e6cab5667c579d3d15b3859b034343ab225ee142c",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "technology",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "typescript-7-vite-threejs-patterns"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "vite-6",
+    "path": "entities/vite-6.md",
+    "sha256": "36a7953764b1f9ab7a3e1174ad4f1d0071ac4455ba2093e127c49b1b554728f3",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "technology",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "typescript-7-vite-threejs-patterns"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "webgl2",
+    "path": "entities/webgl2.md",
+    "sha256": "22005c6518e71d56b354a4e3038cec737f3b3b8d17c7c90480e133e4168410f9",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "technology",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "threejs-webgl2-renderer-setup"
+      },
+      {
+        "link_type": "about",
+        "source_id": "voxel-geometry-materials-batching"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "rigging-and-move-sequence-architecture",
+    "path": "rigging-and-move-sequence-architecture.md",
+    "sha256": "f41fd4c0a06cd9d20730a3de331babbf9ae4f106820210bc9fe1ea9a00303edd",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "threejs-webgl2-ts-coding",
+    "trust_tier": "draft",
+    "when": [
+      "Implementing voxel character rigs, joint pivots, or multi-action Move sequences"
+    ],
+    "description": "Parent-child Object3D world matrix hierarchies and lookAt scale constraints for rigged voxel characters and Move sequences.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "threejs-object3d-world-matrix-hierarchy"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-lookat-nonuniform-scale-failure"
+      },
+      {
+        "link_type": "about",
+        "target_id": "three-js"
+      }
+    ],
+    "links_in": [],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "devblogs-microsoft-com-typescript-typescript-native-port",
+    "path": "sources/devblogs-microsoft-com-typescript-typescript-native-port.md",
+    "sha256": "237da8d7dfc4add472785a3db38402d0c31ef347e34db52e63f82965948e334d",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "typescript-7-native-port-10x-benchmark"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-api-webgl-api-webgl",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-api-webgl-api-webgl.md",
+    "sha256": "e35b117be333ee8b85679f3e824d4d91bfc027ce8243df8e1fd5695f95ce8440",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "webgl-batching-draw-calls"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "webgl-context-lost-handling"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "webgl-explicit-vram-disposal"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "webgl-opaque-canvas-alpha-false"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-api",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-api.md",
+    "sha256": "d83fb5b73b25eae9b0faaf12b8a9cfca0a41d83002ff6408245340f9488631a2",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "webgl2-es3-context"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "local-evidence-threejs-webgl2-ts-261204-sources-local-stack",
+    "path": "sources/local-evidence-threejs-webgl2-ts-261204-sources-local-stack.md",
+    "sha256": "cc4ff868a2a126f96774522afd0b19c11fcb45d91b0eb7a553ac201854e04b76",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "workspace-ts7-vite6-verified"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "local-evidence-threejs-webgl2-ts-261204-sources-local-ts7",
+    "path": "sources/local-evidence-threejs-webgl2-ts-261204-sources-local-ts7.md",
+    "sha256": "fe50c51b17b0c20fca6b3ec3ff83b34303cf55892197f9d8d76031d482fd698e",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "workspace-ts7-vite-build-verified"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "local-evidence-threejs-webgl2-ts-261204-sources-local-vitest",
+    "path": "sources/local-evidence-threejs-webgl2-ts-261204-sources-local-vitest.md",
+    "sha256": "a620b54722ed12985de19e0aec10e6d5518f2527407388ca12cd1204dd5d90d0",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "workspace-vitest-core-suite-verified"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-buffergeometry-html",
+    "path": "sources/threejs-org-docs-pages-buffergeometry-html.md",
+    "sha256": "e3df6af0f1de57a1204c4c5e33a1c9c763212932b1d8968bfa433b9cd8dbd61e",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-buffergeometry-morph-immutable"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-instancedmesh-html",
+    "path": "sources/threejs-org-docs-pages-instancedmesh-html.md",
+    "sha256": "5c9962d9af1740d158a31c9bb4c7b70e469b5f206a20497d557c56cb19b3846a",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-instancedmesh-batching"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-object3d-html",
+    "path": "sources/threejs-org-docs-pages-object3d-html.md",
+    "sha256": "f69b48786e30af668a61991f6542302ab68cd9ca07fbb18b9b671d0036e210eb",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-lookat-nonuniform-scale-failure"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-object3d-world-matrix-hierarchy"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "threejs-org-docs-pages-texture-html",
+    "path": "sources/threejs-org-docs-pages-texture-html.md",
+    "sha256": "7c93e3aa51bc90c27a05d6c1d81b2fa7d181a09aa816942ce7bf7e9d97667ce1",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-texture-immutable-after-use"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-texture-magfilter-linear-default"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "threejs-org-docs-pages-webglrenderer-html",
+    "path": "sources/threejs-org-docs-pages-webglrenderer-html.md",
+    "sha256": "6c116cdf3c777db0cbb1d60ff275ee21df8b4e583614a65da131dc8fb0332605",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-webglrenderer-drawingbuffer-pixelratio"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-webglrenderer-setanimationloop"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "webgl-explicit-vram-disposal"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "webgl2-es3-context"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "vite-dev-guide-features-html",
+    "path": "sources/vite-dev-guide-features-html.md",
+    "sha256": "bd1abe43e4ba029772c63a2d138ff3d4a0f8078afcd4b50821c237dcf019bb5c",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "typescript-vite-isolated-modules-transpile-only"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "vite-bare-import-prebundling"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "vite-type-only-imports-bundling-guard"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "webgl2fundamentals-org-webgl-lessons-webgl-instanced-drawing",
+    "path": "sources/webgl2fundamentals-org-webgl-lessons-webgl-instanced-drawing.md",
+    "sha256": "31727a0b739dbc25276d4fa4a10e3eb94ac9caa52d9359573d87655df3f23653",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-instancedmesh-batching"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "webgl2fundamentals-org-webgl-lessons-webgl-resizing-the",
+    "path": "sources/webgl2fundamentals-org-webgl-lessons-webgl-resizing-the.md",
+    "sha256": "ce8d92a220029fa81beab1c4293fa0973c56c2aa12bd053e109d4458af1de2e0",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "webgl2-canvas-drawingbuffer-vs-css-size"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-typescriptlang-org-tsconfig-isolatedmodules-html",
+    "path": "sources/www-typescriptlang-org-tsconfig-isolatedmodules-html.md",
+    "sha256": "c4305a0551a688a234821d5fd2bab76614c1aadfa5adfb6635554a5ff610508f",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "typescript-vite-isolated-modules-transpile-only"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-typescriptlang-org-tsconfig-moduleresolution-html",
+    "path": "sources/www-typescriptlang-org-tsconfig-moduleresolution-html.md",
+    "sha256": "05ca01e38dcf8b2b48d8c569842ac6f855d6f714eed723209b3cd2d83b32e44b",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "typescript-bundler-module-resolution"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-typescriptlang-org-tsconfig-strict-html",
+    "path": "sources/www-typescriptlang-org-tsconfig-strict-html.md",
+    "sha256": "2ecfc700d1b524d9ba78380d39d0c709c0198bfcc803449e6f962ef72f2a462d",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "typescript-strict-flag-guarantees"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-typescriptlang-org-tsconfig-verbatimmodulesyntax-html",
+    "path": "sources/www-typescriptlang-org-tsconfig-verbatimmodulesyntax-html.md",
+    "sha256": "ebb70db2d21ae007589587c82ba30f3578168a0ff493f44526cd6009b2b02283",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "typescript-import-elision-side-effects"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-webgl2-renderer-setup",
+    "path": "threejs-webgl2-renderer-setup.md",
+    "sha256": "b61c93ffc9a6bb6990f342155f25d4f8dc5ec366055fe4a3e64246d4968b246f",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "threejs-webgl2-ts-coding",
+    "trust_tier": "draft",
+    "when": [
+      "Setting up or debugging WebGLRenderer, canvas lifecycle, or VRAM cleanup in Synergy TD"
+    ],
+    "description": "WebGL2 context initialization, opaque canvas compositing, context loss handling, and explicit GPU resource disposal.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "webgl2-es3-context"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "webgl-opaque-canvas-alpha-false"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "webgl-context-lost-handling"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "webgl-explicit-vram-disposal"
+      },
+      {
+        "link_type": "about",
+        "target_id": "three-js"
+      },
+      {
+        "link_type": "about",
+        "target_id": "webgl2"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-webglrenderer-setanimationloop"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-webglrenderer-drawingbuffer-pixelratio"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "webgl2-canvas-drawingbuffer-vs-css-size"
+      }
+    ],
+    "links_in": [],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "typescript-7-vite-threejs-patterns",
+    "path": "typescript-7-vite-threejs-patterns.md",
+    "sha256": "4c79bfbb562704ef08018f2831bc971dedf7060002b9337d83ebb08e9793b5ee",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "decision-record",
+    "superseded_by": null,
+    "domain": "threejs-webgl2-ts-coding",
+    "trust_tier": "draft",
+    "when": [
+      "Configuring tsconfig.json, Vite build, or authoring TypeScript 7+ modules for Three.js"
+    ],
+    "description": "Strict TypeScript 7+ compiler guarantees, explicit type-only imports, and Vite 6 ESM pre-bundling for Synergy TD.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "workspace-ts7-vite6-verified"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "typescript-strict-flag-guarantees"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "vite-bare-import-prebundling"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "typescript-import-elision-side-effects"
+      },
+      {
+        "link_type": "about",
+        "target_id": "typescript-7"
+      },
+      {
+        "link_type": "about",
+        "target_id": "vite-6"
+      },
+      {
+        "link_type": "about",
+        "target_id": "three-js"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "typescript-7-native-port-10x-benchmark"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "typescript-bundler-module-resolution"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "typescript-vite-isolated-modules-transpile-only"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "vite-type-only-imports-bundling-guard"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "workspace-ts7-vite-build-verified"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "workspace-vitest-core-suite-verified"
+      }
+    ],
+    "links_in": [],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "voxel-geometry-materials-batching",
+    "path": "voxel-geometry-materials-batching.md",
+    "sha256": "d868661a4fa6af8f95dddfdf975d1f2dcaeb322feb6656f3a51a56b96da085ea",
+    "ontology_sha256": "30e21dbdd4d64b5c5ac672453a362bc22161d23dd7dde6512d0360c572854960",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "threejs-webgl2-ts-coding",
+    "trust_tier": "draft",
+    "when": [
+      "Building voxel terrain, hero/enemy meshes, or pixel textures in Three.js"
+    ],
+    "description": "Draw-call batching with InstancedMesh and immutable Texture disposal rules for 3D Pixel / Voxel rendering.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "webgl-batching-draw-calls"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-instancedmesh-batching"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-texture-immutable-after-use"
+      },
+      {
+        "link_type": "about",
+        "target_id": "three-js"
+      },
+      {
+        "link_type": "about",
+        "target_id": "webgl2"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-texture-magfilter-linear-default"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-buffergeometry-morph-immutable"
+      }
+    ],
+    "links_in": [],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  }
+]

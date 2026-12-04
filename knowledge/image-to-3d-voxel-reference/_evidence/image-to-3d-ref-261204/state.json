@@ -1,0 +1,23 @@
+{
+  "run_id": "image-to-3d-ref-261204",
+  "round": 0,
+  "status": "RUNNING",
+  "budget_used": 17,
+  "budget_total": 400,
+  "remaining_budget_calls": 383,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [
+    "orthographic-multiview-eliminates-perspective-distortion",
+    "blender-image-empty-orthographic-visibility",
+    "blender-camera-background-image-viewport-only",
+    "photogrammetry-overlapping-multiview-coverage",
+    "single-image-3d-occlusion-ambiguity"
+  ],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": 0.8,
+  "researcher_runtime": "antigravity-gemini",
+  "is_target_version_matched": true,
+  "consecutive_low_delta_rounds": 0,
+  "has_viable_probe_remaining": false
+}

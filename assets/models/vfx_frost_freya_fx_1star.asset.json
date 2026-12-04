@@ -1,0 +1,111 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "vfx_frost_freya_fx_1star",
+    "displayName": "Freya 1-Star Shatter Pierce Flash",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "prop",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/vfx/vfx_frost_freya_fx_1star.blend",
+    "exportedGlbPath": "public/assets/models/vfx_frost_freya_fx_1star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/hero_frost_freya/effect_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_frost_freya/crops/vfx_frost_freya_fx_1star/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/hero_frost_freya/crops/vfx_frost_freya_fx_1star/ref_side.png",
+      "top": "assets/references/hero_frost_freya/crops/vfx_frost_freya_fx_1star/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 0.875,
+      "depth": 0.91,
+      "height": 0.91
+    },
+    "voxelGridSizeMeters": 0.035,
+    "voxelCount": 633,
+    "triangleCount": 1868,
+    "triangleBudgetMax": 3500,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_vfx_frost_freya_fx_1star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_vfx_frost_freya_fx_1star_FrostBody",
+        "surfaceType": "emissive",
+        "roughness": 0.42,
+        "metallic": 0.02,
+        "emissiveHex": "#388CCC"
+      },
+      {
+        "name": "Mat_vfx_frost_freya_fx_1star_FrostGlow",
+        "surfaceType": "emissive",
+        "roughness": 0.24,
+        "metallic": 0.0,
+        "emissiveHex": "#52DCFF"
+      },
+      {
+        "name": "Mat_vfx_frost_freya_fx_1star_IceCore",
+        "surfaceType": "emissive",
+        "roughness": 0.14,
+        "metallic": 0.0,
+        "emissiveHex": "#F0FEFF"
+      },
+      {
+        "name": "Mat_vfx_frost_freya_fx_1star_Metal",
+        "surfaceType": "metal",
+        "roughness": 0.22,
+        "metallic": 0.88,
+        "emissiveHex": null
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

@@ -4,17 +4,17 @@
   "meta": {
     "gameTitle": "Synergy TD",
     "isWorkingTitle": true,
-    "documentVersion": "1.0",
+    "documentVersion": "1.2",
     "stage": "pre-production",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   "gameOverviewAndVision": {
     "highConcept": {
-      "elevatorPitch": "Game Tower Defense 2D chơi đơn trên Web (kiểu Kingdom Rush) kết hợp shop xoay bài, tự động gộp nâng sao Hero và kích hoạt bộ Traits & Synergies (kiểu Teamfight Tactics) với đồ họa Anime Chibi tươi sáng (Brave Frontier).",
+      "elevatorPitch": "Game Tower Defense 3D phong cách 3D Pixel / Voxel chơi đơn trên Web (Three.js + WebGL2 + TypeScript 7+) kết hợp đặt trụ khóa vị trí (kiểu Kingdom Rush) với shop xoay bài, tự động gộp nâng sao Hero và kích hoạt bộ Traits & Synergies (kiểu Teamfight Tactics), vận hành trên pipeline model voxel có rigging và Move chuỗi nhiều actions.",
       "genre": "Tower Defense",
       "subGenres": ["Auto-Battler", "Synergy Builder"],
-      "dimension": "2D",
-      "usp": "Kết hợp đặt trụ khóa vị trí theo địa hình Tower Defense với cơ chế xoay shop, quản lý lãi suất và tự động gộp 3 sao kích hoạt Tộc/Hệ giữa các wave.",
+      "dimension": "3D",
+      "usp": "Kết hợp đặt trụ khóa vị trí theo địa hình Tower Defense với cơ chế xoay shop, quản lý lãi suất và tự động gộp 3 sao kích hoạt Tộc/Hệ trong không gian 3D Pixel / Voxel có rigging animation và hệ thống Move chuỗi nhiều actions.",
       "comps": [
         {
           "title": "Kingdom Rush",
@@ -25,8 +25,8 @@
           "referenceAspect": "Shop xoay bài 4 ô, tự động gộp 3 bản sao nâng cấp 2★/3★, kích hoạt Traits & Synergies và lãi suất tiết kiệm vàng."
         },
         {
-          "title": "Brave Frontier",
-          "referenceAspect": "Phong cách đồ họa 2D Anime Chibi theo 3 nguyên tố Hỏa – Băng – Lôi."
+          "title": "Crossy Road / Cube World",
+          "referenceAspect": "Phong cách đồ họa 3D Pixel / Voxel sắc nét, đọc khối hình (silhouette) rõ ràng dưới ánh sáng và bóng đổ 3D."
         }
       ]
     },
@@ -43,7 +43,7 @@
       },
       {
         "name": "Vào game nhanh, mượt trên mọi trình duyệt (Instant Cross-Device Web Play)",
-        "statement": "Chơi ngay không cần cài đặt, thao tác trực quan trên cả Desktop lẫn Mobile Web, hiểu luật ngay từ Wave 1.",
+        "statement": "Chơi ngay trên trình duyệt hỗ trợ WebGL2 không cần cài đặt, thao tác trực quan trên cả Desktop lẫn Mobile Web, hiểu luật ngay từ Wave 1.",
         "tiebreakerRule": "Cắt bỏ các cơ chế hoặc menu rườm rà đòi hỏi hướng dẫn dài; ưu tiên trải nghiệm chơi được bằng 1 thao tác chạm/kéo."
       }
     ],
@@ -57,9 +57,10 @@
       {
         "name": "Web",
         "priority": "primary",
-        "deviceSupport": "Desktop Browser (Chuột + Phím tắt) & Mobile Web Responsive (Cảm ứng chạm + Kéo-thả)",
+        "deviceSupport": "Desktop Browser (Chuột + Phím tắt) & Mobile Web Responsive (Cảm ứng chạm + Kéo-thả) hỗ trợ WebGL2",
         "platformConstraints": [
           "Dung lượng tải ban đầu nhỏ (< 12–15 MB) để vào game nhanh",
+          "Tối ưu draw calls, InstancedMesh và texture pixel NearestFilter cho Three.js + WebGL2",
           "HUD thu gọn linh hoạt trên màn hình Mobile (< 1024px) với vùng chạm >= 44px",
           "Không dựa hoàn toàn vào chuột phải hay hover cho các thao tác bắt buộc"
         ]
@@ -68,17 +69,17 @@
   },
   "gameplayAndSystems": {
     "coreLoop": {
-      "flowSummary": "Prep Phase (Mua/Roll Shop → Kéo/Đặt Hero vào ô trống → Tự động gộp sao & kích Tộc/Hệ) → Combat Phase (Wave Start → Hero tự bắn quái) → Wave End (Nhận thưởng Wave + Lãi suất) → Lặp lại đến hết wave để chấm sao và mở Map mới",
+      "flowSummary": "Prep Phase (Mua/Roll Shop → Kéo/Đặt Hero vào ô trống → Tự động gộp sao & kích Tộc/Hệ) → Combat Phase (Wave Start → Hero thi triển Move bắn quái) → Wave End (Nhận thưởng Wave + Lãi suất) → Lặp lại đến hết wave để chấm sao và mở Map mới",
       "phases": [
         {
           "name": "Prep Phase",
-          "playerAction": "Xem trước loại quái sắp tới, mua/roll/khóa shop, kéo hoặc chạm đặt Hero từ Bench vào ô trống trên bản đồ, bán Hero cũ nếu cần đổi chiến thuật.",
-          "systemFeedback": "Highlight ô đặt hợp lệ, hiển thị vòng tầm đánh, tự động gộp 3 bản sao lên 2★/3★ kèm hiệu ứng nổ sáng và cập nhật thanh Tộc/Hệ tức thì."
+          "playerAction": "Xem trước loại quái sắp tới, mua/roll/khóa shop, kéo hoặc chạm đặt Hero từ Bench vào ô trống trên bản đồ 3D Voxel, bán Hero cũ nếu cần đổi chiến thuật.",
+          "systemFeedback": "Highlight ô đặt hợp lệ trên địa hình 3D, hiển thị vòng tầm đánh 3D, tự động gộp 3 bản sao lên 2★/3★ kèm hiệu ứng nổ sáng và cập nhật thanh Tộc/Hệ tức thì."
         },
         {
           "name": "Combat Phase",
           "playerAction": "Bấm Start Wave, quan sát đội hình chống quái, bật tốc độ 1x/2x và có thể mua/đặt bổ sung Hero kịp thời.",
-          "systemFeedback": "Hero tự động bắn theo ưu tiên First, kích hoạt hiệu ứng Thiêu đốt/Đóng băng/Sét lan/Trói chân, hiển thị sát thương và cộng vàng thưởng khi hạ quái đặc biệt."
+          "systemFeedback": "Hero tự động xoay hướng và thi triển Move (chuỗi nhiều actions trên Rig 3D) theo ưu tiên First, kích hoạt hiệu ứng Thiêu đốt/Đóng băng/Sét lan/Trói chân và cộng vàng thưởng."
         },
         {
           "name": "Wave End & Map Result",
@@ -92,8 +93,8 @@
     "coreRules": [
       {
         "name": "Nâng cấp (Auto-Merge 3 bản sao)",
-        "rule": "Thu thập đủ 3 bản sao cùng cấp sao (3× 1★ → 2★, 3× 2★ → 3★) sẽ tự động gộp ngay lập tức.",
-        "tradeOffOrEdgeCase": "Ưu tiên nâng sao tại chỗ cho bản sao đang đứng trên map để không phá vỡ luật khóa vị trí; cho phép mua bản sao thứ 3 kích hoạt gộp ngay cả khi Bench đang đầy."
+        "rule": "Thu thập đủ 3 bản sao cùng cấp sao (3× 1★ → 2★, 3× 2★ → 3★) sẽ tự động gộp ngay lập tức và chuyển sang hình dáng 3D Voxel tiến hóa riêng của cấp sao đó mà vẫn giữ nguyên kích thước (1.0×, không phóng to size).",
+        "tradeOffOrEdgeCase": "Ưu tiên nâng sao và biến đổi hình dáng tại chỗ cho bản sao đang đứng trên map để không phá vỡ luật khóa vị trí; cho phép mua bản sao thứ 3 kích hoạt gộp ngay cả khi Bench đang đầy."
       },
       {
         "name": "Vị trí (Khóa chết sau khi đặt)",
@@ -112,8 +113,8 @@
       }
     ],
     "controlsAndCamera": {
-      "cameraPerspective": "top-down",
-      "cameraBehavior": "Camera 2D cố định bao quát toàn bản đồ (Phaser.Scale.FIT tự căn giữa, không cần pan/zoom).",
+      "cameraPerspective": "isometric",
+      "cameraBehavior": "Camera 3D góc nghiêng Isometric/Top-down cố định (OrthographicCamera hoặc PerspectiveCamera FOV hẹp trên Three.js WebGL2) bao quát toàn bộ bàn cờ Voxel, tự động fit viewport theo tỉ lệ màn hình mà không cần xoay/pan phức tạp.",
       "inputMethods": ["mouse", "keyboard", "touch"],
       "controlActions": [
         {
@@ -121,23 +122,23 @@
           "binding": "Click / Tap vào thẻ Hero trên thanh Shop"
         },
         {
-          "action": "Đặt Hero từ Bench lên Map",
-          "binding": "Kéo-thả (Drag & Drop) hoặc Click/Tap chọn ở Bench rồi Click/Tap ô trống trên Map"
+          "action": "Đặt Hero từ Bench lên Map 3D",
+          "binding": "Kéo-thả (Drag & Drop dùng Three.js Raycaster chiếu lên mặt phẳng ô đặt) hoặc Click/Tap chọn ở Bench rồi Click/Tap ô trống trên Map"
         },
         {
           "action": "Xem chỉ số & Bán Hero",
-          "binding": "Click/Tap vào Hero để mở Inspector + nút Bán (Desktop hỗ trợ thêm Chuột phải trên Bench để bán nhanh)"
+          "binding": "Click/Tap vào Hero 3D để mở Inspector + nút Bán (Desktop hỗ trợ thêm Chuột phải trên Bench để bán nhanh)"
         },
         {
           "action": "Bắt đầu Wave / Roll / Khóa Shop",
           "binding": "Bấm nút HUD hoặc phím tắt Desktop: Space (Start Wave), D (Roll), F (Khóa Shop), Esc (Bỏ chọn)"
         }
       ],
-      "targetingOrInteractionModel": "Auto-target First (Hero tự động ưu tiên bắn con quái gần nhà chính nhất trong tầm đánh)"
+      "targetingOrInteractionModel": "Auto-target First (Hero tự động xoay thân/vũ khí về phía mục tiêu và bắn con quái gần nhà chính nhất trong tầm đánh)"
     },
     "mechanics": {
       "coreVerbs": ["Mua", "Xoay bài (Roll)", "Đặt trụ", "Ghép sao", "Kích hoạt Tộc/Hệ", "Bán thu hồi vàng"],
-      "expressiveMechanics": ["Bật/tắt tốc độ 1x/2x", "Hiệu ứng nhún nhảy ăn mừng nhẹ của Hero khi hoàn thành wave"],
+      "expressiveMechanics": ["Bật/tắt tốc độ 1x/2x", "Move ăn mừng (chuỗi action nhảy/vung vũ khí) của Hero 3D Voxel khi hoàn thành wave"],
       "cognitiveMechanics": ["Tính toán tích tiền ăn lãi vs roll ngay", "Đọc dự báo quái wave sau để chọn Tộc/Hệ khắc chế", "Quy hoạch ô xây dựng bị khóa vị trí"]
     },
     "systems": [
@@ -150,7 +151,7 @@
           "totalHeroes": 12,
           "origins": ["Pyro (Burn / Death Explosion)", "Frost (Slow / 4-hit Freeze)", "Volt (Attack Speed / Chain Lightning)"],
           "classes": ["Marksman (Range & Crit)", "Mage (Magic Damage & AoE)", "Artillery (Splash & Stun)", "Warden (Armor Shred & Root)"],
-          "starScaling": { "1": "100%", "2": "180%", "3": "320%" }
+          "starScaling": { "1": "100% DMG / 100% AS (1.0x DPS)", "2": "165% DMG / 110% AS (1.82x DPS)", "3": "250% DMG / 118% AS (2.95x DPS)" }
         }
       },
       {
@@ -159,7 +160,7 @@
         "category": "economy",
         "summary": "Quản lý vàng, làm mới shop 4 ô theo tỉ lệ bậc giá tăng theo wave, lãi suất tiết kiệm và hoàn tiền phân biệt giữa Bench (100%) với Map (70%).",
         "keyParameters": {
-          "startingGold": 10,
+          "startingGold": "10g–16g (Biome 1: 10–11g, Biome 2: 12g, Biome 3: 14–15g, Biome 4: 16g)",
           "shopSlots": 4,
           "benchSlots": 6,
           "rollCost": 2,
@@ -176,11 +177,21 @@
         "id": "wave_combat",
         "name": "Hệ thống Wave & Chiến đấu TD",
         "category": "ai",
-        "summary": "Điều phối pha Prep ↔ Combat, sinh đợt quái theo kịch bản từng map, di chuyển theo waypoints, tính giáp vật lý/phép và hiệu ứng khống chế.",
+        "summary": "Điều phối pha Prep ↔ Combat, sinh đợt quái theo kịch bản từng map, di chuyển theo waypoints 3D, tính giáp vật lý/phép và hiệu ứng khống chế.",
         "keyParameters": {
           "baseHp": 20,
           "speedMultipliers": [1, 2],
           "targeting": "First"
+        }
+      },
+      {
+        "id": "voxel_rig_move",
+        "name": "Hệ thống Rigging & Move Sequence (Action Sequencer)",
+        "category": "combat",
+        "summary": "Mỗi đòn đánh, kỹ năng hoặc trạng thái của Hero/Quái 3D Voxel được định nghĩa là một Move gồm chuỗi (sequence) nhiều actions tuần tự hoặc song song (VD: aim → windup → swing/fire → spawnProjectile/VFX → recoil → recover) chạy trên bộ Rig khớp xương.",
+        "keyParameters": {
+          "moveStructure": "Move = Action[] (sequential & parallel steps with duration, easing, rigPose, vfx/sfx hooks)",
+          "speedScaling": "Tự động co giãn timeline theo tốc độ đánh (Attack Speed) và hệ số tốc độ game (1x/2x)"
         }
       }
     ],
@@ -245,15 +256,15 @@
   },
   "gameFlowAndStructure": {
     "screens": [
-      { "id": "boot", "name": "Boot & Loading", "purpose": "Preload Texture Atlas dùng chung qua Phaser Loader progress events, tải âm thanh và đọc dữ liệu lưu từ localStorage." },
-      { "id": "main_menu", "name": "Main Menu", "purpose": "Màn hình tiêu đề, nút Chơi ngay / Chọn bản đồ và nút bật tắt âm thanh." },
+      { "id": "boot", "name": "Boot & Loading", "purpose": "Khởi tạo Three.js WebGL2 Renderer, preload 3D Voxel models/textures/materials/rigs, tải âm thanh và đọc dữ liệu lưu từ localStorage." },
+      { "id": "main_menu", "name": "Main Menu", "purpose": "Màn hình tiêu đề trên nền cảnh 3D Voxel, nút Chơi ngay / Chọn bản đồ và nút bật tắt âm thanh." },
       { "id": "map_select", "name": "Map Select (10 Màn)", "purpose": "Hiển thị 4 Biomes (10 màn chơi), trạng thái khóa/mở và kỷ lục 1–3 sao từng màn." },
-      { "id": "gameplay", "name": "Gameplay Scene", "purpose": "Chạy Core Loop Prep ↔ Combat với Phaser Canvas và Hybrid HUD." },
+      { "id": "gameplay", "name": "Gameplay Scene", "purpose": "Chạy Core Loop Prep ↔ Combat với Three.js WebGL2 Canvas và Hybrid HTML/CSS HUD." },
       { "id": "pause", "name": "Pause Modal", "purpose": "Tạm dừng trận đấu, chỉnh âm thanh, chơi lại hoặc thoát ra Map Select." },
       { "id": "result", "name": "Victory / Defeat Modal", "purpose": "Thông báo kết quả, hiển thị 1–3 sao (nếu thắng), nút Map tiếp theo hoặc Chơi lại." }
     ],
     "transitions": [
-      { "from": "boot", "to": "main_menu", "trigger": "Hoàn tất preload asset" },
+      { "from": "boot", "to": "main_menu", "trigger": "Hoàn tất preload asset 3D & âm thanh" },
       { "from": "main_menu", "to": "map_select", "trigger": "Bấm nút Play / Chọn bản đồ" },
       { "from": "map_select", "to": "gameplay", "trigger": "Chọn 1 bản đồ đã mở khóa" },
       { "from": "map_select", "to": "main_menu", "trigger": "Bấm nút Quay lại" },
@@ -285,71 +296,71 @@
       {
         "name": "Thung Lũng Cỏ",
         "range": "Map 1–3",
-        "theme": "Thảo nguyên xanh trầm sáng sủa, đường đất chữ S rõ ràng",
+        "theme": "Địa hình khối 3D Voxel thảo nguyên xanh trầm sáng sủa, đường đất chữ S rõ ràng",
         "mechanicTwist": "1 đường đi đơn giản, 6 ô đặt Hero, 7 wave",
         "difficultyFocus": "Làm quen Core Loop, Shop Roll, gộp 2★ và cách khắc chế 4 loại quái."
       },
       {
         "name": "Đỉnh Băng Giá",
         "range": "Map 4–6",
-        "theme": "Núi tuyết lam xám, cầu đá và điểm giao cắt băng giá",
-        "mechanicTwist": "Có ngã rẽ hoặc 2 cổng Spawn hội tụ về 1 nhà chính, 6–7 ô đặt Hero, 8–9 wave",
-        "difficultyFocus": "Ép người chơi chia hỏa lực phòng thủ 2 nhánh hoặc gom AoE tại giao điểm."
+        "theme": "Núi tuyết voxel lam xám, cầu đá và điểm giao cắt băng giá",
+        "mechanicTwist": "Ngã rẽ hoặc 2 cổng Spawn hội tụ + Kháng Nguyên Tố bản địa (quái kháng 35% sát thương Băng), 6–7 ô đặt Hero, 8–9 wave",
+        "difficultyFocus": "Ép người chơi chia hỏa lực phòng thủ 2 nhánh và phá thế spam Mono-Băng (dùng Băng làm CC, phối Hỏa/Lôi làm sát thương chính)."
       },
       {
         "name": "Hầm Mỏ Dung Nham",
         "range": "Map 7–9",
-        "theme": "Hang đá núi lửa đỏ nâu tối, đường hẹp khúc cua gấp",
-        "mechanicTwist": "Đường ngắn hơn, giới hạn chỉ 5 ô xây dựng hoặc có ô địa hình đặc biệt, 9–10 wave",
-        "difficultyFocus": "Ít ô hơn buộc người chơi tích lãi và roll mạnh để ghép Hero 2★–3★ sớm."
+        "theme": "Hang đá núi lửa voxel đỏ nâu tối, đường hẹp khúc cua gấp",
+        "mechanicTwist": "Đường ngắn hơn, giới hạn 5–6 ô, Kháng Nguyên Tố (quái kháng 35% sát thương Hỏa) và xuất hiện Ô Cường hóa (Map 8: +20% AS; Map 9: 2 cổng Spawn + ô +20% AS & ô +15% Range), 9–10 wave",
+        "difficultyFocus": "Ít ô buộc tích lãi & ghép Hero 2★–3★ sớm; phá thế spam Mono-Hỏa; đánh đổi khóa vị trí khi chọn tướng đặt vào Ô Cường hóa."
       },
       {
         "name": "Thành Cổ Sấm Sét",
         "range": "Map 10",
-        "theme": "Pháo đài cổ tím đen giăng sét — trận chiến chung kết",
-        "mechanicTwist": "2 cổng Spawn chạy song song rồi gộp sát Base, 8 ô xây dựng, 12 wave",
-        "difficultyFocus": "Tổng hợp toàn bộ kỹ năng: tận dụng 8 ô kích mốc cao (4 Tộc + 3 Hệ) chống nhiều đợt Boss liên tiếp."
+        "theme": "Pháo đài cổ voxel tím đen giăng sét — trận chiến chung kết",
+        "mechanicTwist": "2 cổng Spawn đối xứng gộp tại cổng thành, Kháng Nguyên Tố (quái kháng 35% sát thương Lôi), 8 ô (gồm 1 ô trung tâm +15% DMG), 12 wave",
+        "difficultyFocus": "Tổng hợp toàn bộ kỹ năng: phá thế spam Mono-Lôi, tận dụng 8 ô phối chéo đa Tộc + Hệ cùng 3 nhịp Breather xen kẽ 3 đợt Boss."
       }
     ],
-    "pacingNotes": "Mỗi màn mở đầu bằng 2 wave nhẹ để tích vàng/đặt khung đội hình, giữa màn xuất hiện quái khắc chế (Swarm/Armored) và Mini-Boss ở giữa hoặc gần cuối, kết thúc bằng đợt tổng tiến công Boss. Qua 10 màn, số ô xây dựng và cấu trúc đường đi biến đổi liên tục để tránh lặp công thức."
+    "pacingNotes": "Áp dụng nhịp Sawtooth (căng–nghỉ) và Teach–Test–Twist: mỗi màn mở đầu bằng 1–2 wave khởi động (vàng khởi đầu tăng dần theo Biome 10g–16g), xen kẽ các Breather/Harvest wave (quái Giáp Nặng đi chậm rơi thưởng) ngay trước các đỉnh Mini-Boss và Boss cuối. Chi tiết 10 màn lưu tại docs/level-design-10-maps.md."
   },
   "charactersAndNarrative": {
     "narrativeDepth": "theme-only",
-    "worldPremise": "Triệu hồi các Anh hùng Chibi thuộc 3 Nguyên tố Hỏa – Băng – Lôi để bảo vệ Thánh Điện trước binh đoàn Quái vật xâm lăng.",
+    "worldPremise": "Triệu hồi các Anh hùng 3D Voxel thuộc 3 Nguyên tố Hỏa – Băng – Lôi để bảo vệ Thánh Điện trước binh đoàn Quái vật xâm lăng.",
     "narrativeDelivery": ["none"],
     "keyCharacters": [
       {
         "name": "Hỏa Tộc (Ignis, Pyra, Vulcan, Ember)",
         "role": "Nhóm Hero gây sát thương thiêu đốt và nổ lan",
-        "visualSilhouetteNote": "Tông đỏ cam rực, vũ khí mang ngọn lửa tách khỏi thân dễ nhận diện ở zoom 100%."
+        "visualSilhouetteNote": "Khối voxel tông đỏ cam rực, material phát sáng nhẹ (emissive) ở vũ khí lửa tách khỏi thân."
       },
       {
         "name": "Băng Tộc (Freya, Glacia, Kael, Boreal)",
         "role": "Nhóm Hero khống chế làm chậm và đóng băng",
-        "visualSilhouetteNote": "Tông xanh băng sáng, tinh thể băng và áo choàng lạnh."
+        "visualSilhouetteNote": "Khối voxel tông xanh băng sáng, tinh thể băng sắc cạnh và áo choàng lạnh."
       },
       {
         "name": "Lôi Tộc (Raiden, Spark, Tesla, Aegis)",
         "role": "Nhóm Hero tốc đánh cao và giật sét lan",
-        "visualSilhouetteNote": "Tông vàng chanh/tím, tia chớp sắc nét quanh vũ khí."
+        "visualSilhouetteNote": "Khối voxel tông vàng chanh/tím, tia chớp voxel sắc nét quanh vũ khí."
       }
     ]
   },
   "artUiAndAudioDirection": {
     "artDirection": {
-      "visualStyle": "2D Anime Chibi tỉ lệ đầu 1:2 với viền tối rõ và cel-shading tươi sáng",
-      "references": ["Brave Frontier", "Kingdom Rush"],
+      "visualStyle": "3D Pixel / Voxel sắc cạnh với texture pixel NearestFilter và material PBR/Toon tạo look & feel có chiều sâu ánh sáng WebGL2",
+      "references": ["Crossy Road", "Cube World", "Kingdom Rush"],
       "colorAndReadabilityRules": [
-        "Nền bản đồ và đường đi dùng tông trầm/ít bão hòa để Hero, Quái và Đạn bật hẳn lên",
-        "Đạt bài test Silhouette Black Fill ở zoom 100% (~58–68px): phân biệt ngay 4 Hệ qua vũ khí tách khỏi thân (Cung, Gậy, Pháo, Khiên)",
-        "Đổ sáng tăng dần từ chân lên đầu/vũ khí và vẽ bóng tròn (drop shadow) dưới chân mọi đơn vị để bám đất",
-        "Phân biệt 1★/2★/3★ bằng tăng scale nhẹ và vòng hào quang dưới chân (2★ bạc/xanh, 3★ vàng + hạt sáng) thay vì vẽ 3 bộ sprite riêng"
+        "Địa hình voxel bản đồ và đường đi dùng tông trầm/ít bão hòa để Hero, Quái và Đạn 3D bật hẳn lên",
+        "Đọc rõ khối hình (Silhouette) từ góc camera 3D: phân biệt ngay 4 Hệ qua vũ khí voxel tách khỏi thân (Cung, Gậy, Pháo, Khiên)",
+        "Dùng ánh sáng định hướng (DirectionalLight + HemisphereLight) kết hợp bóng đổ bám đất (ShadowMap / Blob Shadow) để mọi đơn vị có chiều sâu khối rõ ràng",
+        "Phân biệt 1★/2★/3★ bằng hình dáng & trang bị 3D Voxel tiến hóa khác nhau cho từng cấp sao nhưng giữ nguyên kích thước đồng nhất 1.0× (không phóng to size khi lên sao): 1★ dạng cơ bản tối giản; 2★ dạng tinh nhuệ có giáp vai, mũ trụ, áo choàng, vũ khí 2 lớp & viền bạc; 3★ dạng huyền thoại có vương miện/sừng nguyên tố, giáp viền vàng, cánh/ấn sau lưng, vũ khí phát sáng & vòng ấn 3D dưới chân"
       ],
-      "animationPipeline": "tween-hybrid",
-      "assetTechnicalSpecs": "Sprite nguồn 256x256px (Hero/Boss, tái sử dụng làm portrait Shop/Bench) và 128x128px (Quái), 1–4 frame + Phaser Tweens; đóng gói Texture Atlas WebP/PNG + JSON với shape padding >= 2px, extrude = 1px, trim bật, tối đa 2048x2048px; không dùng ETC2 với premultiplied alpha mặc định."
+      "animationPipeline": "3d-rigged",
+      "assetTechnicalSpecs": "Pipeline 3 bước chuẩn: (1) Dựng 3D Voxel model (MagicaVoxel/Blockbench hoặc procedural voxel builder) kèm texture pixel NearestFilter & material (roughness/metalness/emissive) tạo look & feel; (2) Rigging phân cấp khớp (Bone/Object3D hierarchy: root → pelvis → torso/head/leftArm/rightArm/weapon/legs) cho từng bộ phận; (3) Build Move dưới dạng chuỗi (sequence) gồm nhiều actions (aim, windup, strike/cast, vfx/projectile trigger, recoil, recover) thực thi bởi ActionSequencer."
     },
     "uiUxDirection": {
-      "uiArchitecture": "Hybrid HTML/CSS Overlay (HUD, Shop, Bench, Synergy, Inspector, Modal) đè trên Phaser 4 Canvas",
+      "uiArchitecture": "Hybrid HTML/CSS Overlay (HUD, Shop, Bench, Synergy, Inspector, Modal) đè trên Three.js WebGL2 Canvas",
       "keyHudElements": [
         "Top Bar (Wave, Phase, Base HP, Gold + Interest, Hero Count, Speed 1x/2x, Mute, Start Wave, Pause)",
         "Synergy Panel (Đếm mốc 3 Tộc × 4 Hệ đang kích hoạt)",
@@ -359,17 +370,17 @@
       "responsiveOrDeviceLayouts": [
         {
           "profile": "Desktop (>= 1024px)",
-          "layoutNotes": "Bố cục 3 cột đầy đủ (Trái: Synergy, Giữa: Phaser Canvas, Phải: Inspector, Dưới: Bench + Shop)."
+          "layoutNotes": "Bố cục 3 cột đầy đủ (Trái: Synergy, Giữa: Three.js WebGL2 Canvas, Phải: Inspector, Dưới: Bench + Shop)."
         },
         {
           "profile": "Mobile Web (< 1024px)",
-          "layoutNotes": "Bản đồ chiếm tối đa chiều rộng; Synergy và Inspector thu gọn thành Drawer/Sheet đóng mở; Bench & Shop tối ưu chạm ngón tay."
+          "layoutNotes": "Bản đồ 3D chiếm tối đa chiều rộng; Synergy và Inspector thu gọn thành Drawer/Sheet đóng mở; Bench & Shop tối ưu chạm ngón tay."
         }
       ],
       "uxAndAccessibilityRules": [
         "Vùng chạm tối thiểu 44x44px cho mọi nút và ô trên Mobile",
-        "Kéo-thả (Drag & Drop) hiển thị bóng Hero + vòng tầm đánh offset lên trên ngón tay để không bị che ô đặt",
-        "Mã hóa kép cả Màu sắc (Tộc) lẫn Hình dáng/Vũ khí (Hệ) hỗ trợ người mù màu"
+        "Kéo-thả (Drag & Drop) hiển thị hologram Hero 3D + vòng tầm đánh trên ô đích offset lên trên ngón tay để không bị che",
+        "Mã hóa kép cả Màu sắc (Tộc) lẫn Hình dáng/Vũ khí 3D (Hệ) hỗ trợ người mù màu"
       ]
     },
     "audioDirection": {
@@ -381,7 +392,7 @@
       "sfxEvents": [
         { "id": "sfx_buy", "trigger": "Mua Hero trong Shop", "feel": "Tiếng đồng xu sắc gọn" },
         { "id": "sfx_roll", "trigger": "Roll làm mới Shop", "feel": "Tiếng xào bài/xúc xắc vui tai" },
-        { "id": "sfx_place", "trigger": "Đặt Hero xuống ô Map", "feel": "Tiếng đặt trụ chắc nịch" },
+        { "id": "sfx_place", "trigger": "Đặt Hero xuống ô Map", "feel": "Tiếng đặt khối trụ chắc nịch" },
         { "id": "sfx_sell", "trigger": "Bán Hero", "feel": "Tiếng thu hồi tiền nhẹ" },
         { "id": "sfx_merge", "trigger": "Auto-merge lên 2★ / 3★", "feel": "Âm thanh bùng sáng hoành tráng" },
         { "id": "sfx_shoot_arrow", "trigger": "Xạ Thủ bắn", "feel": "Gọn, sắc, tần suất nhẹ không chói tai" },
@@ -397,28 +408,29 @@
   },
   "technicalSpecsAndScope": {
     "techStack": {
-      "engine": "Phaser 4",
-      "language": "TypeScript 7",
-      "buildAndTooling": ["Vite 6", "Vitest", "TexturePacker / Free Texture Packer"],
+      "engine": "Three.js (WebGL2)",
+      "language": "TypeScript 7+",
+      "buildAndTooling": ["Vite 6", "Vitest", "MagicaVoxel / Blockbench (3D Voxel & Rigging)"],
       "networking": "none"
     },
     "architecturePrinciples": [
-      "Tách biệt hoàn toàn Core Simulation Logic (thuần TypeScript trong src/systems/) khỏi Phaser Rendering",
-      "Data-driven: toàn bộ chỉ số Hero, Trait, Enemy, Economy và 10 Map nằm trong src/data/",
-      "Preload toàn bộ Texture Atlas dùng chung trong BootScene trước khi khởi chạy Gameplay Scene",
-      "Giao tiếp 2 chiều giữa GameState, Phaser Scene và HTML HUD thông qua EventBus type-safe"
+      "Tách biệt hoàn toàn Core Simulation Logic (thuần TypeScript trong src/systems/) khỏi Three.js WebGL2 Rendering",
+      "Data-driven: toàn bộ chỉ số Hero, Trait, Enemy, Economy, 10 Map và định nghĩa Move Sequence nằm trong src/data/",
+      "Tối ưu WebGL2: dùng InstancedMesh / MergedGeometry cho địa hình voxel và đạn/hạt VFX, chia sẻ Material & Texture palette",
+      "Rigging & Move Architecture: mỗi nhân vật gắn Rig phân cấp khớp; Move được build thành chuỗi (sequence) nhiều actions có thể tái sử dụng và đồng bộ tốc độ 1x/2x",
+      "Giao tiếp 2 chiều giữa GameState, Three.js Scene và HTML HUD thông qua EventBus type-safe"
     ],
     "performanceTargets": {
       "targetFps": 60,
       "maxInitialLoadOrBuildSizeMb": 15,
-      "minTargetSpec": "Trình duyệt Chrome/Safari/Firefox/Edge bản mới trên Desktop và điện thoại tầm trung (45–60 FPS khi 40+ quái)"
+      "minTargetSpec": "Trình duyệt Chrome/Safari/Firefox/Edge hỗ trợ WebGL2 trên Desktop và điện thoại tầm trung (45–60 FPS khi 40+ quái voxel)"
     },
     "scope": {
       "in": [
-        "10 màn chơi chia thành 4 Biomes với hệ thống mở khóa tuyến tính và chấm 1–3 sao",
-        "12 Hero (3 Tộc × 4 Hệ), 4 loại Quái, Shop 4 ô + Bench 6 ô + Auto-merge 3★",
-        "Thao tác Click-đặt và Drag & Drop mượt trên cả Desktop và Mobile Web Responsive",
-        "Đồ họa 2D Anime Chibi + VFX + 2 BGM & 12 SFX + Lưu tiến trình localStorage"
+        "10 màn chơi địa hình 3D Voxel chia thành 4 Biomes với hệ thống mở khóa tuyến tính và chấm 1–3 sao",
+        "12 Hero 3D Voxel (3 Tộc × 4 Hệ) có texture/material, rigging và Move dạng chuỗi nhiều actions; 4 loại Quái, Shop 4 ô + Bench 6 ô + Auto-merge 3★",
+        "Engine Three.js + WebGL2 + TypeScript 7+ với Click-đặt và Drag & Drop Raycasting mượt trên cả Desktop và Mobile Web",
+        "2 BGM & 12 SFX + Lưu tiến trình localStorage"
       ],
       "out": [
         "Không làm cốt truyện phức tạp, hội thoại hay cắt cảnh",
@@ -429,24 +441,24 @@
     },
     "riskRegister": [
       {
-        "risk": "Chật chội HUD và khó thao tác kéo-thả trên màn hình Mobile Web (< 1024px)",
+        "risk": "Chật chội HUD và khó thao tác kéo-thả Raycasting trên màn hình Mobile Web (< 1024px)",
         "severity": "high",
         "mitigation": "Thu gọn Synergy/Inspector thành Drawer đóng mở, đảm bảo tap target >= 44px, offset vị trí thả ngón tay và test sớm trên viewport 390x844."
       },
       {
-        "risk": "Mất cân bằng độ khó giữa 10 Map và 12 Hero (xuất hiện 1 đội hình thống trị tuyệt đối)",
+        "risk": "Tụt FPS trên Mobile WebGL2 do quá nhiều draw calls từ các khối voxel riêng lẻ hoặc shadow map nặng",
         "severity": "high",
+        "mitigation": "Gộp mesh tĩnh (MergedGeometry/InstancedMesh) cho địa hình và hạt VFX, dùng chung palette Material, giới hạn shadow map resolution và devicePixelRatio <= 2."
+      },
+      {
+        "risk": "Lệch nhịp giữa Move Sequence (chuỗi nhiều actions trên Rig) và logic gây sát thương/bắn đạn khi bật tốc độ 2x",
+        "severity": "medium",
+        "mitigation": "Đưa ActionSequencer chạy theo deltaTime đã nhân hệ số speed (1x/2x) và phát sự kiện hit/projectile bằng frame-event gắn trực tiếp trong Move."
+      },
+      {
+        "risk": "Mất cân bằng độ khó giữa 10 Map và 12 Hero (xuất hiện 1 đội hình thống trị tuyệt đối)",
+        "severity": "medium",
         "mitigation": "Thiết kế Data-driven trong src/data/ để tinh chỉnh nhanh; dùng unit test và log DPS từng Hero/Synergy khi playtest."
-      },
-      {
-        "risk": "Dung lượng tải Web phình to hoặc lỗi viền alpha (ETC2 premultiplied alpha) khi thêm Art & Audio",
-        "severity": "medium",
-        "mitigation": "Nén WebP/PNG-8 trong Texture Atlas <= 2048px (padding >= 2px, extrude = 1px, trim), tránh ETC2 với premultiplied alpha mặc định, lazy-load nền bản đồ theo Biome."
-      },
-      {
-        "risk": "Rối mắt (Visual Clutter) khi combat đông quái và nhiều VFX",
-        "severity": "medium",
-        "mitigation": "Giữ nền bản đồ tông trầm, dùng object pooling giới hạn floating damage text đồng thời và test đọc hình ở zoom 100%."
       }
     ]
   },

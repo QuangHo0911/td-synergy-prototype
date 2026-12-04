@@ -1,0 +1,104 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "prop_volt_aegis_proj_3star",
+    "displayName": "Apex Heavenly Thunderclap Sovereign Wave 3-Star (180-Deg Dragon Wave)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "prop",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/props/prop_volt_aegis_proj_3star.blend",
+    "exportedGlbPath": "public/assets/models/prop_volt_aegis_proj_3star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/hero_volt_aegis/projectile_3star_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_volt_aegis/crops/prop_volt_aegis_proj_3star/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/hero_volt_aegis/crops/prop_volt_aegis_proj_3star/ref_side.png",
+      "top": "assets/references/hero_volt_aegis/crops/prop_volt_aegis_proj_3star/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 1.83,
+      "depth": 1.08,
+      "height": 1.05
+    },
+    "voxelGridSizeMeters": 0.03,
+    "voxelCount": 8261,
+    "triangleCount": 5818,
+    "triangleBudgetMax": 6200,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_prop_volt_aegis_proj_3star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_Prop_VoltAegisProj_3Star_CoreEmissive",
+        "surfaceType": "emissive",
+        "roughness": 0.2,
+        "metallic": 0.0,
+        "emissiveHex": "#FFFEE8"
+      },
+      {
+        "name": "Mat_Prop_VoltAegisProj_3Star_ArcEmissive",
+        "surfaceType": "emissive",
+        "roughness": 0.34,
+        "metallic": 0.02,
+        "emissiveHex": "#8B5CF6"
+      },
+      {
+        "name": "Mat_Prop_VoltAegisProj_3Star_StormBody",
+        "surfaceType": "matte",
+        "roughness": 0.52,
+        "metallic": 0.05,
+        "emissiveHex": null
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

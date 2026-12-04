@@ -1,0 +1,104 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "prop_frost_boreal_proj_3star",
+    "displayName": "Boreal 3-Star Sovereign Glacier Rampart Wave (3D Voxel Projectile)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "prop",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/props/prop_frost_boreal_proj_3star.blend",
+    "exportedGlbPath": "public/assets/models/prop_frost_boreal_proj_3star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/hero_frost_boreal/projectile_3star_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_frost_boreal/crops/prop_frost_boreal_proj_3star/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/hero_frost_boreal/crops/prop_frost_boreal_proj_3star/ref_side.png",
+      "top": "assets/references/hero_frost_boreal/crops/prop_frost_boreal_proj_3star/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 1.35,
+      "depth": 1.17,
+      "height": 0.87
+    },
+    "voxelGridSizeMeters": 0.03,
+    "voxelCount": 1704,
+    "triangleCount": 5444,
+    "triangleBudgetMax": 6000,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_prop_frost_boreal_proj_3star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_prop_frost_boreal_proj_3star_IceCrystal",
+        "surfaceType": "gem",
+        "roughness": 0.28,
+        "metallic": 0.18,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_prop_frost_boreal_proj_3star_IceEmissive",
+        "surfaceType": "emissive",
+        "roughness": 0.18,
+        "metallic": 0.05,
+        "emissiveHex": "#78FFD6"
+      },
+      {
+        "name": "Mat_prop_frost_boreal_proj_3star_FrostMist",
+        "surfaceType": "matte",
+        "roughness": 0.82,
+        "metallic": 0.02,
+        "emissiveHex": null
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

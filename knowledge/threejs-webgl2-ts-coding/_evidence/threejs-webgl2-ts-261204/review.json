@@ -1,0 +1,77 @@
+{
+  "reviewer_runtime": "codex-reviewer",
+  "verdict": "pass",
+  "note": "Re-fetched MDN, Three.js, Microsoft TypeScript, and Vite official docs.",
+  "reviewed_at": "2026-12-04T03:18:05+00:00",
+  "ledger_sha256": "75c0969551e5d577fc940bd11402c4e33ea33b37fd433bea98105412e193cd71",
+  "captures_sha256": "966cb3908f73b35d85ecf6236813f8a5daa0de724d15cef065ca842c53e35503",
+  "claims_sha256": "464cffb49e1504e49181369ec79b139ed9c55f94b0782dd869622216e6268f63",
+  "confirm_version_na": false,
+  "confirm_execution_na": false,
+  "sources": [
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices",
+      "path": "_evidence/threejs-webgl2-ts-261204/sources/mdn-webgl-best-practices.txt",
+      "status": "ok",
+      "quotes_found": 4,
+      "quotes_total": 4,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.typescriptlang.org/tsconfig/strict.html",
+      "path": "_evidence/threejs-webgl2-ts-261204/sources/ts-strict.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://vite.dev/guide/features.html",
+      "path": "_evidence/threejs-webgl2-ts-261204/sources/vite-features.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://threejs.org/docs/pages/InstancedMesh.html",
+      "path": "_evidence/threejs-webgl2-ts-261204/sources/threejs-instancedmesh.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://threejs.org/docs/pages/Object3D.html",
+      "path": "_evidence/threejs-webgl2-ts-261204/sources/threejs-object3d.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://threejs.org/docs/pages/Texture.html",
+      "path": "_evidence/threejs-webgl2-ts-261204/sources/threejs-texture.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGL2RenderingContext",
+      "path": "_evidence/threejs-webgl2-ts-261204/sources/mdn-webgl2-context.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.typescriptlang.org/tsconfig/verbatimModuleSyntax.html",
+      "path": "_evidence/threejs-webgl2-ts-261204/sources/ts-verbatim-module-syntax.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    }
+  ]
+}

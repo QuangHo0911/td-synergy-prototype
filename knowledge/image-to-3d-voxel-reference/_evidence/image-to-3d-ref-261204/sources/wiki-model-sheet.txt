@@ -1,0 +1,384 @@
+Source-URL: https://en.wikipedia.org/wiki/Model_sheet
+Fetched: 2026-12-04T10:17:27+00:00
+
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Purposes
+2
+Specific annotations
+3
+Examples
+4
+Copyright
+5
+See also
+6
+References
+7
+Further reading
+8
+External links
+Toggle the table of contents
+Model sheet
+4 languages
+فارسی
+Français
+Português
+粵語
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Reference document for drawing a character
+Not to be confused with ModelSheet Software LLC.
+This article needs more citations. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.
+Find sources: "Model sheet" – news · newspapers · books · scholar · JSTOR (May 2024) (Learn how and when to remove this message)
+A sample model sheet from David Revoy's DVD tutorial 'Chaos&Evolutions'
+In visual arts, a model sheet – also called a character board, character sheet, character study, or simply study – is a document used to help standardize the appearance, poses, and gestures of a character in arts such as animation, comics, and video games.[1]
+Model sheets are required when multiple artists are involved in the production of an animated film, game, or comic to help maintain continuity in characters from scene to scene. In animation, one animator may only do one shot out of the several hundred that are required to complete an animated feature film. A character not drawn according to the production's standardized model is referred to as off-model.[2]
+Model sheets are also used for references in 3D modeling to guide proper proportions of models.[3]
+Purposes
+[edit]
+Model sheets have also been used in the past to maintain graphic continuity over the years for long lasting cartoon productions of short or short features such as the Looney Tunes or Merrie Melodies series.
+Model sheets are drawings of posed cartoon or comic strip characters that are created to provide a reference template for several artists who collaborate in the production of a lengthy or multiple-edition work of art such as a comic book, animated film or television series. Model sheets usually depict the character's head and body as they appear at various angles (a process known as "model rotation"), includes sketches of the character's hands and feet, and shows several basic facial expressions.
+Model sheets ensure that, despite the efforts of several or many artists, their work exhibits unity, as if one artist created the drawings (that is, they are "on model"). They show the character's structure, proportions, attire, and body language. Often, several sheets are required to depict a character's subtler emotional and physical attitudes.
+Depending on the whim of animation direction, deviations from the model may be permitted in the course of final animation; this "tightness" of model is a major distinguishing factor in overall animation style, as it constitutes a tradeoff between expressiveness and smoothness/consistency. As such, the usage of models varies widely between studios and projects.
+Model sheets can also be used in the construction of costumes or sculpted figurines.
+Specific annotations
+[edit]
+Model sheets also provide notes that present specific information about how to develop particular features of the character, such as their head shape, hair length and style, size and position of the eyes and the mouth.
+Examples
+[edit]
+Some model sheets are specific to particular completed or ongoing projects, whereas others are more general and inclusive of a studio's entire collection of characters. Animation studios besides Disney and fans also post model sheets on their Internet Web sites. Larry's Toon Institute provides a generic model sheet for the purpose of introducing the concept of model sheets.[4]
+Copyright
+[edit]
+Model sheets are not typically in the public domain, but are copyrighted material owned by the animation studio which created it.
+Although model sheets originally are intended for artists who work for the studios that own the characters for which these templates are developed, other artists, such as those who create and sell fan art, use them to adapt the characters to their own uses.
+See also
+[edit]
+Character animation
+Glossary of comics terminology
+References
+[edit]
+↑ Marx, Christy (2007). "Backgrounds and character design". Writing for animation, comics & games. Amsterdam; Boston: Focal Press. pp. 28. ISBN 9780240805825. OCLC 70230693.
+↑ Beiman, Nancy (2013) [2007]. Prepare to board!: creating story and characters for animated features and shorts (2nd ed.). New York: Focal Press. pp. 218, 334. ISBN 9780240818788. OCLC 779740447.
+↑ Chaudhuri, Parag; Kalra, Prem; Banerjee, Subhashis (2007). View-dependent character animation. London: Springer-Verlag. pp. 3–12, 31–56. doi:10.1007/978-1-84628-762-6. ISBN 978-1846285912. OCLC 71285570.
+↑ "Larry's Toon Institute: Character Model Sheets". Awn.com. 1999. Retrieved 2011-03-16.
+Further reading
+[edit]
+Bancroft, Tom (2006). Creating characters with personality. New York: Watson-Guptill. pp. 15, 54–57. ISBN 0823023494. OCLC 61821740.
+Chapman, Robyn (2012). Drawing comics lab: characters, panels, storytelling, publishing, and professional practices. Beverly: Quarry Books. p. 23. ISBN 9781592538126. OCLC 781679591.
+McCloud, Scott (2006). Making comics: storytelling secrets of comics, manga and graphic novels. New York: Harper. pp. 74–77. ISBN 9780060780944. OCLC 71225478.
+White, Tony (2006). Animation from pencils to pixels: classical techniques for digital animators. Amsterdam; Burlington, MA: Focal Press. p. 38. ISBN 0240806700. OCLC 70229895.
+External links
+[edit]
+Media related to Model sheets at Wikimedia Commons
+v
+t
+e
+Animation topics
+By country
+Azerbaijan
+Bangladesh
+Bhutan
+Brazil
+Bulgaria
+Canada
+China
+history
+Czechia
+Estonia
+France
+Hungary
+India
+history
+Indonesia
+Iran
+Italy
+Japan
+history
+Korea
+North
+South
+history
+Latvia
+Lithuania
+Malaysia
+Mexico
+Philippines
+Portugal
+Romania
+Russia
+South Africa
+Spain
+Taiwan
+Thailand
+Ukraine
+United Kingdom
+United States
+Silent Era
+The Golden Age
+World War II
+Early TV broadcast era
+Modern TV cable and streaming era
+Vietnam
+Industry
+Animator
+List
+Animation department
+Animation director
+Story artist
+Animation studios
+List
+Animation database
+Biologist simulators
+Animation film festivals
+international
+regional
+Highest-grossing films
+Opening weekends
+Outsourcing
+International Animation Day
+Works
+Films
+Computer-animated
+Feature-length
+Lost or unfinished
+Package
+Short
+Short series
+Stop-motion
+Adult animated films
+Children's animated films
+Series
+Adult animated
+Web series
+Children's animated
+Computer-animated
+Direct-to-video
+Flash
+Internet
+Television
+Years in animation
+Techniques
+Traditional
+Barrier-grid and stereography
+Flip book
+Limited animation
+Masking
+Rotoscoping
+Exposure sheet
+Stop motion
+Claymation
+clay painting, strata-cut
+Cutout (silhouette)
+Graphic
+Model
+go motion
+Object
+Brickfilm
+Pixilation
+Puppetoons
+Computer
+2D
+2.5D
+Flash
+PowerPoint
+SVG
+CSS
+Multi-sketch
+Onion skinning
+3D
+T-pose
+Cel shading
+CGI
+Crowd
+Facial animation
+Morph target
+Motion capture
+facial
+hand tracking
+eye tracking
+Non-photorealistic rendering
+Physically based animation
+Procedural
+Skeletal
+Virtual cinematography
+Puppetry
+Traditional puppetry
+Digital puppetry
+Machinima
+Aniforms
+Virtual human
+Live2D
+Supermarionation
+Mechanical
+Animatronics
+Audio-Animatronics
+Linear Animation Generator
+Direct manipulation animation
+Humanoid animation
+Idle animation
+Ink-wash animation
+Magic Lantern
+Scanimate
+Shadowmation
+Squigglevision
+Whiteboard animation
+Other methods
+Blocking
+Character animation
+model sheet
+walk cycle
+lip sync
+off-model
+Chuckimation
+Drawn-on-film
+Erasure animation
+Hydrotechnics
+Inbetweening
+Morphing
+Paint-on-glass
+Pinscreen
+Pixel art
+Pose to pose
+Straight ahead
+Rubber hose
+Special effects
+Sand
+Syncro-Vox
+Zoetrope
+Variants
+Abstract animation (visual music)
+Adult animation
+Animated cartoon
+Animated sitcom
+Animated documentary
+Educational animation
+Erotic animation
+Independent animation
+Instructional animation
+Virtual newscaster
+History
+Early history
+History of computer animation
+List of years in animation
+Related topics
+Animation music
+Bouncing ball
+Mickey Mousing
+Key frame
+Cel
+Character animation
+model sheet
+walk cycle
+lip sync
+off-model
+Creature animation
+Twelve basic principles
+Motion comic
+Films with live action and animation
+highest grossing
+Cartoon
+physics
+violence
+Most expensive animated films
+List of animated films by box office admissions
+List of animated television series by episode count
+Category
+Portal
+Outline
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Model_sheet&oldid=1363972657"
+Categories:
+Animation technology
+Animation terminology
+Hidden categories:
+Articles with short description
+Short description is different from Wikidata
+Articles needing additional references from May 2024
+All articles needing additional references
+Commons category link from Wikidata
+This page was last edited on 13 July 2026, at 17:26 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Model sheet
+4 languages
+Add topic

@@ -1,0 +1,178 @@
+{
+  "$contract": "voxel-3d-model-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "hero_pyro_striker",
+    "displayName": "Pyro Striker (3D Voxel Hero)",
+    "assetClass": "rigged_character",
+    "gameRole": "hero",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/heroes/hero_pyro_striker.blend",
+    "exportedGlbPath": "public/assets/models/hero_pyro_striker.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 0.95,
+      "depth": 0.65,
+      "height": 1.5
+    },
+    "voxelGridSizeMeters": 0.05,
+    "triangleCount": 960,
+    "triangleBudgetMax": 2500,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_hero_pyro_striker.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_Hero_PyroStriker_Armor",
+        "surfaceType": "matte",
+        "roughness": 0.78,
+        "metallic": 0.1,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Hero_PyroStriker_CoreGlow",
+        "surfaceType": "emissive",
+        "roughness": 0.35,
+        "metallic": 0.2,
+        "emissiveHex": "#F97316"
+      }
+    ]
+  },
+  "baseSkeleton": {
+    "armatureName": "Armature_Hero_PyroStriker",
+    "requiredJoints": [
+      "root",
+      "pelvis",
+      "torso",
+      "head",
+      "leftArm",
+      "rightArm",
+      "weapon",
+      "leftLeg",
+      "rightLeg"
+    ],
+    "hierarchyEdges": [
+      "root->pelvis",
+      "pelvis->torso",
+      "pelvis->leftLeg",
+      "pelvis->rightLeg",
+      "torso->head",
+      "torso->leftArm",
+      "torso->rightArm",
+      "rightArm->weapon"
+    ],
+    "armatureTransformsApplied": true,
+    "skinnedMeshIdentityTransformAtArmatureOrigin": true
+  },
+  "riggingAndProps": {
+    "bindingMethod": "With Empty Groups",
+    "automaticWeightsForbidden": true,
+    "rigidWeightExactOne": true,
+    "limbAssignments": [
+      { "partName": "pelvis_block", "boneName": "pelvis", "weight": 1.0 },
+      { "partName": "torso_chest", "boneName": "torso", "weight": 1.0 },
+      { "partName": "head_helm", "boneName": "head", "weight": 1.0 },
+      { "partName": "left_arm", "boneName": "leftArm", "weight": 1.0 },
+      { "partName": "right_arm", "boneName": "rightArm", "weight": 1.0 },
+      { "partName": "left_leg", "boneName": "leftLeg", "weight": 1.0 },
+      { "partName": "right_leg", "boneName": "rightLeg", "weight": 1.0 }
+    ],
+    "modularProps": [
+      {
+        "propName": "prop_flame_blade",
+        "attachToJoint": "weapon",
+        "unskinned": true
+      }
+    ]
+  },
+  "animationAndMoves": {
+    "discreteActions": [
+      {
+        "name": "action_idle",
+        "phase": "idle",
+        "frameStart": 1,
+        "frameEnd": 24,
+        "loop": true,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_windup",
+        "phase": "windup",
+        "frameStart": 1,
+        "frameEnd": 8,
+        "loop": false,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_strike",
+        "phase": "strike",
+        "frameStart": 1,
+        "frameEnd": 6,
+        "loop": false,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_recoil",
+        "phase": "recoil",
+        "frameStart": 1,
+        "frameEnd": 6,
+        "loop": false,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_recover",
+        "phase": "recover",
+        "frameStart": 1,
+        "frameEnd": 10,
+        "loop": false,
+        "slotTargetIdType": "OBJECT"
+      }
+    ],
+    "nlaMoves": [
+      {
+        "trackName": "move_basic_attack",
+        "strips": ["action_windup", "action_strike", "action_recoil", "action_recover"]
+      }
+    ],
+    "keyframeScopeTrsOrMorphOnly": true
+  },
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "SkinnedMesh",
+    "runtimeMoveSequencing": {
+      "owner": "Three.js AnimationMixer",
+      "oneMixerPerUnit": true,
+      "transitionMethod": "crossFadeTo"
+    },
+    "skinnedMeshCullingPolicy": "padded_bounding_sphere",
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

@@ -2,8 +2,10 @@ import type { GameState } from '../core/GameState';
 import type { GameSnapshot, HeroShape } from '../core/types';
 import { ENEMIES } from '../data/enemies.data';
 import { HERO_MAP } from '../data/heroes.data';
+import { ALL_MAPS, getMapByNumber } from '../data/maps/maps.data';
 import { TRAIT_MAP } from '../data/traits.data';
 import { calculateSellValue } from '../systems/EconomySystem';
+import { TOTAL_MAPS } from '../systems/SaveSystem';
 import { computeEffectiveHeroStats } from '../systems/SynergySystem';
 
 const SHAPE_SYMBOL: Record<HeroShape, string> = {
@@ -16,8 +18,10 @@ const SHAPE_SYMBOL: Record<HeroShape, string> = {
 export class HudController {
   private readonly state: GameState;
   private latestSnapshot!: GameSnapshot;
+  private mapSelectOpen = false;
 
   // Cached DOM references
+  private btnMapSelect = document.getElementById('btn-map-select') as HTMLButtonElement;
   private elWave = document.getElementById('stat-wave')!;
   private elPhase = document.getElementById('stat-phase')!;
   private elHp = document.getElementById('stat-hp')!;
@@ -25,20 +29,31 @@ export class HudController {
   private elBoard = document.getElementById('stat-board')!;
   private elWavePreview = document.getElementById('next-wave-preview')!;
   private elSynergyList = document.getElementById('synergy-list')!;
+  private elMapHint = document.getElementById('map-hint-banner')!;
   private elInspector = document.getElementById('inspector-content')!;
   private elBenchSlots = document.getElementById('bench-slots')!;
   private elBenchHint = document.getElementById('bench-hint')!;
   private elShopCards = document.getElementById('shop-cards')!;
   private elShopOdds = document.getElementById('shop-odds')!;
   private elToastContainer = document.getElementById('toast-container')!;
+
   private elOverlay = document.getElementById('game-overlay')!;
+  private elOverlayStars = document.getElementById('overlay-stars')!;
   private elOverlayTitle = document.getElementById('overlay-title')!;
   private elOverlaySubtitle = document.getElementById('overlay-subtitle')!;
+  private btnOverlayNext = document.getElementById('btn-overlay-next') as HTMLButtonElement;
+  private btnOverlayRestart = document.getElementById('btn-overlay-restart') as HTMLButtonElement;
+  private btnOverlayMaps = document.getElementById('btn-overlay-maps') as HTMLButtonElement;
+
+  private elMapSelectOverlay = document.getElementById('map-select-overlay')!;
+  private elMapSelectSummary = document.getElementById('map-select-summary')!;
+  private elMapSelectGrid = document.getElementById('map-select-grid')!;
+  private btnCloseMapSelect = document.getElementById('btn-close-map-select') as HTMLButtonElement;
+  private btnResetSave = document.getElementById('btn-reset-save') as HTMLButtonElement;
 
   private btnStartWave = document.getElementById('btn-start-wave') as HTMLButtonElement;
   private btnSpeed = document.getElementById('btn-speed') as HTMLButtonElement;
   private btnRestart = document.getElementById('btn-restart') as HTMLButtonElement;
-  private btnOverlayRestart = document.getElementById('btn-overlay-restart') as HTMLButtonElement;
   private btnRoll = document.getElementById('btn-roll') as HTMLButtonElement;
   private btnLock = document.getElementById('btn-lock') as HTMLButtonElement;
 
@@ -55,31 +70,64 @@ export class HudController {
       this.showToast(message, tone ?? 'info');
     });
 
-    // Initial render
     this.latestSnapshot = this.state.getSnapshot();
     this.render(this.latestSnapshot);
   }
 
   private bindEvents(): void {
+    this.btnMapSelect.addEventListener('click', () => this.openMapSelect());
+    this.btnCloseMapSelect.addEventListener('click', () => this.closeMapSelect());
+    this.btnResetSave.addEventListener('click', () => {
+      if (window.confirm('Đặt lại toàn bộ tiến trình mở khóa map & sao đã lưu?')) {
+        this.state.resetSaveProgress();
+        this.state.loadMap(ALL_MAPS[0]);
+      }
+    });
+
     this.btnStartWave.addEventListener('click', () => this.state.startWave());
     this.btnSpeed.addEventListener('click', () => this.state.toggleSpeed());
     this.btnRestart.addEventListener('click', () => this.state.reset());
     this.btnOverlayRestart.addEventListener('click', () => this.state.reset());
+    this.btnOverlayMaps.addEventListener('click', () => this.openMapSelect());
+    this.btnOverlayNext.addEventListener('click', () => {
+      const next = getMapByNumber(this.latestSnapshot.mapNumber + 1);
+      if (next) this.state.loadMap(next);
+    });
+
     this.btnRoll.addEventListener('click', () => this.state.rollShop());
     this.btnLock.addEventListener('click', () => this.state.toggleLockShop());
 
     window.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Escape') {
+        if (this.mapSelectOpen) {
+          this.closeMapSelect();
+        } else {
+          this.state.clearSelection();
+        }
+        return;
+      }
+      if (this.mapSelectOpen) return;
+
       if (ev.key === 'd' || ev.key === 'D') {
         this.state.rollShop();
       } else if (ev.key === 'f' || ev.key === 'F') {
         this.state.toggleLockShop();
-      } else if (ev.key === 'Escape') {
-        this.state.clearSelection();
       } else if (ev.code === 'Space' && this.latestSnapshot?.phase === 'PREP') {
         ev.preventDefault();
         this.state.startWave();
       }
     });
+  }
+
+  public openMapSelect(): void {
+    this.mapSelectOpen = true;
+    this.elMapSelectOverlay.classList.remove('hidden');
+    this.renderMapSelect(this.latestSnapshot);
+  }
+
+  public closeMapSelect(): void {
+    this.mapSelectOpen = false;
+    this.elMapSelectOverlay.classList.add('hidden');
   }
 
   private render(snap: GameSnapshot): void {
@@ -89,10 +137,16 @@ export class HudController {
     this.renderBench(snap);
     this.renderShop(snap);
     this.renderOverlay(snap);
+    if (this.mapSelectOpen) {
+      this.renderMapSelect(snap);
+    }
   }
 
   private renderTopBar(snap: GameSnapshot): void {
     const placedCount = snap.board.filter((h) => h !== null).length;
+    const totalStars = this.state.saveSystem.getTotalStars();
+
+    this.btnMapSelect.textContent = `🗺 Map ${snap.mapNumber} · ★ ${totalStars}/${TOTAL_MAPS * 3}`;
     this.elWave.textContent = `Wave ${snap.wave} / ${snap.maxWaves}`;
     this.elPhase.textContent = snap.phase === 'PREP' ? 'PREP PHASE' : snap.phase;
     this.elPhase.className = `stat-pill ${snap.phase === 'PREP' ? 'phase-prep' : 'phase-combat'}`;
@@ -105,18 +159,42 @@ export class HudController {
     this.btnStartWave.disabled = snap.phase !== 'PREP';
     this.btnStartWave.textContent = snap.phase === 'PREP' ? `▶ Start Wave ${snap.wave}` : 'Đang chiến đấu...';
 
-    // Next wave preview
+    // Total Information Next-Wave Preview (separated per lane on 2-path maps!)
     const waveCfg = this.state.map.waves[snap.wave - 1];
     if (waveCfg) {
-      const counts = new Map<string, number>();
-      for (const g of waveCfg.groups) {
-        counts.set(g.enemyId, (counts.get(g.enemyId) ?? 0) + g.count);
+      const hasMultiPath = this.state.map.paths.length > 1;
+      if (hasMultiPath) {
+        const byPath = new Map<number, Map<string, number>>();
+        for (const g of waveCfg.groups) {
+          const pIdx = g.pathIndex ?? 0;
+          let m = byPath.get(pIdx);
+          if (!m) {
+            m = new Map();
+            byPath.set(pIdx, m);
+          }
+          m.set(g.enemyId, (m.get(g.enemyId) ?? 0) + g.count);
+        }
+        const laneTexts = Array.from(byPath.entries())
+          .sort((a, b) => a[0] - b[0])
+          .map(([pIdx, counts]) => {
+            const label = this.state.map.pathLabels?.[pIdx] ?? `Cổng ${pIdx + 1}`;
+            const items = Array.from(counts.entries())
+              .map(([id, cnt]) => `${cnt}× ${ENEMIES[id as keyof typeof ENEMIES].name}`)
+              .join(', ');
+            return `<b>${label}:</b> ${items}`;
+          });
+        this.elWavePreview.innerHTML = `<span class="preview-label">W${snap.wave}:</span> ${laneTexts.join(' | ')}`;
+      } else {
+        const counts = new Map<string, number>();
+        for (const g of waveCfg.groups) {
+          counts.set(g.enemyId, (counts.get(g.enemyId) ?? 0) + g.count);
+        }
+        const parts = Array.from(counts.entries()).map(([id, cnt]) => {
+          const enemy = ENEMIES[id as keyof typeof ENEMIES];
+          return `${cnt}× ${enemy.name}`;
+        });
+        this.elWavePreview.innerHTML = `<span class="preview-label">Wave ${snap.wave} (${waveCfg.title}):</span> ${parts.join(' • ')}`;
       }
-      const parts = Array.from(counts.entries()).map(([id, cnt]) => {
-        const enemy = ENEMIES[id as keyof typeof ENEMIES];
-        return `${cnt}× ${enemy.name}`;
-      });
-      this.elWavePreview.innerHTML = `<span class="preview-label">Wave ${snap.wave}:</span> ${parts.join(' • ')}`;
     }
   }
 
@@ -153,11 +231,28 @@ export class HudController {
   }
 
   private renderInspector(snap: GameSnapshot): void {
+    const map = this.state.map;
+    const boostSlots = map.buildSlots.filter((s) => Boolean(s.boost));
+    const boostLine =
+      boostSlots.length > 0
+        ? `<div class="hint-boosts">Ô đặc biệt: ${boostSlots.map((s) => `<span style="color:${s.boost!.cssColor}">${s.label} (${s.boost!.label})</span>`).join(' · ')}</div>`
+        : '';
+    const resistLine = map.elementalResistance
+      ? `<div class="hint-boosts">Kháng vùng: <span style="color:${map.elementalResistance.cssColor}">${map.elementalResistance.label}</span></div>`
+      : '';
+
+    this.elMapHint.innerHTML = `
+      <div class="hint-map-title" style="color:${map.palette.accentCss}">Map ${map.mapNumber}: ${map.name}</div>
+      <div class="hint-text">${map.tacticalHint}</div>
+      ${resistLine}
+      ${boostLine}
+    `;
+
     if (!snap.selected) {
       this.elInspector.className = 'inspector-empty';
       this.elInspector.innerHTML = `
         <p>1. Mua Hero ở <b>Shop</b> bên dưới (phím tắt <code>D</code> để Roll).</p>
-        <p>2. Click Hero ở <b>Bench</b>, rồi click vào <b>ô tròn xanh trên bản đồ</b> để đặt.</p>
+        <p>2. Click Hero ở <b>Bench</b>, rồi click vào <b>bệ trống phát sáng</b> trên bản đồ để đặt.</p>
         <p>3. Gom <b>3 bản sao</b> giống nhau sẽ tự gộp lên <b>2★ / 3★</b>.</p>
         <p>4. Hero đã đặt sẽ <b>khóa vị trí</b>. Bấm <code>Space</code> để bắt đầu Wave.</p>
       `;
@@ -170,7 +265,8 @@ export class HudController {
     const cfg = HERO_MAP[hero.heroId];
     const originTrait = TRAIT_MAP[cfg.origin];
     const classTrait = TRAIT_MAP[cfg.heroClass];
-    const stats = computeEffectiveHeroStats(hero, snap.synergyModifiers);
+    const slotBoost = this.state.getSlotBoostForHero(hero);
+    const stats = computeEffectiveHeroStats(hero, snap.synergyModifiers, slotBoost);
     const sellValue = calculateSellValue(hero);
 
     this.elInspector.className = 'inspector-card';
@@ -182,7 +278,8 @@ export class HudController {
           <div class="insp-badges">
             <span class="tag" style="border-color: ${originTrait.color}; color: ${originTrait.color}">${originTrait.shortTag}</span>
             <span class="tag" style="border-color: ${classTrait.color}; color: ${classTrait.color}">${classTrait.shortTag}</span>
-            <span class="tag tag-loc">${hero.location === 'board' ? `Ô ${hero.slotIndex + 1} (Khóa)` : 'Hàng chờ'}</span>
+            <span class="tag tag-loc">${hero.location === 'board' ? `${map.buildSlots[hero.slotIndex]?.label ?? `Ô ${hero.slotIndex + 1}`} (Khóa)` : 'Hàng chờ'}</span>
+            ${slotBoost ? `<span class="tag" style="border-color:${slotBoost.cssColor}; color:${slotBoost.cssColor}">${slotBoost.label}</span>` : ''}
           </div>
         </div>
       </div>
@@ -195,7 +292,7 @@ export class HudController {
         ${stats.critChance > 0 ? `<div><span>Chí mạng:</span> <b>${Math.round(stats.critChance * 100)}% (×${stats.critMultiplier})</b></div>` : ''}
       </div>
       <div class="insp-actions">
-        ${hero.location === 'bench' ? `<div class="place-prompt">👉 Click vào 1 ô tròn xanh trên bản đồ để đặt!</div>` : ''}
+        ${hero.location === 'bench' ? `<div class="place-prompt">👉 Click vào 1 bệ trống màu xanh trên bản đồ để đặt!</div>` : ''}
         <button id="btn-sell-selected" class="btn btn-danger">
           💰 Bán Hero (+${sellValue}g — ${hero.location === 'bench' ? '100%' : '70%'})
         </button>
@@ -211,7 +308,7 @@ export class HudController {
     this.elBenchSlots.innerHTML = '';
     const hasSelectedBench = snap.selected?.kind === 'bench';
     this.elBenchHint.textContent = hasSelectedBench
-      ? 'Đang chọn Hero → Click ô xanh trên bản đồ!'
+      ? 'Đang chọn Hero → Click bệ trống trên bản đồ!'
       : 'Click chọn để đặt • Chuột phải để bán nhanh (100%)';
 
     snap.bench.forEach((hero, idx) => {
@@ -288,14 +385,85 @@ export class HudController {
   private renderOverlay(snap: GameSnapshot): void {
     if (snap.phase === 'VICTORY') {
       this.elOverlay.classList.remove('hidden');
-      this.elOverlayTitle.textContent = '🏆 CHIẾN THẮNG!';
-      this.elOverlaySubtitle.textContent = `Bạn đã thủ thành công toàn bộ ${snap.maxWaves} Wave với ${snap.baseHp}/${snap.maxBaseHp} HP nhà chính!`;
+      const filled = '★'.repeat(snap.earnedStars);
+      const empty = '☆'.repeat(3 - snap.earnedStars);
+      this.elOverlayStars.innerHTML = `<span class="star-on">${filled}</span><span class="star-off">${empty}</span>`;
+      this.elOverlayTitle.textContent = `🏆 CHIẾN THẮNG MAP ${snap.mapNumber}!`;
+      const hasNext = snap.mapNumber < TOTAL_MAPS;
+      this.elOverlaySubtitle.textContent = `Thủ thành công ${snap.maxWaves} Wave với ${snap.baseHp}/${snap.maxBaseHp} HP (${snap.earnedStars}★).${hasNext ? ` Map ${snap.mapNumber + 1} đã mở khóa!` : ' Bạn đã chinh phục toàn bộ 10 Bản đồ!'}`;
+      this.btnOverlayNext.classList.toggle('hidden', !hasNext);
     } else if (snap.phase === 'DEFEAT') {
       this.elOverlay.classList.remove('hidden');
-      this.elOverlayTitle.textContent = '💀 THẤT BẠI';
-      this.elOverlaySubtitle.textContent = `Nhà chính thất thủ tại Wave ${snap.wave}/${snap.maxWaves}. Thử phối hợp lại Tộc/Hệ khác nhé!`;
+      this.elOverlayStars.innerHTML = '';
+      this.elOverlayTitle.textContent = `💀 THẤT BẠI — MAP ${snap.mapNumber}`;
+      this.elOverlaySubtitle.textContent = `Nhà chính thất thủ tại Wave ${snap.wave}/${snap.maxWaves}. Thử phối hợp lại Tộc/Hệ hoặc vị trí đặt Hero nhé!`;
+      this.btnOverlayNext.classList.add('hidden');
     } else {
       this.elOverlay.classList.add('hidden');
+    }
+  }
+
+  private renderMapSelect(snap: GameSnapshot): void {
+    const totalStars = this.state.saveSystem.getTotalStars();
+    this.elMapSelectSummary.textContent = `Tổng sao: ★ ${totalStars} / ${TOTAL_MAPS * 3} • Đã mở khóa: Map 1 – ${snap.save.unlockedMap}`;
+    this.elMapSelectGrid.innerHTML = '';
+
+    const biomeGroups = [
+      { title: '1. Thung Lũng Cỏ', accent: '#4ade80', maps: ALL_MAPS.slice(0, 3) },
+      { title: '2. Đỉnh Băng Giá', accent: '#38bdf8', maps: ALL_MAPS.slice(3, 6) },
+      { title: '3. Hầm Mỏ Dung Nham', accent: '#f97316', maps: ALL_MAPS.slice(6, 9) },
+      { title: '4. Thành Cổ Sấm Sét (Chung Kết)', accent: '#facc15', maps: ALL_MAPS.slice(9, 10) },
+    ];
+
+    for (const group of biomeGroups) {
+      const section = document.createElement('div');
+      section.className = 'biome-group';
+      section.innerHTML = `<h4 style="color:${group.accent}">${group.title}</h4>`;
+
+      const row = document.createElement('div');
+      row.className = 'biome-maps-row';
+
+      for (const m of group.maps) {
+        const unlocked = this.state.saveSystem.isMapUnlocked(m.mapNumber);
+        const bestStars = this.state.saveSystem.getStarsForMap(m.id);
+        const isCurrent = m.id === snap.mapId;
+        const boosts = m.buildSlots.filter((s) => s.boost).map((s) => s.boost!.label);
+        const badges: string[] = [];
+        if (m.elementalResistance) badges.push(m.elementalResistance.label);
+        badges.push(...boosts);
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `map-card ${unlocked ? 'unlocked' : 'locked'} ${isCurrent ? 'current' : ''}`;
+        btn.disabled = !unlocked;
+        btn.style.borderTopColor = unlocked ? m.palette.accentCss : '#334155';
+
+        const starsHtml = unlocked
+          ? `<span class="star-on">${'★'.repeat(bestStars)}</span><span class="star-off">${'☆'.repeat(3 - bestStars)}</span>`
+          : '🔒';
+
+        btn.innerHTML = `
+          <div class="map-card-head">
+            <span class="map-num">Map ${m.mapNumber}</span>
+            <span class="map-stars">${starsHtml}</span>
+          </div>
+          <div class="map-card-name">${m.name}</div>
+          <div class="map-card-meta">${m.waves.length} wave • ${m.buildSlots.length} ô • ${m.startingGold}g${m.paths.length > 1 ? ' • 2 làn' : ''}</div>
+          ${badges.length > 0 ? `<div class="map-card-boosts">${badges.join(' · ')}</div>` : ''}
+        `;
+
+        if (unlocked) {
+          btn.addEventListener('click', () => {
+            this.state.loadMap(m);
+            this.closeMapSelect();
+          });
+        }
+
+        row.appendChild(btn);
+      }
+
+      section.appendChild(row);
+      this.elMapSelectGrid.appendChild(section);
     }
   }
 

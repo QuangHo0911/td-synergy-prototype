@@ -3,14 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Synergy TD — Greybox Prototype</title>
+    <title>Synergy TD — 3D Voxel Tower Defense</title>
   </head>
   <body>
     <div id="app">
       <!-- Top HUD Bar -->
       <header id="top-bar" class="hud-panel">
         <div class="top-left">
-          <span class="game-title">SYNERGY TD <small>GREYBOX</small></span>
+          <span class="game-title">SYNERGY TD</span>
+          <button id="btn-map-select" class="btn btn-map-pill" title="Mở màn hình Chọn 10 Bản đồ">
+            🗺 Map 1 · ★ 0/30
+          </button>
           <div class="stat-pill" id="stat-wave">Wave 1 / 7</div>
           <div class="stat-pill phase-prep" id="stat-phase">PREP PHASE</div>
           <div class="stat-pill stat-hp" id="stat-hp">❤ 20 / 20</div>
@@ -32,38 +35,56 @@
           <h3>Tộc &amp; Hệ (Synergies)</h3>
           <div id="synergy-list"></div>
           <div class="legend-box">
-            <h4>Ký hiệu Greybox</h4>
-            <div class="legend-row"><span class="dot dot-pyro"></span> Hỏa (Pyro)</div>
-            <div class="legend-row"><span class="dot dot-frost"></span> Băng (Frost)</div>
-            <div class="legend-row"><span class="dot dot-volt"></span> Lôi (Volt)</div>
+            <h4>Ký hiệu &amp; Ô Cường hóa</h4>
+            <div class="legend-row"><span class="dot dot-pyro"></span> Hỏa (Pyro) &nbsp; <span class="dot dot-frost"></span> Băng &nbsp; <span class="dot dot-volt"></span> Lôi</div>
+            <div class="legend-row">▲ Xạ Thủ &nbsp; ● Pháp Sư &nbsp; ■ Pháo &nbsp; ⬡ Hộ Vệ</div>
             <hr />
-            <div class="legend-row">▲ Xạ Thủ &nbsp; ● Pháp Sư</div>
-            <div class="legend-row">■ Pháo Thủ &nbsp; ⬡ Hộ Vệ</div>
+            <div class="legend-row">⚡ +20% AS &nbsp; 🎯 +15% RNG &nbsp; ⚔ +15% DMG</div>
           </div>
         </aside>
 
-        <!-- Center: Phaser 4 Canvas -->
+        <!-- Center: Three.js WebGL2 Canvas -->
         <div id="canvas-container">
-          <div id="phaser-root"></div>
+          <div id="three-root"></div>
           <div id="toast-container"></div>
+
+          <!-- Victory / Defeat Overlay -->
           <div id="game-overlay" class="game-overlay hidden">
             <div class="overlay-card">
+              <div id="overlay-stars" class="overlay-stars"></div>
               <h2 id="overlay-title">CHIẾN THẮNG!</h2>
               <p id="overlay-subtitle"></p>
-              <button id="btn-overlay-restart" class="btn btn-primary">Chơi lại từ đầu</button>
+              <div class="overlay-actions">
+                <button id="btn-overlay-next" class="btn btn-primary hidden">▶ Map tiếp theo</button>
+                <button id="btn-overlay-restart" class="btn btn-secondary">↻ Chơi lại</button>
+                <button id="btn-overlay-maps" class="btn btn-ghost">🗺 Chọn Map</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 10-Map Select Overlay -->
+          <div id="map-select-overlay" class="game-overlay hidden">
+            <div class="map-select-card">
+              <div class="map-select-header">
+                <div>
+                  <h2>🗺 Chọn Bản Đồ (10 Màn — 4 Vùng Đất)</h2>
+                  <p id="map-select-summary" class="map-select-sub">Tổng sao: ★ 0 / 30 • Thắng Map N để mở khóa Map N+1</p>
+                </div>
+                <div class="map-select-header-actions">
+                  <button id="btn-reset-save" class="btn btn-ghost" title="Xóa tiến trình localStorage">🗑 Reset Save</button>
+                  <button id="btn-close-map-select" class="btn btn-secondary">✕ Đóng</button>
+                </div>
+              </div>
+              <div id="map-select-grid" class="map-select-biomes"></div>
             </div>
           </div>
         </div>
 
-        <!-- Right Panel: Hero Inspector & Help -->
+        <!-- Right Panel: Hero Inspector & Map Hint -->
         <aside id="inspector-panel" class="hud-panel">
-          <h3>Chi tiết / Thao tác</h3>
-          <div id="inspector-content" class="inspector-empty">
-            <p>1. Mua Hero ở <b>Shop</b> bên dưới.</p>
-            <p>2. Click Hero ở <b>Hàng chờ (Bench)</b>, rồi click vào <b>ô tròn trống trên bản đồ</b> để đặt.</p>
-            <p>3. Gom <b>3 bản sao</b> giống nhau sẽ tự gộp lên <b>2★ / 3★</b>.</p>
-            <p>4. Hero đã đặt sẽ <b>khóa vị trí</b> (bán hoàn 70%, bán ở Bench hoàn 100%).</p>
-          </div>
+          <h3>Chi tiết / Chiến thuật</h3>
+          <div id="map-hint-banner" class="map-hint-banner"></div>
+          <div id="inspector-content" class="inspector-empty"></div>
         </aside>
       </main>
 

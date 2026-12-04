@@ -1,0 +1,85 @@
+{
+  "reviewer_runtime": "independent-verifier",
+  "verdict": "pass",
+  "note": "Re-fetched Jenova Chen (USC), Ian Schreiber, Fortress of Doors, The Level Design Book, David Sirlin, and Wikipedia live; verified all 19 quotes and confirmed version/execution not_applicable.",
+  "reviewed_at": "2026-12-04T14:13:30+00:00",
+  "ledger_sha256": "42178ffea524e8a4a6e53c10c280bd42b2b1fbee298248e4466f3f5d2801b52d",
+  "captures_sha256": "7570fc255629761f601402d6862c40f47a4b9f185ff2953f9b1eb89164bbe119",
+  "claims_sha256": "5dc6790059d8f5d334b68c5c9166d1b60109a9cdda616386b02d1e50238f621c",
+  "confirm_version_na": true,
+  "confirm_execution_na": true,
+  "sources": [
+    {
+      "url": "https://www.jenovachen.com/flowingames/introduction.htm",
+      "path": "_evidence/td-flow-261204/sources/jenova-chen-flow-intro.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://gamebalanceconcepts.wordpress.com/2010/07/21/level-3-transitive-mechanics-and-cost-curves/",
+      "path": "_evidence/td-flow-261204/sources/schreiber-transitive.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://gamebalanceconcepts.wordpress.com/2010/09/01/level-9-intransitive-mechanics/",
+      "path": "_evidence/td-flow-261204/sources/schreiber-intransitive.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://book.leveldesignbook.com/process/preproduction/pacing",
+      "path": "_evidence/td-flow-261204/sources/level-design-book-pacing.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.fortressofdoors.com/optimizing-tower-defense-for-focus-and-thinking-defenders-quest/",
+      "path": "_evidence/td-flow-261204/sources/fortress-of-doors-td.txt",
+      "status": "ok",
+      "quotes_found": 6,
+      "quotes_total": 6,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Flow_(psychology)",
+      "path": "_evidence/td-flow-261204/sources/wikipedia-flow.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.sirlin.net/articles/balancing-multiplayer-games-part-1-definitions",
+      "path": "_evidence/td-flow-261204/sources/sirlin-balance.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://gamedesignconcepts.wordpress.com/2009/07/20/level-7-decision-making-and-flow-theory/",
+      "path": "_evidence/td-flow-261204/sources/schreiber-flow-decisions.txt",
+      "status": "ok",
+      "quotes_found": 5,
+      "quotes_total": 5,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.jenovachen.com/flowingames/flowing.htm",
+      "path": "_evidence/td-flow-261204/sources/jenova-chen-flow-design.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    }
+  ]
+}

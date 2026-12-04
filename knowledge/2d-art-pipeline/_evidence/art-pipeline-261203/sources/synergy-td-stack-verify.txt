@@ -1,5 +1,0 @@
-Command: node -e 'const p=require('"'"'/Users/apple/game-builder/package.json'"'"'); console.log('"'"'Project'"'"', p.name, '"'"'version'"'"', p.version, '"'"'depends on phaser'"'"', p.dependencies.phaser, '"'"'and vite'"'"', p.devDependencies.vite);'
-Exit: 0
-Ran: 2026-12-03T13:48:52+00:00
-
-Project td-synergy-prototype version 0.1.0 depends on phaser ^4.2.1 and vite ^6.2.0

@@ -1,0 +1,104 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "vfx_pyro_vulcan_fx_2star",
+    "displayName": "Vulcan FX (2-Star Dual-Ring Caldera Eruption)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "prop",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/vfx/vfx_pyro_vulcan_fx_2star.blend",
+    "exportedGlbPath": "public/assets/models/vfx_pyro_vulcan_fx_2star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/hero_pyro_vulcan/effect_2star_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_pyro_vulcan/crops/vfx_pyro_vulcan_fx_2star/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/hero_pyro_vulcan/crops/vfx_pyro_vulcan_fx_2star/ref_side.png",
+      "top": "assets/references/hero_pyro_vulcan/crops/vfx_pyro_vulcan_fx_2star/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 1.584,
+      "depth": 1.584,
+      "height": 1.68
+    },
+    "voxelGridSizeMeters": 0.048,
+    "voxelCount": 5777,
+    "triangleCount": 6888,
+    "triangleBudgetMax": 7400,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_vfx_pyro_vulcan_fx_2star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_Vfx_PyroVulcanFx_2Star_RockSmoke",
+        "surfaceType": "stone",
+        "roughness": 0.9,
+        "metallic": 0.02,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Vfx_PyroVulcanFx_2Star_FlameBody",
+        "surfaceType": "emissive",
+        "roughness": 0.5,
+        "metallic": 0.0,
+        "emissiveHex": "#F05E16"
+      },
+      {
+        "name": "Mat_Vfx_PyroVulcanFx_2Star_FlameCore",
+        "surfaceType": "emissive",
+        "roughness": 0.2,
+        "metallic": 0.0,
+        "emissiveHex": "#FFFAE6"
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

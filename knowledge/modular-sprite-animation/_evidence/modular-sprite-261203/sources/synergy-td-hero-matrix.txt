@@ -1,5 +1,0 @@
-Command: node -e 'const fs=require('"'"'fs'"'"'); const t=fs.readFileSync('"'"'/Users/apple/game-builder/src/data/heroes.data.ts'"'"','"'"'utf8'"'"'); const ids=[...t.matchAll(/id:\s*'"'"'([^'"'"']+)'"'"'/g)].map(m=>m[1]); const cls=[...new Set([...t.matchAll(/heroClass:\s*'"'"'([^'"'"']+)'"'"'/g)].map(m=>m[1]))]; const orig=[...new Set([...t.matchAll(/origin:\s*'"'"'([^'"'"']+)'"'"'/g)].map(m=>m[1]))]; console.log('"'"'Synergy TD defines'"'"', ids.length, '"'"'heroes across'"'"', orig.length, '"'"'origins and'"'"', cls.length, '"'"'classes:'"'"', cls.join('"'"', '"'"'));'
-Exit: 0
-Ran: 2026-12-03T15:11:17+00:00
-
-Synergy TD defines 12 heroes across 3 origins and 4 classes: marksman, mage, artillery, warden

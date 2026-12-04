@@ -1,0 +1,104 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "vfx_pyro_pyra_fx_1star",
+    "displayName": "Pyra Crimson Lotus Burst (1-Star Impact VFX)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "prop",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/vfx/vfx_pyro_pyra_fx_1star.blend",
+    "exportedGlbPath": "public/assets/models/vfx_pyro_pyra_fx_1star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/hero_pyro_pyra/effect_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_pyro_pyra/crops/vfx_pyro_pyra_fx_1star/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/hero_pyro_pyra/crops/vfx_pyro_pyra_fx_1star/ref_side.png",
+      "top": "assets/references/hero_pyro_pyra/crops/vfx_pyro_pyra_fx_1star/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 1.365,
+      "depth": 1.295,
+      "height": 0.875
+    },
+    "voxelGridSizeMeters": 0.035,
+    "voxelCount": 2104,
+    "triangleCount": 5372,
+    "triangleBudgetMax": 6000,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_vfx_pyro_pyra_fx_1star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_Vfx_PyroPyraFx_1Star_Smoke",
+        "surfaceType": "matte",
+        "roughness": 0.92,
+        "metallic": 0.0,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Vfx_PyroPyraFx_1Star_FlameBody",
+        "surfaceType": "emissive",
+        "roughness": 0.5,
+        "metallic": 0.0,
+        "emissiveHex": "#CE341C"
+      },
+      {
+        "name": "Mat_Vfx_PyroPyraFx_1Star_FlameCore",
+        "surfaceType": "emissive",
+        "roughness": 0.22,
+        "metallic": 0.0,
+        "emissiveHex": "#FFFCD4"
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

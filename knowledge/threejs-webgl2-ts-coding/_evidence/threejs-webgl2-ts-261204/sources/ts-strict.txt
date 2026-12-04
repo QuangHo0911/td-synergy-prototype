@@ -1,0 +1,65 @@
+Source-URL: https://www.typescriptlang.org/tsconfig/strict.html
+Fetched: 2026-12-04T03:14:47+00:00
+
+Skip to main content
+TypeScript
+Download
+Docs
+Handbook
+Community
+Playground
+Tools
+in En
+TSConfig
+strict
+The strict flag enables a wide range of type checking behavior that results in stronger guarantees of program correctness.
+Turning this on is equivalent to enabling all of the strict mode family options, which are outlined below.
+You can then turn off individual strict mode family checks as needed.
+Future versions of TypeScript may introduce additional stricter checking under this flag, so upgrades of TypeScript might result in new type errors in your program.
+When appropriate and possible, a corresponding flag will be added to disable that behavior.
+Customize
+Site Colours:
+SystemAlways LightAlways Dark
+Code Font:
+CascadiaCascadia (ligatures)ConsolasDank MonoFira CodeJetBrains MonoOpenDyslexicSF MonoSource Code Pro
+Popular Documentation Pages
+Everyday Types
+All of the common types in TypeScript
+Creating Types from Types
+Techniques to make more elegant types
+More on Functions
+How to provide types to functions in JavaScript
+More on Objects
+How to provide a type shape to JavaScript objects
+Narrowing
+How TypeScript infers types based on runtime behavior
+Variable Declarations
+How to create and type JavaScript variables
+TypeScript in 5 minutes
+An overview of building a TypeScript web app
+TSConfig Options
+All the configuration options for a project
+Classes
+How to provide types to JavaScript ES6 classes
+Made with ♥ in Redmond, Boston, SF & Dublin
+© 2012-2026 Microsoft
+PrivacyTerms of Use
+Using TypeScript
+Get Started
+Download
+Community
+Playground
+TSConfig Ref
+Code Samples
+Why TypeScript
+Design
+Community
+Get Help
+Blog
+GitHub Repo
+Community Chat
+@TypeScript
+Mastodon
+Stack Overflow
+Web Repo
+MSG

@@ -1,0 +1,16 @@
+{
+  "run_id": "threejs-webgl2-ts-261204",
+  "round": 2,
+  "status": "RUNNING",
+  "budget_used": 19,
+  "budget_total": 400,
+  "remaining_budget_calls": 381,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": 1.1538461538461537,
+  "researcher_runtime": "antigravity-gemini",
+  "is_target_version_matched": true,
+  "consecutive_low_delta_rounds": 0
+}

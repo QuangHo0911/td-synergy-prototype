@@ -1,0 +1,15 @@
+{
+  "run_id": "blender-voxel-asset-261204",
+  "round": 1,
+  "status": "RUNNING",
+  "budget_used": 13,
+  "budget_total": 400,
+  "remaining_budget_calls": 387,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": null,
+  "researcher_runtime": "antigravity-gemini",
+  "is_target_version_matched": true
+}

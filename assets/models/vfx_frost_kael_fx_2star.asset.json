@@ -1,0 +1,104 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "vfx_frost_kael_fx_2star",
+    "displayName": "Multi-Ring Ice-Shard Detonation 2\u2605 (Kael Impact VFX)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "prop",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/vfx/vfx_frost_kael_fx_2star.blend",
+    "exportedGlbPath": "public/assets/models/vfx_frost_kael_fx_2star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/hero_frost_kael/effect_2star_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_frost_kael/crops/vfx_frost_kael_fx_2star/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/hero_frost_kael/crops/vfx_frost_kael_fx_2star/ref_side.png",
+      "top": "assets/references/hero_frost_kael/crops/vfx_frost_kael_fx_2star/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 1.48,
+      "depth": 1.48,
+      "height": 1.0
+    },
+    "voxelGridSizeMeters": 0.04,
+    "voxelCount": 3243,
+    "triangleCount": 5832,
+    "triangleBudgetMax": 6400,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_vfx_frost_kael_fx_2star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_Vfx_FrostKaelFx_2star_Snow",
+        "surfaceType": "matte",
+        "roughness": 0.88,
+        "metallic": 0.0,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Vfx_FrostKaelFx_2star_IceShard",
+        "surfaceType": "matte",
+        "roughness": 0.36,
+        "metallic": 0.1,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Vfx_FrostKaelFx_2star_CryoFlash",
+        "surfaceType": "emissive",
+        "roughness": 0.16,
+        "metallic": 0.0,
+        "emissiveHex": "#40E0FF"
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

@@ -6,6 +6,7 @@ import type {
   MapConfig,
   SelectedEntity,
   ShopOffer,
+  SlotBoostConfig,
 } from './types';
 import { ECONOMY_CONFIG, getShopOddsForWave } from '../data/economy.data';
 import { HERO_MAP } from '../data/heroes.data';
@@ -15,16 +16,19 @@ import {
   calculateWaveReward,
 } from '../systems/EconomySystem';
 import { resolveAutoMerges, wouldBuyTriggerMerge } from '../systems/MergeSystem';
+import { SaveSystem, calculateStarsForHp } from '../systems/SaveSystem';
 import { generateShopOffers } from '../systems/ShopSystem';
 import { computeSynergies } from '../systems/SynergySystem';
 
 export class GameState {
-  public readonly map: MapConfig;
+  public map: MapConfig;
   public readonly events: EventBus;
+  public readonly saveSystem: SaveSystem;
 
   private phase: GamePhase = 'PREP';
   private wave = 1;
   private baseHp: number;
+  private earnedStars: 0 | 1 | 2 | 3 = 0;
   private gold: number = ECONOMY_CONFIG.startingGold;
   private shopLocked = false;
   private shop: ShopOffer[] = [];
@@ -35,10 +39,16 @@ export class GameState {
   private uidCounter = 1;
   private rng: () => number;
 
-  constructor(map: MapConfig, events: EventBus, rng: () => number = Math.random) {
+  constructor(
+    map: MapConfig,
+    events: EventBus,
+    rng: () => number = Math.random,
+    saveSystem: SaveSystem = new SaveSystem(),
+  ) {
     this.map = map;
     this.events = events;
     this.rng = rng;
+    this.saveSystem = saveSystem;
     this.baseHp = map.baseHp;
     this.initState();
   }
@@ -47,7 +57,8 @@ export class GameState {
     this.phase = 'PREP';
     this.wave = 1;
     this.baseHp = this.map.baseHp;
-    this.gold = ECONOMY_CONFIG.startingGold;
+    this.earnedStars = 0;
+    this.gold = this.map.startingGold ?? ECONOMY_CONFIG.startingGold;
     this.shopLocked = false;
     this.bench = Array.from({ length: ECONOMY_CONFIG.benchSlots }, () => null);
     this.board = Array.from({ length: this.map.buildSlots.length }, () => null);
@@ -56,20 +67,51 @@ export class GameState {
     this.shop = generateShopOffers(this.wave, this.rng);
   }
 
+  public loadMap(nextMap: MapConfig): void {
+    this.map = nextMap;
+    this.initState();
+    this.events.emit('map:changed', { map: nextMap });
+    this.events.emit('game:reset', undefined);
+    this.events.emit('toast', {
+      message: `🗺 Map ${nextMap.mapNumber}: ${nextMap.name} (${nextMap.startingGold}g khởi đầu)`,
+      tone: 'info',
+    });
+    this.emitState();
+  }
+
   public reset(): void {
     this.initState();
     this.events.emit('game:reset', undefined);
     this.emitState();
   }
 
+  public resetSaveProgress(): void {
+    this.saveSystem.resetAll();
+    this.events.emit('toast', {
+      message: 'Đã đặt lại toàn bộ tiến trình lưu!',
+      tone: 'info',
+    });
+    this.emitState();
+  }
+
+  public getSlotBoostForHero(hero: HeroInstance): SlotBoostConfig | undefined {
+    if (hero.location !== 'board') return undefined;
+    return this.map.buildSlots[hero.slotIndex]?.boost;
+  }
+
   public getSnapshot(): GameSnapshot {
     const { activeTraits, modifiers } = computeSynergies(this.board);
     return {
+      mapId: this.map.id,
+      mapNumber: this.map.mapNumber,
+      mapName: this.map.name,
+      biomeName: this.map.biomeName,
       phase: this.phase,
       wave: this.wave,
       maxWaves: this.map.waves.length,
       baseHp: this.baseHp,
       maxBaseHp: this.map.baseHp,
+      earnedStars: this.earnedStars,
       gold: this.gold,
       nextInterest: calculateInterest(this.gold),
       shopLocked: this.shopLocked,
@@ -81,6 +123,7 @@ export class GameState {
       selected: this.selected ? { ...this.selected } : null,
       speedMultiplier: this.speedMultiplier,
       shopOdds: getShopOddsForWave(this.wave),
+      save: this.saveSystem.getSnapshot(),
     };
   }
 
@@ -124,18 +167,16 @@ export class GameState {
       heroId: cfg.id,
       star: 1,
       location: 'bench',
-      slotIndex: emptyBenchIdx !== -1 ? emptyBenchIdx : this.bench.length, // temp slot if triggering merge on full bench
+      slotIndex: emptyBenchIdx !== -1 ? emptyBenchIdx : this.bench.length,
     };
 
     if (emptyBenchIdx !== -1) {
       this.bench[emptyBenchIdx] = newHero;
     } else {
-      // Temporarily append for immediate merge resolution
       this.bench.push(newHero);
     }
 
     const mergeResult = resolveAutoMerges(this.board, this.bench);
-    // Clean up temporary bench slot if it was appended
     if (this.bench.length > ECONOMY_CONFIG.benchSlots) {
       this.bench.length = ECONOMY_CONFIG.benchSlots;
     }
@@ -149,12 +190,10 @@ export class GameState {
           tone: 'success',
         });
       }
-      // If selected hero was consumed by merge, clear selection
       if (this.selected && !this.findHeroByUid(this.selected.uid)) {
         this.selected = null;
       }
     } else {
-      // Auto-select newly purchased hero in Prep Phase so player can click map slot right away
       this.selected = { kind: 'bench', uid: newHero.uid };
     }
 
@@ -224,13 +263,20 @@ export class GameState {
     const hero = this.findHeroByUid(this.selected.uid);
     if (!hero || hero.location !== 'bench') return false;
 
-    // Move from bench to board (permanently locked at slotIndex)
     this.bench[hero.slotIndex] = null;
     hero.location = 'board';
     hero.slotIndex = slotIndex;
     this.board[slotIndex] = hero;
 
-    // Select placed hero so player can inspect its range & synergies
+    const boost = this.map.buildSlots[slotIndex]?.boost;
+    if (boost) {
+      const heroName = HERO_MAP[hero.heroId]?.name ?? hero.heroId;
+      this.events.emit('toast', {
+        message: `⚡ ${heroName} nhận cường hóa ${boost.label} tại ${this.map.buildSlots[slotIndex].label}!`,
+        tone: 'success',
+      });
+    }
+
     this.selected = { kind: 'board', uid: hero.uid };
     this.emitState();
     return true;
@@ -302,7 +348,17 @@ export class GameState {
 
     if (this.wave >= this.map.waves.length) {
       this.phase = 'VICTORY';
-      this.events.emit('toast', { message: '🎉 Chiến thắng toàn bộ 7 Wave!', tone: 'success' });
+      this.earnedStars = calculateStarsForHp(this.baseHp, this.map.baseHp);
+      const { unlockedNewMap } = this.saveSystem.recordVictory(
+        this.map.mapNumber,
+        this.map.id,
+        this.earnedStars,
+      );
+      const unlockMsg = unlockedNewMap ? ` • Đã mở khóa Map ${unlockedNewMap}!` : '';
+      this.events.emit('toast', {
+        message: `🎉 Chiến thắng Map ${this.map.mapNumber} (${'★'.repeat(this.earnedStars)})${unlockMsg}`,
+        tone: 'success',
+      });
       this.emitState();
       return;
     }
@@ -318,7 +374,7 @@ export class GameState {
     if (!this.shopLocked) {
       this.shop = generateShopOffers(this.wave, this.rng);
     } else {
-      this.shopLocked = false; // unlock after preserving across 1 wave
+      this.shopLocked = false;
     }
 
     this.events.emit('wave:ended', {

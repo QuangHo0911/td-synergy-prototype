@@ -9,12 +9,13 @@
     "preview": "vite preview",
     "test": "vitest run"
   },
-  "dependencies": {
-    "phaser": "^4.2.1"
-  },
   "devDependencies": {
+    "@types/three": "^0.187.0",
     "typescript": "^7.0.2",
     "vite": "^6.2.0",
     "vitest": "^3.1.0"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
   }
 }

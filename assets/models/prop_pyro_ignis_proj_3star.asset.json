@@ -1,0 +1,111 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "prop_pyro_ignis_proj_3star",
+    "displayName": "Ignis Fire Projectile 3-Star (Apex Solar Phoenix Arrow)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "prop",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/props/prop_pyro_ignis_proj_3star.blend",
+    "exportedGlbPath": "public/assets/models/prop_pyro_ignis_proj_3star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/hero_pyro_ignis/projectile_3star_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_pyro_ignis/crops/prop_pyro_ignis_proj_3star/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/hero_pyro_ignis/crops/prop_pyro_ignis_proj_3star/ref_side.png",
+      "top": "assets/references/hero_pyro_ignis/crops/prop_pyro_ignis_proj_3star/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 0.825,
+      "depth": 1.35,
+      "height": 0.825
+    },
+    "voxelGridSizeMeters": 0.025,
+    "voxelCount": 1872,
+    "triangleCount": 6026,
+    "triangleBudgetMax": 6500,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_prop_pyro_ignis_proj_3star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_Prop_PyroIgnisProj_3Star_FlameBody",
+        "surfaceType": "emissive",
+        "roughness": 0.55,
+        "metallic": 0.0,
+        "emissiveHex": "#E84C14"
+      },
+      {
+        "name": "Mat_Prop_PyroIgnisProj_3Star_FlameCore",
+        "surfaceType": "emissive",
+        "roughness": 0.22,
+        "metallic": 0.0,
+        "emissiveHex": "#FFD438"
+      },
+      {
+        "name": "Mat_Prop_PyroIgnisProj_3Star_RingEnamel",
+        "surfaceType": "matte",
+        "roughness": 0.45,
+        "metallic": 0.15,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Prop_PyroIgnisProj_3Star_Metal",
+        "surfaceType": "metal",
+        "roughness": 0.28,
+        "metallic": 0.7,
+        "emissiveHex": null
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}
