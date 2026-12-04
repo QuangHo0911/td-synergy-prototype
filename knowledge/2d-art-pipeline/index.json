@@ -1,0 +1,948 @@
+[
+  {
+    "id": "animation-pipeline-comparison",
+    "path": "animation-pipeline-comparison.md",
+    "sha256": "6e9d6efc44c4f47889bdff301c0d89702bf2f3b0856799e9d7c2d7ba6a343af3",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "comparison",
+    "superseded_by": null,
+    "domain": "game-art-pipeline",
+    "trust_tier": "draft",
+    "when": [
+      "choosing between sprite sheets, skeletal animation, and hybrid tweens for a 2D game"
+    ],
+    "description": "Compare frame-by-frame sprite sheets against skeletal cutout rigging (Spine, Unity 2D Animation) and indie hybrid approaches.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "skeletal-vs-frame-animation-tradeoff"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "skeletal-attachment-reuse"
+      },
+      {
+        "link_type": "about",
+        "target_id": "spine-2d"
+      },
+      {
+        "link_type": "about",
+        "target_id": "phaser-4"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "webgl-atlas-optimization"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "art-direction-readability"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-vertical-slice-art-spec"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "art-direction-readability",
+    "path": "art-direction-readability.md",
+    "sha256": "7c13c237b66b10d6e61905617e51fb07281ed65d1d5727449c8c37dc5610df30",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "concept",
+    "superseded_by": null,
+    "domain": "game-art-pipeline",
+    "trust_tier": "draft",
+    "when": [
+      "defining character art direction for top-down or tower defense games",
+      "auditing hero and enemy sprites that blend into combat backgrounds"
+    ],
+    "description": "Establish top-down character readability using silhouette black-fill tests, vertical value gradients, and background separation before final art.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "silhouette-readability-top-down"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "value-contrast-environment-separation"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "pose-gaps-and-detail-restraint"
+      },
+      {
+        "link_type": "about",
+        "target_id": "valve-dota2-art-guide"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "animation-pipeline-comparison"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-vertical-slice-art-spec"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "atlas-padding-prevents-bleeding",
+    "path": "claims/atlas-padding-prevents-bleeding.md",
+    "sha256": "dbc43a68490519d08c049764ac29c1c95dd0d998a6405e1e21d533bb2d63fcd2",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-codeandweb-com-texturepacker-documentation-texture"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "webgl-atlas-optimization"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "etc2-alpha-blending-failure-mode",
+    "path": "claims/etc2-alpha-blending-failure-mode.md",
+    "sha256": "f0a4060748f41e3b155fd93a85db66b86a08ffe50e289f7ebce52d4625e8c1e5",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-codeandweb-com-texturepacker-tutorials-how-to-create"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "webgl-atlas-optimization"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "phaser-boot-scene-preload-progress",
+    "path": "claims/phaser-boot-scene-preload-progress.md",
+    "sha256": "57b25a18b698c7e17fe8e304301219ef5d917a4e2cdd967f293a829f66a844ce",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-phaser-io-phaser-concepts-loader"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "webgl-atlas-optimization"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "phaser-safe-atlas-limits",
+    "path": "claims/phaser-safe-atlas-limits.md",
+    "sha256": "3ad62675da1d83505f8d51fb8ad83bfdbc6660f86928ad6ee3a3483f5f787205",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-phaser-io-phaser-concepts-textures"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-codeandweb-com-texturepacker-tutorials-how-to-create"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-vertical-slice-art-spec"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "webgl-atlas-optimization"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "pose-gaps-and-detail-restraint",
+    "path": "claims/pose-gaps-and-detail-restraint.md",
+    "sha256": "9c1409ce3cb49fb689cd7471de884e5fddc976041bae8167d6276e5c502d4e6e",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "neverknights-de-en-tutorials-silhouette-readability"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-gamedeveloper-com-art-in-depth-how-valve-makes-art-to"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "art-direction-readability"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "silhouette-readability-top-down",
+    "path": "claims/silhouette-readability-top-down.md",
+    "sha256": "d3e177a8cc5a8a66d73ac84d950aaf66720395c6b7b9e24dc3ea6e79fda2531f",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-gamedeveloper-com-design-take-a-gander-at-how-valve"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "neverknights-de-en-tutorials-silhouette-readability"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "art-direction-readability"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-vertical-slice-art-spec"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "skeletal-attachment-reuse",
+    "path": "claims/skeletal-attachment-reuse.md",
+    "sha256": "96332015b73dafd7cf267d56af9fe2ada2327d443c06857418bd80eaa6c77627",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "esotericsoftware-com-spine-in-depth"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "animation-pipeline-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "skeletal-vs-frame-animation-tradeoff",
+    "path": "claims/skeletal-vs-frame-animation-tradeoff.md",
+    "sha256": "4e16c52274b344501687e2b0b9e32af1e9412a93b68dd315097d923acb759e61",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "esotericsoftware-com-spine-in-depth"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-unity3d-com-packages-com-unity-2d-animation-9-0-manual"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "animation-pipeline-comparison"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "synergy-td-phaser4-stack-verified",
+    "path": "claims/synergy-td-phaser4-stack-verified.md",
+    "sha256": "0117bba445cc89c9802d0e2f04398abc77ce110a50d97db4b48400a22ddb6445",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-art-pipeline-261203-sources-synergy-td-stack"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-vertical-slice-art-spec"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "texture-atlas-reduces-draw-calls",
+    "path": "claims/texture-atlas-reduces-draw-calls.md",
+    "sha256": "5605f23276a1924bdd6535ce658e8bf9139009e52caf8a4f1f925e2ecc6ee22d",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-unity3d-com-manual-sprite-atlas-atlas-landing-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-codeandweb-com-texturepacker-tutorials-how-to-create"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "webgl-atlas-optimization"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "value-contrast-environment-separation",
+    "path": "claims/value-contrast-environment-separation.md",
+    "sha256": "a87147f2b2f7780ff9b20ad28dfabbd0e607161a03a53268054383c06342e841",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-gamedeveloper-com-art-in-depth-how-valve-makes-art-to"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "neverknights-de-en-tutorials-silhouette-readability"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "art-direction-readability"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-vertical-slice-art-spec"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "phaser-4",
+    "path": "entities/phaser-4.md",
+    "sha256": "14d8b8bcc70f032bf46ca2e0e5af5defddaa28abc1bf63eea1fdde2e5e202db7",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "entity",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "animation-pipeline-comparison"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-vertical-slice-art-spec"
+      },
+      {
+        "link_type": "about",
+        "source_id": "webgl-atlas-optimization"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "spine-2d",
+    "path": "entities/spine-2d.md",
+    "sha256": "af8306dc30e12fcbb955047eea0411064f3822195e28724f2165f430f73d972a",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "entity",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "animation-pipeline-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "texture-packer",
+    "path": "entities/texture-packer.md",
+    "sha256": "784e4021cb84c0f5b2545b4054227d3525f042211223bc6dc7c95aafee918bf5",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "entity",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-vertical-slice-art-spec"
+      },
+      {
+        "link_type": "about",
+        "source_id": "webgl-atlas-optimization"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "valve-dota2-art-guide",
+    "path": "entities/valve-dota2-art-guide.md",
+    "sha256": "0db0e69a15e61f20b9ca5e9fae5f877c92695bbe63dd2cdbed7e199a96eafcc8",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "entity",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "art-direction-readability"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-vertical-slice-art-spec"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "docs-phaser-io-phaser-concepts-loader",
+    "path": "sources/docs-phaser-io-phaser-concepts-loader.md",
+    "sha256": "c940e205dd750f32888605e547d2ee74f739831baa719cc036158215b6ab4475",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "phaser-boot-scene-preload-progress"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "docs-phaser-io-phaser-concepts-textures",
+    "path": "sources/docs-phaser-io-phaser-concepts-textures.md",
+    "sha256": "bd948c176e6a33f67a665687dd70ae67df3012f0de77fa334db837157b47d025",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "phaser-safe-atlas-limits"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "docs-unity3d-com-manual-sprite-atlas-atlas-landing-html",
+    "path": "sources/docs-unity3d-com-manual-sprite-atlas-atlas-landing-html.md",
+    "sha256": "d2543413a207c5c8c04182ae0db4de4862dea8cf4603710c3e3f100f7291e801",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "texture-atlas-reduces-draw-calls"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "docs-unity3d-com-packages-com-unity-2d-animation-9-0-manual",
+    "path": "sources/docs-unity3d-com-packages-com-unity-2d-animation-9-0-manual.md",
+    "sha256": "9e0f633819ae15137a512e9ba4c80f43f654f82bf8bc8669defb025b2852f32b",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "skeletal-vs-frame-animation-tradeoff"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "esotericsoftware-com-spine-in-depth",
+    "path": "sources/esotericsoftware-com-spine-in-depth.md",
+    "sha256": "01e4fc58fcb6e296cd7ac0d0ce07175b976802f1f404599a41b04e06e0c60f28",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "skeletal-attachment-reuse"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "skeletal-vs-frame-animation-tradeoff"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "local-evidence-art-pipeline-261203-sources-synergy-td-stack",
+    "path": "sources/local-evidence-art-pipeline-261203-sources-synergy-td-stack.md",
+    "sha256": "9e7c47e2e5b542a34a9720487c4e3a09f770b352439a1555da069e5b7efdb13d",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "synergy-td-phaser4-stack-verified"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "neverknights-de-en-tutorials-silhouette-readability",
+    "path": "sources/neverknights-de-en-tutorials-silhouette-readability.md",
+    "sha256": "c1a756c335efd5150496b71b072c147047c99ccd66a540857c3e2149d6bd516f",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "pose-gaps-and-detail-restraint"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "silhouette-readability-top-down"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "value-contrast-environment-separation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "www-codeandweb-com-texturepacker-documentation-texture",
+    "path": "sources/www-codeandweb-com-texturepacker-documentation-texture.md",
+    "sha256": "afca105cddeae01b26f49aeeb16eb2fbef18d5f88c909ed70a35f174d6532e74",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "atlas-padding-prevents-bleeding"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-codeandweb-com-texturepacker-tutorials-how-to-create",
+    "path": "sources/www-codeandweb-com-texturepacker-tutorials-how-to-create.md",
+    "sha256": "2768a8741dcb16699a2ae45bb78c728af6ed6c7ecc6a67c65099b03c3ea49a2c",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "etc2-alpha-blending-failure-mode"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "phaser-safe-atlas-limits"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "texture-atlas-reduces-draw-calls"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "www-gamedeveloper-com-art-in-depth-how-valve-makes-art-to",
+    "path": "sources/www-gamedeveloper-com-art-in-depth-how-valve-makes-art-to.md",
+    "sha256": "c96994f1e776a6911308940a69870b2f57a241a9d40972ffdb5c1f928b178624",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "pose-gaps-and-detail-restraint"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "value-contrast-environment-separation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-gamedeveloper-com-design-take-a-gander-at-how-valve",
+    "path": "sources/www-gamedeveloper-com-design-take-a-gander-at-how-valve.md",
+    "sha256": "d0b4ede35d0cb101861c84b88fbe076241481cae6ee62f2d821be9d8e7675b45",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "silhouette-readability-top-down"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "synergy-td-vertical-slice-art-spec",
+    "path": "synergy-td-vertical-slice-art-spec.md",
+    "sha256": "2b80feef7c9e6fd835f6ff852b1f0bf37cd4cd91a75b32f48c5b3dcd417db911",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "decision-record",
+    "superseded_by": null,
+    "domain": "synergy-td",
+    "trust_tier": "draft",
+    "when": [
+      "producing Vertical Slice assets for Synergy TD in Phaser 4"
+    ],
+    "description": "Lock the lean 2D Anime Chibi asset spec and Phaser 4 integration decisions for Synergy TD Map 1 Vertical Slice.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "synergy-td-phaser4-stack-verified"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "silhouette-readability-top-down"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "value-contrast-environment-separation"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "phaser-safe-atlas-limits"
+      },
+      {
+        "link_type": "about",
+        "target_id": "phaser-4"
+      },
+      {
+        "link_type": "about",
+        "target_id": "texture-packer"
+      },
+      {
+        "link_type": "about",
+        "target_id": "valve-dota2-art-guide"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "art-direction-readability"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "animation-pipeline-comparison"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "webgl-atlas-optimization"
+      }
+    ],
+    "links_in": [],
+    "source_count": 4,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "webgl-atlas-optimization",
+    "path": "webgl-atlas-optimization.md",
+    "sha256": "a7bca26aacd92a369f5310cb4e638549f4b9417c325bf9a2adf7fa6ecb21c854",
+    "ontology_sha256": "14348c6006cd3a8e16444da99df32d678c69c85a57204a3e939b53f487cc8c30",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "game-art-pipeline",
+    "trust_tier": "draft",
+    "when": [
+      "exporting 2D sprites for Phaser WebGL games",
+      "fixing sprite bleeding, slow startup loads, or ETC2 alpha artifacts"
+    ],
+    "description": "Pack 2D sprites into safe WebGL texture atlases with trim, padding, extrude, compression, and Phaser BootScene preloading.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "texture-atlas-reduces-draw-calls"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "atlas-padding-prevents-bleeding"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "phaser-safe-atlas-limits"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "phaser-boot-scene-preload-progress"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "etc2-alpha-blending-failure-mode"
+      },
+      {
+        "link_type": "about",
+        "target_id": "texture-packer"
+      },
+      {
+        "link_type": "about",
+        "target_id": "phaser-4"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "animation-pipeline-comparison"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-vertical-slice-art-spec"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  }
+]

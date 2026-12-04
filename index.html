@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Synergy TD — Greybox Prototype</title>
+  </head>
+  <body>
+    <div id="app">
+      <!-- Top HUD Bar -->
+      <header id="top-bar" class="hud-panel">
+        <div class="top-left">
+          <span class="game-title">SYNERGY TD <small>GREYBOX</small></span>
+          <div class="stat-pill" id="stat-wave">Wave 1 / 7</div>
+          <div class="stat-pill phase-prep" id="stat-phase">PREP PHASE</div>
+          <div class="stat-pill stat-hp" id="stat-hp">❤ 20 / 20</div>
+          <div class="stat-pill stat-gold" id="stat-gold">🪙 10g <span class="interest-hint">(+1g lãi)</span></div>
+          <div class="stat-pill" id="stat-board">⚔ 0 / 6 Hero</div>
+        </div>
+        <div class="top-right">
+          <div id="next-wave-preview" class="wave-preview"></div>
+          <button id="btn-speed" class="btn btn-secondary" title="Chuyển tốc độ chiến đấu">1x</button>
+          <button id="btn-start-wave" class="btn btn-primary">▶ Start Wave</button>
+          <button id="btn-restart" class="btn btn-ghost">↻ Restart</button>
+        </div>
+      </header>
+
+      <!-- Main Stage Area -->
+      <main id="stage-wrapper">
+        <!-- Left Panel: Traits & Synergies -->
+        <aside id="synergy-panel" class="hud-panel">
+          <h3>Tộc &amp; Hệ (Synergies)</h3>
+          <div id="synergy-list"></div>
+          <div class="legend-box">
+            <h4>Ký hiệu Greybox</h4>
+            <div class="legend-row"><span class="dot dot-pyro"></span> Hỏa (Pyro)</div>
+            <div class="legend-row"><span class="dot dot-frost"></span> Băng (Frost)</div>
+            <div class="legend-row"><span class="dot dot-volt"></span> Lôi (Volt)</div>
+            <hr />
+            <div class="legend-row">▲ Xạ Thủ &nbsp; ● Pháp Sư</div>
+            <div class="legend-row">■ Pháo Thủ &nbsp; ⬡ Hộ Vệ</div>
+          </div>
+        </aside>
+
+        <!-- Center: Phaser 4 Canvas -->
+        <div id="canvas-container">
+          <div id="phaser-root"></div>
+          <div id="toast-container"></div>
+          <div id="game-overlay" class="game-overlay hidden">
+            <div class="overlay-card">
+              <h2 id="overlay-title">CHIẾN THẮNG!</h2>
+              <p id="overlay-subtitle"></p>
+              <button id="btn-overlay-restart" class="btn btn-primary">Chơi lại từ đầu</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Panel: Hero Inspector & Help -->
+        <aside id="inspector-panel" class="hud-panel">
+          <h3>Chi tiết / Thao tác</h3>
+          <div id="inspector-content" class="inspector-empty">
+            <p>1. Mua Hero ở <b>Shop</b> bên dưới.</p>
+            <p>2. Click Hero ở <b>Hàng chờ (Bench)</b>, rồi click vào <b>ô tròn trống trên bản đồ</b> để đặt.</p>
+            <p>3. Gom <b>3 bản sao</b> giống nhau sẽ tự gộp lên <b>2★ / 3★</b>.</p>
+            <p>4. Hero đã đặt sẽ <b>khóa vị trí</b> (bán hoàn 70%, bán ở Bench hoàn 100%).</p>
+          </div>
+        </aside>
+      </main>
+
+      <!-- Bottom HUD: Bench + Shop -->
+      <footer id="bottom-bar" class="hud-panel">
+        <section class="bench-section">
+          <div class="section-header">
+            <span>Hàng chờ (Bench)</span>
+            <small id="bench-hint">Click để chọn đặt lên map</small>
+          </div>
+          <div id="bench-slots" class="bench-grid"></div>
+        </section>
+
+        <section class="shop-section">
+          <div class="shop-controls">
+            <button id="btn-roll" class="btn btn-accent">🎲 Roll (2g)</button>
+            <button id="btn-lock" class="btn btn-secondary">🔓 Khóa</button>
+            <div id="shop-odds" class="shop-odds">1g: 75% | 2g: 25% | 3g: 0%</div>
+          </div>
+          <div id="shop-cards" class="shop-grid"></div>
+        </section>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,74 @@
+# ontology.proposal.yaml: copy/merge into ontology.yaml only after owner approval
+# Pack root: /Users/apple/game-builder/knowledge/2d-art-pipeline
+# Topic: 2D Game Art Pipeline & Synergy TD Vertical Slice Application
+#
+# Proposed schema: Starter UKMC.v2 ontology (no extra object_types needed)
+# Documents (4):
+#   - art-direction-readability (concept)
+#   - animation-pipeline-comparison (comparison)
+#   - webgl-atlas-optimization (guide)
+#   - synergy-td-vertical-slice-art-spec (decision-record)
+# Entities (4, folder: entities/):
+#   - valve-dota2-art-guide
+#   - phaser-4
+#   - texture-packer
+#   - spine-2d
+
+version: "1"
+interfaces:
+  sourced-document:
+    properties: [title, description, when, source_attribution]
+    sections: ["## Purpose", "## When to Use / When NOT", "## Core Knowledge Content", "## Failure Modes (Mandatory)"]
+    rules: [anchors-match-cited-claims]
+  evidence-claim:
+    properties: [title, statement, claim_type, confidence, atom_ids, evidence]
+    sections: ["## Statement", "## Evidence"]
+  frozen-source:
+    properties: [title, url, kind, publisher, captures]
+    sections: ["## Capture"]
+object_types:
+  concept:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  guide:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  comparison:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  decision-record:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  claim:
+    implements: [evidence-claim]
+    folder: claims
+    properties:
+      - {name: claim_type, type: enum, values: [FACT, FAILURE_MODE, BENCHMARK, CONTRADICTION, INFERENCE]}
+      - {name: confidence, type: enum, values: [HIGH, MEDIUM, LOW]}
+      - {name: resolution, type: string}
+  source:
+    implements: [frozen-source]
+    folder: sources
+    properties:
+      - {name: kind, type: enum, values: [official, academic, vendor, practitioner, community, first-party]}
+  entity:
+    folder: entities
+link_types:
+  - {link_type: cites, from: sourced-document, to: claim, cardinality: many-to-many}
+  - {link_type: supported-by, from: claim, to: source, cardinality: many-to-many}
+  - {link_type: contradicts, from: claim, to: claim, cardinality: many-to-many}
+  - {link_type: compares, from: sourced-document, to: sourced-document, cardinality: many-to-many}
+  - {link_type: depends-on, from: sourced-document, to: sourced-document, cardinality: many-to-many}
+  - {link_type: about, from: [sourced-document, claim], to: entity, cardinality: many-to-many}
+extra_keys: []
+
+# Rationale:
+# - Starter ontology already covers all 4 document roles we need (concept, comparison,
+#   guide, decision-record), plus claim, source, and entity.
+# - Adding custom object_types would require extra folder rules and custom property
+#   annotations on every entity without adding query value for a 4-document pack.
+# - Cost of keeping starter: zero schema overhead; future art/audio packs can share it.

@@ -1,0 +1,462 @@
+{
+  "$contract": "universal-gdd-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "gameTitle": "Synergy TD",
+    "isWorkingTitle": true,
+    "documentVersion": "1.0",
+    "stage": "pre-production",
+    "lastUpdated": "2026-12-03"
+  },
+  "gameOverviewAndVision": {
+    "highConcept": {
+      "elevatorPitch": "Game Tower Defense 2D chơi đơn trên Web (kiểu Kingdom Rush) kết hợp shop xoay bài, tự động gộp nâng sao Hero và kích hoạt bộ Traits & Synergies (kiểu Teamfight Tactics) với đồ họa Anime Chibi tươi sáng (Brave Frontier).",
+      "genre": "Tower Defense",
+      "subGenres": ["Auto-Battler", "Synergy Builder"],
+      "dimension": "2D",
+      "usp": "Kết hợp đặt trụ khóa vị trí theo địa hình Tower Defense với cơ chế xoay shop, quản lý lãi suất và tự động gộp 3 sao kích hoạt Tộc/Hệ giữa các wave.",
+      "comps": [
+        {
+          "title": "Kingdom Rush",
+          "referenceAspect": "Bố cục đường đi chữ S, vị trí ô xây dựng chiến lược, nhịp wave và hệ thống chấm 1–3 sao theo HP còn lại."
+        },
+        {
+          "title": "Teamfight Tactics",
+          "referenceAspect": "Shop xoay bài 4 ô, tự động gộp 3 bản sao nâng cấp 2★/3★, kích hoạt Traits & Synergies và lãi suất tiết kiệm vàng."
+        },
+        {
+          "title": "Brave Frontier",
+          "referenceAspect": "Phong cách đồ họa 2D Anime Chibi theo 3 nguyên tố Hỏa – Băng – Lôi."
+        }
+      ]
+    },
+    "designPillars": [
+      {
+        "name": "Ứng biến trước may rủi (Controlled RNG)",
+        "statement": "Cơ chế xoay shop tạo kịch tính và bất ngờ vui nhộn, nhưng người chơi luôn làm chủ cuộc chơi thông qua quản lý vàng, khóa shop và xoay đội hình hợp lý.",
+        "tiebreakerRule": "Mọi yếu tố ngẫu nhiên mới đều phải đi kèm công cụ kiểm soát của người chơi (khóa shop, xem trước wave, bán hoàn tiền)."
+      },
+      {
+        "name": "Sức mạnh đến từ đội hình & vị trí (Synergy & Positioning)",
+        "statement": "Chiến thắng đến từ việc phối hợp các bộ Traits & Synergies đúng lúc và chọn vị trí đặt Hero thông minh thay vì phụ thuộc một đơn vị đơn lẻ.",
+        "tiebreakerRule": "Không thêm hệ thống nâng cấp chỉ số đơn lẻ ngoài trận làm lu mờ vai trò của Tộc/Hệ và bố trí ô trên bản đồ."
+      },
+      {
+        "name": "Vào game nhanh, mượt trên mọi trình duyệt (Instant Cross-Device Web Play)",
+        "statement": "Chơi ngay không cần cài đặt, thao tác trực quan trên cả Desktop lẫn Mobile Web, hiểu luật ngay từ Wave 1.",
+        "tiebreakerRule": "Cắt bỏ các cơ chế hoặc menu rườm rà đòi hỏi hướng dẫn dài; ưu tiên trải nghiệm chơi được bằng 1 thao tác chạm/kéo."
+      }
+    ],
+    "targetAudience": {
+      "playerProfile": "Người chơi solo yêu thích chiến thuật tính toán, tối ưu kinh tế và thử nghiệm đội hình (fan Kingdom Rush, Bloons TD, TFT, Lucky Defense), chơi giải trí nhanh ngay trên trình duyệt.",
+      "playMode": "solo",
+      "primaryMotivation": ["Chiến thuật tính toán", "Tối ưu kinh tế & đội hình", "Hưng phấn khi ghép sao"],
+      "targetSessionMinutes": "5-15 phút"
+    },
+    "platforms": [
+      {
+        "name": "Web",
+        "priority": "primary",
+        "deviceSupport": "Desktop Browser (Chuột + Phím tắt) & Mobile Web Responsive (Cảm ứng chạm + Kéo-thả)",
+        "platformConstraints": [
+          "Dung lượng tải ban đầu nhỏ (< 12–15 MB) để vào game nhanh",
+          "HUD thu gọn linh hoạt trên màn hình Mobile (< 1024px) với vùng chạm >= 44px",
+          "Không dựa hoàn toàn vào chuột phải hay hover cho các thao tác bắt buộc"
+        ]
+      }
+    ]
+  },
+  "gameplayAndSystems": {
+    "coreLoop": {
+      "flowSummary": "Prep Phase (Mua/Roll Shop → Kéo/Đặt Hero vào ô trống → Tự động gộp sao & kích Tộc/Hệ) → Combat Phase (Wave Start → Hero tự bắn quái) → Wave End (Nhận thưởng Wave + Lãi suất) → Lặp lại đến hết wave để chấm sao và mở Map mới",
+      "phases": [
+        {
+          "name": "Prep Phase",
+          "playerAction": "Xem trước loại quái sắp tới, mua/roll/khóa shop, kéo hoặc chạm đặt Hero từ Bench vào ô trống trên bản đồ, bán Hero cũ nếu cần đổi chiến thuật.",
+          "systemFeedback": "Highlight ô đặt hợp lệ, hiển thị vòng tầm đánh, tự động gộp 3 bản sao lên 2★/3★ kèm hiệu ứng nổ sáng và cập nhật thanh Tộc/Hệ tức thì."
+        },
+        {
+          "name": "Combat Phase",
+          "playerAction": "Bấm Start Wave, quan sát đội hình chống quái, bật tốc độ 1x/2x và có thể mua/đặt bổ sung Hero kịp thời.",
+          "systemFeedback": "Hero tự động bắn theo ưu tiên First, kích hoạt hiệu ứng Thiêu đốt/Đóng băng/Sét lan/Trói chân, hiển thị sát thương và cộng vàng thưởng khi hạ quái đặc biệt."
+        },
+        {
+          "name": "Wave End & Map Result",
+          "playerAction": "Đánh giá đội hình sau đợt quái và quyết định tích vàng ăn lãi hay xả tiền xoay bài cho wave sau.",
+          "systemFeedback": "Cộng thưởng qua wave + lãi suất tiết kiệm, làm mới shop miễn phí (nếu không khóa); hoàn thành toàn bộ wave sẽ chấm 1–3★ và mở Map tiếp theo."
+        }
+      ],
+      "winCondition": "Tiêu diệt toàn bộ các đợt quái (waves) của bản đồ hiện tại trước khi máu nhà chính (Base HP) giảm về 0.",
+      "loseCondition": "Quái đi lọt qua tuyến phòng thủ làm máu nhà chính (20 HP) giảm về 0."
+    },
+    "coreRules": [
+      {
+        "name": "Nâng cấp (Auto-Merge 3 bản sao)",
+        "rule": "Thu thập đủ 3 bản sao cùng cấp sao (3× 1★ → 2★, 3× 2★ → 3★) sẽ tự động gộp ngay lập tức.",
+        "tradeOffOrEdgeCase": "Ưu tiên nâng sao tại chỗ cho bản sao đang đứng trên map để không phá vỡ luật khóa vị trí; cho phép mua bản sao thứ 3 kích hoạt gộp ngay cả khi Bench đang đầy."
+      },
+      {
+        "name": "Vị trí (Khóa chết sau khi đặt)",
+        "rule": "Hero sau khi đặt xuống ô xây dựng trên bản đồ không thể di chuyển sang ô khác; muốn đổi vị trí phải bán đi để xây mới.",
+        "tradeOffOrEdgeCase": "Bán Hero trên Bench hoàn 100% giá trị để thoải mái giữ bài chờ gộp, còn bán Hero đã đặt trên map chỉ hoàn 70% để buộc người chơi tính kỹ vị trí."
+      },
+      {
+        "name": "Giới hạn số Hero (Natural Map Cap)",
+        "rule": "Sử dụng trực tiếp số ô xây dựng có sẵn trên từng bản đồ (5–8 ô tùy map) làm giới hạn tối đa số Hero trên sân.",
+        "tradeOffOrEdgeCase": "Loại bỏ cơ chế lên cấp mở slot rườm rà; thay vào đó gắn tỉ lệ ra Hero bậc giá cao (1g/2g/3g) theo số Wave."
+      },
+      {
+        "name": "Tính Synergy theo Hero khác tên (Unique Rule)",
+        "rule": "Chỉ đếm các Hero khác tên đang đứng trên bản đồ để tính mốc kích hoạt Tộc/Hệ.",
+        "tradeOffOrEdgeCase": "Ngăn người chơi spam nhiều bản sao giá 1g giống hệt nhau để ăn gian mốc Synergy cao."
+      }
+    ],
+    "controlsAndCamera": {
+      "cameraPerspective": "top-down",
+      "cameraBehavior": "Camera 2D cố định bao quát toàn bản đồ (Phaser.Scale.FIT tự căn giữa, không cần pan/zoom).",
+      "inputMethods": ["mouse", "keyboard", "touch"],
+      "controlActions": [
+        {
+          "action": "Mua Hero trong Shop",
+          "binding": "Click / Tap vào thẻ Hero trên thanh Shop"
+        },
+        {
+          "action": "Đặt Hero từ Bench lên Map",
+          "binding": "Kéo-thả (Drag & Drop) hoặc Click/Tap chọn ở Bench rồi Click/Tap ô trống trên Map"
+        },
+        {
+          "action": "Xem chỉ số & Bán Hero",
+          "binding": "Click/Tap vào Hero để mở Inspector + nút Bán (Desktop hỗ trợ thêm Chuột phải trên Bench để bán nhanh)"
+        },
+        {
+          "action": "Bắt đầu Wave / Roll / Khóa Shop",
+          "binding": "Bấm nút HUD hoặc phím tắt Desktop: Space (Start Wave), D (Roll), F (Khóa Shop), Esc (Bỏ chọn)"
+        }
+      ],
+      "targetingOrInteractionModel": "Auto-target First (Hero tự động ưu tiên bắn con quái gần nhà chính nhất trong tầm đánh)"
+    },
+    "mechanics": {
+      "coreVerbs": ["Mua", "Xoay bài (Roll)", "Đặt trụ", "Ghép sao", "Kích hoạt Tộc/Hệ", "Bán thu hồi vàng"],
+      "expressiveMechanics": ["Bật/tắt tốc độ 1x/2x", "Hiệu ứng nhún nhảy ăn mừng nhẹ của Hero khi hoàn thành wave"],
+      "cognitiveMechanics": ["Tính toán tích tiền ăn lãi vs roll ngay", "Đọc dự báo quái wave sau để chọn Tộc/Hệ khắc chế", "Quy hoạch ô xây dựng bị khóa vị trí"]
+    },
+    "systems": [
+      {
+        "id": "synergy",
+        "name": "Hệ thống Tộc & Hệ (Traits & Synergies)",
+        "category": "combat",
+        "summary": "12 Hero phân bổ theo ma trận 3 Tộc nguyên tố (Hỏa 2/4, Băng 2/4, Lôi 2/4) × 4 Hệ vai trò TD (Xạ Thủ 2/3, Pháp Sư 2/3, Pháo Thủ 2/3, Hộ Vệ 2/3).",
+        "keyParameters": {
+          "totalHeroes": 12,
+          "origins": ["Pyro (Burn / Death Explosion)", "Frost (Slow / 4-hit Freeze)", "Volt (Attack Speed / Chain Lightning)"],
+          "classes": ["Marksman (Range & Crit)", "Mage (Magic Damage & AoE)", "Artillery (Splash & Stun)", "Warden (Armor Shred & Root)"],
+          "starScaling": { "1": "100%", "2": "180%", "3": "320%" }
+        }
+      },
+      {
+        "id": "economy_shop",
+        "name": "Hệ thống Kinh tế & Shop Xoay bài",
+        "category": "economy",
+        "summary": "Quản lý vàng, làm mới shop 4 ô theo tỉ lệ bậc giá tăng theo wave, lãi suất tiết kiệm và hoàn tiền phân biệt giữa Bench (100%) với Map (70%).",
+        "keyParameters": {
+          "startingGold": 10,
+          "shopSlots": 4,
+          "benchSlots": 6,
+          "rollCost": 2,
+          "baseWaveReward": 6,
+          "interest": "+1g per 10g saved (max +3g)",
+          "waveOdds": {
+            "wave1_3": "75/25/0",
+            "wave4_6": "50/40/10",
+            "wave7_plus": "30/45/25"
+          }
+        }
+      },
+      {
+        "id": "wave_combat",
+        "name": "Hệ thống Wave & Chiến đấu TD",
+        "category": "ai",
+        "summary": "Điều phối pha Prep ↔ Combat, sinh đợt quái theo kịch bản từng map, di chuyển theo waypoints, tính giáp vật lý/phép và hiệu ứng khống chế.",
+        "keyParameters": {
+          "baseHp": 20,
+          "speedMultipliers": [1, 2],
+          "targeting": "First"
+        }
+      }
+    ],
+    "entitiesAndArchetypes": {
+      "playerUnitsOrRoles": [
+        {
+          "id": "marksman",
+          "name": "Xạ Thủ (Ignis 1g, Freya 2g, Raiden 3g)",
+          "role": "Sát thương đơn mục tiêu tầm xa, chí mạng hạ Boss",
+          "traitsOrTags": ["marksman", "pyro|frost|volt"],
+          "signatureBehavior": "Tầm bắn xa nhất, bắn xuyên hoặc chí mạng xuyên giáp."
+        },
+        {
+          "id": "mage",
+          "name": "Pháp Sư (Spark 1g, Pyra 2g, Glacia 3g)",
+          "role": "Sát thương phép xuyên giáp vật lý",
+          "traitsOrTags": ["mage", "pyro|frost|volt"],
+          "signatureBehavior": "Bỏ qua giáp vật lý của quái Giáp Nặng, có AoE phép ở bậc 2g–3g."
+        },
+        {
+          "id": "artillery",
+          "name": "Pháo Thủ (Kael 1g, Tesla 2g, Vulcan 3g)",
+          "role": "Sát thương nổ lan dọn bầy đàn",
+          "traitsOrTags": ["artillery", "pyro|frost|volt"],
+          "signatureBehavior": "Đạn nổ lan diện rộng, mốc 3 gây choáng nhẹ mỗi 3 phát."
+        },
+        {
+          "id": "warden",
+          "name": "Hộ Vệ (Ember 1g, Boreal 2g, Aegis 3g)",
+          "role": "Kiểm soát khúc cua, phá giáp và trói chân",
+          "traitsOrTags": ["warden", "pyro|frost|volt"],
+          "signatureBehavior": "Tầm ngắn đặt sát khúc cua, hào quang giảm giáp và tung sóng trói chân."
+        }
+      ],
+      "enemiesOrObstacles": [
+        {
+          "id": "grunt",
+          "name": "Bộ Binh (Grunt)",
+          "behavior": "Máu và tốc độ trung bình, giáp 0, lọt nhà trừ 1 HP.",
+          "counterplay": "Thước đo DPS nền của mọi đội hình."
+        },
+        {
+          "id": "swarm",
+          "name": "Bầy Đàn (Swarm)",
+          "behavior": "Máu thấp, chạy rất nhanh, đi theo tốp đông 8–16 con, trừ 1 HP.",
+          "counterplay": "Khắc chế bằng Băng (Làm chậm), Lôi (Sét lan) hoặc Pháo Thủ (AoE)."
+        },
+        {
+          "id": "armored",
+          "name": "Giáp Nặng (Armored)",
+          "behavior": "Đi chậm, máu cao, giảm 55% sát thương vật lý, trừ 2 HP, thưởng +1g.",
+          "counterplay": "Khắc chế bằng Pháp Sư (Sát thương phép), Hỏa (Thiêu đốt) hoặc Hộ Vệ (Phá giáp)."
+        },
+        {
+          "id": "boss",
+          "name": "Boss / Tinh Anh (Boss)",
+          "behavior": "Máu cực dày, kháng Đóng băng/Choáng/Trói (chỉ nhận 50% làm chậm), trừ 6 HP, thưởng +5g.",
+          "counterplay": "Khắc chế bằng Xạ Thủ chí mạng xuyên giáp và Hero nâng lên 2★–3★."
+        }
+      ]
+    }
+  },
+  "gameFlowAndStructure": {
+    "screens": [
+      { "id": "boot", "name": "Boot & Loading", "purpose": "Preload Texture Atlas dùng chung qua Phaser Loader progress events, tải âm thanh và đọc dữ liệu lưu từ localStorage." },
+      { "id": "main_menu", "name": "Main Menu", "purpose": "Màn hình tiêu đề, nút Chơi ngay / Chọn bản đồ và nút bật tắt âm thanh." },
+      { "id": "map_select", "name": "Map Select (10 Màn)", "purpose": "Hiển thị 4 Biomes (10 màn chơi), trạng thái khóa/mở và kỷ lục 1–3 sao từng màn." },
+      { "id": "gameplay", "name": "Gameplay Scene", "purpose": "Chạy Core Loop Prep ↔ Combat với Phaser Canvas và Hybrid HUD." },
+      { "id": "pause", "name": "Pause Modal", "purpose": "Tạm dừng trận đấu, chỉnh âm thanh, chơi lại hoặc thoát ra Map Select." },
+      { "id": "result", "name": "Victory / Defeat Modal", "purpose": "Thông báo kết quả, hiển thị 1–3 sao (nếu thắng), nút Map tiếp theo hoặc Chơi lại." }
+    ],
+    "transitions": [
+      { "from": "boot", "to": "main_menu", "trigger": "Hoàn tất preload asset" },
+      { "from": "main_menu", "to": "map_select", "trigger": "Bấm nút Play / Chọn bản đồ" },
+      { "from": "map_select", "to": "gameplay", "trigger": "Chọn 1 bản đồ đã mở khóa" },
+      { "from": "map_select", "to": "main_menu", "trigger": "Bấm nút Quay lại" },
+      { "from": "gameplay", "to": "pause", "trigger": "Bấm nút Pause hoặc phím Esc" },
+      { "from": "pause", "to": "gameplay", "trigger": "Bấm Tiếp tục hoặc Chơi lại" },
+      { "from": "pause", "to": "map_select", "trigger": "Bấm Về chọn màn" },
+      { "from": "gameplay", "to": "result", "trigger": "Hoàn thành toàn bộ wave (Victory) hoặc Base HP = 0 (Defeat)" },
+      { "from": "result", "to": "gameplay", "trigger": "Bấm Chơi lại hoặc Map tiếp theo" },
+      { "from": "result", "to": "map_select", "trigger": "Bấm Về chọn màn" }
+    ],
+    "unlockAndProgressionStructure": {
+      "model": "linear",
+      "ratingOrScoring": "Chấm 1–3 Sao theo Base HP còn lại: >=18 HP = 3★, 10–17 HP = 2★, 1–9 HP = 1★ (tối đa 30★ toàn game).",
+      "replayabilityHook": "Chơi lại màn cũ để đạt 3★ hoàn hảo và thử nghiệm các bộ Tộc/Hệ khác nhau."
+    },
+    "saveSystem": {
+      "storage": "localStorage",
+      "saveTriggers": ["Ngay khi thắng 1 màn chơi", "Khi người chơi bật/tắt Mute âm thanh"],
+      "persistedFields": ["version", "unlockedMap", "starsByMap", "audioMuted"]
+    }
+  },
+  "worldAndLevelDesign": {
+    "worldStructure": "discrete-levels",
+    "contentScale": {
+      "totalLevelsOrZones": 10,
+      "avgPlaytimePerLevelMinutes": "5-15 phút"
+    },
+    "biomesOrActs": [
+      {
+        "name": "Thung Lũng Cỏ",
+        "range": "Map 1–3",
+        "theme": "Thảo nguyên xanh trầm sáng sủa, đường đất chữ S rõ ràng",
+        "mechanicTwist": "1 đường đi đơn giản, 6 ô đặt Hero, 7 wave",
+        "difficultyFocus": "Làm quen Core Loop, Shop Roll, gộp 2★ và cách khắc chế 4 loại quái."
+      },
+      {
+        "name": "Đỉnh Băng Giá",
+        "range": "Map 4–6",
+        "theme": "Núi tuyết lam xám, cầu đá và điểm giao cắt băng giá",
+        "mechanicTwist": "Có ngã rẽ hoặc 2 cổng Spawn hội tụ về 1 nhà chính, 6–7 ô đặt Hero, 8–9 wave",
+        "difficultyFocus": "Ép người chơi chia hỏa lực phòng thủ 2 nhánh hoặc gom AoE tại giao điểm."
+      },
+      {
+        "name": "Hầm Mỏ Dung Nham",
+        "range": "Map 7–9",
+        "theme": "Hang đá núi lửa đỏ nâu tối, đường hẹp khúc cua gấp",
+        "mechanicTwist": "Đường ngắn hơn, giới hạn chỉ 5 ô xây dựng hoặc có ô địa hình đặc biệt, 9–10 wave",
+        "difficultyFocus": "Ít ô hơn buộc người chơi tích lãi và roll mạnh để ghép Hero 2★–3★ sớm."
+      },
+      {
+        "name": "Thành Cổ Sấm Sét",
+        "range": "Map 10",
+        "theme": "Pháo đài cổ tím đen giăng sét — trận chiến chung kết",
+        "mechanicTwist": "2 cổng Spawn chạy song song rồi gộp sát Base, 8 ô xây dựng, 12 wave",
+        "difficultyFocus": "Tổng hợp toàn bộ kỹ năng: tận dụng 8 ô kích mốc cao (4 Tộc + 3 Hệ) chống nhiều đợt Boss liên tiếp."
+      }
+    ],
+    "pacingNotes": "Mỗi màn mở đầu bằng 2 wave nhẹ để tích vàng/đặt khung đội hình, giữa màn xuất hiện quái khắc chế (Swarm/Armored) và Mini-Boss ở giữa hoặc gần cuối, kết thúc bằng đợt tổng tiến công Boss. Qua 10 màn, số ô xây dựng và cấu trúc đường đi biến đổi liên tục để tránh lặp công thức."
+  },
+  "charactersAndNarrative": {
+    "narrativeDepth": "theme-only",
+    "worldPremise": "Triệu hồi các Anh hùng Chibi thuộc 3 Nguyên tố Hỏa – Băng – Lôi để bảo vệ Thánh Điện trước binh đoàn Quái vật xâm lăng.",
+    "narrativeDelivery": ["none"],
+    "keyCharacters": [
+      {
+        "name": "Hỏa Tộc (Ignis, Pyra, Vulcan, Ember)",
+        "role": "Nhóm Hero gây sát thương thiêu đốt và nổ lan",
+        "visualSilhouetteNote": "Tông đỏ cam rực, vũ khí mang ngọn lửa tách khỏi thân dễ nhận diện ở zoom 100%."
+      },
+      {
+        "name": "Băng Tộc (Freya, Glacia, Kael, Boreal)",
+        "role": "Nhóm Hero khống chế làm chậm và đóng băng",
+        "visualSilhouetteNote": "Tông xanh băng sáng, tinh thể băng và áo choàng lạnh."
+      },
+      {
+        "name": "Lôi Tộc (Raiden, Spark, Tesla, Aegis)",
+        "role": "Nhóm Hero tốc đánh cao và giật sét lan",
+        "visualSilhouetteNote": "Tông vàng chanh/tím, tia chớp sắc nét quanh vũ khí."
+      }
+    ]
+  },
+  "artUiAndAudioDirection": {
+    "artDirection": {
+      "visualStyle": "2D Anime Chibi tỉ lệ đầu 1:2 với viền tối rõ và cel-shading tươi sáng",
+      "references": ["Brave Frontier", "Kingdom Rush"],
+      "colorAndReadabilityRules": [
+        "Nền bản đồ và đường đi dùng tông trầm/ít bão hòa để Hero, Quái và Đạn bật hẳn lên",
+        "Đạt bài test Silhouette Black Fill ở zoom 100% (~58–68px): phân biệt ngay 4 Hệ qua vũ khí tách khỏi thân (Cung, Gậy, Pháo, Khiên)",
+        "Đổ sáng tăng dần từ chân lên đầu/vũ khí và vẽ bóng tròn (drop shadow) dưới chân mọi đơn vị để bám đất",
+        "Phân biệt 1★/2★/3★ bằng tăng scale nhẹ và vòng hào quang dưới chân (2★ bạc/xanh, 3★ vàng + hạt sáng) thay vì vẽ 3 bộ sprite riêng"
+      ],
+      "animationPipeline": "tween-hybrid",
+      "assetTechnicalSpecs": "Sprite nguồn 256x256px (Hero/Boss, tái sử dụng làm portrait Shop/Bench) và 128x128px (Quái), 1–4 frame + Phaser Tweens; đóng gói Texture Atlas WebP/PNG + JSON với shape padding >= 2px, extrude = 1px, trim bật, tối đa 2048x2048px; không dùng ETC2 với premultiplied alpha mặc định."
+    },
+    "uiUxDirection": {
+      "uiArchitecture": "Hybrid HTML/CSS Overlay (HUD, Shop, Bench, Synergy, Inspector, Modal) đè trên Phaser 4 Canvas",
+      "keyHudElements": [
+        "Top Bar (Wave, Phase, Base HP, Gold + Interest, Hero Count, Speed 1x/2x, Mute, Start Wave, Pause)",
+        "Synergy Panel (Đếm mốc 3 Tộc × 4 Hệ đang kích hoạt)",
+        "Hero Inspector (Chỉ số thực tế sau buff + nút Bán hoàn 70%/100%)",
+        "Bottom Bench (6 ô giữ bài) & Shop (4 thẻ + Roll 2g + Khóa Shop + Tỉ lệ bậc giá)"
+      ],
+      "responsiveOrDeviceLayouts": [
+        {
+          "profile": "Desktop (>= 1024px)",
+          "layoutNotes": "Bố cục 3 cột đầy đủ (Trái: Synergy, Giữa: Phaser Canvas, Phải: Inspector, Dưới: Bench + Shop)."
+        },
+        {
+          "profile": "Mobile Web (< 1024px)",
+          "layoutNotes": "Bản đồ chiếm tối đa chiều rộng; Synergy và Inspector thu gọn thành Drawer/Sheet đóng mở; Bench & Shop tối ưu chạm ngón tay."
+        }
+      ],
+      "uxAndAccessibilityRules": [
+        "Vùng chạm tối thiểu 44x44px cho mọi nút và ô trên Mobile",
+        "Kéo-thả (Drag & Drop) hiển thị bóng Hero + vòng tầm đánh offset lên trên ngón tay để không bị che ô đặt",
+        "Mã hóa kép cả Màu sắc (Tộc) lẫn Hình dáng/Vũ khí (Hệ) hỗ trợ người mù màu"
+      ]
+    },
+    "audioDirection": {
+      "audioScope": "bgm-and-sfx",
+      "bgmTracks": [
+        { "id": "bgm_prep", "usage": "Main Menu, Map Select và Prep Phase", "mood": "Fantasy êm dịu, kích thích suy nghĩ" },
+        { "id": "bgm_combat", "usage": "Combat Phase và đợt Boss", "mood": "Dồn dập, kịch tính" }
+      ],
+      "sfxEvents": [
+        { "id": "sfx_buy", "trigger": "Mua Hero trong Shop", "feel": "Tiếng đồng xu sắc gọn" },
+        { "id": "sfx_roll", "trigger": "Roll làm mới Shop", "feel": "Tiếng xào bài/xúc xắc vui tai" },
+        { "id": "sfx_place", "trigger": "Đặt Hero xuống ô Map", "feel": "Tiếng đặt trụ chắc nịch" },
+        { "id": "sfx_sell", "trigger": "Bán Hero", "feel": "Tiếng thu hồi tiền nhẹ" },
+        { "id": "sfx_merge", "trigger": "Auto-merge lên 2★ / 3★", "feel": "Âm thanh bùng sáng hoành tráng" },
+        { "id": "sfx_shoot_arrow", "trigger": "Xạ Thủ bắn", "feel": "Gọn, sắc, tần suất nhẹ không chói tai" },
+        { "id": "sfx_shoot_magic", "trigger": "Pháp Sư tấn công", "feel": "Tiếng năng lượng phép vang nhẹ" },
+        { "id": "sfx_shoot_cannon", "trigger": "Pháo Thủ bắn & nổ", "feel": "Trầm ấm, có lực nổ lan" },
+        { "id": "sfx_hit_freeze_volt", "trigger": "Kích hoạt Đóng băng / Sét lan", "feel": "Vỡ băng giòn / tia điện tách tách" },
+        { "id": "sfx_base_hit", "trigger": "Quái lọt vào nhà chính", "feel": "Cảnh báo rõ ràng" },
+        { "id": "sfx_victory", "trigger": "Thắng màn chơi", "feel": "Fanfare chiến thắng + tiếng hiện sao" },
+        { "id": "sfx_defeat", "trigger": "Thua màn chơi", "feel": "Âm trầm ngắn gọn" }
+      ],
+      "audioControls": ["Nút Mute/Unmute nhanh trên Top Bar (lưu vào localStorage)"]
+    }
+  },
+  "technicalSpecsAndScope": {
+    "techStack": {
+      "engine": "Phaser 4",
+      "language": "TypeScript 7",
+      "buildAndTooling": ["Vite 6", "Vitest", "TexturePacker / Free Texture Packer"],
+      "networking": "none"
+    },
+    "architecturePrinciples": [
+      "Tách biệt hoàn toàn Core Simulation Logic (thuần TypeScript trong src/systems/) khỏi Phaser Rendering",
+      "Data-driven: toàn bộ chỉ số Hero, Trait, Enemy, Economy và 10 Map nằm trong src/data/",
+      "Preload toàn bộ Texture Atlas dùng chung trong BootScene trước khi khởi chạy Gameplay Scene",
+      "Giao tiếp 2 chiều giữa GameState, Phaser Scene và HTML HUD thông qua EventBus type-safe"
+    ],
+    "performanceTargets": {
+      "targetFps": 60,
+      "maxInitialLoadOrBuildSizeMb": 15,
+      "minTargetSpec": "Trình duyệt Chrome/Safari/Firefox/Edge bản mới trên Desktop và điện thoại tầm trung (45–60 FPS khi 40+ quái)"
+    },
+    "scope": {
+      "in": [
+        "10 màn chơi chia thành 4 Biomes với hệ thống mở khóa tuyến tính và chấm 1–3 sao",
+        "12 Hero (3 Tộc × 4 Hệ), 4 loại Quái, Shop 4 ô + Bench 6 ô + Auto-merge 3★",
+        "Thao tác Click-đặt và Drag & Drop mượt trên cả Desktop và Mobile Web Responsive",
+        "Đồ họa 2D Anime Chibi + VFX + 2 BGM & 12 SFX + Lưu tiến trình localStorage"
+      ],
+      "out": [
+        "Không làm cốt truyện phức tạp, hội thoại hay cắt cảnh",
+        "Không có hệ thống nâng cấp chỉ số RPG / trang bị ngoài trận (meta-progression)",
+        "Không làm Online Multiplayer, PvP hay bảng xếp hạng server",
+        "Không làm Procedural Map Generation"
+      ]
+    },
+    "riskRegister": [
+      {
+        "risk": "Chật chội HUD và khó thao tác kéo-thả trên màn hình Mobile Web (< 1024px)",
+        "severity": "high",
+        "mitigation": "Thu gọn Synergy/Inspector thành Drawer đóng mở, đảm bảo tap target >= 44px, offset vị trí thả ngón tay và test sớm trên viewport 390x844."
+      },
+      {
+        "risk": "Mất cân bằng độ khó giữa 10 Map và 12 Hero (xuất hiện 1 đội hình thống trị tuyệt đối)",
+        "severity": "high",
+        "mitigation": "Thiết kế Data-driven trong src/data/ để tinh chỉnh nhanh; dùng unit test và log DPS từng Hero/Synergy khi playtest."
+      },
+      {
+        "risk": "Dung lượng tải Web phình to hoặc lỗi viền alpha (ETC2 premultiplied alpha) khi thêm Art & Audio",
+        "severity": "medium",
+        "mitigation": "Nén WebP/PNG-8 trong Texture Atlas <= 2048px (padding >= 2px, extrude = 1px, trim), tránh ETC2 với premultiplied alpha mặc định, lazy-load nền bản đồ theo Biome."
+      },
+      {
+        "risk": "Rối mắt (Visual Clutter) khi combat đông quái và nhiều VFX",
+        "severity": "medium",
+        "mitigation": "Giữ nền bản đồ tông trầm, dùng object pooling giới hạn floating damage text đồng thời và test đọc hình ở zoom 100%."
+      }
+    ]
+  },
+  "monetizationAndDistribution": {
+    "businessModel": "freeware",
+    "distributionChannels": ["itch.io (HTML5 Web Embed)", "GitHub Pages / Cloudflare Pages"],
+    "monetizationMechanics": [],
+    "telemetryAndAnalytics": {
+      "enabled": false,
+      "trackedEvents": []
+    }
+  }
+}

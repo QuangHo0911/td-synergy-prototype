@@ -1,0 +1,53 @@
+import type { EnemyConfig, EnemyTypeId } from '../core/types';
+
+export const ENEMIES: Record<EnemyTypeId, EnemyConfig> = {
+  grunt: {
+    id: 'grunt',
+    name: 'Bộ Binh',
+    maxHp: 75,
+    speed: 62,
+    armor: 0,
+    baseDamage: 1,
+    bountyGold: 0,
+    radius: 12,
+    color: 0x94a3b8,
+    strokeColor: 0xe2e8f0,
+  },
+  swarm: {
+    id: 'swarm',
+    name: 'Bầy Đàn',
+    maxHp: 42,
+    speed: 102,
+    armor: 0,
+    baseDamage: 1,
+    bountyGold: 0,
+    radius: 9,
+    color: 0x4ade80,
+    strokeColor: 0xbbf7d0,
+  },
+  armored: {
+    id: 'armored',
+    name: 'Giáp Nặng',
+    maxHp: 130,
+    speed: 44,
+    armor: 0.55, // reduces physical damage by 55%
+    baseDamage: 2,
+    bountyGold: 1,
+    radius: 15,
+    color: 0x64748b,
+    strokeColor: 0xf8fafc,
+  },
+  boss: {
+    id: 'boss',
+    name: 'Boss Khổng Lồ',
+    maxHp: 780,
+    speed: 36,
+    armor: 0.3,
+    baseDamage: 6,
+    bountyGold: 5,
+    freezeImmune: true,
+    radius: 22,
+    color: 0xdc2626,
+    strokeColor: 0xfef08a,
+  },
+};

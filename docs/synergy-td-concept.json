@@ -1,0 +1,127 @@
+{
+  "$contract": "universal-game-concept-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "gameTitle": "Synergy TD",
+    "isWorkingTitle": true,
+    "documentVersion": "1.0",
+    "lastUpdated": "2026-12-03"
+  },
+  "highConcept": {
+    "elevatorPitch": "Game Tower Defense 2D chơi đơn trên Web (kiểu Kingdom Rush) kết hợp shop xoay bài, tự động gộp nâng sao Hero và kích hoạt bộ Traits & Synergies (kiểu Teamfight Tactics) với phong cách đồ họa Anime Chibi (Brave Frontier).",
+    "genre": "Tower Defense",
+    "subGenres": ["Auto-Battler", "Synergy Builder"],
+    "dimension": "2D",
+    "usp": "Kết hợp đặt trụ khóa vị trí chiến lược kiểu Tower Defense với cơ chế xoay shop, quản lý vàng và tự động gộp 3 sao kích hoạt Tộc/Hệ giữa các đợt quái.",
+    "visualStyleDirection": "2D Anime Chibi tươi sáng, viền tối sắc nét (tham chiếu Brave Frontier)",
+    "comps": [
+      {
+        "title": "Kingdom Rush",
+        "referenceAspect": "Bố cục bản đồ đường đi chữ S, ô xây dựng chiến lược và nhịp phòng thủ theo wave."
+      },
+      {
+        "title": "Teamfight Tactics",
+        "referenceAspect": "Cơ chế xoay shop mua Hero, tự động gộp 3 bản sao nâng cấp 2★/3★ và kích hoạt Traits & Synergies."
+      },
+      {
+        "title": "Brave Frontier",
+        "referenceAspect": "Phong cách tạo hình nhân vật 2D Anime Chibi theo nguyên tố."
+      }
+    ]
+  },
+  "designPillars": [
+    {
+      "name": "Ứng biến trước may rủi (Controlled RNG)",
+      "statement": "Cơ chế xoay shop mang lại sự kịch tính và bất ngờ vui nhộn, nhưng người chơi luôn làm chủ cuộc chơi nhờ quản lý vàng, khóa shop và xoay đội hình hợp lý.",
+      "tiebreakerRule": "Mọi yếu tố ngẫu nhiên đều phải đi kèm công cụ kiểm soát rủi ro (như khóa shop, dự báo wave, bán hoàn tiền)."
+    },
+    {
+      "name": "Sức mạnh đến từ đội hình & vị trí (Synergy & Positioning)",
+      "statement": "Chiến thắng đến từ việc phối hợp các bộ Traits & Synergies đúng lúc và chọn vị trí đặt Hero thông minh thay vì phụ thuộc một đơn vị đơn lẻ.",
+      "tiebreakerRule": "Không thêm hệ thống tăng chỉ số RPG ngoài trận làm lu mờ vai trò của Tộc/Hệ và vị trí ô xây dựng."
+    },
+    {
+      "name": "Vào game nhanh, mượt trên mọi trình duyệt (Instant Cross-Device Web Play)",
+      "statement": "Chơi ngay không cần cài đặt, thao tác trực quan trên cả Desktop lẫn Mobile Web, hiểu luật ngay từ Wave 1.",
+      "tiebreakerRule": "Cắt bỏ menu và hướng dẫn rườm rà; ưu tiên thao tác gọn nhẹ hoạt động mượt bằng chuột lẫn chạm cảm ứng."
+    }
+  ],
+  "coreLoop": {
+    "flowSummary": "Prep Phase (Mua/Roll Shop → Đặt Hero vào ô trống → Tự động gộp sao & kích Tộc/Hệ) → Combat Phase (Wave Start → Hero tự đánh quái) → Wave End (Nhận vàng thưởng) → Quay lại Shop mua mới/nâng cấp → Lặp lại đến hết wave để mở map mới khó hơn",
+    "phases": [
+      {
+        "name": "Prep Phase",
+        "playerAction": "Xem trước đợt quái kế tiếp, mua/roll/khóa shop và đặt Hero từ hàng chờ (Bench) vào các ô trống trên bản đồ.",
+        "systemFeedback": "Làm nổi bật ô đặt hợp lệ, tự động gộp 3 bản sao lên 2★/3★ và cập nhật mốc Tộc/Hệ đang kích hoạt."
+      },
+      {
+        "name": "Combat Phase",
+        "playerAction": "Bấm Start Wave để thả quái, theo dõi đội hình phòng thủ và có thể mua/đặt bổ sung Hero kịp thời.",
+        "systemFeedback": "Hero tự động tấn công quái theo wave, kích hoạt hiệu ứng Tộc/Hệ và phản hồi sát thương/khống chế trực quan."
+      },
+      {
+        "name": "Wave End",
+        "playerAction": "Cân nhắc giữa tích vàng giữ lợi thế kinh tế hay chi tiêu nâng cấp đội hình cho wave kế tiếp.",
+        "systemFeedback": "Thưởng vàng qua wave và làm mới shop miễn phí; hoàn thành toàn bộ wave sẽ thắng màn và mở khóa map mới."
+      }
+    ],
+    "winCondition": "Thủ thành công toàn bộ các đợt quái (waves) của bản đồ hiện tại để mở khóa bản đồ mới khó hơn.",
+    "loseCondition": "Quái đi lọt qua tuyến phòng thủ làm máu nhà chính (Base HP) giảm về 0."
+  },
+  "coreRules": [
+    {
+      "name": "Nâng cấp (Auto-Merge 3 bản sao)",
+      "rule": "Tự động gộp 3 bản sao cùng cấp sao (3× 1★ → 2★ → 3★) ngay khi đủ số lượng.",
+      "tradeOffOrEdgeCase": "Khi có 1 bản đang đứng trên map và đủ 2 bản còn lại ở hàng chờ/shop, Hero trên map sẽ tự nâng sao ngay tại vị trí đang đứng; cho phép mua bản sao thứ 3 kích hoạt gộp cả khi Bench đầy."
+    },
+    {
+      "name": "Vị trí (Khóa chết sau khi đặt)",
+      "rule": "Hero sau khi đặt xuống ô trống trên map sẽ khóa chết vị trí; muốn đổi chỗ bắt buộc phải bán đi để lấy lại một phần vàng và xây lại ở ô khác.",
+      "tradeOffOrEdgeCase": "Bán trên Bench hoàn 100% giá trị để thoải mái xoay bài, còn bán trên map chỉ hoàn 70% để buộc người chơi quy hoạch vị trí kỹ từ đầu."
+    },
+    {
+      "name": "Giới hạn số Hero (Natural Map Cap)",
+      "rule": "Dùng luôn số ô trống có sẵn trên bản đồ (5–8 ô tùy map) làm giới hạn tự nhiên số Hero trên sân, không có cơ chế lên cấp mở slot như TFT.",
+      "tradeOffOrEdgeCase": "Giữ vòng lặp gọn nhẹ cho Web game; tỉ lệ xuất hiện Hero bậc giá cao tự tăng dần theo số Wave."
+    },
+    {
+      "name": "Tính Synergy theo Hero khác tên (Unique Rule)",
+      "rule": "Chỉ đếm các Hero khác tên đang đứng trên bản đồ để tính mốc kích hoạt Tộc/Hệ.",
+      "tradeOffOrEdgeCase": "Ngăn người chơi spam nhiều bản sao giống hệt nhau giá rẻ để kích hoạt mốc Synergy cao."
+    }
+  ],
+  "targetAudienceAndPlatform": {
+    "targetAudience": {
+      "playerProfile": "Người chơi solo yêu thích chiến thuật tính toán, suy nghĩ hợp lý trước các quyết định mua/đặt/ghép để thắng game; thích ván chơi gọn trên trình duyệt.",
+      "playMode": "solo",
+      "primaryMotivation": ["Chiến thuật tính toán", "Tối ưu đội hình & kinh tế", "Cảm giác hưng phấn khi xoay bài ghép sao"],
+      "targetSessionMinutes": "5-15 phút"
+    },
+    "platforms": [
+      {
+        "name": "Web",
+        "priority": "primary",
+        "deviceSupport": "Desktop Browser (Chuột + Phím tắt) & Mobile Web Responsive (Cảm ứng chạm + Kéo-thả)",
+        "platformConstraints": [
+          "Dung lượng tải ban đầu nhẹ để vào game nhanh không cần cài đặt",
+          "HUD gọn gàng, hỗ trợ thao tác chạm >= 44px trên màn hình nhỏ mà không bắt buộc chuột phải/hover"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "in": [
+      "10 màn chơi (maps) với bố cục đường đi và độ khó tăng dần",
+      "9–12 Hero chia theo ma trận 3 Tộc × 3–4 Hệ để xoay bài và kích hoạt Traits & Synergies",
+      "Hệ thống Shop (Mua / Roll / Khóa / Bán) kết hợp Hàng chờ (Bench) và Auto-merge 3★",
+      "Phong cách đồ họa 2D Anime Chibi (tham chiếu Brave Frontier)"
+    ],
+    "out": [
+      "Không làm cốt truyện phức tạp hay cắt cảnh dài dòng",
+      "Không có hệ thống nâng cấp chỉ số RPG ngoài trận (meta-progression phức tạp)",
+      "Không làm chế độ Online Multiplayer / PvP",
+      "Không làm Procedural Map Generation"
+    ],
+    "firstPrototypeGoal": "1 bản đồ Greybox chữ S với 6 ô đặt Hero, 12 Hero hình khối mã màu theo 3 Tộc × 4 Hệ, 4 loại quái và 7 wave để kiểm chứng Core Loop."
+  }
+}

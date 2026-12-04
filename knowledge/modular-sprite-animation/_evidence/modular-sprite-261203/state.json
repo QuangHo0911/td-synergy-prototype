@@ -1,0 +1,21 @@
+{
+  "run_id": "modular-sprite-261203",
+  "round": 0,
+  "status": "RUNNING",
+  "budget_used": 13,
+  "budget_total": 60,
+  "remaining_budget_calls": 47,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [
+    "modular-parts-require-joint-overpaint",
+    "parent-child-hierarchy-drives-limbs",
+    "pivot-placement-controls-natural-rotation",
+    "draw-order-and-attachment-swapping",
+    "mesh-weights-prevent-rigid-cutout-seams"
+  ],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": null,
+  "researcher_runtime": "antigravity-gemini",
+  "is_target_version_matched": true
+}
