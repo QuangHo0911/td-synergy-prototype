@@ -1,0 +1,111 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "prop_volt_tesla_proj_2star",
+    "displayName": "Volt Tesla Projectile 2\u2605 (Overcharged Plasma Orb)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "prop",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/props/prop_volt_tesla_proj_2star.blend",
+    "exportedGlbPath": "public/assets/models/prop_volt_tesla_proj_2star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/hero_volt_tesla/projectile_2star_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_volt_tesla/crops/prop_volt_tesla_proj_2star/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/hero_volt_tesla/crops/prop_volt_tesla_proj_2star/ref_side.png",
+      "top": "assets/references/hero_volt_tesla/crops/prop_volt_tesla_proj_2star/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 0.525,
+      "depth": 1.0,
+      "height": 0.525
+    },
+    "voxelGridSizeMeters": 0.025,
+    "voxelCount": 1477,
+    "triangleCount": 3618,
+    "triangleBudgetMax": 4200,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_prop_volt_tesla_proj_2star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_prop_volt_tesla_proj_2star_PlasmaCore",
+        "surfaceType": "emissive",
+        "roughness": 0.16,
+        "metallic": 0.0,
+        "emissiveHex": "#FFFCE6"
+      },
+      {
+        "name": "Mat_prop_volt_tesla_proj_2star_VoltAmber",
+        "surfaceType": "emissive",
+        "roughness": 0.3,
+        "metallic": 0.0,
+        "emissiveHex": "#FFC222"
+      },
+      {
+        "name": "Mat_prop_volt_tesla_proj_2star_VoltViolet",
+        "surfaceType": "emissive",
+        "roughness": 0.34,
+        "metallic": 0.0,
+        "emissiveHex": "#8452E0"
+      },
+      {
+        "name": "Mat_prop_volt_tesla_proj_2star_BrassGyro",
+        "surfaceType": "metal",
+        "roughness": 0.26,
+        "metallic": 0.72,
+        "emissiveHex": null
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

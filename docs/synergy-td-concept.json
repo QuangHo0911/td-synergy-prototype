@@ -4,16 +4,16 @@
   "meta": {
     "gameTitle": "Synergy TD",
     "isWorkingTitle": true,
-    "documentVersion": "1.0",
-    "lastUpdated": "2026-12-03"
+    "documentVersion": "1.2",
+    "lastUpdated": "2026-12-04"
   },
   "highConcept": {
-    "elevatorPitch": "Game Tower Defense 2D chơi đơn trên Web (kiểu Kingdom Rush) kết hợp shop xoay bài, tự động gộp nâng sao Hero và kích hoạt bộ Traits & Synergies (kiểu Teamfight Tactics) với phong cách đồ họa Anime Chibi (Brave Frontier).",
+    "elevatorPitch": "Game Tower Defense 3D phong cách 3D Pixel / Voxel chơi đơn trên Web (Three.js + WebGL2 + TypeScript 7+) kết hợp đặt trụ khóa vị trí (kiểu Kingdom Rush) với shop xoay bài, tự động gộp nâng sao Hero và kích hoạt bộ Traits & Synergies (kiểu Teamfight Tactics), vận hành trên pipeline model voxel có rigging và Move chuỗi nhiều actions.",
     "genre": "Tower Defense",
     "subGenres": ["Auto-Battler", "Synergy Builder"],
-    "dimension": "2D",
-    "usp": "Kết hợp đặt trụ khóa vị trí chiến lược kiểu Tower Defense với cơ chế xoay shop, quản lý vàng và tự động gộp 3 sao kích hoạt Tộc/Hệ giữa các đợt quái.",
-    "visualStyleDirection": "2D Anime Chibi tươi sáng, viền tối sắc nét (tham chiếu Brave Frontier)",
+    "dimension": "3D",
+    "usp": "Kết hợp đặt trụ khóa vị trí chiến lược kiểu Tower Defense với cơ chế xoay shop, quản lý vàng và tự động gộp 3 sao kích hoạt Tộc/Hệ trong không gian 3D Pixel / Voxel có animation rigging và chuỗi Move đa hành động sắc nét.",
+    "visualStyleDirection": "3D Pixel / Voxel tươi sáng, khối hộp sắc cạnh với texture/material tạo chiều sâu ánh sáng WebGL2; nhân vật voxel có rigging chuyển động theo chuỗi Move nhiều actions, và mỗi cấp sao (1★ / 2★ / 3★) mang một hình dáng/trang bị voxel tiến hóa riêng biệt nhưng giữ nguyên kích thước đồng nhất (không phóng to size khi lên sao)",
     "comps": [
       {
         "title": "Kingdom Rush",
@@ -24,8 +24,8 @@
         "referenceAspect": "Cơ chế xoay shop mua Hero, tự động gộp 3 bản sao nâng cấp 2★/3★ và kích hoạt Traits & Synergies."
       },
       {
-        "title": "Brave Frontier",
-        "referenceAspect": "Phong cách tạo hình nhân vật 2D Anime Chibi theo nguyên tố."
+        "title": "Crossy Road / Cube World",
+        "referenceAspect": "Phong cách đồ họa 3D Pixel / Voxel sắc nét, dễ đọc khối hình (silhouette) và đổ bóng 3D rõ ràng."
       }
     ]
   },
@@ -42,22 +42,22 @@
     },
     {
       "name": "Vào game nhanh, mượt trên mọi trình duyệt (Instant Cross-Device Web Play)",
-      "statement": "Chơi ngay không cần cài đặt, thao tác trực quan trên cả Desktop lẫn Mobile Web, hiểu luật ngay từ Wave 1.",
+      "statement": "Chơi ngay trên trình duyệt hỗ trợ WebGL2 không cần cài đặt, thao tác trực quan trên cả Desktop lẫn Mobile Web, hiểu luật ngay từ Wave 1.",
       "tiebreakerRule": "Cắt bỏ menu và hướng dẫn rườm rà; ưu tiên thao tác gọn nhẹ hoạt động mượt bằng chuột lẫn chạm cảm ứng."
     }
   ],
   "coreLoop": {
-    "flowSummary": "Prep Phase (Mua/Roll Shop → Đặt Hero vào ô trống → Tự động gộp sao & kích Tộc/Hệ) → Combat Phase (Wave Start → Hero tự đánh quái) → Wave End (Nhận vàng thưởng) → Quay lại Shop mua mới/nâng cấp → Lặp lại đến hết wave để mở map mới khó hơn",
+    "flowSummary": "Prep Phase (Mua/Roll Shop → Đặt Hero vào ô trống → Tự động gộp sao & kích Tộc/Hệ) → Combat Phase (Wave Start → Hero tự đánh quái theo chuỗi Move) → Wave End (Nhận vàng thưởng) → Quay lại Shop mua mới/nâng cấp → Lặp lại đến hết wave để mở map mới khó hơn",
     "phases": [
       {
         "name": "Prep Phase",
-        "playerAction": "Xem trước đợt quái kế tiếp, mua/roll/khóa shop và đặt Hero từ hàng chờ (Bench) vào các ô trống trên bản đồ.",
-        "systemFeedback": "Làm nổi bật ô đặt hợp lệ, tự động gộp 3 bản sao lên 2★/3★ và cập nhật mốc Tộc/Hệ đang kích hoạt."
+        "playerAction": "Xem trước đợt quái kế tiếp, mua/roll/khóa shop và đặt Hero từ hàng chờ (Bench) vào các ô trống trên bản đồ 3D.",
+        "systemFeedback": "Làm nổi bật ô đặt hợp lệ trên địa hình voxel, tự động gộp 3 bản sao lên 2★/3★ và cập nhật mốc Tộc/Hệ đang kích hoạt."
       },
       {
         "name": "Combat Phase",
         "playerAction": "Bấm Start Wave để thả quái, theo dõi đội hình phòng thủ và có thể mua/đặt bổ sung Hero kịp thời.",
-        "systemFeedback": "Hero tự động tấn công quái theo wave, kích hoạt hiệu ứng Tộc/Hệ và phản hồi sát thương/khống chế trực quan."
+        "systemFeedback": "Hero tự động thi triển Move (chuỗi nhiều actions như nạp lực → tung đòn → hồi chiêu), kích hoạt hiệu ứng Tộc/Hệ và phản hồi sát thương/khống chế trực quan."
       },
       {
         "name": "Wave End",
@@ -71,8 +71,8 @@
   "coreRules": [
     {
       "name": "Nâng cấp (Auto-Merge 3 bản sao)",
-      "rule": "Tự động gộp 3 bản sao cùng cấp sao (3× 1★ → 2★ → 3★) ngay khi đủ số lượng.",
-      "tradeOffOrEdgeCase": "Khi có 1 bản đang đứng trên map và đủ 2 bản còn lại ở hàng chờ/shop, Hero trên map sẽ tự nâng sao ngay tại vị trí đang đứng; cho phép mua bản sao thứ 3 kích hoạt gộp cả khi Bench đầy."
+      "rule": "Tự động gộp 3 bản sao cùng cấp sao (3× 1★ → 2★ → 3★) ngay khi đủ số lượng; mỗi cấp sao chuyển sang một hình dáng 3D Voxel tiến hóa khác biệt nhưng giữ nguyên kích thước chuẩn (1.0×, không phóng to size).",
+      "tradeOffOrEdgeCase": "Khi có 1 bản đang đứng trên map và đủ 2 bản còn lại ở hàng chờ/shop, Hero trên map sẽ tự nâng sao và đổi hình dáng ngay tại vị trí đang đứng; cho phép mua bản sao thứ 3 kích hoạt gộp cả khi Bench đầy."
     },
     {
       "name": "Vị trí (Khóa chết sau khi đặt)",
@@ -101,9 +101,10 @@
       {
         "name": "Web",
         "priority": "primary",
-        "deviceSupport": "Desktop Browser (Chuột + Phím tắt) & Mobile Web Responsive (Cảm ứng chạm + Kéo-thả)",
+        "deviceSupport": "Desktop Browser (Chuột + Phím tắt) & Mobile Web Responsive (Cảm ứng chạm + Kéo-thả) hỗ trợ WebGL2",
         "platformConstraints": [
           "Dung lượng tải ban đầu nhẹ để vào game nhanh không cần cài đặt",
+          "Tối ưu draw calls và geometry voxel cho Three.js + WebGL2 mượt 60 FPS",
           "HUD gọn gàng, hỗ trợ thao tác chạm >= 44px trên màn hình nhỏ mà không bắt buộc chuột phải/hover"
         ]
       }
@@ -111,10 +112,10 @@
   },
   "scope": {
     "in": [
-      "10 màn chơi (maps) với bố cục đường đi và độ khó tăng dần",
+      "10 màn chơi (maps) địa hình 3D Voxel với bố cục đường đi và độ khó tăng dần",
       "9–12 Hero chia theo ma trận 3 Tộc × 3–4 Hệ để xoay bài và kích hoạt Traits & Synergies",
       "Hệ thống Shop (Mua / Roll / Khóa / Bán) kết hợp Hàng chờ (Bench) và Auto-merge 3★",
-      "Phong cách đồ họa 2D Anime Chibi (tham chiếu Brave Frontier)"
+      "Tech stack Three.js + WebGL2 + TypeScript 7+ cùng pipeline 3D Pixel / Voxel (model + texture/material, rigging animation và Move dạng sequence nhiều actions)"
     ],
     "out": [
       "Không làm cốt truyện phức tạp hay cắt cảnh dài dòng",
@@ -122,6 +123,6 @@
       "Không làm chế độ Online Multiplayer / PvP",
       "Không làm Procedural Map Generation"
     ],
-    "firstPrototypeGoal": "1 bản đồ Greybox chữ S với 6 ô đặt Hero, 12 Hero hình khối mã màu theo 3 Tộc × 4 Hệ, 4 loại quái và 7 wave để kiểm chứng Core Loop."
+    "firstPrototypeGoal": "1 bản đồ 3D Voxel chữ S trên Three.js + WebGL2 với 6 ô đặt Hero, model voxel có texture/material, rigging và Move sequence nhiều actions cho Hero mẫu, 4 loại quái và 7 wave để kiểm chứng Core Loop."
   }
 }

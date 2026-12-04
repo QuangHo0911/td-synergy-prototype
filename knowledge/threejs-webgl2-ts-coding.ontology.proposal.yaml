@@ -1,0 +1,30 @@
+# ontology.proposal.yaml: copy to knowledge/threejs-webgl2-ts-coding/ontology.yaml only after owner approval
+pack:
+  root: knowledge/threejs-webgl2-ts-coding
+  topic: "Three.js + WebGL2 + TypeScript 7+ Coding Standards for 3D Voxel Games"
+  question: "How should Synergy TD architect and optimize its Three.js, WebGL2, and TypeScript 7+ codebase for 3D Pixel / Voxel rendering, rigging, and Move sequences?"
+  documents:
+    - { id: threejs-webgl2-renderer-setup, object_type: guide, focus: "WebGL2 renderer setup, DPR cap, shadows, resource disposal, and loop lifecycle" }
+    - { id: voxel-geometry-materials-batching, object_type: guide, focus: "InstancedMesh, geometry merging, NearestFilter pixel textures, and shared materials" }
+    - { id: rigging-and-move-sequence-architecture, object_type: guide, focus: "Hierarchical Object3D/Bone rigging and Move = sequence of actions synced to combat tick" }
+    - { id: typescript-7-vite-threejs-patterns, object_type: decision-record, focus: "TypeScript 7+ strict typing, ESM/Vite 6 config, and pure-TS simulation decoupling" }
+
+object_types:
+  technology:
+    folder: entities
+    properties:
+      - { name: family, type: enum, values: [rendering-engine, graphics-api, language-tooling] }
+
+link_types:
+  - { link_type: about, from: [sourced-document, claim], to: technology, cardinality: many-to-many }
+
+entities:
+  - { id: three-js, object_type: technology, family: rendering-engine }
+  - { id: webgl2, object_type: technology, family: graphics-api }
+  - { id: typescript-7, object_type: technology, family: language-tooling }
+  - { id: vite-6, object_type: technology, family: language-tooling }
+
+rationale:
+  - technology entity type: Three.js, WebGL2, TypeScript 7+, and Vite 6 are shared across all 4 documents; each needs a canonical entity id that claims and documents link to via `about`.
+  - family enum: lets agents query/filter pack objects by rendering-engine vs graphics-api vs language-tooling without free-text drift.
+  - 4 focused documents: splits WebGL2 setup, voxel batching/materials, rigging/Move sequences, and TS 7+ architecture so each document stays concise and independently reviewable.

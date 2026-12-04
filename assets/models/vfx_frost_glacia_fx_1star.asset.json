@@ -1,0 +1,104 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "vfx_frost_glacia_fx_1star",
+    "displayName": "Glacia FX 1\u2605 (Hexagonal Blizzard Nova)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "prop",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/vfx/vfx_frost_glacia_fx_1star.blend",
+    "exportedGlbPath": "public/assets/models/vfx_frost_glacia_fx_1star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/hero_frost_glacia/effect_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_frost_glacia/crops/vfx_frost_glacia_fx_1star/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/hero_frost_glacia/crops/vfx_frost_glacia_fx_1star/ref_side.png",
+      "top": "assets/references/hero_frost_glacia/crops/vfx_frost_glacia_fx_1star/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 1.24,
+      "depth": 1.24,
+      "height": 0.76
+    },
+    "voxelGridSizeMeters": 0.04,
+    "voxelCount": 2914,
+    "triangleCount": 6136,
+    "triangleBudgetMax": 6400,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_vfx_frost_glacia_fx_1star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_Vfx_FrostGlaciaFx_1star_MistBase",
+        "surfaceType": "matte",
+        "roughness": 0.8,
+        "metallic": 0.05,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Vfx_FrostGlaciaFx_1star_FrostRibbon",
+        "surfaceType": "emissive",
+        "roughness": 0.28,
+        "metallic": 0.05,
+        "emissiveHex": "#64E9FF"
+      },
+      {
+        "name": "Mat_Vfx_FrostGlaciaFx_1star_StarCore",
+        "surfaceType": "emissive",
+        "roughness": 0.14,
+        "metallic": 0.0,
+        "emissiveHex": "#EDFDFF"
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

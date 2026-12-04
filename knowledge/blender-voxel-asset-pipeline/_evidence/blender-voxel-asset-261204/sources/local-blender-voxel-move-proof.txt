@@ -1,0 +1,21 @@
+Command: /Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup --python-exit-code 1 --python /Users/apple/.gemini/antigravity/brain/9bfe8d72-75f7-4cf4-8811-c72b9fe2a311/scratch/verify_blender_voxel_move.py
+Exit: 0
+Ran: 2026-12-04T07:33:09+00:00
+
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_meshopt_bridge.dylib
+14:33:09 | INFO: Starting glTF 2.0 export
+14:33:09 | INFO: Extracting primitive: Cube.001
+14:33:09 | INFO: Primitives created: 1
+14:33:09 | INFO: Extracting primitive: Cube
+14:33:09 | INFO: Primitives created: 1
+14:33:09 | INFO: Extracting primitive: Cube.002
+14:33:09 | INFO: Primitives created: 1
+14:33:09 | INFO: Finished glTF 2.0 export in 0.0280609130859375 s
+
+BLENDER_VOXEL_PIPELINE_OK version=5.3.0 meshes=3 triangles=36 bones=4 tex_interp=Closest actions=3 nla_track=move_heavy_slash nla_strips=3 glb_bytes=12320 elapsed_ms=298
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
+/Users/apple/.gemini/antigravity/brain/9bfe8d72-75f7-4cf4-8811-c72b9fe2a311/scratch/verify_blender_voxel_move.py:24: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True

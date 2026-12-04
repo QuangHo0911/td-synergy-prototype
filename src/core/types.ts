@@ -7,10 +7,27 @@ export type StarLevel = 1 | 2 | 3;
 export type HeroShape = 'triangle' | 'circle' | 'square' | 'hexagon';
 export type EnemyTypeId = 'grunt' | 'swarm' | 'armored' | 'boss';
 export type GamePhase = 'PREP' | 'COMBAT' | 'VICTORY' | 'DEFEAT';
+export type BiomeId = 'meadow' | 'frostpeak' | 'magma' | 'citadel';
+export type SlotBoostType = 'attackSpeed' | 'range' | 'damage';
 
 export interface Vec2 {
   x: number;
   y: number;
+}
+
+export interface SlotBoostConfig {
+  type: SlotBoostType;
+  value: number; // e.g. 0.20 = +20%
+  label: string; // e.g. '+20% AS'
+  color: number;
+  cssColor: string;
+}
+
+export interface ElementalResistanceConfig {
+  origin: OriginId;
+  reduction: number; // e.g. 0.35 = -35% damage from heroes of this origin
+  label: string; // e.g. '❄ Kháng Băng 35%'
+  cssColor: string;
 }
 
 export interface HeroConfig {
@@ -21,7 +38,7 @@ export interface HeroConfig {
   cost: HeroCost;
   damage: number;
   attackSpeed: number; // attacks per second
-  range: number; // pixels
+  range: number; // logical pixels
   damageType: DamageType;
   splashRadius?: number;
   pierceCount?: number;
@@ -51,7 +68,7 @@ export interface HeroInstance {
   heroId: string;
   star: StarLevel;
   location: 'bench' | 'board';
-  slotIndex: number; // bench index (0..5) or board slot index (0..5)
+  slotIndex: number; // bench index (0..5) or board slot index (0..N-1)
 }
 
 export interface ShopOffer {
@@ -63,7 +80,7 @@ export interface EnemyConfig {
   id: EnemyTypeId;
   name: string;
   maxHp: number;
-  speed: number; // pixels per second
+  speed: number; // logical pixels per second
   armor: number; // 0..1 physical damage reduction
   baseDamage: number; // HP lost when leaking
   bountyGold: number;
@@ -78,6 +95,7 @@ export interface WaveGroup {
   count: number;
   intervalMs: number;
   delayMs?: number;
+  pathIndex?: number; // index into MapConfig.paths (default 0)
 }
 
 export interface WaveConfig {
@@ -92,17 +110,42 @@ export interface BuildSlotConfig {
   x: number;
   y: number;
   label: string;
+  boost?: SlotBoostConfig;
+}
+
+export interface MapPalette {
+  groundA: number;
+  groundB: number;
+  road: number;
+  bg: number;
+  accentCss: string;
 }
 
 export interface MapConfig {
   id: string;
+  mapNumber: number; // 1..10
   name: string;
+  biome: BiomeId;
+  biomeName: string;
+  startingGold: number;
   width: number;
   height: number;
   baseHp: number;
-  waypoints: Vec2[];
+  waypoints: Vec2[]; // primary path (paths[0])
+  paths: Vec2[][]; // 1 or 2 paths
+  pathLabels?: string[]; // e.g. ['Cổng A', 'Cổng B']
   buildSlots: BuildSlotConfig[];
   waves: WaveConfig[];
+  palette: MapPalette;
+  tacticalHint: string;
+  elementalResistance?: ElementalResistanceConfig;
+}
+
+export interface SaveData {
+  version: 1;
+  unlockedMap: number; // 1..10
+  starsByMap: Record<string, number>; // mapId -> 1 | 2 | 3
+  audioMuted: boolean;
 }
 
 export interface ActiveTraitState {
@@ -127,11 +170,16 @@ export interface SelectedEntity {
 }
 
 export interface GameSnapshot {
+  mapId: string;
+  mapNumber: number;
+  mapName: string;
+  biomeName: string;
   phase: GamePhase;
   wave: number;
   maxWaves: number;
   baseHp: number;
   maxBaseHp: number;
+  earnedStars: 0 | 1 | 2 | 3;
   gold: number;
   nextInterest: number;
   shopLocked: boolean;
@@ -143,4 +191,5 @@ export interface GameSnapshot {
   selected: SelectedEntity | null;
   speedMultiplier: 1 | 2;
   shopOdds: Record<HeroCost, number>;
+  save: SaveData;
 }

@@ -1,0 +1,118 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "vfx_volt_raiden_fx_2star",
+    "displayName": "Elite Critical Lightning Flare (2-Star Impact VFX)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "prop",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/vfx/vfx_volt_raiden_fx_2star.blend",
+    "exportedGlbPath": "public/assets/models/vfx_volt_raiden_fx_2star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/hero_volt_raiden/effect_2star_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_volt_raiden/crops/vfx_volt_raiden_fx_2star/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/hero_volt_raiden/crops/vfx_volt_raiden_fx_2star/ref_side.png",
+      "top": "assets/references/hero_volt_raiden/crops/vfx_volt_raiden_fx_2star/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 0.825,
+      "depth": 0.825,
+      "height": 0.825
+    },
+    "voxelGridSizeMeters": 0.025,
+    "voxelCount": 929,
+    "triangleCount": 3074,
+    "triangleBudgetMax": 3500,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_vfx_volt_raiden_fx_2star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_vfx_volt_raiden_fx_2star_MetalFrame",
+        "surfaceType": "metal",
+        "roughness": 0.28,
+        "metallic": 0.85,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_vfx_volt_raiden_fx_2star_GoldTrim",
+        "surfaceType": "metal",
+        "roughness": 0.24,
+        "metallic": 0.88,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_vfx_volt_raiden_fx_2star_VoltBody",
+        "surfaceType": "emissive",
+        "roughness": 0.3,
+        "metallic": 0.0,
+        "emissiveHex": "#FFE42A"
+      },
+      {
+        "name": "Mat_vfx_volt_raiden_fx_2star_VoltCore",
+        "surfaceType": "emissive",
+        "roughness": 0.14,
+        "metallic": 0.0,
+        "emissiveHex": "#FFFEE8"
+      },
+      {
+        "name": "Mat_vfx_volt_raiden_fx_2star_VioletArc",
+        "surfaceType": "emissive",
+        "roughness": 0.24,
+        "metallic": 0.0,
+        "emissiveHex": "#9C44FC"
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

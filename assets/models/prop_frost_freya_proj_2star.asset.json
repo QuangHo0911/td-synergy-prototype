@@ -1,0 +1,111 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "prop_frost_freya_proj_2star",
+    "displayName": "Freya 2-Star Elite Piercing Frost Javelin",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "prop",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/props/prop_frost_freya_proj_2star.blend",
+    "exportedGlbPath": "public/assets/models/prop_frost_freya_proj_2star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/hero_frost_freya/projectile_2star_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_frost_freya/crops/prop_frost_freya_proj_2star/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/hero_frost_freya/crops/prop_frost_freya_proj_2star/ref_side.png",
+      "top": "assets/references/hero_frost_freya/crops/prop_frost_freya_proj_2star/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 0.725,
+      "depth": 1.1,
+      "height": 0.475
+    },
+    "voxelGridSizeMeters": 0.025,
+    "voxelCount": 717,
+    "triangleCount": 1372,
+    "triangleBudgetMax": 3500,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_prop_frost_freya_proj_2star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_prop_frost_freya_proj_2star_FrostBody",
+        "surfaceType": "emissive",
+        "roughness": 0.42,
+        "metallic": 0.02,
+        "emissiveHex": "#388CCC"
+      },
+      {
+        "name": "Mat_prop_frost_freya_proj_2star_FrostGlow",
+        "surfaceType": "emissive",
+        "roughness": 0.24,
+        "metallic": 0.0,
+        "emissiveHex": "#52DCFF"
+      },
+      {
+        "name": "Mat_prop_frost_freya_proj_2star_IceCore",
+        "surfaceType": "emissive",
+        "roughness": 0.14,
+        "metallic": 0.0,
+        "emissiveHex": "#F0FEFF"
+      },
+      {
+        "name": "Mat_prop_frost_freya_proj_2star_Metal",
+        "surfaceType": "metal",
+        "roughness": 0.22,
+        "metallic": 0.88,
+        "emissiveHex": null
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

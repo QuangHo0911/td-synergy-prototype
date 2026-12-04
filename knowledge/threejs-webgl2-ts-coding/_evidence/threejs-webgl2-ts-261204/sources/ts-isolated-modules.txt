@@ -1,0 +1,103 @@
+Source-URL: https://www.typescriptlang.org/tsconfig/isolatedModules.html
+Fetched: 2026-12-04T03:34:49+00:00
+
+Skip to main content
+TypeScript
+Download
+Docs
+Handbook
+Community
+Playground
+Tools
+in En
+TSConfig
+isolatedModules
+While you can use TypeScript to produce JavaScript code from TypeScript code, it’s also common to use other transpilers such as Babel to do this.
+However, other transpilers only operate on a single file at a time, which means they can’t apply code transforms that depend on understanding the full type system.
+This restriction also applies to TypeScript’s ts.transpileModule API which is used by some build tools.
+These limitations can cause runtime problems with some TypeScript features like const enums and namespaces.
+Setting the isolatedModules flag tells TypeScript to warn you if you write certain code that can’t be correctly interpreted by a single-file transpilation process.
+It does not change the behavior of your code, or otherwise change the behavior of TypeScript’s checking and emitting process.
+Some examples of code which does not work when isolatedModules is enabled.
+Exports of Non-Value Identifiers
+In TypeScript, you can import a type and then subsequently export it:
+ts
+import { someType, someFunction } from "someModule";
+someFunction();
+export { someType, someFunction };
+Try
+Because there’s no value for someType, the emitted export will not try to export it (this would be a runtime error in JavaScript):
+js
+export { someFunction };
+Single-file transpilers don’t know whether someType produces a value or not, so it’s an error to export a name that only refers to a type.
+Non-Module Files
+If isolatedModules is set, namespaces are only allowed in modules (which means it has some form of import/export). An error occurs if a namespace is found in a non-module file:
+ts
+namespace Instantiated {
+Namespaces are not allowed in global script files when 'isolatedModules' is enabled. If this file is not intended to be a global script, set 'moduleDetection' to 'force' or add an empty 'export {}' statement.1280Namespaces are not allowed in global script files when 'isolatedModules' is enabled. If this file is not intended to be a global script, set 'moduleDetection' to 'force' or add an empty 'export {}' statement.
+export const x = 1;
+}
+Try
+This restriction doesn’t apply to .d.ts files.
+References to const enum members
+In TypeScript, when you reference a const enum member, the reference is replaced by its actual value in the emitted JavaScript. Changing this TypeScript:
+ts
+declare const enum Numbers {
+Zero = 0,
+One = 1,
+}
+console.log(Numbers.Zero + Numbers.One);
+Try
+To this JavaScript:
+ts
+"use strict";
+console.log(0 + 1);
+Try
+Without knowledge of the values of these members, other transpilers can’t replace the references to Numbers, which would be a runtime error if left alone (since there are no Numbers object at runtime).
+Because of this, when isolatedModules is set, it is an error to reference an ambient const enum member.
+Customize
+Site Colours:
+SystemAlways LightAlways Dark
+Code Font:
+CascadiaCascadia (ligatures)ConsolasDank MonoFira CodeJetBrains MonoOpenDyslexicSF MonoSource Code Pro
+Popular Documentation Pages
+Everyday Types
+All of the common types in TypeScript
+Creating Types from Types
+Techniques to make more elegant types
+More on Functions
+How to provide types to functions in JavaScript
+More on Objects
+How to provide a type shape to JavaScript objects
+Narrowing
+How TypeScript infers types based on runtime behavior
+Variable Declarations
+How to create and type JavaScript variables
+TypeScript in 5 minutes
+An overview of building a TypeScript web app
+TSConfig Options
+All the configuration options for a project
+Classes
+How to provide types to JavaScript ES6 classes
+Made with ♥ in Redmond, Boston, SF & Dublin
+© 2012-2026 Microsoft
+PrivacyTerms of Use
+Using TypeScript
+Get Started
+Download
+Community
+Playground
+TSConfig Ref
+Code Samples
+Why TypeScript
+Design
+Community
+Get Help
+Blog
+GitHub Repo
+Community Chat
+@TypeScript
+Mastodon
+Stack Overflow
+Web Repo
+MSG

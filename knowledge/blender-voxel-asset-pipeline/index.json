@@ -1,0 +1,1337 @@
+[
+  {
+    "id": "blender-53-headless-voxel-move-glb-benchmark",
+    "path": "claims/blender-53-headless-voxel-move-glb-benchmark.md",
+    "sha256": "9ee611d7b09014ba2166068bee5a6d35e18ac97549947a60af7766cc593d6dfb",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-blender-voxel-asset-261204-sources-local"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "move-sequence-nla-and-gltf-export"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-53-material-use-nodes-deprecation",
+    "path": "claims/blender-53-material-use-nodes-deprecation.md",
+    "sha256": "9a0f84d1744265ed3282dd41cf747067fe0f32c7c9db5888130fe8146fdad4cc",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-blender-voxel-asset-261204-sources-local"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-textures-materials-look-and-feel"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-apply-transforms-before-rigging",
+    "path": "claims/blender-apply-transforms-before-rigging.md",
+    "sha256": "13c85cdaf60fb5434b8c9effdad4bce4febc05721e011d8df16fb16972f226c8",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-scene-layout-object"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-3d-modeling-and-topology"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-armature-empty-groups-explicit-assignment",
+    "path": "claims/blender-armature-empty-groups-explicit-assignment.md",
+    "sha256": "7fca20cd5fcf45c1cd95915fe2f77ace385ee01f69497f4244339b7a16b41d01",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-animation-armatures"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-armature-rigging-and-animation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-negative-scale-inverted-normals",
+    "path": "claims/blender-negative-scale-inverted-normals.md",
+    "sha256": "438e8231cb41e85da0fe5cef12fc878556e0e222bf847826ae8bb123f23170e7",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-scene-layout-object"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-3d-modeling-and-topology"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-nla-tracks-compose-action-strips",
+    "path": "claims/blender-nla-tracks-compose-action-strips.md",
+    "sha256": "f07278c6df2610c336b258faf94b195b7f48e4f3521fa291a6e74e46b92e56b7",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-editors-nla-introduction"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "move-sequence-nla-and-gltf-export"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-principled-roughness-metallic-range",
+    "path": "claims/blender-principled-roughness-metallic-range.md",
+    "sha256": "3e37a3885a84138ecbc94caeba22c9c9224f991c80ec765c239a070acbf2e309",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-render-shader-nodes-shader"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-textures-materials-look-and-feel"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-shade-flat-voxel-hard-edges",
+    "path": "claims/blender-shade-flat-voxel-hard-edges.md",
+    "sha256": "c92056f23519cff2c3d981a4e9f1d9288798e563a758392e118f67360e63e594",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-modeling-meshes-editing"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-3d-modeling-and-topology"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-slotted-action-type-mismatch",
+    "path": "claims/blender-slotted-action-type-mismatch.md",
+    "sha256": "b8fc195821cb83fdd8d8b251602641244a2cdd859662579794e880aafc8b2276",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-animation-actions-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "move-sequence-nla-and-gltf-export"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gltf-image-bitmap-disposal-leak",
+    "path": "claims/gltf-image-bitmap-disposal-leak.md",
+    "sha256": "df327140a4e223de46a9b2c6fcad88e1215da7c6ead383e2b4ee07a276d56d60",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-gltfloader-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-textures-materials-look-and-feel"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gltf-rigid-prop-attached-to-joint-node",
+    "path": "claims/gltf-rigid-prop-attached-to-joint-node.md",
+    "sha256": "478d20106e6c71e89b99cb1fa29ef51b9f49017f300d46495f435daa7c8840db",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-armature-rigging-and-animation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gltf-skinned-mesh-node-transform-ignored",
+    "path": "claims/gltf-skinned-mesh-node-transform-ignored.md",
+    "sha256": "15345b9045f61110661a1251ed9084a5acc597c1beec84eb60fb206377336a23",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-armature-rigging-and-animation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gltf-threejs-skinned-mesh-joints-weights",
+    "path": "claims/gltf-threejs-skinned-mesh-joints-weights.md",
+    "sha256": "f7febf41560c519da3b8bfe63ff78f8ebebcaae2bdb3289a3babb52fcba3ad0b",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-skinnedmesh-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-armature-rigging-and-animation"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gltf2-animation-transform-and-morph-scope",
+    "path": "claims/gltf2-animation-transform-and-morph-scope.md",
+    "sha256": "8f2284e8bd66ffb0e3bb3a4c1a98c3f63b7e4bd4ff4d6667977664b8808e27b9",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "move-sequence-nla-and-gltf-export"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gltf2-right-handed-yup-meters",
+    "path": "claims/gltf2-right-handed-yup-meters.md",
+    "sha256": "16d02d880fbbb9c0ca73fc9e86f1236cb15ad9625c34a9f297e06f2f4a750956",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-3d-modeling-and-topology"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gltf2-runtime-owns-move-playback-sequencing",
+    "path": "claims/gltf2-runtime-owns-move-playback-sequencing.md",
+    "sha256": "3623db1b5b7e3be7fa4b4435edd03c3e75edced57fdc9bb4e126380d0b50c587",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-animationmixer-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "move-sequence-nla-and-gltf-export"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "pbr-metallic-roughness-material-model",
+    "path": "claims/pbr-metallic-roughness-material-model.md",
+    "sha256": "028867f5bb3651a12395850b6faf373bd07b190d93521d1d17d558366a62d213",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-render-shader-nodes-shader"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-textures-materials-look-and-feel"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "reusable-action-segments-for-move-composition",
+    "path": "claims/reusable-action-segments-for-move-composition.md",
+    "sha256": "5fa7b1d7a66527a8678249e6f6ab9765e949ed42bc16a3e294e316b506353f9e",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-animation-actions-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "move-sequence-nla-and-gltf-export"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "rigid-voxel-empty-groups-vs-automatic-weights",
+    "path": "claims/rigid-voxel-empty-groups-vs-automatic-weights.md",
+    "sha256": "e6f1c9a48a244fe8c2a440bfcb54a50afdc9c4efd6426130b19ecaf0346e873a",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-animation-armatures"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-armature-rigging-and-animation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-animationaction-crossfade-and-schedule",
+    "path": "claims/threejs-animationaction-crossfade-and-schedule.md",
+    "sha256": "b66851e93deeb265c3736c866057e97809dc5e8d1a69d3d3833fe11d1bf8f181",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-animationaction-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "move-sequence-nla-and-gltf-export"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-skinnedmesh-bounding-sphere-culling-drift",
+    "path": "claims/threejs-skinnedmesh-bounding-sphere-culling-drift.md",
+    "sha256": "b207e839f0d8647dd6f704caf8cba45286a8f662de6a3c25639094d2463e22e1",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-skinnedmesh-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-armature-rigging-and-animation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "voxel-nearest-neighbor-texture-sampling",
+    "path": "claims/voxel-nearest-neighbor-texture-sampling.md",
+    "sha256": "e0d06acac4e4e7ca4c0925515962ceec03c1377799cb7edcdf4929b066af48f2",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-render-shader-nodes"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "voxel-textures-materials-look-and-feel"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender",
+    "path": "entities/blender.md",
+    "sha256": "beb420516c1cfc90608225406e67efd6e76d80fce3e2fe0b465cc29584734bb5",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "pipeline-tool",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "move-sequence-nla-and-gltf-export"
+      },
+      {
+        "link_type": "about",
+        "source_id": "voxel-3d-modeling-and-topology"
+      },
+      {
+        "link_type": "about",
+        "source_id": "voxel-armature-rigging-and-animation"
+      },
+      {
+        "link_type": "about",
+        "source_id": "voxel-textures-materials-look-and-feel"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 4
+  },
+  {
+    "id": "gltf-2",
+    "path": "entities/gltf-2.md",
+    "sha256": "b2a153e6a490b3070a97bc7ec374c86eef9f81ff081717eefcaf5cb971293264",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "pipeline-tool",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "move-sequence-nla-and-gltf-export"
+      },
+      {
+        "link_type": "about",
+        "source_id": "voxel-3d-modeling-and-topology"
+      },
+      {
+        "link_type": "about",
+        "source_id": "voxel-armature-rigging-and-animation"
+      },
+      {
+        "link_type": "about",
+        "source_id": "voxel-textures-materials-look-and-feel"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 4
+  },
+  {
+    "id": "three-js",
+    "path": "entities/three-js.md",
+    "sha256": "ae3b13c5efd380d6fce2ab6bae7876c2c33fca89e5c1b13082243bdc2bc28dcb",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "pipeline-tool",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "move-sequence-nla-and-gltf-export"
+      },
+      {
+        "link_type": "about",
+        "source_id": "voxel-armature-rigging-and-animation"
+      },
+      {
+        "link_type": "about",
+        "source_id": "voxel-textures-materials-look-and-feel"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "move-sequence-nla-and-gltf-export",
+    "path": "move-sequence-nla-and-gltf-export.md",
+    "sha256": "1971b6edd4a81690355cbf9d32b9f2bb2261f124fa89e37b6f614c49ae3390a8",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "decision-record",
+    "superseded_by": null,
+    "domain": "blender-voxel-asset-pipeline",
+    "trust_tier": "draft",
+    "when": [
+      "Designing combat Moves made of chained Actions (windup -> strike -> recoil -> recover) from Blender 5.3+ to Three.js"
+    ],
+    "description": "Architecture decision for authoring discrete reusable Actions, assembling Move sequences on NLA tracks, exporting .glb, and sequencing playback in Three.js.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "reusable-action-segments-for-move-composition"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-nla-tracks-compose-action-strips"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "gltf2-runtime-owns-move-playback-sequencing"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-animationaction-crossfade-and-schedule"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-53-headless-voxel-move-glb-benchmark"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-slotted-action-type-mismatch"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "gltf2-animation-transform-and-morph-scope"
+      },
+      {
+        "link_type": "about",
+        "target_id": "blender"
+      },
+      {
+        "link_type": "about",
+        "target_id": "gltf-2"
+      },
+      {
+        "link_type": "about",
+        "target_id": "three-js"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "voxel-armature-rigging-and-animation"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "voxel-textures-materials-look-and-feel"
+      }
+    ],
+    "links_in": [],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "docs-blender-org-manual-en-latest-animation-actions-html",
+    "path": "sources/docs-blender-org-manual-en-latest-animation-actions-html.md",
+    "sha256": "9b8eac04155c32c9ad73a07eecfe78d7f611c0cb7e4978831cc4a0766107f35d",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-slotted-action-type-mismatch"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "reusable-action-segments-for-move-composition"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "docs-blender-org-manual-en-latest-animation-armatures",
+    "path": "sources/docs-blender-org-manual-en-latest-animation-armatures.md",
+    "sha256": "e9468497b714c290083f98f13c2242500c6c42c3f7816ff04f4beb76521d0bb5",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-armature-empty-groups-explicit-assignment"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "rigid-voxel-empty-groups-vs-automatic-weights"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "docs-blender-org-manual-en-latest-editors-nla-introduction",
+    "path": "sources/docs-blender-org-manual-en-latest-editors-nla-introduction.md",
+    "sha256": "9a546a1d5a63bf5b9c5d0c5056cd0be2f0c8db63e371cf2dbbe1fb687ac0549d",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-nla-tracks-compose-action-strips"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "docs-blender-org-manual-en-latest-modeling-meshes-editing",
+    "path": "sources/docs-blender-org-manual-en-latest-modeling-meshes-editing.md",
+    "sha256": "701810c4a964217a73e108eb87ed6545d01dcf0a77cfdfb548c0c666f066c1b6",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-shade-flat-voxel-hard-edges"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "docs-blender-org-manual-en-latest-render-shader-nodes-shader",
+    "path": "sources/docs-blender-org-manual-en-latest-render-shader-nodes-shader.md",
+    "sha256": "8b97a094d1127c44d0bb703e9c2f0d073f91e0c7522a02d020c1bbebf739032e",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-principled-roughness-metallic-range"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "pbr-metallic-roughness-material-model"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "docs-blender-org-manual-en-latest-render-shader-nodes",
+    "path": "sources/docs-blender-org-manual-en-latest-render-shader-nodes.md",
+    "sha256": "7c9486ff862422db960a525961f2f6a5f83ff191a76ed4ac06004b3feeae23b4",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "voxel-nearest-neighbor-texture-sampling"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "docs-blender-org-manual-en-latest-scene-layout-object",
+    "path": "sources/docs-blender-org-manual-en-latest-scene-layout-object.md",
+    "sha256": "42913588ee30086294a071b9bc3c016cc621cf71af3375943481cd1408ea68af",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-apply-transforms-before-rigging"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-negative-scale-inverted-normals"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "local-evidence-blender-voxel-asset-261204-sources-local",
+    "path": "sources/local-evidence-blender-voxel-asset-261204-sources-local.md",
+    "sha256": "8996307a0ae4608a68f9fdafef68d9e328862d7c99b21eb0b093e5a89e58038e",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-53-headless-voxel-move-glb-benchmark"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-53-material-use-nodes-deprecation"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html",
+    "path": "sources/registry-khronos-org-gltf-specs-2-0-gltf-2-0-html.md",
+    "sha256": "229730489d3b4f6561979ea1ed28494565a9c6521c2844c3a94cb3aa3dbc205c",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "gltf-rigid-prop-attached-to-joint-node"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "gltf-skinned-mesh-node-transform-ignored"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "gltf-threejs-skinned-mesh-joints-weights"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "gltf2-animation-transform-and-morph-scope"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "gltf2-right-handed-yup-meters"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "gltf2-runtime-owns-move-playback-sequencing"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "pbr-metallic-roughness-material-model"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "reusable-action-segments-for-move-composition"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "voxel-nearest-neighbor-texture-sampling"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 9
+  },
+  {
+    "id": "threejs-org-docs-pages-animationaction-html",
+    "path": "sources/threejs-org-docs-pages-animationaction-html.md",
+    "sha256": "294cac956189b66d35f3f368c3b994d4177c07a8bb76732b332fc164d59fc03b",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-animationaction-crossfade-and-schedule"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-animationmixer-html",
+    "path": "sources/threejs-org-docs-pages-animationmixer-html.md",
+    "sha256": "e8e8b21b9ab9cfc4a1212071f5c2afb7105275d69abcba63a7fe7eeed1f95ec2",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "gltf2-runtime-owns-move-playback-sequencing"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-gltfloader-html",
+    "path": "sources/threejs-org-docs-pages-gltfloader-html.md",
+    "sha256": "db7ab1dbe464de8bfeca43377c0964f44f26dca723874a3878b19876224f6016",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "gltf-image-bitmap-disposal-leak"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-skinnedmesh-html",
+    "path": "sources/threejs-org-docs-pages-skinnedmesh-html.md",
+    "sha256": "935c7ed7b9a2a338358fef4c3adf21be8df401c8844c9a4153ddba5274c49225",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "gltf-threejs-skinned-mesh-joints-weights"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-skinnedmesh-bounding-sphere-culling-drift"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "voxel-3d-modeling-and-topology",
+    "path": "voxel-3d-modeling-and-topology.md",
+    "sha256": "13ba6b93653d4f9a648eb4f74c48fba396c9af54a2895a5c546833cdb44b46df",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "blender-voxel-asset-pipeline",
+    "trust_tier": "draft",
+    "when": [
+      "Authoring or cleaning 3D voxel meshes in Blender before texturing, rigging, or exporting to glTF 2.0"
+    ],
+    "description": "Flat-shaded voxel hard edges, pre-rig transform application, negative-scale normal safety, and glTF 2.0 +Y-up meter conventions.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "blender-shade-flat-voxel-hard-edges"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "gltf2-right-handed-yup-meters"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-apply-transforms-before-rigging"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-negative-scale-inverted-normals"
+      },
+      {
+        "link_type": "about",
+        "target_id": "blender"
+      },
+      {
+        "link_type": "about",
+        "target_id": "gltf-2"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "voxel-armature-rigging-and-animation"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "voxel-armature-rigging-and-animation",
+    "path": "voxel-armature-rigging-and-animation.md",
+    "sha256": "0406f8531b4b0186911a46271819a1ecfbb4b6ebcd6d0903522930a4b7e3bd4c",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "blender-voxel-asset-pipeline",
+    "trust_tier": "draft",
+    "when": [
+      "Building hero or enemy armatures, binding rigid voxel limbs/weapons, or debugging skinned meshes in Three.js"
+    ],
+    "description": "Rigid voxel vertex-group weighting via Empty Groups, joint-attached props, glTF Linear Blend Skinning, and SkinnedMesh runtime hazards.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "blender-armature-empty-groups-explicit-assignment"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "gltf-threejs-skinned-mesh-joints-weights"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "gltf-rigid-prop-attached-to-joint-node"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "rigid-voxel-empty-groups-vs-automatic-weights"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "gltf-skinned-mesh-node-transform-ignored"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-skinnedmesh-bounding-sphere-culling-drift"
+      },
+      {
+        "link_type": "about",
+        "target_id": "blender"
+      },
+      {
+        "link_type": "about",
+        "target_id": "gltf-2"
+      },
+      {
+        "link_type": "about",
+        "target_id": "three-js"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "voxel-3d-modeling-and-topology"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "move-sequence-nla-and-gltf-export"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "voxel-textures-materials-look-and-feel",
+    "path": "voxel-textures-materials-look-and-feel.md",
+    "sha256": "1ff1b894e2a17802760bc2e7f3987449d9162f46ff1bc2c2788290dc6b19c8d1",
+    "ontology_sha256": "1680deaecee0cdf342f704b703b503ba1772f7f1c351117f8af14401f2a10261",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "blender-voxel-asset-pipeline",
+    "trust_tier": "draft",
+    "when": [
+      "Authoring pixel-art voxel palettes, PBR materials, or Blender Python material scripts for glTF 2.0 and Three.js"
+    ],
+    "description": "Principled BSDF metallic-roughness PBR calibration, Closest/Nearest pixel-palette filtering, and glTF texture disposal rules.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "pbr-metallic-roughness-material-model"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "voxel-nearest-neighbor-texture-sampling"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-principled-roughness-metallic-range"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "gltf-image-bitmap-disposal-leak"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-53-material-use-nodes-deprecation"
+      },
+      {
+        "link_type": "about",
+        "target_id": "blender"
+      },
+      {
+        "link_type": "about",
+        "target_id": "gltf-2"
+      },
+      {
+        "link_type": "about",
+        "target_id": "three-js"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "move-sequence-nla-and-gltf-export"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  }
+]

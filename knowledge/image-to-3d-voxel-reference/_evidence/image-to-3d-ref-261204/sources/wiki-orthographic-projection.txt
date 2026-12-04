@@ -1,0 +1,371 @@
+Source-URL: https://en.wikipedia.org/wiki/Orthographic_projection
+Fetched: 2026-12-04T10:18:39+00:00
+
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Geometry
+2
+Types
+3
+Multiview projection
+4
+Cartography
+5
+Notes
+6
+References
+7
+External links
+Toggle the table of contents
+Orthographic projection
+28 languages
+العربية
+Български
+Bosanski
+Català
+Deutsch
+Ελληνικά
+Esperanto
+Español
+Euskara
+فارسی
+Suomi
+Français
+Gaeilge
+עברית
+Bahasa Indonesia
+日本語
+한국어
+Македонски
+Nederlands
+Polski
+Português
+Română
+Русский
+Srpskohrvatski / српскохрватски
+Simple English
+Српски / srpski
+Українська
+粵語
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Means of projecting three-dimensional objects in two dimensions
+For the orthographic projection as a map projection, see Orthographic map projection. For mathematical discussion in terms of linear algebra, see Projection (linear algebra).
+Part of a series on
+Graphical projection
+Planar projections
+Parallel projection
+Orthographic projection
+Isometric projection
+Oblique projection
+Perspective projection
+Curvilinear perspective
+Reverse perspective
+Views
+Bird's-eye view
+Cross section
+Cutaway drawing
+Exploded-view drawing
+Fisheye lens
+Multiviews
+Panorama
+Worm's-eye view
+Zoom lens
+Topics
+3D projection
+Anamorphosis
+Axonometry
+Computer graphics
+Computer-aided design
+Descriptive geometry
+Engineering drawing
+Map projection
+Picture plane
+Plan (drawing)
+Projection (linear algebra)
+Projection plane
+Projective geometry
+Stereoscopy
+Technical drawing
+True length
+Vanishing point
+Video game graphics
+Viewing frustum
+v
+t
+e
+Orthographic projection, or orthogonal projection (also analemma[a]), is a means of representing three-dimensional objects in two dimensions. Orthographic projection is a form of parallel projection in which all the projection lines are orthogonal to the projection plane,[2] resulting in every plane of the scene appearing in affine transformation on the viewing surface. The obverse of an orthographic projection is an oblique projection, which is a parallel projection in which the projection lines are not orthogonal to the projection plane.
+The term orthographic sometimes means a technique in multiview projection in which principal axes or the planes of the subject are also parallel with the projection plane to create the primary views.[2] If the principal planes or axes of an object in an orthographic projection are not parallel with the projection plane, the depiction is called axonometric or an auxiliary views. (Axonometric projection is synonymous with parallel projection.) Sub-types of primary views include plans, elevations, and sections; sub-types of auxiliary views include isometric, dimetric, and trimetric projections.
+A lens that provides an orthographic projection is an object-space telecentric lens.
+Geometry
+[edit]
+Comparison of several types of graphical projection
+Various projections and how they are produced
+The three views. The percentages show the amount of foreshortening.
+A simple orthographic projection onto the plane z = 0 can be defined by the following matrix:
+P=[100010000]
+For each point v = (vx, vy, vz), the transformed point Pv would be
+Pv=[100010000][vxvyvz]=[vxvy0]
+Often, it is more useful to use homogeneous coordinates. The transformation above can be represented for homogeneous coordinates as
+P=[1000010000000001]
+For each homogeneous vector v = (vx, vy, vz, 1), the transformed vector Pv would be
+Pv=[1000010000000001][vxvyvz1]=[vxvy01]
+In computer graphics, one of the most common matrices used for orthographic projection can be defined by a 6-tuple, (left, right, bottom, top, near, far), which defines the clipping planes. These planes form a box with the minimum corner at (left, bottom, -near) and the maximum corner at (right, top, -far).[3]
+The box is translated so that its center is at the origin, then it is scaled to the unit cube which is defined by having a minimum corner at (−1,−1,−1) and a maximum corner at (1,1,1).
+The orthographic transform can be given by the following matrix:
+P=[2right−left00−right+leftright−left02top−bottom0−top+bottomtop−bottom00−2far−near−far+nearfar−near0001]
+which can be given as a scaling S followed by a translation T of the form
+P=ST=[2right−left00002top−bottom00002far−near00001][100−left+right2010−top+bottom200−1−far+near20001]
+The inversion of the projection matrix P−1, which can be used as the unprojection matrix is defined:
+P−1=[right−left200left+right20top−bottom20top+bottom200far−near−2−far+near20001]
+Types
+[edit]
+Classification of Orthographic projection and some 3D projections
+Three sub-types of orthographic projection are isometric projection, dimetric projection, and trimetric projection, depending on the exact angle at which the view deviates from the orthogonal.[2][4] Typically in axonometric drawing, as in other types of pictorials, one axis of space is shown to be vertical.
+In isometric projection, the most commonly used form of axonometric projection in engineering drawing,[5] the direction of viewing is such that the three axes of space appear equally foreshortened, and there is a common angle of 120° between them. As the distortion caused by foreshortening is uniform, the proportionality between lengths is preserved, and the axes share a common scale; this eases one's ability to take measurements directly from the drawing. Another advantage is that 120° angles are easily constructed using only a compass and straightedge.
+In dimetric projection, the direction of viewing is such that two of the three axes of space appear equally foreshortened, of which the attendant scale and angles of presentation are determined according to the angle of viewing; the scale of the third direction is determined separately.
+In trimetric projection, the direction of viewing is such that all of the three axes of space appear unequally foreshortened. The scale along each of the three axes and the angles among them are determined separately as dictated by the angle of viewing. Trimetric perspective is seldom used in technical drawings.[4]
+Multiview projection
+[edit]
+Symbols used to define whether a multiview projection is either first-angle (left) or third-angle (right)
+Main article: Multiview projection
+In multiview projection, up to six pictures of an object are produced, called primary views, with each projection plane parallel to one of the coordinate axes of the object. The views are positioned relative to each other according to either of two schemes: first-angle or third-angle projection. In each, the appearances of views may be thought of as being projected onto planes that form a six-sided box around the object. Although six different sides can be drawn, usually three views of a drawing give enough information to make a three-dimensional object. These views are known as front view (also elevation), top view (also plan) and end view. When the plane or axis of the object depicted is not parallel to the projection plane, and where multiple sides of an object are visible in the same image, it is called an auxiliary view. Thus isometric projection, dimetric projection and trimetric projection would be considered auxiliary views in multiview projection. A typical characteristic of multiview projection is that one axis of space is usually displayed as vertical.
+Cartography
+[edit]
+Main article: Orthographic projection in cartography
+Orthographic projection (equatorial aspect) of eastern hemisphere 30°W–150°E
+An orthographic projection map is a map projection of cartography. Like the stereographic projection and gnomonic projection, orthographic projection is a perspective (or azimuthal) projection, in which the sphere is projected onto a tangent plane or secant plane. The point of perspective for the orthographic projection is at infinite distance. It depicts a hemisphere of the globe as it appears from outer space, where the horizon is a great circle. The shapes and areas are distorted, particularly near the edges.[6][7]
+The orthographic projection has been known since antiquity, with its cartographic uses being well documented. Hipparchus used the projection in the 2nd century BC to determine the places of star-rise and star-set. In about 14 BC, Roman engineer Marcus Vitruvius Pollio used the projection to construct sundials and to compute sun positions.[7]
+Vitruvius also seems to have devised the term orthographic – from the Greek orthos ("straight") and graphē ("drawing") – for the projection. However, the name analemma, which also meant a sundial showing latitude and longitude, was the common name until François d'Aguilon of Antwerp promoted its present name in 1613.[7]
+The earliest surviving maps on the projection appear as woodcut drawings of terrestrial globes of 1509 (anonymous), 1533 and 1551 (Johannes Schöner), and 1524 and 1551 (Apian).[7]
+Notes
+[edit]
+↑ This usage is obsolete; the common meaning of "analemma" is a diagram of the position of the Sun from the Earth.[1]
+References
+[edit]
+↑ Sawyer, F., Of Analemmas, Mean Time and the Analemmatic Sundial
+1 2 3 Maynard, Patric (2005). Drawing Distinctions: The Varieties of Graphic Expression. Cornell University Press. p. 22. ISBN 0-8014-7280-6.
+↑ Thormählen, Thorsten (November 26, 2021). "Graphics Programming – Cameras: Parallel Projection – Part 6, Chapter 2". Mathematik Uni Marburg. pp. 8 ff. Retrieved 2022-04-22.
+1 2 McReynolds, Tom; David Blythe (2005). Advanced graphics programming using openGL. Elsevier. p. 502. ISBN 1-55860-659-9.
+↑ Godse, Atul P. (1984). Computer graphics. Technical Publications. p. 29. ISBN 81-8431-558-9.
+↑ Snyder, J. P. (1987). Map Projections—A Working Manual (US Geologic Survey Professional Paper 1395). Washington, D.C.: US Government Printing Office. pp. 145–153.
+1 2 3 4 Snyder, John P. (1993). Flattening the Earth: Two Thousand Years of Map Projections pp. 16–18. Chicago and London: The University of Chicago Press. ISBN 0-226-76746-9.
+External links
+[edit]
+Wikimedia Commons has media related to Orthographic projections.
+Normale (orthogonale) Axonometrie (in German)
+Orthographic Projection Video and mathematics
+v
+t
+e
+Structural geology
+Underlying theory
+Deformation mechanism
+Lamé's stress ellipsoid
+Mohr–Coulomb theory
+Mohr's circle
+Overburden pressure
+Rock mechanics
+Strain
+Strain partitioning
+Stress
+Stress field
+Tension
+Measurement conventions
+Brunton compass
+Inclinometer
+Orthographic projection
+Rake
+Stereographic projection
+Strike and dip
+Large-scale tectonics
+Accretionary wedge
+Allochthon
+Autochthon
+Back-arc basin
+Continental collision
+Convergent boundary
+Décollement
+Divergent boundary
+Extensional tectonics
+Fault block
+Fenster
+Fold and thrust belt
+Fold mountains
+Foreland basin
+Graben
+Half-graben
+Horse
+Horst
+Horst and graben
+Intra-arc basin
+Inversion
+Klippe
+List of tectonic plate interactions
+Mélange
+Mountain formation
+Nappe
+Obduction
+Orogeny
+Passive margin
+Plate tectonics
+Pull-apart basin
+Rift valley
+Rift
+Saddle
+Strike-slip tectonics
+Structural basin
+Suture
+Syneclise
+Terrane
+Thick-skinned deformation
+Thin-skinned deformation
+Thrust tectonics
+Fracturing
+Columnar jointing
+Dike
+Exfoliation joint
+Fissure
+Joint
+Vein
+Faulting
+Asperity
+Cataclasite
+Cataclastic rock
+Detachment fault
+Disturbance
+Fault friction
+Fault mechanics
+Fault scarp
+Fault trace
+Thrust fault
+Transfer zone
+Transform fault
+Foliation and lineation
+Cleavage
+Compaction
+Crenulation
+Fissility
+Oblique foliation
+Pressure solution
+Rock microstructure
+Slickenside
+Stylolite
+Tectonic phase
+Tectonite
+Folding
+Anticline
+Chevron
+Detachment fold
+Dome
+Homocline
+Monocline
+Syncline
+Vergence
+Boudinage
+Competence
+Kinematic analysis
+3D fold evolution
+Paleostress inversion
+Paleostress
+Section restoration
+Shear zone
+Mylonite
+Pure shear
+Shear
+Category
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Orthographic_projection&oldid=1381600306"
+Categories:
+Euclidean geometry
+Graphical projections
+Hidden categories:
+Articles with short description
+Short description is different from Wikidata
+Commons category link is on Wikidata
+Articles with German-language sources (de)
+This page was last edited on 23 October 2026, at 16:18 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Orthographic projection
+28 languages
+Add topic

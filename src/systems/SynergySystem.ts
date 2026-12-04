@@ -2,6 +2,7 @@ import type {
   ActiveTraitState,
   HeroConfig,
   HeroInstance,
+  SlotBoostConfig,
   SynergyModifiers,
   TraitId,
 } from '../core/types';
@@ -78,6 +79,7 @@ export interface EffectiveHeroStats {
 export function computeEffectiveHeroStats(
   hero: HeroInstance,
   modifiers: SynergyModifiers,
+  slotBoost?: SlotBoostConfig,
 ): EffectiveHeroStats {
   const cfg: HeroConfig = HERO_MAP[hero.heroId];
   let damage = cfg.damage * ECONOMY_CONFIG.starDamageMultiplier[hero.star];
@@ -122,6 +124,17 @@ export function computeEffectiveHeroStats(
     }
     if (modifiers.artilleryTier >= 2 && splashRadius > 0) {
       splashRadius *= 1.3;
+    }
+  }
+
+  // Special Terrain Boost Slot (Maps 8, 9, 10)
+  if (slotBoost && hero.location === 'board') {
+    if (slotBoost.type === 'attackSpeed') {
+      attackSpeed *= 1 + slotBoost.value;
+    } else if (slotBoost.type === 'range') {
+      range *= 1 + slotBoost.value;
+    } else if (slotBoost.type === 'damage') {
+      damage *= 1 + slotBoost.value;
     }
   }
 

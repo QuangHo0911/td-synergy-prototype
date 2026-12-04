@@ -1,0 +1,1167 @@
+[
+  {
+    "id": "blender-reference-image-setup-and-alignment",
+    "path": "blender-reference-image-setup-and-alignment.md",
+    "sha256": "37098bce071edc61a5ef1233cf1883b541c7b6badeddef5b2bf70d05c98ce93e",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "image-to-3d-voxel-reference",
+    "trust_tier": "draft",
+    "when": [
+      "Importing, aligning, and isolating multi-view object reference sheets inside Blender 5.3+"
+    ],
+    "description": "Configuring orthographic Image Empties, Front/Back side isolation, Depth/Opacity overlay, Camera Background Images, and verified Blender 5.3.0 headless rig setup.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "blender-image-empty-orthographic-visibility"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-image-empty-front-back-side-isolation"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-image-empty-depth-opacity-overlay"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-camera-background-image-viewport-only"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-53-orthographic-reference-rig-benchmark"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-viewport-ortho-does-not-change-render-camera"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-camera-background-stretch-aspect-distortion"
+      },
+      {
+        "link_type": "about",
+        "target_id": "blender"
+      },
+      {
+        "link_type": "about",
+        "target_id": "orthographic-turnaround"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "orthographic-turnaround-and-reference-views"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "single-image-vs-multiview-3d-reconstruction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-53-orthographic-reference-rig-benchmark",
+    "path": "claims/blender-53-orthographic-reference-rig-benchmark.md",
+    "sha256": "067737fca41bc7eac6f2d261a28d23a5dc31fc33456b956d5d9c8cb6fcb7d15f",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-image-to-3d-ref-261204-sources-local-blender"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-reference-image-setup-and-alignment"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-camera-background-image-viewport-only",
+    "path": "claims/blender-camera-background-image-viewport-only.md",
+    "sha256": "6f450e4fc7e786bdc2244245723f29c9f49f183cd62045aaad70eb485d2ccfad",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-render-cameras-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-modeling-empties-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-reference-image-setup-and-alignment"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-camera-background-stretch-aspect-distortion",
+    "path": "claims/blender-camera-background-stretch-aspect-distortion.md",
+    "sha256": "37caf0db6f4e985952b30a87ce86f98a2f28caddd51f7a6310ee499d8e0226cd",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-render-cameras-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-reference-image-setup-and-alignment"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-image-empty-depth-opacity-overlay",
+    "path": "claims/blender-image-empty-depth-opacity-overlay.md",
+    "sha256": "79d7e5d9a1f185d625dc9844cb5164cc67f5be50389035183de0bd4c6dedbd77",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-modeling-empties-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-reference-image-setup-and-alignment"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-image-empty-front-back-side-isolation",
+    "path": "claims/blender-image-empty-front-back-side-isolation.md",
+    "sha256": "eb3c93cdaf554c1b30629bcbc6aa63f34fbe7b493730591044bb929a3ee583bc",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-modeling-empties-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-reference-image-setup-and-alignment"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-image-empty-orthographic-visibility",
+    "path": "claims/blender-image-empty-orthographic-visibility.md",
+    "sha256": "36228834b37a35eba821bbc05ac0475e933c92675b43b0ede8f5e3350f6804e3",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-modeling-empties-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-reference-image-setup-and-alignment"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-viewport-ortho-does-not-change-render-camera",
+    "path": "claims/blender-viewport-ortho-does-not-change-render-camera.md",
+    "sha256": "35acf00eef133ec716da7b1170f9a6635cbfb93343378bd2d327e1432cc4a838",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-editors-3dview-navigate"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-reference-image-setup-and-alignment"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "feedforward-single-image-3d-speed-vs-sds-optimization",
+    "path": "claims/feedforward-single-image-3d-speed-vs-sds-optimization.md",
+    "sha256": "24b7edaf240f641fce725e942dfc89a912cd72a659b916bb3d5a87e788c7ffb7",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-html-2403-02151v1"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "single-image-vs-multiview-3d-reconstruction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gltf2-front-up-right-axis-reference-alignment",
+    "path": "claims/gltf2-front-up-right-axis-reference-alignment.md",
+    "sha256": "1d4359cf23c12516acb0cfbe1023755d37c6a1490bb7eb2b4ff90f36f120fc20",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "orthographic-turnaround-and-reference-views"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "model-sheet-turnaround-guides-3d-proportions",
+    "path": "claims/model-sheet-turnaround-guides-3d-proportions.md",
+    "sha256": "1ed380cd866467caad7979f2ffa00fcc9aa19b9697f259aab817b798a30885fe",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-model-sheet"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "orthographic-turnaround-and-reference-views"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "orthographic-multiview-eliminates-perspective-distortion",
+    "path": "claims/orthographic-multiview-eliminates-perspective-distortion.md",
+    "sha256": "33ce41bd3e61f3f5c0abcb52e80965942cfd15bb7744851fc4a5e0fab726cc3d",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-editors-3dview-navigate"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-orthographic-projection"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "orthographic-turnaround-and-reference-views"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "perspective-foreshortening-distorts-reference-proportions",
+    "path": "claims/perspective-foreshortening-distorts-reference-proportions.md",
+    "sha256": "d0159e77dd74322e5073507700e03236783b7f1fe933d1a17bbb9c2bc727c7d7",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-manual-en-latest-editors-3dview-navigate"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "orthographic-turnaround-and-reference-views"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "photogrammetry-overlapping-multiview-coverage",
+    "path": "claims/photogrammetry-overlapping-multiview-coverage.md",
+    "sha256": "8971c21e32415641f8a29a0b1139c47fa183eb435a32c010b2a49a0e4b2cacab",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "colmap-github-io-tutorial-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "single-image-vs-multiview-3d-reconstruction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "photogrammetry-textureless-and-shiny-surface-failure",
+    "path": "claims/photogrammetry-textureless-and-shiny-surface-failure.md",
+    "sha256": "7f6212f7b77d8a4e627813298e542311baadfd78fb423edb95b0db566c15bce6",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "colmap-github-io-tutorial-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "single-image-vs-multiview-3d-reconstruction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "sds-single-image-optimization-slow-inconsistent",
+    "path": "claims/sds-single-image-optimization-slow-inconsistent.md",
+    "sha256": "53be0d155afdcaebfd95b275946e8ae6d1711521d94362b016e9c9509b9a22f8",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2310-15008"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "single-image-vs-multiview-3d-reconstruction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "single-image-3d-occlusion-ambiguity",
+    "path": "claims/single-image-3d-occlusion-ambiguity.md",
+    "sha256": "4e20f7e7362cad1fbfafb994f9fe0cb2b82e0702df2d2fd897ddc8c5cea9ad1e",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2310-15008"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-html-2403-02151v1"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "single-image-vs-multiview-3d-reconstruction"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "single-image-to-multiview-diffusion-consistency",
+    "path": "claims/single-image-to-multiview-diffusion-consistency.md",
+    "sha256": "acf8329c9f624e61756bfd67703ad6be32f3d998dd9b052110d22b1f75150b6f",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2310-15110"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "single-image-vs-multiview-3d-reconstruction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "six-axis-views-plans-and-elevations",
+    "path": "claims/six-axis-views-plans-and-elevations.md",
+    "sha256": "79492881486f4643421daa8e2300ceb2e03baf437cf7102d55a5b7ec31c1d6b8",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-multiview-orthographic-projection"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "orthographic-turnaround-and-reference-views"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "six-principal-orthographic-views-three-minimum",
+    "path": "claims/six-principal-orthographic-views-three-minimum.md",
+    "sha256": "9b538cf9c5774b5d17567dbe460ca8b71f5a251b3220b7ab62e6cc06a4530ae9",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-multiview-orthographic-projection"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "orthographic-turnaround-and-reference-views"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender",
+    "path": "entities/blender.md",
+    "sha256": "25f94f548b569572b17ffa1f6bbf92e02b2ac1131994353f8e889b4ddf21e1f1",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "modeling-tool",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "blender-reference-image-setup-and-alignment"
+      },
+      {
+        "link_type": "about",
+        "source_id": "orthographic-turnaround-and-reference-views"
+      },
+      {
+        "link_type": "about",
+        "source_id": "single-image-vs-multiview-3d-reconstruction"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "image-to-3d-ai",
+    "path": "entities/image-to-3d-ai.md",
+    "sha256": "67248be952e4f9c02767ec0928a4f1a7a8222a6a711c1132e5c947ff6acae90f",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "modeling-tool",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "single-image-vs-multiview-3d-reconstruction"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "orthographic-turnaround",
+    "path": "entities/orthographic-turnaround.md",
+    "sha256": "46adf7f73ff1770fa627cab9228ecfc0bc749d8ff40aaf96d8589edd4076b00c",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "modeling-tool",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "blender-reference-image-setup-and-alignment"
+      },
+      {
+        "link_type": "about",
+        "source_id": "orthographic-turnaround-and-reference-views"
+      },
+      {
+        "link_type": "about",
+        "source_id": "single-image-vs-multiview-3d-reconstruction"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "photogrammetry",
+    "path": "entities/photogrammetry.md",
+    "sha256": "2675fe7dae303afa4880eaeb9c344ce4b5886c92aee37d3096533d163e62b97d",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "modeling-tool",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "single-image-vs-multiview-3d-reconstruction"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "orthographic-turnaround-and-reference-views",
+    "path": "orthographic-turnaround-and-reference-views.md",
+    "sha256": "561691b1e4ae612c13ef2cdb57dff4464a04aa93a80d8966f497d671246eb773",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "image-to-3d-voxel-reference",
+    "trust_tier": "draft",
+    "when": [
+      "Preparing 2D object or character reference images before blocking out a 3D voxel/mesh model"
+    ],
+    "description": "Standardized orthographic projection views (Front, Side, Back, Top, Bottom, 3/4), turnaround sheet proportions, glTF 2.0 axis conventions, and perspective foreshortening failure modes.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "orthographic-multiview-eliminates-perspective-distortion"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "six-principal-orthographic-views-three-minimum"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "six-axis-views-plans-and-elevations"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "model-sheet-turnaround-guides-3d-proportions"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "gltf2-front-up-right-axis-reference-alignment"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "perspective-foreshortening-distorts-reference-proportions"
+      },
+      {
+        "link_type": "about",
+        "target_id": "orthographic-turnaround"
+      },
+      {
+        "link_type": "about",
+        "target_id": "blender"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "single-image-vs-multiview-3d-reconstruction"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "blender-reference-image-setup-and-alignment"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "single-image-vs-multiview-3d-reconstruction",
+    "path": "single-image-vs-multiview-3d-reconstruction.md",
+    "sha256": "54b2105b0f3363d996351654e77e2d404d5108855f22da5532ddf3e5e28c95f0",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "comparison",
+    "superseded_by": null,
+    "domain": "image-to-3d-voxel-reference",
+    "trust_tier": "draft",
+    "when": [
+      "Choosing between manual orthographic reference modeling, multi-view photogrammetry, and single-image AI 3D generators"
+    ],
+    "description": "Evidence-backed comparison of image view requirements, speed benchmarks, occlusion ambiguity, and surface failure modes across manual orthographic modeling, photogrammetry, and AI image-to-3D.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "photogrammetry-overlapping-multiview-coverage"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "single-image-to-multiview-diffusion-consistency"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "feedforward-single-image-3d-speed-vs-sds-optimization"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "photogrammetry-textureless-and-shiny-surface-failure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "single-image-3d-occlusion-ambiguity"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "sds-single-image-optimization-slow-inconsistent"
+      },
+      {
+        "link_type": "about",
+        "target_id": "orthographic-turnaround"
+      },
+      {
+        "link_type": "about",
+        "target_id": "photogrammetry"
+      },
+      {
+        "link_type": "about",
+        "target_id": "image-to-3d-ai"
+      },
+      {
+        "link_type": "about",
+        "target_id": "blender"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "orthographic-turnaround-and-reference-views"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "blender-reference-image-setup-and-alignment"
+      }
+    ],
+    "links_in": [],
+    "source_count": 4,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "arxiv-org-abs-2310-15008",
+    "path": "sources/arxiv-org-abs-2310-15008.md",
+    "sha256": "c76bd3d3358a0c0bc1ea12b92c1090c858773116be8d62c3b4d430824182f122",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "sds-single-image-optimization-slow-inconsistent"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "single-image-3d-occlusion-ambiguity"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "arxiv-org-abs-2310-15110",
+    "path": "sources/arxiv-org-abs-2310-15110.md",
+    "sha256": "9d0ad4ee36f7a7be35f4bcf16e9fa83c87b06ff2d8f22104415112f1b0b22719",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "single-image-to-multiview-diffusion-consistency"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "arxiv-org-html-2403-02151v1",
+    "path": "sources/arxiv-org-html-2403-02151v1.md",
+    "sha256": "1def2a13e26068fef09c8ba3a7125117f5899831baf4cec5ee231e0631385472",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "feedforward-single-image-3d-speed-vs-sds-optimization"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "single-image-3d-occlusion-ambiguity"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "colmap-github-io-tutorial-html",
+    "path": "sources/colmap-github-io-tutorial-html.md",
+    "sha256": "3ab3d94e9cba52a71f0091ba3729feec56486c32ddb5e3349b86352687922e61",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "photogrammetry-overlapping-multiview-coverage"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "photogrammetry-textureless-and-shiny-surface-failure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "docs-blender-org-manual-en-latest-editors-3dview-navigate",
+    "path": "sources/docs-blender-org-manual-en-latest-editors-3dview-navigate.md",
+    "sha256": "5150f6458a49c4f29656bc38f3ebd6c52cb5fa1484374b7be2e42220d011efe9",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-viewport-ortho-does-not-change-render-camera"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "orthographic-multiview-eliminates-perspective-distortion"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "perspective-foreshortening-distorts-reference-proportions"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "docs-blender-org-manual-en-latest-modeling-empties-html",
+    "path": "sources/docs-blender-org-manual-en-latest-modeling-empties-html.md",
+    "sha256": "155d0c85ddb45180fb3b3767ebdb315139f03228478e37f1049c72edbc83910b",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-camera-background-image-viewport-only"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-image-empty-depth-opacity-overlay"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-image-empty-front-back-side-isolation"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-image-empty-orthographic-visibility"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "docs-blender-org-manual-en-latest-render-cameras-html",
+    "path": "sources/docs-blender-org-manual-en-latest-render-cameras-html.md",
+    "sha256": "68523c805056a169f0057bbc3ba99b79be244db1b8b981ddc8de4c12d99becec",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-camera-background-image-viewport-only"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-camera-background-stretch-aspect-distortion"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "en-wikipedia-org-wiki-model-sheet",
+    "path": "sources/en-wikipedia-org-wiki-model-sheet.md",
+    "sha256": "16daab6063c29fa9b17729b9075ffc9f0a1844818b30f7f53ed699c3c46c5e5e",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "model-sheet-turnaround-guides-3d-proportions"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "en-wikipedia-org-wiki-multiview-orthographic-projection",
+    "path": "sources/en-wikipedia-org-wiki-multiview-orthographic-projection.md",
+    "sha256": "a796057c9596af9b9b54e51e9ee22c0d4e27c5f0fd1194ac1d97bf4a035920d1",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "six-axis-views-plans-and-elevations"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "six-principal-orthographic-views-three-minimum"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "en-wikipedia-org-wiki-orthographic-projection",
+    "path": "sources/en-wikipedia-org-wiki-orthographic-projection.md",
+    "sha256": "4941dd42441752c5860e2d64ff9fe72a9e08c67533af5891ae5e5f6aac6cc48b",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "orthographic-multiview-eliminates-perspective-distortion"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "local-evidence-image-to-3d-ref-261204-sources-local-blender",
+    "path": "sources/local-evidence-image-to-3d-ref-261204-sources-local-blender.md",
+    "sha256": "237647c3fdc16db1c990aa759cdf7fed211a05a4da49e264ab8511674bf38d47",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-53-orthographic-reference-rig-benchmark"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html",
+    "path": "sources/registry-khronos-org-gltf-specs-2-0-gltf-2-0-html.md",
+    "sha256": "a528e2e2c27f509dce762a0890025c543d3e91b6b16f75784bdcca4e08db9d09",
+    "ontology_sha256": "b7fe26f8ac3b6200ec609b6e8e1d8d0938d01cf51bf2b105782f9651176ac4cd",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "gltf2-front-up-right-axis-reference-alignment"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  }
+]

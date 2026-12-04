@@ -13,13 +13,13 @@ export const ECONOMY_CONFIG = {
   boardSellRefundRate: 0.7, // 70% refund once placed on board
   starDamageMultiplier: {
     1: 1.0,
-    2: 1.8,
-    3: 3.2,
+    2: 1.65,
+    3: 2.5,
   } as Record<StarLevel, number>,
   starAttackSpeedMultiplier: {
     1: 1.0,
-    2: 1.12,
-    3: 1.25,
+    2: 1.1,
+    3: 1.18,
   } as Record<StarLevel, number>,
   starCopiesCount: {
     1: 1,

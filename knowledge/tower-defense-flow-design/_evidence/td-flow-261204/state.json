@@ -1,0 +1,26 @@
+{
+  "run_id": "td-flow-261204",
+  "round": 0,
+  "status": "RUNNING",
+  "budget_used": 10,
+  "budget_total": 400,
+  "remaining_budget_calls": 390,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [
+    "flow-channel-challenge-skill-balance",
+    "player-centric-dda-embedded-choices",
+    "interesting-decisions-no-dominant-strategy",
+    "td-focus-over-frantic-stress",
+    "intransitive-counterplay-mechanics",
+    "sawtooth-pacing-tension-and-release"
+  ],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": 0.9,
+  "researcher_runtime": "antigravity-gemini",
+  "consecutive_low_delta_rounds": 0,
+  "version_applicability": "not_applicable",
+  "version_reason": "Game design theory and Tower Defense rules pack; not tied to a versioned software library.",
+  "execution_applicability": "not_applicable",
+  "execution_reason": "Conceptual game design rules and psychology frameworks; verified via independent published sources rather than executable code benchmarks."
+}

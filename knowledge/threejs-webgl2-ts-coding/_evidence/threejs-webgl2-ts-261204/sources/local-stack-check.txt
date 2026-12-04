@@ -1,0 +1,5 @@
+Command: node -e 'const p=require('"'"'./package.json'"'"'); console.log('"'"'Project stack verified in package.json:'"'"', p.name, '"'"'typescript'"'"', p.devDependencies.typescript, '"'"'vite'"'"', p.devDependencies.vite);'
+Exit: 0
+Ran: 2026-12-04T03:14:48+00:00
+
+Project stack verified in package.json: td-synergy-prototype typescript ^7.0.2 vite ^6.2.0

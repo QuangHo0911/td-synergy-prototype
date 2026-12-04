@@ -1,0 +1,636 @@
+Source-URL: https://en.wikipedia.org/wiki/Flow_(psychology)
+Fetched: 2026-12-04T14:08:18+00:00
+
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Etymology
+2
+History
+3
+Components
+4
+Mechanism
+Toggle Mechanism subsection
+4.1
+Operationalizing flow
+4.2
+Neuroscience
+5
+Measurement
+Toggle Measurement subsection
+5.1
+Flow questionnaire
+5.2
+Experience sampling method
+5.3
+Standardized scales
+6
+Characteristics
+Toggle Characteristics subsection
+6.1
+Challenges to maintaining flow
+6.2
+The autotelic personality
+7
+Group
+Toggle Group subsection
+7.1
+Physiology of group flow
+8
+Applications
+Toggle Applications subsection
+8.1
+Applications suggested by Csíkszentmihályi versus other practitioners
+8.2
+Education
+8.3
+Music
+8.4
+Sports
+8.5
+Religion and spirituality
+8.6
+Games and gaming
+8.7
+Pain modulation
+8.8
+Design of intrinsically motivated computer systems
+8.9
+Workplace
+8.10
+Healthcare and Rehabilitation
+8.11
+Implications
+9
+Effects
+Toggle Effects subsection
+9.1
+Satisfaction
+9.2
+Performance and learning
+10
+Criticism
+11
+Global-cultural perspectives
+12
+Technology
+Toggle Technology subsection
+12.1
+Ethics
+12.2
+Other areas of research
+13
+See also
+14
+References
+Toggle References subsection
+14.1
+Citations
+14.2
+Sources
+15
+External links
+Toggle the table of contents
+Flow (psychology)
+34 languages
+العربية
+Azərbaycanca
+Català
+Čeština
+Чӑвашла
+Dansk
+Deutsch
+Esperanto
+Español
+Eesti
+فارسی
+Suomi
+Français
+עברית
+Hrvatski
+Magyar
+Italiano
+日本語
+한국어
+Nederlands
+Norsk bokmål
+Polski
+Português
+Русский
+Simple English
+Slovenščina
+Српски / srpski
+Svenska
+Türkçe
+Українська
+Oʻzbekcha / ўзбекча
+Tiếng Việt
+粵語
+中文
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Full immersion in an activity
+"Flow state" redirects here. For other uses, see Flow State (disambiguation).
+Parts of this article appears to incorporate text from a large language model, which is prohibited in Wikipedia articles. Any such material should be removed. The reason given is: Text added in this 2023 edit; note WP:AISIGNS in superficial analyses, vocab distribution typical of 2023 LLMs, title case etc (February 2026) (Learn how and when to remove this message)
+Concentrating on a task, one aspect of flow
+Flow in positive psychology, also known colloquially as being "in the zone" or focused, is the mental state in which a person performing some activity is fully immersed in a feeling of energized focus, full involvement, and enjoyment in the process of the activity. In essence, flow is characterized by the complete absorption in what one does, and a resulting transformation in one's sense of time.[1] Flow is the bonding together of action and consciousness; the state of finding a balance between a skill and how challenging that task is. It requires a high level of concentration. Flow is used as a coping skill for stress and anxiety when productively pursuing a form of leisure that matches one's skill set.[2]
+First presented in the 1975 book Beyond Boredom and Anxiety by the Hungarian-American psychologist Mihály Csíkszentmihályi,[3][4] the concept has been widely referred to across a variety of fields (and is particularly well recognized in occupational therapy).
+The flow state shares many characteristics with hyperfocus.[5] However, hyperfocus is not always described in a positive light. Some examples include spending "too much" time playing video games or becoming pleasurably absorbed by one aspect of an assignment or task to the detriment of the overall assignment. In some cases, hyperfocus can "capture" a person, perhaps causing them to appear unfocused or to start several unfinished projects. Hyperfocus is often mentioned "in the context of autism, schizophrenia, and attention deficit hyperactivity disorder – conditions that have consequences on attentional abilities."[5]
+Flow is an individual experience and the idea behind flow originated from the sport psychology theory about an Individual Zone of Optimal Functioning. The individuality of the concept of flow suggests that each person has their subjective area of flow, where they would function best given the situation. One is most likely to experience flow at moderate levels of psychological arousal, as one is unlikely to be overwhelmed, but not understimulated to the point of boredom.[6]
+Etymology
+[edit]
+Flow is so named because, during Csíkszentmihályi's 1975 interviews, several people described their "flow" experiences using the metaphor of a water current carrying them along:
+We have called this state the flow experience, because this is the term many of the people we interviewed had used in their descriptions of how it felt to be in top form: "It was like floating," "I was carried on by the flow."
+— Csikszentmihályi, Flow (1990)[7]
+History
+[edit]
+Mihaly Csikszentmihályi and others began researching flow after he became fascinated by artists who would essentially get lost in their work.[8] Artists, especially painters, got so immersed in their work that they would disregard their need for food, water and even sleep. The theory of flow came about when Csikszentmihályi tried to understand the phenomenon experienced by these artists. Flow research became prevalent in the 1980s and 1990s, with Csikszentmihályi and his colleagues in Italy still at the forefront. Researchers grew interested in optimal experiences and emphasizing positive experiences, especially in places such as schools and the business world.[9] They also began studying the theory of flow at this time.[10]
+The cognitive science of flow has been studied under the rubric of effortless attention.[11]
+Components
+[edit]
+Jeanne Nakamura and Csíkszentmihályi identify the following six factors as encompassing an experience of flow:[10]
+Intense and focused concentration on the present moment
+Merging of action and awareness
+A loss of reflective self-consciousness
+A sense of personal control or agency over the situation or activity
+A distortion of temporal experience, as one's subjective experience of time is altered
+Experience of the activity as intrinsically rewarding, also referred to as autotelic experience
+Those aspects can appear independently of each other, but only in combination do they constitute a so-called flow experience. Additionally, psychology writer Kendra Cherry has mentioned three other components that Csíkszentmihályi lists as being a part of the flow experience:[12]
+Immediate feedback
+Feeling the potential to succeed
+Feeling so engrossed in the experience that other needs become negligible
+Just as with the conditions listed above, these conditions can be independent of one another.
+In 2021, Cameron Norsworthy and colleagues aimed to address the inconsistencies and concerns of many of the flow-related models and studies, and proposed a framework that differentiated the flow antecedents and experiential dimensions.[13] Norsworthy et al. identified a core experience of flow including overarching antecedent constructs:
+Optimal challenge: A perceived capability to meet the challenging demands of the situation
+High motivation: A high motivational force
+And recurring characteristics of the flow experience itself included:
+Absorption: A state of absorption in the task characterized by focused, undistracted attention, and a merging of action and awareness
+Effort-less control: A high sense of control in which the task feels less effortful than is typical for that person, characterized by fluidity of performance and an absence of concern over losing control
+Intrinsic reward: An intrinsically rewarding experience characterized by positive valence and optimal levels of arousal
+The proposed definition of flow: Flow is an intrinsically rewarding state of absorption in a task in which a high degree of control feels more effort-less than normal.
+Mechanism
+[edit]
+In any given moment, a great deal of information is made available to each individual. Psychologists have found that one's mind can attend to only a certain amount of information at a time. According to Csikszentmihályi's 2004 TED talk, that number is about "110 bits of information per second."[14] That may seem like a lot of information, but simple daily tasks take quite a lot of information. Just decoding speech takes about 40–60 bits of information per second,[15] which is why when having a conversation, one cannot focus as much attention on other things.[16]
+Generally, people have the ability to decide what they will give their full attention to. This excludes basic distinctive feelings, such as hunger and pain. However, when one is in the flow state, they are completely engrossed with the one task at hand and, without making the conscious decision to do so, lose awareness of all other things: time, people, distractions, and even basic bodily needs.[17][18] According to Csikszentmihályi, this event occurs because all of the attention of the person in the flow state is on the task at hand; there is no more attention to be allocated.[19]
+The flow state has been described by Csikszentmihályi as the "optimal experience" in that one gets to a level of high gratification from the experience.[20] Achieving this experience is considered to be personal and "depends on the ability" of the individual.[20] One's capacity and desire to overcome challenges in order to achieve their ultimate goals leads not only to the optimal experience but also to a sense of life satisfaction overall.[20]
+Operationalizing flow
+[edit]
+Despite the attraction of flow and the varying flow interventions (e.g., mindfulness, goal-setting, visualisation) there has existed no gold standard intervention to promote flow experiences. Recently, Norsworthy et al. found continued evidence that it may be possible to 'train' flow through an educational intervention of flow.[21][22]
+Neuroscience
+[edit]
+In 2021 researchers van der Linden, Tops, and Bakker proposed that the locus coeruleus-norepinephrine system (LC-NE) is involved in the flow state. This system decides whether to continue or stop a task by weighing the rewards of the work against the costs, such as the amount of effort required. There are three modes within this system: disengagement, exploitation, and exploration. The authors used these three modes and connected them to three mental states studied in flow research. When the task is too easy there is disengagement and the feeling of boredom. When the task is too difficult there is exploration (looking around for something else) and the feeling of frustration and stress. When the task matches the skill of the person the brain is in exploitation (creation) mode, and experiencing flow. The authors say this mapping is theoretical, there is no published study that has directly tested the link between LC-NE and flow. [23]
+A 2020 review by Gold and Ciorciari links flow to automatic processing. Automatic processing refers to skills that are practiced so much that they no longer require conscious effort to perform. According to the review, even when classic conditions for flow state are there (a challenge that matches skill, quick feedback, clear goals) flow is not guaranteed. Motivation and how deeply the person cares about the outcome are factors that also play a role. The authors note that brain research regarding flow is still in its infancy, and there are studies that conflict with each other. [24]
+Measurement
+[edit]
+There are three common ways to measure flow experiences: the flow questionnaire (FQ), the experience sampling method (ESM), and the "standardized scales of the componential approach."[25]
+Flow questionnaire
+[edit]
+The FQ requires individuals to identify definitions of flow and situations in which they believe that they have experienced flow, followed by a section that asks them to evaluate their personal experiences in these flow-inducing situations. The FQ identifies flow as multiple constructs, therefore allowing the results to be used to estimate differences in the likelihood of experiencing flow across a variety of factors. Another strength of the FQ is that it does not assume that everyone's flow experiences are the same. Because of this, the FQ is the ideal measure for estimating the prevalence of flow.[26] However, the FQ has some weaknesses that more recent methods have set out to address. The FQ does not allow for a measurement of the intensity of flow during specific activities. This method also does not measure the influence of the ratio of challenge to skill on the flow state.[25]
+Experience sampling method
+[edit]
+The ESM requires individuals to fill out the experience sampling form (ESF) at eight randomly chosen time intervals throughout the day. The purpose of this is to understand subjective experiences by estimating the time intervals that individuals spend in specific states during everyday life. The ESF is made up of 13 categorical items and 29 scaled items. The purpose of the categorical items is to determine the context and motivational aspects of the current actions (these items include: time, location, companionship/desire for companionship, activity being performed, reason for performing activity). Because these are open-ended questions, the answers need to be coded by researchers. This needs to be done carefully so as to avoid any biases in the statistical analysis. The scaled items are intended to measure the levels of a variety of subjective feelings that the individual may be experiencing. The ESM is more complex than the FQ and contributes to understanding how flow plays out in a variety of situations. However, the possible biases make it a risky choice.[25]
+Standardized scales
+[edit]
+Jackson and colleagues[27][28][29][30][31] have created several scales that have been proven to be psychometrically valid and reliable: the Flow State Scale-2 (FSS-2)[27][28][29][31] (which measures flow as a state), and the Dispositional Flow Scale-2 (DFS-2)[27][28][29][31] (designed to measure flow as a trait, either general or domain-specific), being the most widely known. The statistical analysis of the DFS-2 and FSS-2 scales gives a more complete understanding of flow from a dimensional perspective than the ESM or the FQ.[32] Jackson and colleagues also created short versions of the FSS-2 and DFS-2, and an additional brief scale that assesses the subjective experience of flow, called the Core Flow Scales.[30][31] More recently, the Psychological Flow Scale (PFS) that was designed to be used across domains and scientific disciplines was validated and offers a parsimonious alternative model of flow.[33]
+Characteristics
+[edit]
+Mental state in terms of challenge level and skill level, according to Csikszentmihalyi's flow model.[34] (Click on a fragment of the image to go to the appropriate article)
+The flow state can be entered while performing any activity; however, it is more likely to occur when the task or activity is wholeheartedly engaged for intrinsic purposes.[19][35] Passive activities such as taking a bath or even watching TV usually do not elicit a flow experience because active engagement is prerequisite to entering the flow state.[36][37] While the activities that induce flow vary and may be multifaceted, Csikszentmihályi asserts that the experience of flow is similar whatever the activity.[38]
+Flow theory postulates that three conditions must be met to achieve flow:
+The activity must have clear goals and progress. This establishes structure and direction.[39]
+The task must provide clear and immediate feedback. This helps to negotiate any changing demands and allows adjusting performance to maintain the flow state.[39]
+Good balance is required between the perceived challenges of the task and one's perceived skills. Confidence in the ability to complete the task is required.[39]
+It has been argued that the antecedent factors of flow are interrelated, and as such, a balance between perceived challenges and skills requires that the goals are clear and feedback is effective. Thus, such balance can be identified as the central precondition of flow experience.[40]
+In 1987, Massimini, Csíkszentmihályi and Carli published the eight-channel (or eight-sector) model of flow.[41] (See Figure.) Antonella Delle Fave, who worked with Fausto Massimini at the University of Milan, calls this graph the Experience Fluctuation Model.[42] The model depicts the channels of experience that result from different levels of perceived challenges and perceived skills. The graph illustrates another aspect of flow: it is more likely to occur when the activity is a higher-than-average challenge (above the center point) and the individual has above-average skills (to the right of the center point).[19] The center of the graph where the sectors meet represents the average level of challenge and skill across all individual daily activities. The further from the center an experience is, the greater the intensity of that state of being, whether it is flow or anxiety or boredom or relaxation.[35]
+Several problems of the model have been discussed in the literature.[40][43] One is that it does not ensure the perceived balance between challenges and skills, which is said to be the central precondition of flow experience. Individuals with a low average level of skills and a high average level of challenges (or the converse) do not necessarily experience a match between skills and challenges when both are above their individual average.[44] Another study found that low challenge situations which were surpassed by skill were associated with enjoyment, relaxation, and happiness, which, they claim, is contrary to flow theory.[45]
+Schaffer (2013) proposed seven flow conditions:
+Knowing what to do
+Knowing how to do it
+Knowing how well one is doing
+Knowing where to go (if navigation is involved)
+High perceived challenges
+High perceived skills
+Freedom from distractions
+Schaffer published a flow condition questionnaire (FCQ), to measure each of these seven flow conditions for any given task or activity.[46]
+Challenges to maintaining flow
+[edit]
+Some of the challenges to staying in flow include states of apathy, boredom, and anxiety. The state of apathy is characterized by easy challenges and low skill level requirements, resulting in a general lack of interest in the activity. Boredom is a slightly different state that occurs when challenges are few, but one's skill level exceeds those challenges causing one to seek higher challenges. A state of anxiety occurs when challenges are high enough to exceed perceived skill level, causing distress and uneasiness. These states in general prevent achieving the balance necessary for flow.[47] Csíkszentmihályi has said, "If challenges are too low, one gets back to flow by increasing them. If challenges are too great, one can return to the flow state by learning new skills."[12]
+The autotelic personality
+[edit]
+Csíkszentmihályi hypothesized that people with certain personality traits may be better able to achieve flow than the average person. These traits include curiosity, persistence, low egotism, and a high propensity to perform activities for intrinsic reasons. People with most of these personality traits are said to have an autotelic personality, i.e. a disposition to actively seek challenges and flow experiences.[35][48] The term "autotelic" derives from two Greek words, autos ("self") and telos ("end" or "goal").
+There is scant research on the autotelic personality, but results of the few studies that have been conducted suggest that indeed some people are more likely to experience flow than others. One researcher (Abuhamdeh, 2000) found that people with an autotelic personality have a greater preference for "high-action-opportunity, high-skills situations that stimulate them and encourage growth" compared to those without an autotelic personality.[35] It is in such high-challenge, high-skills situations that people are most likely to experience flow.
+Experimental evidence shows that a balance between individual skills and demands of the task (compared to boredom and overload) only elicits the flow experience in individuals having an internal locus of control[49] or a habitual action orientation.[50] Several correlational studies found need for achievement to be a personal characteristic that fosters flow experiences.[51][52][53]
+Autotelic Personality also has been shown in studies to correlate and show overlapping of flow in personal life and the Big Five Personality Traits of Extraversion, Agreeableness, Conscientiousness, Neuroticism, and Openness to Experience, especially the traits of agreeableness and extraversion. Study of Autotelic Personality is difficult as most studies are performed through self-evaluation, a recognized difficulty for Big Five questionnaires.[54][55]
+Group
+[edit]
+See also: Crowd psychology
+More than one type of flow exists. Group flow (or team flow) is notably different from independent flow, as it is inherently mutual. Group flow is attainable when the performance unit is a group, such as a team or musical group. When groups cooperate to agree on goals and patterns, social flow, commonly known as group cohesion, is much more likely to occur. If a group still has not entered flow, a team-level challenge may stimulate the group to harmonize.[56] Group flow is different from synchronized solitary flow, in which a group is simultaneously experiencing individual flow. Group Flow occurs in an interpersonal manner, in which the act of others being present is inherent to the cause of the state of flow.[57]
+In research presented in a review written by PLoS ONE,[57] Pels et al. stated, "Group contexts introduce many additional variables that cause individuals to act, think, and feel differently during group situations compared to solitary situations." Due to these additional variables, the cause and effect of flow are vastly different and unique to the experience of individual flow, hence providing evidence for the existence of a separate flow state: group flow.
+Physiology of group flow
+[edit]
+Snijdewint[58] studies the correlation of the physiological effect of a group that simultaneously reports a "flow" state. This research concludes that between many similar studies when a participant reports a feeling of flow state (in synchronization or due to a group environment), there are similarities in the cardiovascular triggers[59] that the participants experience.
+Applications
+[edit]
+Applications suggested by Csíkszentmihályi versus other practitioners
+[edit]
+Only Csíkszentmihályi seems to have published suggestions for extrinsic applications of the flow concept, such as design methods for playgrounds to elicit the flow experience. Other practitioners of Csíkszentmihályi's flow concept focus on intrinsic applications, such as spirituality, performance improvement, or self-help.
+Education
+[edit]
+This section is written like a personal reflection, personal essay, or argumentative essay that states a Wikipedia editor's personal feelings or presents an original argument about a topic. Please help improve it by rewriting it in an encyclopedic style. (August 2023) (Learn how and when to remove this message)
+In education, the concept of overlearning plays a role in a student's ability to achieve flow. Csíkszentmihályi[20] states that overlearning enables the mind to concentrate on visualizing the desired performance as a singular, integrated action instead of a set of actions. Challenging assignments that (slightly) stretch one's skills lead to flow.[60]
+In the 1950s British cybernetician Gordon Pask designed an adaptive teaching machine called SAKI, an early example of "e-learning". The machine is discussed in some detail in Stafford Beer's book "Cybernetics and Management".[61] In the patent application for SAKI (1956),[62] Pask's comments (some of which are included below) indicate an awareness of the pedagogical importance of balancing student competence with didactic challenge, which is quite consistent with flow theory:
+If the operator is receiving data at too slow a rate, he is likely to become bored and attend to other irrelevant data.
+If the data given indicates too precisely what responses the operator is required to make, the skill becomes too easy to perform and the operator again tends to become bored.
+If the data given is too complicated or is given at too great a rate, the operator is unable to deal with it. He is then liable to become discouraged and lose interest in performing or learning the skill.
+Ideally, for an operator to perform a skill efficiently, the data presented to him should always be of sufficient complexity to maintain his interest and maintain a competitive situation, but not so complex as to discourage the operator. Similarly these conditions should obtain at each stage of a learning process if it is to be efficient. A tutor teaching one pupil seeks to maintain just these conditions.
+Around 2000, it came to the attention of Csíkszentmihályi that the principles and practices of the Montessori Method of education seemed to purposefully set up continuous flow opportunities and experiences for students. Csíkszentmihályi and psychologist Kevin Rathunde embarked on a multi-year study of student experiences in Montessori settings and traditional educational settings. The research supported observations that students achieved flow experiences more frequently in Montessori settings.[63][64][65]
+Music
+[edit]
+Musicians, especially improvisational soloists, may experience a state of flow while playing their instrument.[66]
+Research has shown that performers in a flow state have a heightened quality of performance as opposed to when they are not in a flow state.[67] In a study performed with professional classical pianists who played piano pieces several times to induce a flow state, a significant relationship was found between the flow state of the pianist and the pianist's heart rate, blood pressure, and major facial muscles. As the pianist entered the flow state, heart rate and blood pressure decreased, and the major facial muscles relaxed. This study further emphasized that flow is a state of effortless attention. In spite of the effortless attention and overall relaxation of the body, the performance of the pianist during the flow state improved.[68]
+Groups of drummers go through a state of flow when they sense a collective energy that drives the beat, something they refer to as getting into the groove or entrainment. Likewise, drummers and bass guitarists often describe a state of flow when they are feeling the downbeat together as being in the pocket.[69] Researchers have measured flow through subscales; challenge-skill balance, merging of action and awareness, clear goals, unambiguous feedback, total concentration, sense of control, loss of self-consciousness, transformation of time and autotelic experience.[70]
+Sports
+[edit]
+Flow may occur in challenging sports such as eventing.
+The concept of being in the zone during an athletic performance fit within Csíkszentmihályi's description of the flow experience. Theories and applications of being in the zone and its relationship with an athletic competitive advantage are topics studied in the field of sport psychology.[71] Flow experience has received considerable attention within sport psychology, with Jackson conducting qualitative research on the flow experience in elite athletes.[72][73][74] Jackson co-authored with Csikszentmihalyi the book, Flow in Sports.[75] In a qualitative study of NCAA Division I athletes on the experience of flow, 94% of the athletes described flow state as causing a merging of action and awareness, and that it was effortless and automatic.[76]
+Timothy Gallwey's influential works on the "inner game" of sports, such as golf and tennis, described the mental coaching and attitudes required to "get in the zone" and fully internalize mastery of the sport.[77]
+Roy Palmer suggests that "being in the zone" may also influence movement patterns as better integration of the conscious and subconscious reflex functions improves coordination. Many athletes describe the effortless nature of their performance while achieving personal bests.[78][79][80]
+Many martial arts such as Japanese budō contain aspects of psychological flow.[81] Mixed martial arts champion and Karate master Lyoto Machida uses meditation techniques before fights to attain mushin, a concept that, by his description, is in all respects equal to flow.
+Formula One driver Ayrton Senna, during qualifying for the 1988 Monaco Grand Prix, explained: "I was already on pole, [...] and I just kept going. Suddenly I was nearly two seconds faster than anybody else, including my team mate with the same car. And suddenly I realised that I was no longer driving the car consciously. I was driving it by a kind of instinct, only I was in a different dimension. It was like I was in a tunnel."[82]
+Former 500 GP rider Wayne Gardner talking about his victory at the 1990 Australian Grand Prix on The Unrideables 2 documentary said: "During these last five laps I had this sort of above body experience where actually raised up above and I could see myself racing. It was kind of a remote control and it's the weirdest thing I've ever had in my life. [...]" After the race Mick [Doohan] and in fact Wayne Rainey said: "How the hell did you do that?" and I said: "I have no idea."[83]
+Flow and Team Sports
+Flow can also occur in team sports, where athletes work together toward a shared goal. Teresi et al (2026), studied 281 team-sport athletes and examined flow, team identification, and psychological well-being. The researchers found that athletes who felt more connected to their teams also tended to report stronger flow experiences. Flow was also positively associated with psychological well-being. This research suggests that feeling connected to a team may be another important part of experiencing flow during sports. Athletes who felt capable of meeting the challenges of their sport also reported greater psychological well-being, even when team identification and flow were taken into account. The researchers found that female athletes reported a stronger connection to their teams, while male athletes reported slightly higher psychological well-being. [84]
+Flow and Athletic Performance
+Harris et al. (2023), reviewed studies about flow and performance in sports and other activities. They found that experiencing flow was often connected to better performance. But the researchers explained this does not necessarily mean flow causes someone to perform better. Although flow is associated with better performance, research does not prove that flow is the reason athletes perform better. This is important since athletes may experience flow during successful performances, but successful performances may also make flow more likely. The researchers analyzed 22 studies involving sports and computer gaming and found a moderate relationship between flow and performance.All the studies included in the systematic review used questionnaires to measure participants' experiences of flow, making the research dependent on how individuals reported their own experiences. [85]
+Psychological Resilience
+Guan and Li (2026), studied 488 college students and found that experiencing flow during sports was based on greater happiness and overall well-being. Their research also showed, being able to handle challenges and having basic psychological needs met may help explain the connection. College students who experienced higher levels of flow during sports also reported greater psychological resilience. The study examined three basic psychological needs associated with well-being: autonomy, competence, and relatedness, which involve independence, feeling capable, and connecting with others. [86]
+Flow and Life Satisfaction
+Codina et al. (2024), studied 1,900 people who participated in different physical activities. They found experiencing flow was connected to greater life satisfaction in certain groups, especially people who enjoyed improving their skills. The study also showed, individual reasons for participating in physical activities may affect how flow relates to their overall well-being.Individuals who participated in physical activities to maintain or improve their health were more likely to report experiencing flow and feeling capable and independent. Participating in physical activities to gain recognition from others was negatively associated with autonomy, or an individual's sense of personal choice and independence. [87]
+Religion and spirituality
+[edit]
+In yogic traditions such as Raja Yoga, reference is made to a state of flow[88] in the practice of Samyama, a psychological absorption in the object of meditation.[89]
+Games and gaming
+[edit]
+Flow in games and gaming has been linked to the laws of learning as a part of the explanation for why learning-games (the use of games to introduce material, improve understanding, or increase retention) have the potential to be effective.[90][failed verification] In particular, flow is intrinsically motivating, which is a part of the law of readiness. The condition of feedback, required for flow, is associated with the feedback aspects of the law of exercise. This is exhibited in well designed games, in particular, where players perform at the edge of their competency as they are guided by clear goals and feedback.[91] The positive emotions associated with flow are associated with the law of effect. The intense experiences of being in a state of flow are directly associated with the law of intensity. Thus, the experience of gaming can be so engaging and motivating as it meets many of the laws of learning, which are inextricably connected to creating flow.
+In games often much can be achieved thematically through an imbalance between challenge level and skill level. Horror games often keep challenges significantly above the player's level of competency in order to foster a continual feeling of anxiety. Conversely, so called "relaxation games" keep the level of challenges significantly below the player's competency level, in order to achieve an opposite effect.[92] The video game Flow was designed as part of Jenova Chen's master's thesis for exploring the design decisions that allow players to achieve the flow state, by adjusting the difficulty dynamically during play.[93] In one small trial, included in the Ottiger review, a study was done using a therapy game that adjusted difficulty to the players skill, that included quick feedback and clear goals. This trial showed that those features produced more flow than the same game without those features. [94]
+It improves performance; calling the phenomenon "TV trance," a 1981 BYTE article discussed how "the best seem to enter a trance where they play but don't pay attention to the details of the game."[95] The primary goal of games is to create entertainment through intrinsic motivation, which is related to flow; that is, without intrinsic motivation it is virtually impossible to establish flow.[96] Through the balance of skill and challenge, the player's brain is aroused, with attention engaged and motivation high.[91] Thus, the use of flow in games helps foster an enjoyable experience, which in turn increases motivation and draws players to continue playing. As such, game designers strive to integrate flow principles into their projects.[97] Overall, the experience of play is fluid and is intrinsically psychologically rewarding independent of scores or in-game successes in the flow state.[91]
+Pain modulation
+[edit]
+Flow has recently been discussed as a psychological state potentially associated with modulation of pain perception, with emerging conceptual frameworks suggesting a possible reduction in pain during states of deep task engagement. This phenomenon, referred to as flow-induced analgesia, highlights the role of cognitive-emotional processes in central pain modulation.[98]
+Design of intrinsically motivated computer systems
+[edit]
+A simplified modification to flow has been combined with the technology acceptance model (TAM) to help guide the design of and explain the adoption of intrinsically motivated computer systems. This model, the hedonic-motivation system adoption model (HMSAM) is modelled to improve the understanding of hedonic-motivation systems (HMS) adoption.[96] HMS are systems used primarily to fulfill users' intrinsic motivations, such for online gaming, virtual worlds, online shopping, learning/education, online dating, digital music repositories, social networking, online pornography, gamified systems, and for general gamification. Instead of a minor, TAM extension, HMSAM is an HMS-specific system acceptance model based on an alternative theoretical perspective, which is in turn grounded in flow-based concept of cognitive absorption (CA). The HMSAM further builds on van der Heijden's (2004) model of hedonic system adoption[99] by including CA as a key mediator of perceived ease of use (PEOU) and of behavioral intentions to use (BIU) hedonic-motivation systems. Typically, models simplistically represent "intrinsic motivations" by mere perceived enjoyment. Instead, HMSAM uses the more complex, rich construct of CA, which includes joy, control, curiosity, focused immersion, and temporal dissociation. CA is a construct grounded in the seminal flow literature, yet CA has traditionally been used as a static construct, as if all five of its subconstructs occur at the same time—in direct contradiction to the flow literature. Thus, part of HMSAM's contribution is to return CA closer to its flow roots by re-ordering these CA subconstructs into more natural process-variance order as predicted by flow. Empirical data collection along with mediation tests further support this modeling approach.
+Workplace
+[edit]
+Conditions of flow, defined as a state in which challenges and skills are equally matched, play an important role in the workplace.[100] Because flow is associated with achievement, its development may have specific implications for increased workplace satisfaction and achievement. Flow researchers, such as Csikszentmihályi, believe that certain interventions may be performed to enhance and increase flow in the workplace, through which people would gain 'intrinsic rewards that encourage persistence" and provide benefits. In his consultation work, Csikszentmihályi emphasizes finding activities and environments that are conducive to flow, and then identifying and developing personal characteristics to increase experiences of flow. Applying these methods in the workplace can improve morale by fostering a sense of greater happiness and accomplishment, which may be correlated with increased performance. In his review of Mihály Csikszentmihályi's book "Good Business: Leadership, Flow, and the Making of Meaning," Coert Visser introduces the ideas presented by Csikszentmihályi, including "good work" in which one "enjoys doing your best while at the same time contributing to something beyond yourself."[101] He then provides tools by which managers and employees can create an atmosphere that encourages good work. Some consultants suggest that the experience sampling form (EMS) method be used for individuals and teams in the workplace in order to identify how time is currently being spent, and where focus should be redirected to in order to maximize flow experiences.[102]
+In order to achieve flow, Csikszentmihályi lays out the following three conditions:
+Goals are clear
+Feedback is immediate
+A balance exists between opportunity and capacity
+Csikszentmihályi argues that with increased experiences of flow, people experience "growth towards complexity". People flourish as their achievements grow and with that comes development of increasing "emotional, cognitive, and social complexity."[101] Creating a workplace atmosphere that allows for flow and growth, Csikszentmihályi argues, can increase the happiness and achievement of employees. An increasingly popular way of promoting greater flow in the workplace is using the "serious play" facilitation methods.[citation needed ]
+Healthcare and Rehabilitation
+[edit]
+In 2021, a review by Ottiger and colleagues studied the current literature on flow in patients with neurological conditions such as Parkinson's disease and multiple sclerosis. It also looked at patients who had suffered from a stroke, or brain injury. Out of 911 studies, 10 met their criteria. Seven studies used therapy based video games. The other studies looked at everyday tasks, or songwriting. The conclusion was that patients using the game based therapy approach reported more flow than patients in typical forms of therapy. The authors recognize that the study grouping is very small, and that it is still unclear if there is a positive correlation between flow and improving mental and/or physical recovery. [94]
+Implications
+[edit]
+In the study "Predicting flow at work: Investigating the activities and job characteristics that predict flow states at work", Karina Nielsen and Bryan Cleal used a 9-item flow scale to examine predictors of flow at two levels: activity level (such as brainstorming, problem solving, and evaluation) and at a more stable level (such as role clarity, influence, and cognitive demands). They found that activities such as planning, problem solving, and evaluation predicted transient flow states, but that more stable job characteristics were not found to predict flow at work. This study can help us identify which task at work can be cultivated and emphasized in order to help employees experience flow on the job.[103] In her article in Positive Psychology News Daily, Kathryn Britton examines the importance of experiencing flow in the workplace beyond the individual benefits it creates. She writes, "Flow isn't just valuable to individuals; it also contributes to organizational goals. For example, frequent experiences of flow at work lead to higher productivity, innovation, and employee development (Csikszentmihályi, 1991, 2004). So finding ways to increase the frequency of flow experiences can be one way for people to work together to increase the effectiveness of their workplaces."[104]
+Effects
+[edit]
+This section is written like a personal reflection, personal essay, or argumentative essay that states a Wikipedia editor's personal feelings or presents an original argument about a topic. Please help improve it by rewriting it in an encyclopedic style. (August 2023) (Learn how and when to remove this message)
+Books by Csikszentmihályi suggest that enhancing the time spent in flow makes our lives more happy and successful. Flow experiences are predicted to lead to positive affect as well as to better performance.[20][105] For example, delinquent behavior was reduced in adolescents after two years of enhancing flow through activities.[47]
+People who have experienced flow, describe the following feeling:
+Completely involved in what we are doing – focused, concentrated.
+A sense of ecstasy – of being outside everyday reality.
+Great inner clarity – knowing what needs to be done, and how well we are doing.
+Knowing that the activity is doable – that our skills are adequate to the task.
+A sense of serenity – no worries about oneself, and a feeling of growing beyond the boundaries of the ego.
+Timelessness – thoroughly focused on the present, hours seem to pass by the minute.
+Intrinsic motivation – whatever produces flow becomes its own reward.[106]
+However, further empirical evidence is required[according to whom?] to substantiate these preliminary indications, as flow researchers continue to explore the problem of how to directly investigate causal consequences of flow experiences using modern scientific instrumentation to observe the neuro-physiological correlates of the flow state.[107]
+Research has examined the relationship between flow experiences and psychological well-being. A 2026 meta-analysis by Sweeny et al.[108] found a moderately strong positive relationship between flow and well-being across previous studies. The researchers also found that flow had a stronger association with eudaimonic well-being (which involves personal growth and fulfillment) than with hedonic well-being (which focuses on pleasure and happiness) (Sweeny et al., 2026). Other research has examined how flow during recreational activities relates to life satisfaction. In a study of 810 university students, Güllü et al. (2026)[109] found that recreational flow was positively associated with psychological resilience and social connectedness, both of which were positively associated with life satisfaction. These findings suggest that flow experiences may be related to well-being through both personal and social factors. Activities, including sports and other leisure activities, may provide opportunities for people to experience flow while developing connections with others and strengthening psychological resilience.
+Satisfaction
+[edit]
+Flow is an innately positive experience known to "produce intense feelings of enjoyment".[19] An experience that is so enjoyable should lead to positive affect and happiness in the long run. Also, Csikszentmihályi stated that happiness is derived from personal development and growth– and flow situations permit the experience of personal development.[105]
+Several studies found that flow experiences and positive affect go hand in hand,[52][110] and that challenges and skills above the individual's average foster positive affect.[111][112][113] However, the causal processes underlying those relationships remain unclear at present.
+Performance and learning
+[edit]
+Flow experiences imply a growth principle. When one is in a flow state, they are working to master the activity at hand. To maintain that flow state, one must seek increasingly greater challenges. Attempting these new, difficult challenges stretches one's skills. One emerges from such a flow experience with a bit of personal growth and great "feelings of competence and efficacy".[39] By increasing time spent in flow, intrinsic motivation and self-directed learning also increases.[114]
+Flow has a documented correlation with high performance in the fields of artistic and scientific creativity,[115][116] teaching,[105] learning,[117] and sports;[118][119] Looking at the sports side of being in a Flow State to help in learning different techniques, there has been research conducted by Alexandria University, Alexandria, Egypt. Their research revolved around tennis and field hockey players, specifically 24 students who are novices in the respective sports and were between the ages 19-20 years old.[120] The experiment itself consisted of putting a group of students learning the sports through the process of mental training. The participants do this by watching the clips of athletes in slow motion.[120] They did this over the course of 16 sessions with it being split in 8 sessions for each of the sports being tested.[120] These sessions also lasted for 40 minutes 3 times a week, alternating sports every session.[120] Overall the reliability of the experiment was shown to be very good. The results of the experiment also indicated that the participants were in fact able to perform at a higher level than if they didn't do the mental training/relaxation.[120] Specifically looking at the forehand, backhand in tennis and push pass in field hockey, there was a spike in performance.[120]
+Flow has been linked to persistence and achievement in activities while also helping to lower anxiety during various activities and raise self-esteem.[47] An article that was produced by José A. Domínguez-González, Rafael E. Reigal, Verónica Morales-Sánchez and Antonio Hernández-Mendo at the University of Málaga, in Spain show more benefits to using flow state in young football (soccer) players. The experiment was to show if there was a "correlation between sports psychological profile, competitive anxiety, self-confidence and the flow state."[121] Their sample was 328 people that were split into 2 different groups.[121] The first group contained 172 people and the second group contained 156 people.[121] The mean ages of group 1 was 14.72 and 17.11 for group 2. The first group also had higher status in different leagues for certain sports while the second group had many lower league status.[121] The experiment was questionnaire based and was used to determine whether there was a correlation between sports psychological profile, competitive anxiety, self-confidence and the flow state.[121] The conclusion was that athletes with high skill had less anxiety and higher sports psychological profile, self-confidence and the flow state on average than the athletes in lower leagues of football(soccer).[121] It also shows the positive correlation between psychological sports profile to self-confidence and the flow state.[121] While also showing the negative correlation between competitive anxiety to psychological sports profile, self confidence, and the flow state.[121]
+However, evidence regarding better performance in flow situations is mixed.[107] The association between the two is a reciprocal one. That is, flow experiences may foster better performance but, on the other hand, good performance makes flow experiences more likely. Results of a longitudinal study in the academic context indicate that the causal effect of flow on performance is only of small magnitude and the strong relationship between the two is driven by an effect of performance on flow.[51]
+In the long run, flow experiences in a specific activity may lead to higher performance in that activity as flow is positively correlated with a higher subsequent motivation to perform and to perform well.[39]
+Criticism
+[edit]
+This section is written like a personal reflection, personal essay, or argumentative essay that states a Wikipedia editor's personal feelings or presents an original argument about a topic. Please help improve it by rewriting it in an encyclopedic style. (August 2023) (Learn how and when to remove this message)
+This section needs more citations. Please help improve this section by adding citations to reliable sources. Unsourced material may be challenged and removed. (August 2023) (Learn how and when to remove this message)
+Csikszentmihályi writes about the dangers of flow himself:
+...enjoyable activities that produce flow have a potentially negative effect: while they are capable of improving the quality of existence by creating order in the mind, they can become addictive, at which point the self becomes captive of a certain kind of order, and is then unwilling to cope with the ambiguities of life.
+Further, he writes:
+The flow experience, like everything else, is not "good" in an absolute sense. It is good only in that it has the potential to make life more rich, intense, and meaningful; it is good because it increases the strengths and complexity of the self. But whether the consequence of any particular instance of flow is good in a larger sense needs to be discussed and evaluated in terms of more inclusive social criteria.[122]
+Keller and Landhäußer (2012, p. 56) advocate for a flow intensity model because many models of flow have trouble predicting the intensity of flow experiences that can occur under various circumstances where skill and task demands fit together to produce flow.[40]
+Cowley et al. found that because self-reported flow happens after-the-fact, it does not really capture the aspect of flow that happens in the moment. Furthermore, that aspect of flow is prone to change, so the self-reported experience of flow cannot be trusted as much.[123]
+Cameron et al. found that there is not a lot of information on group flow, and this may be hindering development in managerial and theoretical contributions.[124]
+Goddard et al. found that interventions such as hypnosis, mindfulness, and imagery were found to be unsuccessful in stimulating flow experiences in individuals; however, these strategies were found to increase the state of flow.[125]
+Braxton Soderman's 2021 monograph Against Flow: Video Games and the Flowing Subject points out that flow exists on ideological grounds as an individualist counterpoint to socialism. Furthermore, the application of flow via gamification has brought work and play into ever closer relationship. Play is, therefore, converted into a form of unpaid labor.[126]
+Norsworthy et al. proposed a parsimonious model of three core dimensions of flow, reflecting the findings from the largest review on flow science to date, synthesising flow research across scientific disciplines and addressing conceptual criticisms of flow science regarding construct validity, theoretical compatibility, relational ambiguity, and definitional inconsistency. A new Psychological Flow Scale (PFS) to measure the core aspects of the flow state that could be utilized across domains and scientific disciplines was validated.[127]
+Global-cultural perspectives
+[edit]
+In a global context, there is a gap in understanding how flow manifests within various socio-cultural contexts. Cross-cultural comparative studies, as suggested by Engeser and Rheinberg (2008), could delve into how flow experiences differ across societies, deepening our understanding of the concept's universality or cultural specificity.[128]
+Longitudinal studies, capable of tracking flow experiences over extended periods, could offer insights into the sustained effects of flow on personal development, well-being, and performance. As Seligman and Csikszentmihalyi (2000) have suggested, such research could offer a more nuanced understanding of the concept's long-term impact.[129]
+Technology
+[edit]
+This section is written like a personal reflection, personal essay, or argumentative essay that states a Wikipedia editor's personal feelings or presents an original argument about a topic. Please help improve it by rewriting it in an encyclopedic style. (August 2023) (Learn how and when to remove this message)
+The impact of technological advancements on flow experiences represents another noteworthy research direction. As digital technology increasingly permeates our lives, exploring how immersive technologies such as virtual reality or augmented reality facilitate or hinder flow states could be an enlightening line of study. The potential of such research has been discussed by Csikszentmihalyi and Csikszentmihalyi (2014), emphasizing the need to understand how digital distractions may disrupt flow and how these effects could be mitigated. Another critical avenue for future research is the role of flow in online learning. The rise of digital education platforms, as discussed by Csíkszentmihályi and Nakamura (2018), necessitates investigations into how flow can be fostered in these contexts and how it might influence learning outcomes.[130]
+This specific FMRI scan determined which areas of the brain are activated during working memory tasks, but this type of imaging could also determine the areas of brain activated during flow experiences.
+The neuroscientific underpinnings of flow are a developing field with significant potential. With advancements in neuroimaging technologies, as highlighted by Linden (2021), the opportunity to correlate psychological experiences of flow with their physiological counterparts becomes increasingly feasible.[131]
+Ethics
+[edit]
+Additional research into how flow impacts ethical decision-making across professional fields could have extensive implications. An exploratory study by Nielsen and Cleal (2010) hints at the potential role of flow in influencing ethical judgments, suggesting the necessity of more extensive research in this domain.[132]
+Other areas of research
+[edit]
+Cameron et al. proposed a research program that focuses on how group flow is different from individual flow, and how group flow affects group performance. These ideas will address some of the issues in group flow research such as poor data collection and interpretation.[133] Sridhar & Lyngdoh suggested that research should investigate how mobility affects the ethical performance of sales professionals. Furthermore, there should be longitudinal studies done in various fields to understand the ethical implications of flow in sales.[134]
+See also
+[edit]
+Absorption (psychology)
+Altered state of consciousness
+Boreout
+Hypnosis
+Hypomania
+Imagination
+Mindfulness
+Ovsiankina effect
+Peak experience
+Play
+Phenomenology (psychology)
+Prayer
+Procedural knowledge
+Samadhi
+Trance
+Narrative transportation
+Work as play
+Wu wei
+References
+[edit]
+Citations
+[edit]
+↑ Ellis, Gary D.; Voelkl, Judith E.; Morris, Catherine (September 1994). "Measurement and Analysis Issues with Explanation of Variance in Daily Experience Using the Flow Model". Journal of Leisure Research. 26 (4): 337–356. Bibcode:1994JLeiR..26..337E. doi:10.1080/00222216.1994.11969966. ISSN 0022-2216.
+↑ Mirvis, Philip H. (July 1991). "Flow: The Psychology of Optimal Experience, by Csikszentmihalyi Michael. New York: Harper & Row, 1990, 303 pp., $19.95, cloth". Academy of Management Review. 16 (3): 636–640. doi:10.5465/amr.1991.4279513. ISSN 0363-7425.
+↑ Csikszentmihályi (1975), pp. 11–12, 36–37.
+↑ Csikszentmihályi 1990, p. 242: "The original research and the theoretical model of the flow experience were first fully reported in Beyond Boredom and Anxiety (Csikszentmihalyi 1975)."
+1 2 Ashinoff, Brandon K.; Abu-Akel, Ahmad (2021-02-01). "Hyperfocus: the forgotten frontier of attention". Psychological Research. 85 (1): 1–19. doi:10.1007/s00426-019-01245-8. ISSN 1430-2772. PMC 7851038. PMID 31541305.
+↑ Sanderson, Catherine (2016). Sport Psychology. Oxford University Press. pp. 164–165. ISBN 978-0-19-991744-0.
+↑ Csikszentmihályi (1990), p. 40.
+↑ Barrett, Nathaniel F. (2011). "Wuwei and Flow: Comparative Reflections on Spirituality, Transcendence, and Skill in the Zhuangzi" (PDF). Philosophy East and West. 61 (4): 679–706. doi:10.1353/pew.2011.0051. ISSN 1529-1898. S2CID 56222168. Archived from the original (PDF) on Aug 10, 2017.
+↑ Csikszentmihalyi, Mihaly (2014). Flow and the Foundations of Positive Psychology The Collected Works of Mihaly Csikszentmihalyi. Springer. doi:10.1007/978-94-017-9088-8. ISBN 978-94-017-9083-3 – via Academia.edu.
+1 2 Nakamura J, Csikszentmihályi M (20 December 2001). "Flow Theory and Research". In Snyder CR, Lopez SJ (eds.). Handbook of Positive Psychology. Oxford University Press. pp. 195–206. ISBN 978-0-19-803094-2. Retrieved 20 November 2013.
+↑ Bruya B, ed. (2010). Effortless Attention: A New Perspective in the Cognitive Science of Attention and action. Bradford Book. Cambridge, Mass.: MIT Press. ISBN 978-0-262-26943-8. OCLC 646069518.
+1 2 Cherry K (8 September 2014). "What is Flow?". About Education. Archived from the original on April 3, 2015. Retrieved 30 March 2015.
+↑ Norsworthy, Cameron; Jackson, Ben; Dimmock, James A. (August 2021). "Advancing our understanding of psychological flow: A scoping review of conceptualizations, measurements, and applications". Psychological Bulletin. 147 (8): 806–827. doi:10.1037/bul0000337. ISSN 1939-1455. PMID 34898235.
+↑ McGuinness M (2009-02-16). "Mihaly Csikszentmihályi – Does Creativity Make You Happy?". Lateral Access. Retrieved 6 April 2015.
+↑ Reed C, Durlach N (October 1998). "Note on Information Transfer Rates in Human Communication". Presence. 7 (5): 509–518. doi:10.1162/105474698565893. S2CID 37035440.
+↑ Björkman, Beyza (2018-08-28). ""This is not familiar to most people": navigating peer reviewers' comments and knowledge construction practices by PhD students in supervision interactions". Journal of English as a Lingua Franca. 7 (2): 333–354. doi:10.1515/jelf-2018-0018. ISSN 2191-933X. S2CID 188378502.
+↑ Ergas, Oren (2017-09-02). Attention please: Positioning attention at the center of curriculum and pedagogy (preprint). doi:10.31231/osf.io/mvfrw.
+↑ Salzen, Eric A. (August 2002). "The feeling of pain and the emotion of distress". Behavioral and Brain Sciences. 25 (4): 471. doi:10.1017/s0140525x02380087. ISSN 0140-525X. S2CID 143866002.
+1 2 3 4 Csikszentmihályi M (1988). "The flow experience and its significance for human psychology". Optimal experience: psychological studies of flow in consciousness. Cambridge, UK: Cambridge University Press. pp. 15–35. ISBN 978-0-521-43809-4.
+1 2 3 4 5 Csikszentmihályi M (1990). FLOW: The Psychology of Optimal Experience (PDF). Harper and Row. ISBN 978-0-06-016253-5. Archived from the original (PDF) on 25 February 2015. Retrieved 2 April 2015.
+↑ Norsworthy, C.; Thelwell, R.; Weston, N.; A. Jackson, S. (2018). "Flow training, flow states, and performance in elite athletes". International Journal of Sport Psychology. 49 (2): 134–152. doi:10.7352/ijsp.2018.49.134.
+↑ Norsworthy, Cameron; Dimmock, James A.; Nicholas, Joanna; Krause, Amanda; Jackson, Ben (2023-12-01). "Psychological Flow Training: Feasibility and Preliminary Efficacy of an Educational Intervention on Flow". International Journal of Applied Positive Psychology. 8 (3): 531–554. doi:10.1007/s41042-023-00098-2. ISSN 2364-5059. PMC 10204032. PMID 37361627.
+↑ van der Linden, Dimitri; Tops, Mattie; Bakker, Arnold B. (2021-04-14). "The Neuroscience of the Flow State: Involvement of the Locus Coeruleus Norepinephrine System". Frontiers in Psychology. 12 645498. doi:10.3389/fpsyg.2021.645498. ISSN 1664-1078. PMC 8079660. PMID 33935902.
+↑ Gold, Joshua; Ciorciari, Joseph (2020-09-09). "A Review on the Role of the Neuroscience of Flow States in the Modern World". Behavioral Sciences. 10 (9): 137. doi:10.3390/bs10090137. ISSN 2076-328X. PMC 7551835. PMID 32916878.
+1 2 3 Moneta G (2012). "On the Measurement and Conceptualization of Flow". In Engeser S (ed.). Advances in Flow Research. New York: Springer. ISBN 978-1-4614-2358-4.
+↑ Tse, Dwight C. K.; Nakamura, Jeanne; Csikszentmihalyi, Mihaly (2022-08-01). "Flow Experiences Across Adulthood: Preliminary Findings on the Continuity Hypothesis". Journal of Happiness Studies. 23 (6): 2517–2540. doi:10.1007/s10902-022-00514-5. ISSN 1573-7780. S2CID 247257487.
+1 2 3 Jackson, Susan A.; Marsh, Herbert W. (1996). "Development and validation of a scale to measure optimal experience: The Flow State Scale". Journal of Sport and Exercise Psychology. 18 (1): 17–35. doi:10.1123/jsep.18.1.17.
+1 2 3 Jackson, Susan A.; Eklund, Robert C. (2002). "Assessing flow in physical activity: The Flow State Scale-2 and Dispositional Flow Scale-2". Journal of Sport and Exercise Psychology. 24 (2): 133–150. doi:10.1123/jsep.24.2.133.
+1 2 3 Jackson, Susan A.; Martin, Andrew J.; Eklund, Robert C. (2008). "Long and Short Measures of Flow: Examining Construct Validity of the FSS-2, DFS-2 and New Brief Counterparts". Journal of Sport and Exercise Psychology. 30 (5): 561–587. doi:10.1123/jsep.30.5.561. PMID 18971512.
+1 2 Martin, Andrew J.; Jackson, Susan A. (2008). "Brief Approaches to Assessing Task Absorption and Enhanced Subjective Experience: Examining 'Short' and 'Core' Flow in Diverse Performance Domains". Motivation and Emotion. 32 (3): 141–157. doi:10.1007/s11031-008-9094-0.
+1 2 3 4 Jackson, Susan A.; Eklund, Robert C.; Martin, Andrew J. (2010). The FLOW Manual. Mind Garden, Inc. doi:10.1037/t06469-000.
+↑ Moneta, Giovanni B. (2012). "On the Measurement and Conceptualization of Flow". In Engeser, Stefan (ed.). Advances in Flow Research. New York: Springer. ISBN 978-1-4614-2358-4.
+↑ Norsworthy, Cameron; Dimmock, James A.; Miller, Daniel J.; Krause, Amanda; Jackson, Ben (2023-08-01). "Psychological Flow Scale (PFS): Development and Preliminary Validation of a New Flow Instrument that Measures the Core Experience of Flow to Reflect Recent Conceptual Advancements". International Journal of Applied Positive Psychology. 8 (2): 309–337. doi:10.1007/s41042-023-00092-8. ISSN 2364-5059.
+↑ Csikszentmihalyi M (1997). Finding Flow: The Psychology of Engagement with Everyday Life (1st ed.). New York: Basic Books. p. 31. ISBN 978-0-465-02411-7.
+1 2 3 4 Snyder CR, Lopez SJ (2007). Positive psychology: The scientific and practical explorations of human strengths. London, UK: Sage Publications.
+↑ Csikszentmihalyi M, Larson R, Prescott S (September 1977). "The ecology of adolescent activity and experience". Journal of Youth and Adolescence. 6 (3): 281–94. doi:10.1007/BF02138940. PMID 24408457. S2CID 23892740.
+↑ Delle Fave A, Bassi M (August 2000). "The quality of experience in adolescents' daily lives: developmental perspectives". Genetic, Social, and General Psychology Monographs. 126 (3): 347–67. PMID 10950201.
+↑ Csikszentmihalyi M (October 2000). "Happiness, flow, and economic equality". The American Psychologist. 55 (10): 1163–4. doi:10.1037/0003-066X.55.10.1163. PMID 11080848.
+1 2 3 4 5 Csikszentmihályi M, Abuhamdeh S, Nakamura J (2005). "Flow". In Elliot A (ed.). Handbook of Competence and Motivation. New York: The Guilford Press. pp. 598–698.
+1 2 3 Keller J, Landhäußer A (2012). "The Flow Model Revisited". In Engeser S (ed.). Advances in Flow Research. New York: Springer. pp. 51–64. doi:10.1007/978-1-4614-2359-1_3. ISBN 978-1-4614-2358-4.
+↑ Massimini F, Csikszentmihalyi M, Carli M (September 1987). "The monitoring of optimal experience. A tool for psychiatric rehabilitation". The Journal of Nervous and Mental Disease. 175 (9): 545–9. doi:10.1097/00005053-198709000-00006. PMID 3655780.
+↑ Delle Fave A, Massimini F, Bassi M (2011). "Work: A Paradox in Flow Research". Psychological Selection and Optimal Experience Across Cultures. Cross-Cultural Advancements in Positive Psychology. Vol. 2. Dordrecht: Springer Science & Business Media. pp. 155–175. doi:10.1007/978-90-481-9876-4_8. ISBN 978-90-481-9875-7.
+↑ Moneta GB (2012). "On the measurement and conceptualization of flow.". In Engeser S (ed.). Advances in flow research. New York, NY: Springer. pp. 23–50.
+↑ Ellis GD, Voelkl JE, Morris C (September 1994). "Measurement and analysis issues with explanation of variance in daily experience using the flow model". Journal of Leisure Research. 26 (4): 337–356. Bibcode:1994JLeiR..26..337E. doi:10.1080/00222216.1994.11969966.
+↑ Haworth J, Evans S (June 1995). "Challenge, skill and positive subjective states in the daily life of a sample of YTS students". Journal of Occupational and Organizational Psychology. 68 (2): 109–121. doi:10.1111/j.2044-8325.1995.tb00576.x.
+↑ Schaffer O (2013), Crafting Fun User Experiences: A Method to Facilitate Flow, Human Factors International
+1 2 3 Nakamura J, Csikszentmihályi M (2005). "The concept of flow". Handbook of Positive Psychology: 89–105.
+↑ Baumann, Nicola (2012). "Autotelic Personality". Advances in Flow Research. New York, NY: Springer New York. pp. 165–186. doi:10.1007/978-1-4614-2359-1_9. ISBN 978-1-4614-2358-4.
+↑ Keller J, Blomann F (November 2008). "Locus of control and the flow experience: An experimental analysis". European Journal of Personality. 22 (7): 589–607. doi:10.1002/per.692. S2CID 145112668.
+↑ Keller J, Bless H (February 2008). "Flow and regulatory compatibility: an experimental approach to the flow model of intrinsic motivation". Personality & Social Psychology Bulletin. 34 (2): 196–209. doi:10.1177/0146167207310026. PMID 18212330. S2CID 12583021.
+1 2 Engeser S, Rheinberg F (September 2008). "Flow, performance and moderators of challenge-skill balance". Motivation and Emotion. 32 (3): 158–72. doi:10.1007/s11031-008-9102-4. S2CID 14745590.
+1 2 Schüler J (January 2007). "Arousal of flow experience in a learning setting and its effects on exam performance and affect". Zeitschrift für Pädagogische Psychologie. 21 (3–4): 217–227. doi:10.1024/1010-0652.21.3.217.
+↑ Eisenberger R, Jones JR, Stinglhamber F, Shanock L, Randall AT (November 2005). "Flow experiences at work: For high need achievers alone?". Journal of Organizational Behavior. 26 (7): 755–75. doi:10.1002/job.337.
+↑ Ross, Scott R.; Keiser, Heidi N. (March 2014). "Autotelic personality through a five-factor lens: Individual differences in flow-propensity". Personality and Individual Differences. 59: 3–8. doi:10.1016/j.paid.2013.09.029.
+↑ Marty-Dugas, Jeremy; Smilek, Daniel (November 2019). "Deep, effortless concentration: re-examining the flow concept and exploring relations with inattention, absorption, and personality". Psychological Research. 83 (8): 1760–1777. doi:10.1007/s00426-018-1031-6. hdl:10012/15237. ISSN 0340-0727. PMID 29948186. S2CID 49433053.
+↑ Walker CJ (January 2010). "Experiencing flow: Is doing it together better than doing it alone?". The Journal of Positive Psychology. 5 (1): 3–11. doi:10.1080/17439760903271116. S2CID 143476331.
+1 2 Pels, Fabian; Kleinert, Jens; Mennigen, Florian (2018-12-31). "Group flow: A scoping review of definitions, theoretical approaches, measures and findings". PLOS ONE. 13 (12) e0210117. Bibcode:2018PLoSO..1310117P. doi:10.1371/journal.pone.0210117. ISSN 1932-6203. PMC 6312318. PMID 30596773.
+↑ Snijdewint, Joyce A.; Scheepers, Daan (May 2023). "Group-based flow: The influence of cardiovascular synchronization and identifiability". Psychophysiology. 60 (5) e14227. doi:10.1111/psyp.14227. hdl:1887/3514137. ISSN 0048-5772. PMID 36458474. S2CID 254149712.
+↑ Scheepers, Daan; Keller, Johannes (2022). "On the physiology of flow: Bridging flow theory with the biopsychosocial model of challenge and threat". International Journal of Psychophysiology. 182 (182): 119–128. doi:10.1016/j.ijpsycho.2022.10.007. hdl:1887/3513836. PMID 36273715. S2CID 253057327.
+↑ Snyder CR, Lopez SJ (2007), "11", Positive Psychology, Sage Publications, Inc., ISBN 978-0-7619-2633-7
+↑ Beer S (1967). Cybernetics and Management. The English Universities Press. ISBN 978-0-340-04594-7.
+↑ Pask G. "US patent 2984017 A: Apparatus for assisting an operator in performing a skill".
+↑ Rathunde K, Csikszetnmihályi M (2005), "Middle school students' motivation and quality of experience: A comparison of Montessori and traditional school environments", American Journal of Education, 111 (3): 341–371, doi:10.1086/428885, S2CID 146766889
+↑ Rathunde K, Csikszentmihályi M (2005), "The social context of middle school: Teachers, friends, and activities in Montessori and traditional school environments", Elementary School Journal, 106 (1): 59–79, doi:10.1086/496907, S2CID 145336225
+↑ Rathunde K, Csikszentmihályi M (2006). "The developing person: An experiential perspective". In Lerner RM, Damon W (eds.). Theoretical models of human development. Handbook of Child Psychology (6 ed.). New York: Wiley.
+↑ Parncutt R, McPherson GE (2002), The Science & Psychology of Music Performance: Creative Strategies for Teaching and Learning Book, Oxford University Press US, p. 119, ISBN 978-0-19-513810-8, retrieved 2009-02-07
+↑ O'Neill, Susan (1999). "Flow Theory and the Development of Musical Performance Skills". Bulletin of the Council for Research in Music Education. 141 (141): 129–134. JSTOR 40318998 – via University of Illinois Press.
+↑ de Manzano O, Theorell T, Harmat L, Ullén F (June 2010). "The psychophysiology of flow during piano playing". Emotion. 10 (3): 301–311. doi:10.1037/a0018432. PMID 20515220. S2CID 13036396.
+↑ Elliott B (9 June 2003). "In The Pocket". www.drummercafe.com. Archived from the original on 2012-04-21. Retrieved 2016-04-01.
+↑ Wrigley WJ, Emmerson SB (May 2013). "The experience of the flow state in live music performance". Psychology of Music. 41 (3): 292–305. doi:10.1177/0305735611425903. S2CID 144877389.=
+↑ Young JA, Pain MD. "The Zone: Evidence of a Universal Phenomenon for Athletes Across Sports". Athletic Insight. Archived from the original on 2018-01-29. Retrieved 2008-05-08.
+↑ Jackson, S.A. (1992). "Athletes in flow: A qualitative investigation of flow states in elite figure skaters". Journal of Applied Sport Psychology. 4 (2): 161–180. doi:10.1080/10413209208406459.
+↑ Jackson, S.A. (1995). "Factors influencing the occurrence of flow in elite athletes". Journal of Applied Sport Psychology. 7 (2): 135–163. doi:10.1080/10413209508406962.
+↑ Jackson, S.A. (1996). "Toward a conceptual understanding of the flow experience in elite athletes". Research Quarterly for Exercise and Sport. 67 (1): 76–90. doi:10.1080/02701367.1996.10607928. PMID 8735997.
+↑ Jackson, S.A.; Csikszentmihalyi, M.C. (1999). Flow in Sports: The Keys to Optimal Experiences and Performances. Champaign, IL: Human Kinetics. ISBN 978-0-88011-876-7.
+↑ Chavez, Edward J. (2008). "Flow in Sport: A Study of College Athletes". Imagination, Cognition and Personality. 28 (1): 69–91. doi:10.2190/ic.28.1.f. ISSN 0276-2366. S2CID 143685336.
+↑ Galwey T (1976), Inner Tennis — Playing the Game
+↑ King S (2006). Running in the Zone A Handbook for Seasoned Athletes. Victoria, BC Canada: Trafford Publishing. ISBN 978-1-4120-6857-4.
+↑ Locke A (2001-02-01). "Being in the zone: notions of agency in athletic performance". Proceedings of the British Psychological Society. 9 (1): 83. ISSN 1350-472X. Retrieved 2016-04-01.
+↑ Jenkins L (May 20, 2015). "Stephen Curry's next stage: MVP has Warriors closing in on the NBA Finals". www.si.com. Retrieved 2016-04-01.
+↑ Henderson S (November 24, 2015). "Finding Your Inner Master – Kigatsuku". International Budo Institute. Retrieved 21 September 2017.
+↑ Donaldson G (May 23, 2019). "Senna's Magic Monaco Lap". Retrieved 2020-12-23.
+↑ "The Unrideables 2".
+↑ Teresi, Manuel; Fermani, Alessandra; Giovannelli, Ilaria; Marini, Mara; Livi, Stefano; Di Crescenzo, Attilio; Pagliaro, Stefano (2026-06-22). "From challenge-skills balance to wellbeing in sports: the role of team identification and flow". Frontiers in Psychology. 17 1863570. doi:10.3389/fpsyg.2026.1863570. ISSN 1664-1078. PMC 13333712. PMID 42440683.
+↑ Harris, David J.; Allen, Kate L.; Vine, Samuel J.; Wilson, Mark R. (2023-12-31). "A systematic review and meta-analysis of the relationship between flow states and performance". International Review of Sport and Exercise Psychology. 16 (1): 693–721. doi:10.1080/1750984X.2021.1929402. ISSN 1750-984X.
+↑ Guan, Hongguo; Li, Xiaoyan (2026-05-13). "The relationship between flow experience in sport and subjective well-being among university students: the chain mediation role of psychological resilience and basic psychological needs satisfaction". Frontiers in Psychology. 17 1818942. doi:10.3389/fpsyg.2026.1818942. ISSN 1664-1078. PMC 13212072. PMID 42212016.
+↑ Codina, Nuria; Valenzuela, Rafael; Pestana, José Vicente (2024-02-09) [2024-02-09]. "All physical activities are not created equal: differential effects of goal contents, psychological need satisfaction, and flow in physical activity on satisfaction with life". Current Psychology. 43 (19): 17544–17560. doi:10.1007/s12144-024-05678-2. ISSN 1046-1310.
+↑ "Yoga Sutras 3.9-3.16: Witnessing Subtle Transitions with Samyama". Swamij.com. Retrieved 2013-11-12.
+↑ Sansonese JN (1994). The Body of Myth: Mythology, Shamanic Trance, and the Sacred Geography of the Body. Inner Traditions. p. 26. ISBN 978-0-89281-409-1. Retrieved 2009-03-06.
+↑ Murphy C (August 2011), Why Games Work and the Science of Learning (PDF), retrieved October 7, 2021
+1 2 3 Rutledge P. "The Positive Side of Video Games: Part III". paper blog. Retrieved 2012-11-28.
+↑ Nacke, Lennart (2008). Boredom, Immersion, Flow a pilot study investigating player experience. IADIS Press. OCLC 1026876887.
+↑ Miller R (2006-09-18). "Joystiq interview: Jenova Chen". Joystiq. Archived from the original on 2009-01-02. Retrieved 2011-01-05.
+1 2 Ottiger, Beatrice; Van Wegen, Erwin; Keller, Katja; Nef, Tobias; Nyffeler, Thomas; Kwakkel, Gert; Vanbellingen, Tim (2021-04-20). "Getting into a "Flow" state: a systematic review of flow experience in neurological diseases". Journal of NeuroEngineering and Rehabilitation. 18 (1) 65. doi:10.1186/s12984-021-00864-w. ISSN 1743-0003. PMC 8059246. PMID 33879182.
+↑ Smith T (December 1981). "The Game of Left/Right". BYTE. p. 278. Retrieved 29 January 2015.
+1 2 Lowry PB, Gaskin J, Twyman N, Hammer B, Roberts T (November 2012). "Taking 'fun and games' seriously: Proposing the hedonic-motivation system adoption model (HMSAM)". Journal of the Association for Information Systems. 14 (11): 617–71. doi:10.17705/1jais.00347. S2CID 2810596. SSRN 2177442.
+↑ Chen J (2008). "Flow in Games". Retrieved 2008-05-16.
+↑ Gromakovskis, V; Gūtmanis, MG (2025). "Flow-Induced Analgesia: A Conceptual Review of Biopsychosocial and Neurobiological Mechanisms of Pain Modulation". Journal of Pain Research. 18: 6723–6743. doi:10.2147/JPR.S564395. PMC 12707115. PMID 41409397.
+↑ Van der Heijden H (2004). "User Acceptance of Hedonic Information Systems". MIS Quarterly. 28 (4): 695–704. doi:10.2307/25148660. JSTOR 25148660.
+↑ Wang, Xiaochen; Shaheryar (2020). "Work-Related Flow: The Development of a Theoretical Framework Based on the High Involvement HRM Practices With Mediating Role of Affective Commitment and Moderating Effect of Emotional Intelligence". Frontiers in Psychology. 11 564444. doi:10.3389/fpsyg.2020.564444. ISSN 1664-1078. PMC 7784544. PMID 33414741.
+1 2 Visser C. "Good Business: Leadership, Flow, and the Making of Meaning". Archived from the original on 10 November 2013. Retrieved 26 September 2012.
+↑ Foster S, Lloyd P (2007). "Positive Psychology Principles Applied to Consulting Psychology at the Individual and Group Level". Consulting Psychology Journal: Practice and Research. 59 (1): 30–40. doi:10.1037/1065-9293.59.1.30.
+↑ Nielsen K, Cleal B (April 2010). "Predicting flow at work: investigating the activities and job characteristics that predict flow states at work". Journal of Occupational Health Psychology. 15 (2): 180–190. doi:10.1037/a0018893. PMID 20364915.
+↑ Britton K (7 September 2008). "Flowing Together". Positive Psychology News Daily.
+1 2 3 Csíkszentmihályi M (1996). Finding Flow: The Psychology of Engagement with Everyday Life. Basic Books. ISBN 0-465-02411-4.
+↑ Csikszentmihalyi M (23 October 2008), Flow, the secret to happiness, retrieved 2017-12-02
+1 2 Landhäußer A, Keller J (2012). "Flow and Its Affective, Cognitive, and Performance-Related Consequences". In Engeser S (ed.). Advances in Flow Research. New York, NY.: Springer. pp. 65–85. doi:10.1007/978-1-4614-2359-1_4. ISBN 978-1-4614-2359-1.
+↑ Sweeny, Kate; Medina Huerta, Janine; Hawes, Jason; Susoeff, Sophia (September 2026). "Just keep flowing: A meta-analysis on the relationship between flow and well-being". Emotion. 26 (6): 1323–1335. doi:10.1037/emo0001657. ISSN 1931-1516. PMID 41817600.
+↑ Güllü, Sevim; Şahinler, Yunus; Genç, Ayça; Bozyiğit, Elif; Biçer Baikoğlu, Selin; Genç, Neşe; Akkoç, Orkun (2026-04-24). "The relationship among university students' recreational flow experience, psychological resilience, social connectedness, and life satisfaction". Frontiers in Psychology. 17 1774124. Frontiers. doi:10.3389/fpsyg.2026.1774124. ISSN 1664-1078. PMC 13152732. PMID 42111569.
+↑ Rheinberg F, Manig Y, Kliegl R, Engeser S, Vollmeyer R (July 2007). "Flow bei der Arbeit, doch Glück in der Freizeit: Zielausrichtung, Flow und Glücksgefühle" [Flow during work but happiness during leisure time: goals, flow-experience, and happiness]. Zeitschrift für Arbeits- und Organisationspsychologie A&O (in German). 51 (3): 105–15. doi:10.1026/0932-4089.51.3.105.
+↑ Clarke SG, Haworth JT (November 1994). "'Flow' experience in the daily lives of sixth-form college students". British Journal of Psychology. 85 (4): 511–23. doi:10.1111/j.2044-8295.1994.tb02538.x.
+↑ Massimini F, Carli M (1988). "The systematic assessment of flow in daily experience.". In Csikszentmihályi M, Csikszentmihályi IS (eds.). Optimal Experience: Psychological Studies of Flow in Consciousness. New York: Cambridge University Press. pp. 288–306.
+↑ Shernoff DJ, Csikszentmihalyi M, Schneider B, Shernoff ES (2014). "Student engagement in high school classrooms from the perspective of flow theory.". Applications of flow in human development and education. Dordrecht.: Springer. pp. 475–494.
+↑ Hektner JM, Csikszentmihalyi M. A longitudinal exploration of flow and intrinsic motivation in adolescents. Annual meeting of the American education research association. New York: Alfred Sloan Foundation.
+↑ Perry SJ (1999). Writing in Flow. Cincinnati, OH: Writer's Digest Books.
+↑ Sawyer K (January 1992). "Improvisational creativity: An analysis of jazz performance". Creativity Research Journal. 5 (3): 253–63. doi:10.1080/10400419209534439.
+↑ Csikszentmihalyi, M, Rathunde K, Whalen S (1993). Talented teenagers: The roots of success and failure. New York: Cambridge University Press.
+↑ Jackson SA, Thomas PR, Marsh HW, Smethurst CJ (2001). "Relationship between flow, self-concept, psychological skills, and performance". Journal of Applied Sport Psychology. 13 (2): 129–153. doi:10.1080/104132001753149865. S2CID 142097761.
+↑ Stein GL, Kimiecik JC, Daniels J, Jackson SA (February 1995). "Psychological antecedents of flow in recreational sport". Personality and Social Psychology Bulletin. 21 (2): 125–135. doi:10.1177/0146167295212003. S2CID 146150033.
+1 2 3 4 5 6 van der Linden, Dimitri; Tops, Mattie; Bakker, Arnold B. (2021-04-14). "The Neuroscience of the Flow State: Involvement of the Locus Coeruleus Norepinephrine System". Frontiers in Psychology. 12 645498. doi:10.3389/fpsyg.2021.645498. ISSN 1664-1078. PMC 8079660. PMID 33935902.
+1 2 3 4 5 6 7 8 Dominguez-Gonzalez, Jose (8 January 2024). "Analysis of the Sports Psychological Profile, Competitive Anxiety, Self-Confidence and Flow State in Young Football Players". Sports. 12 (1): 20. doi:10.3390/sports12010020. PMC 10818857. PMID 38251294.
+↑ Csikszentmihályi M (1992). Flow: The Psychology of Happiness. Rider. ISBN 978-0-7126-5477-7. Retrieved 25 October 2015.
+↑ Cowley BU, Palomäki J, Tammi T, Frantsi R, Inkilä VP, Lehtonen N, et al. (2019-05-15). "Flow Experiences During Visuomotor Skill Acquisition Reflect Deviation From a Power-Law Learning Curve, but Not Overall Level of Skill". Frontiers in Psychology. 10 1126. doi:10.3389/fpsyg.2019.01126. PMC 6530424. PMID 31156519.
+↑ Léger PM, Sénécal S, Aubé C, Cameron AF, de Guinea AO, Brunelle E (June 2013). The Influence of Group Flow on Group Performance: a Research Program. Proceedings of the Gmunden Retreat on NeuroIS. p. 13.
+↑ Goddard, Scott G.; Stevens, Christopher J.; Jackman, Patricia C.; Swann, Christian (2023-12-31). "A systematic review of flow interventions in sport and exercise". International Review of Sport and Exercise Psychology. 16 (1): 657–692. doi:10.1080/1750984X.2021.1923055. ISSN 1750-984X.
+↑ Christian, Haines (16 March 2022). "Christian Haines reviews Against Flow". Critical Inquiry. Retrieved 5 April 2023.
+↑ Norsworthy, Cameron; Dimmock, James A.; Miller, Daniel J.; Krause, Amanda; Jackson, Ben (2023-08-01). "Psychological Flow Scale (PFS): Development and Preliminary Validation of a New Flow Instrument that Measures the Core Experience of Flow to Reflect Recent Conceptual Advancements". International Journal of Applied Positive Psychology. 8 (2): 309–337. doi:10.1007/s41042-023-00092-8. ISSN 2364-5059.
+↑ Rheinberg, F; Engeser, S (2008). "Flow, performance and moderators of challenge-skill balance". Motivation and Emotion: 179.
+↑ Seligman, Martin E. P.; Csikszentmihalyi, Mihaly (2000). "Positive psychology: An introduction". American Psychologist. 55 (1): 5–14. doi:10.1037/0003-066x.55.1.5. PMID 11392865. S2CID 14783574.
+↑ Nakamura, Jeanne; Csikszentmihalyi, Mihaly (2014). "The Concept of Flow". Flow and the Foundations of Positive Psychology. Flow and the Foundations of Positive Psychology: The Collected Works of Mihaly Csikszentmihalyi. pp. 239–263. doi:10.1007/978-94-017-9088-8_16. ISBN 978-94-017-9087-1. S2CID 30035071.
+↑ van der Linden, Dimitri; Tops, Mattie; Bakker, Arnold B. (2021). "The Neuroscience of the Flow State: Involvement of the Locus Coeruleus Norepinephrine System". Frontiers in Psychology. 12.
+↑ Nielsen, Karina; Cleal, Bryan (2010). "Predicting flow at work: Investigating the activities and job characteristics that predict flow states at work". Journal of Occupational Health Psychology. 15 (2): 180–190. doi:10.1037/a0018893. PMID 20364915.
+↑ Léger PM, Sénécal S, Aubé C, Cameron AF, de Guinea AO, Brunelle E (June 2013). The Influence of Group Flow on Group Performance: a Research Program. Proceedings of the Gmunden Retreat on NeuroIS. p. 13.
+↑ Sridhar G, Lyngdoh T (2019-09-01). "Flow and Information Sharing as Predictors of Ethical Selling Behavior". Journal of Business Ethics. 158 (3): 807–823. doi:10.1007/s10551-017-3743-8. ISSN 1573-0697. S2CID 158513460.
+Sources
+[edit]
+Csikszentmihályi, Mihály (1975). Beyond Boredom and Anxiety. San Francisco, Calif.: Jossey-Bass. ISBN 0-87589-261-2.
+Csíkszentmihályi M (1996), Creativity: Flow and the Psychology of Discovery and Invention, New York: Harper Perennial, ISBN 978-0-06-092820-9
+Csíkszentmihályi M (1996), Finding Flow: The Psychology of Engagement With Everyday Life, Basic Books, ISBN 978-0-465-02411-7 (a popular exposition emphasizing technique)
+Csíkszentmihályi M (2003), Good Business: Leadership, Flow, and the Making of Meaning, New York: Penguin Books, ISBN 978-0-14-200409-8
+Egbert J (2003), "A Study of Flow Theory in the Foreign Language Classroom", The Modern Language Journal, 87 (4): 499–518, doi:10.1111/1540-4781.00204
+Jackson SA, Csíkszentmihályi M (1999), Flow in Sports: The Keys to Optimal Experiences and Performances, Champaign, Illinois: Human Kinetics Publishers, ISBN 978-0-88011-876-7
+Mainemelis C (2001), "When the Muse Takes It All: A Model for the Experience of Timelessness in Organizations", The Academy of Management Review, 26 (4): 548–565, doi:10.2307/3560241, JSTOR 3560241
+Shainberg L (1989-04-09), "Finding 'The Zone'", The New York Times Magazine
+External links
+[edit]
+Look up flow in Wiktionary, the free dictionary.
+"Living in the Flow" Archived 2016-10-13 at the Wayback Machine
+Mihaly Csikszentmihalyi: Creativity, fulfillment and flow on YouTube; presentation at the February, 2004 TED conference
+Schaffer, Owen (2013), Crafting Fun User Experiences: A Method to Facilitate Flow
+Authority control databases: National
+Czech Republic
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Flow_(psychology)&oldid=1389453666"
+Categories:
+Attention
+Educational psychology
+Interest (psychology)
+Positive psychology
+Problem solving
+Hidden categories:
+Articles with short description
+Short description is different from Wikidata
+Articles containing suspected AI-generated texts from February 2026
+Wikipedia articles with style issues from August 2023
+All articles with style issues
+All articles with failed verification
+Articles with failed verification from October 2021
+All articles with unsourced statements
+Articles with unsourced statements from August 2023
+All articles with specifically marked weasel-worded phrases
+Articles with specifically marked weasel-worded phrases from August 2023
+CS1 German-language sources (de)
+Articles needing additional references from August 2023
+All articles needing additional references
+Webarchive template wayback links
+This page was last edited on 3 December 2026, at 20:36 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Flow (psychology)
+34 languages
+Add topic

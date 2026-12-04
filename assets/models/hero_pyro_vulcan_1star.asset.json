@@ -1,0 +1,243 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "hero_pyro_vulcan_1star",
+    "displayName": "Pyro Vulcan (1-Star Furnace Artillery Smith)",
+    "assetClass": "rigged_character",
+    "gameRole": "hero",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/heroes/hero_pyro_vulcan_1star.blend",
+    "exportedGlbPath": "public/assets/models/hero_pyro_vulcan_1star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "projectionType": "orthographic",
+    "requiredViewTier": "full_6_orthographic",
+    "sourceSheetPath": "assets/references/hero_pyro_vulcan/character_6view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_pyro_vulcan/crops/hero_pyro_vulcan_1star/ref_front.png",
+      "back": "assets/references/hero_pyro_vulcan/crops/hero_pyro_vulcan_1star/ref_back.png",
+      "left": "assets/references/hero_pyro_vulcan/crops/hero_pyro_vulcan_1star/ref_left.png",
+      "right": "assets/references/hero_pyro_vulcan/crops/hero_pyro_vulcan_1star/ref_right.png",
+      "side": null,
+      "top": "assets/references/hero_pyro_vulcan/crops/hero_pyro_vulcan_1star/ref_top.png",
+      "bottom": "assets/references/hero_pyro_vulcan/crops/hero_pyro_vulcan_1star/ref_bottom.png"
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 0.81,
+      "depth": 0.48,
+      "height": 1.5
+    },
+    "voxelGridSizeMeters": 0.03,
+    "voxelCount": 6200,
+    "triangleCount": 1538,
+    "triangleBudgetMax": 3200,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_hero_pyro_vulcan_1star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_Hero_PyroVulcan_1Star_Voxel",
+        "surfaceType": "matte",
+        "roughness": 0.8,
+        "metallic": 0.05,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Hero_PyroVulcan_1Star_Metal",
+        "surfaceType": "metal",
+        "roughness": 0.4,
+        "metallic": 0.68,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Hero_PyroVulcan_1Star_MagmaGlow",
+        "surfaceType": "emissive",
+        "roughness": 0.36,
+        "metallic": 0.04,
+        "emissiveHex": "#FF7416"
+      },
+      {
+        "name": "Mat_Hero_PyroVulcan_1Star_SolarCore",
+        "surfaceType": "emissive",
+        "roughness": 0.18,
+        "metallic": 0.02,
+        "emissiveHex": "#FFF6B8"
+      }
+    ]
+  },
+  "baseSkeleton": {
+    "armatureName": "Armature_Hero_PyroVulcan_1Star",
+    "requiredJoints": [
+      "root",
+      "pelvis",
+      "torso",
+      "head",
+      "leftArm",
+      "rightArm",
+      "weapon",
+      "leftLeg",
+      "rightLeg"
+    ],
+    "hierarchyEdges": [
+      "root->pelvis",
+      "pelvis->torso",
+      "pelvis->leftLeg",
+      "pelvis->rightLeg",
+      "torso->head",
+      "torso->leftArm",
+      "torso->rightArm",
+      "rightArm->weapon"
+    ],
+    "armatureTransformsApplied": true,
+    "skinnedMeshIdentityTransformAtArmatureOrigin": true
+  },
+  "riggingAndProps": {
+    "bindingMethod": "With Empty Groups",
+    "automaticWeightsForbidden": true,
+    "rigidWeightExactOne": true,
+    "limbAssignments": [
+      {
+        "partName": "pelvis",
+        "boneName": "pelvis",
+        "weight": 1.0
+      },
+      {
+        "partName": "torso",
+        "boneName": "torso",
+        "weight": 1.0
+      },
+      {
+        "partName": "head",
+        "boneName": "head",
+        "weight": 1.0
+      },
+      {
+        "partName": "leftArm",
+        "boneName": "leftArm",
+        "weight": 1.0
+      },
+      {
+        "partName": "rightArm",
+        "boneName": "rightArm",
+        "weight": 1.0
+      },
+      {
+        "partName": "leftLeg",
+        "boneName": "leftLeg",
+        "weight": 1.0
+      },
+      {
+        "partName": "rightLeg",
+        "boneName": "rightLeg",
+        "weight": 1.0
+      }
+    ],
+    "modularProps": []
+  },
+  "animationAndMoves": {
+    "discreteActions": [
+      {
+        "name": "action_idle",
+        "phase": "idle",
+        "frameStart": 1,
+        "frameEnd": 24,
+        "loop": true,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_windup",
+        "phase": "windup",
+        "frameStart": 1,
+        "frameEnd": 8,
+        "loop": false,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_strike",
+        "phase": "strike",
+        "frameStart": 1,
+        "frameEnd": 6,
+        "loop": false,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_recoil",
+        "phase": "recoil",
+        "frameStart": 1,
+        "frameEnd": 6,
+        "loop": false,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_recover",
+        "phase": "recover",
+        "frameStart": 1,
+        "frameEnd": 10,
+        "loop": false,
+        "slotTargetIdType": "OBJECT"
+      }
+    ],
+    "nlaMoves": [
+      {
+        "trackName": "move_idle",
+        "strips": [
+          "action_idle"
+        ]
+      },
+      {
+        "trackName": "move_basic_attack",
+        "strips": [
+          "action_windup",
+          "action_strike",
+          "action_recoil",
+          "action_recover"
+        ]
+      }
+    ],
+    "keyframeScopeTrsOrMorphOnly": true
+  },
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "SkinnedMesh",
+    "runtimeMoveSequencing": {
+      "owner": "Three.js AnimationMixer",
+      "oneMixerPerUnit": true,
+      "transitionMethod": "crossFadeTo"
+    },
+    "skinnedMeshCullingPolicy": "padded_bounding_sphere",
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

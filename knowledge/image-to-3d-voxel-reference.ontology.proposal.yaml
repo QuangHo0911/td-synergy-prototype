@@ -1,0 +1,31 @@
+# ontology.proposal.yaml: copy approved additions into knowledge/image-to-3d-voxel-reference/ontology.yaml only after owner approval
+pack:
+  root: knowledge/image-to-3d-voxel-reference
+  topic: "Image-to-3D Object Reference Views, Orthographic Setup & Reconstruction"
+  question: "Which object reference views, orthographic alignment rules, Blender viewport setups, and image-to-3D reconstruction methods are required to accurately build a 3D model from 2D object images?"
+  target_library: "Blender 5.3.0 (Image Empties & Orthographic Views) + Multi-View / Image-to-3D Reconstruction"
+  documents:
+    - { id: orthographic-turnaround-and-reference-views, object_type: guide, focus: "Required orthographic views (Front, Side, Back, Top, 3/4, Left/Right asymmetry), neutral pose rules, and avoiding perspective distortion in reference sheets" }
+    - { id: blender-reference-image-setup-and-alignment, object_type: guide, focus: "Loading, aligning, scaling, locking, and filtering Image Empties / Background Images in Blender 5.3+ orthographic viewports" }
+    - { id: single-image-vs-multiview-3d-reconstruction, object_type: comparison, focus: "Trade-offs and failure modes between manual orthographic modeling in Blender, multi-view photogrammetry, and single/multi-view AI image-to-3D reconstruction for clean game-ready voxel/low-poly assets" }
+
+object_types:
+  modeling-tool:
+    folder: entities
+    properties:
+      - { name: role, type: enum, values: [dcc-authoring, reconstruction-method, projection-standard] }
+
+link_types:
+  - { link_type: about, from: [sourced-document, claim], to: [entity, modeling-tool], cardinality: many-to-many }
+
+entities:
+  - { id: blender, object_type: modeling-tool, role: dcc-authoring }
+  - { id: orthographic-turnaround, object_type: modeling-tool, role: projection-standard }
+  - { id: image-to-3d-ai, object_type: modeling-tool, role: reconstruction-method }
+  - { id: photogrammetry, object_type: modeling-tool, role: reconstruction-method }
+
+rationale:
+  - modeling-tool entity type: Blender, Orthographic Turnaround standards, AI Image-to-3D, and Photogrammetry are shared across all 3 documents and compared directly; giving each one canonical entity id enables clean `about` links and filtering. Cost: uses `entities/` folder and requires a `role` enum on every `modeling-tool` object.
+  - role enum (dcc-authoring | reconstruction-method | projection-standard): lets agents filter by workflow role without free-text drift. Cost: fixed enum list.
+  - 3 focused documents: cleanly separates (1) which 2D reference views/angles are required, (2) how to set them up and align them in Blender 5.3+, and (3) when to use manual orthographic modeling vs photogrammetry vs AI image-to-3D so each document stays concise and independently reviewable.
+  - first-party source kind: kept in `source.kind` so a local headless Blender 5.3.0 (`bpy`) Image-Empty orthographic verification run can be promoted as an execution proof without counting as an independent web publisher.

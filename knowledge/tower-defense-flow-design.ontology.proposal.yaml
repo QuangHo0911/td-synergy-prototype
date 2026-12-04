@@ -1,0 +1,38 @@
+# ontology.proposal.yaml: copy to knowledge/tower-defense-flow-design/ontology.yaml only after owner approval
+pack:
+  root: knowledge/tower-defense-flow-design
+  topic: "Tower Defense Design Rules for Flow, Challenge, and Engagement"
+  question: "Which Tower Defense design rules—anchored in Csikszentmihalyi's Flow Channel (Skills vs. Challenges)—keep players engaged, challenged, and free of boredom or anxiety, and how should Synergy TD apply them across its 10 maps?"
+  documents:
+    - { id: flow-channel-and-dynamic-difficulty, object_type: concept, focus: "Csikszentmihalyi's Flow Channel (Skills vs Challenges, Boredom vs Anxiety, A1->A4 progression) and Jenova Chen's Flow in Games / player-modulated challenge" }
+    - { id: td-core-design-rules-and-interesting-decisions, object_type: guide, focus: "Core TD rules for engagement: interesting decisions, economy risk-reward (greed vs safety), counterplay diversity, spatial choke-point positioning, and anti-dominant-strategy rules" }
+    - { id: difficulty-curves-pacing-and-failure-modes, object_type: guide, focus: "Sawtooth wave pacing, telegraphing/next-wave preview, difficulty escalation across maps, and classic TD failure modes (snowball hopelessness, passive waiting, unreadable spikes)" }
+    - { id: synergy-td-flow-rules-and-map-application, object_type: decision-record, focus: "Applying verified Flow & TD design rules directly to Synergy TD's 3x4 Trait matrix, economy/interest loop, and 10-map 4-biome progression" }
+
+object_types:
+  design-framework:
+    folder: entities
+    properties:
+      - { name: family, type: enum, values: [psychology-model, design-theory, td-pattern] }
+
+link_types:
+  - { link_type: about, from: [sourced-document, claim], to: design-framework, cardinality: many-to-many }
+
+entities:
+  - { id: csikszentmihalyi-flow-channel, object_type: design-framework, family: psychology-model }
+  - { id: jenova-chen-game-flow, object_type: design-framework, family: design-theory }
+  - { id: interesting-decisions-framework, object_type: design-framework, family: design-theory }
+  - { id: td-counterplay-and-economy, object_type: design-framework, family: td-pattern }
+  - { id: sawtooth-pacing-curve, object_type: design-framework, family: td-pattern }
+
+applicability:
+  version_applicability: not_applicable
+  version_reason: "Game design theory and Tower Defense rules pack; not tied to a versioned software library."
+  execution_applicability: not_applicable
+  execution_reason: "Conceptual game design rules and psychology frameworks; verified via independent published sources rather than executable code benchmarks."
+
+rationale:
+  - design-framework entity type: Csikszentmihalyi's Flow Channel, Jenova Chen's Game Flow, Interesting Decisions, TD Counterplay/Economy, and Sawtooth Pacing are shared conceptual pillars across all 4 documents; each needs a canonical entity id linked via `about`.
+  - family enum: cleanly separates psychology-model vs design-theory vs td-pattern so agents can query theory vs actionable TD mechanics without free-text drift.
+  - 4 focused documents: separates Flow psychology, actionable TD mechanical rules, pacing/failure modes, and concrete Synergy TD application so each document stays concise, quotable, and independently reviewable.
+  - costs: adds 1 entity folder rule (`entities/`), 1 enum property (`family`) required on every `design-framework` object, and `about` links from documents/claims.

@@ -1,0 +1,111 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "vfx_volt_tesla_fx_1star",
+    "displayName": "Volt Tesla Impact FX 1\u2605 (EMP Arc-Field Burst)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "prop",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/vfx/vfx_volt_tesla_fx_1star.blend",
+    "exportedGlbPath": "public/assets/models/vfx_volt_tesla_fx_1star.glb",
+    "lastUpdated": "2026-12-04"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/hero_volt_tesla/effect_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/hero_volt_tesla/crops/vfx_volt_tesla_fx_1star/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/hero_volt_tesla/crops/vfx_volt_tesla_fx_1star/ref_side.png",
+      "top": "assets/references/hero_volt_tesla/crops/vfx_volt_tesla_fx_1star/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 1.6,
+      "depth": 1.48,
+      "height": 0.56
+    },
+    "voxelGridSizeMeters": 0.04,
+    "voxelCount": 704,
+    "triangleCount": 2592,
+    "triangleBudgetMax": 4000,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_vfx_volt_tesla_fx_1star.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_vfx_volt_tesla_fx_1star_RimObsidian",
+        "surfaceType": "matte",
+        "roughness": 0.72,
+        "metallic": 0.15,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_vfx_volt_tesla_fx_1star_VioletEnergy",
+        "surfaceType": "emissive",
+        "roughness": 0.32,
+        "metallic": 0.0,
+        "emissiveHex": "#9C66FF"
+      },
+      {
+        "name": "Mat_vfx_volt_tesla_fx_1star_VoltAmber",
+        "surfaceType": "emissive",
+        "roughness": 0.26,
+        "metallic": 0.0,
+        "emissiveHex": "#FFE036"
+      },
+      {
+        "name": "Mat_vfx_volt_tesla_fx_1star_CoreWhite",
+        "surfaceType": "emissive",
+        "roughness": 0.14,
+        "metallic": 0.0,
+        "emissiveHex": "#FFFFEC"
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

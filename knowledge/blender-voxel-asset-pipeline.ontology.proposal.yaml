@@ -1,0 +1,31 @@
+# ontology.proposal.yaml: copy approved additions into knowledge/blender-voxel-asset-pipeline/ontology.yaml only after owner approval
+pack:
+  root: knowledge/blender-voxel-asset-pipeline
+  topic: "Blender 3D Voxel Asset, Material, Rigging & Move-Sequence Pipeline"
+  question: "How should Synergy TD author, shade, rig, sequence multi-action Moves, and export 3D Voxel game assets from Blender 5.3+ to Three.js / WebGL2 via glTF 2.0?"
+  target_library: "Blender 5.3.0 + glTF 2.0 (.glb) -> Three.js r187 / WebGL2"
+  documents:
+    - { id: voxel-3d-modeling-and-topology, object_type: guide, focus: "Voxel scale, pivot origins, clean game-ready topology, hard edges, and transform freeze in Blender" }
+    - { id: voxel-textures-materials-look-and-feel, object_type: guide, focus: "Principled BSDF look-and-feel, palette textures with Closest/Nearest interpolation, and glTF 2.0 PBR material fidelity" }
+    - { id: voxel-armature-rigging-and-animation, object_type: guide, focus: "Armature bone hierarchy, rigid voxel bone-parenting vs skinning weights, and Blender Action authoring" }
+    - { id: move-sequence-nla-and-gltf-export, object_type: decision-record, focus: "Composing a Move as a sequence of discrete Actions via Blender Actions / NLA tracks and exporting to glTF 2.0 (.glb) for Three.js" }
+
+object_types:
+  pipeline-tool:
+    folder: entities
+    properties:
+      - { name: role, type: enum, values: [dcc-authoring, interchange-format, runtime-engine] }
+
+link_types:
+  - { link_type: about, from: [sourced-document, claim], to: [entity, pipeline-tool], cardinality: many-to-many }
+
+entities:
+  - { id: blender, object_type: pipeline-tool, role: dcc-authoring }
+  - { id: gltf-2, object_type: pipeline-tool, role: interchange-format }
+  - { id: three-js, object_type: pipeline-tool, role: runtime-engine }
+
+rationale:
+  - pipeline-tool entity type: Blender, glTF 2.0, and Three.js are shared across all 4 documents; giving each one canonical entity id enables clean `about` links and filtering. Cost: shares `entities/` folder and requires a `role` enum value on every `pipeline-tool` object.
+  - role enum (dcc-authoring | interchange-format | runtime-engine): lets agents query by pipeline stage without free-text drift. Cost: fixed enum list.
+  - 4 focused documents: cleanly separates (1) Voxel modeling/topology, (2) Texture/Material look-and-feel, (3) Armature rigging & animation, and (4) Move = sequence of Actions + glTF 2.0 export so each doc stays concise and independently reviewable.
+  - first-party source kind: retained in `source.kind` so local headless Blender 5.3.0 (`bpy`) verification runs can be promoted cleanly as execution proofs without counting as independent web publishers.

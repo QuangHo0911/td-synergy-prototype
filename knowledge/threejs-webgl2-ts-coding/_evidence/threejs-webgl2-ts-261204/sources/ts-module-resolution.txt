@@ -1,0 +1,66 @@
+Source-URL: https://www.typescriptlang.org/tsconfig/moduleResolution.html
+Fetched: 2026-12-04T03:35:11+00:00
+
+Skip to main content
+TypeScript
+Download
+Docs
+Handbook
+Community
+Playground
+Tools
+in En
+TSConfig
+moduleResolution
+Specify the module resolution strategy:
+'node16' or 'nodenext' for modern versions of Node.js. Node.js v12 and later supports both ECMAScript imports and CommonJS require, which resolve using different algorithms. These moduleResolution values, when combined with the corresponding module values, picks the right algorithm for each resolution based on whether Node.js will see an import or require in the output JavaScript code.
+'node10' (previously called 'node') for Node.js versions older than v10, which only support CommonJS require. You probably won’t need to use node10 in modern code.
+'bundler' for use with bundlers. Like node16 and nodenext, this mode supports package.json "imports" and "exports", but unlike the Node.js resolution modes, bundler never requires file extensions on relative paths in imports.
+'classic' was used in TypeScript before the release of 1.6. classic should not be used.
+There are reference pages explaining the theory behind TypeScript’s module resolution and the details of each option.
+Customize
+Site Colours:
+SystemAlways LightAlways Dark
+Code Font:
+CascadiaCascadia (ligatures)ConsolasDank MonoFira CodeJetBrains MonoOpenDyslexicSF MonoSource Code Pro
+Popular Documentation Pages
+Everyday Types
+All of the common types in TypeScript
+Creating Types from Types
+Techniques to make more elegant types
+More on Functions
+How to provide types to functions in JavaScript
+More on Objects
+How to provide a type shape to JavaScript objects
+Narrowing
+How TypeScript infers types based on runtime behavior
+Variable Declarations
+How to create and type JavaScript variables
+TypeScript in 5 minutes
+An overview of building a TypeScript web app
+TSConfig Options
+All the configuration options for a project
+Classes
+How to provide types to JavaScript ES6 classes
+Made with ♥ in Redmond, Boston, SF & Dublin
+© 2012-2026 Microsoft
+PrivacyTerms of Use
+Using TypeScript
+Get Started
+Download
+Community
+Playground
+TSConfig Ref
+Code Samples
+Why TypeScript
+Design
+Community
+Get Help
+Blog
+GitHub Repo
+Community Chat
+@TypeScript
+Mastodon
+Stack Overflow
+Web Repo
+MSG
