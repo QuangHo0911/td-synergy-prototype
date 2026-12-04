@@ -5,13 +5,16 @@ import type {
   GameSnapshot,
   HeroConfig,
   OriginId,
+  StarLevel,
   SynergyModifiers,
   Vec2,
 } from '../core/types';
 import { ENEMIES } from '../data/enemies.data';
 import { HERO_MAP } from '../data/heroes.data';
+import { getHeroModelBundle } from '../data/heroModels.data';
 import { computeEffectiveHeroStats } from '../systems/SynergySystem';
 import { ActionSequencer, BASIC_ATTACK_MOVE } from './ActionSequencer';
+import { HeroGltfController, VoxelAssetLibrary } from './VoxelAssetLibrary';
 import { VoxelRig } from './VoxelRig';
 import { WebGL2Engine } from './WebGL2Engine';
 
@@ -19,15 +22,20 @@ const WORLD_SCALE = 0.02;
 
 interface RenderedHero {
   uid: string;
+  heroId: string;
   slotIndex: number;
   mapX: number;
   mapY: number;
-  rig: VoxelRig;
-  sequencer: ActionSequencer;
+  anchor: THREE.Group;
+  rankRing: THREE.Mesh | null;
+  fallbackRig: VoxelRig | null;
+  sequencer: ActionSequencer | null;
+  gltf: HeroGltfController | null;
+  loadToken: number;
   attackCooldown: number;
   shotCounter: number;
   wardenPulseTimer: number;
-  star: number;
+  star: StarLevel;
 }
 
 interface ActiveEnemy {
@@ -66,11 +74,13 @@ interface ActiveProjectile {
   y: number;
   vx: number;
   vy: number;
+  flightY: number;
   speed: number;
   target: ActiveEnemy | null;
   targetX: number;
   targetY: number;
   sourceHeroCfg: HeroConfig;
+  sourceStar: StarLevel;
   damage: number;
   isCrit: boolean;
   armorPenetration: number;
@@ -79,7 +89,8 @@ interface ActiveProjectile {
   hitEnemyIds: Set<number>;
   triggersArtilleryStun: boolean;
   triggersVoltChain: boolean;
-  mesh: THREE.Mesh;
+  obj: THREE.Object3D;
+  ownsResources: boolean;
 }
 
 interface ActiveVfx {
@@ -87,6 +98,9 @@ interface ActiveVfx {
   life: number;
   maxLife: number;
   growSpeed: number;
+  baseScale: number;
+  kind: 'ring' | 'line' | 'glb';
+  ownsResources: boolean;
 }
 
 interface SpawnQueueItem {
@@ -118,6 +132,7 @@ export class VoxelStage {
 
   private slotMeshes: THREE.Mesh[] = [];
   private rangeRingMesh: THREE.Mesh | null = null;
+  private readonly assets = new VoxelAssetLibrary();
   private readonly heroVisuals = new Map<string, RenderedHero>();
 
   private enemies: ActiveEnemy[] = [];
@@ -159,6 +174,7 @@ export class VoxelStage {
     this.unsubscribers.push(
       this.gameState.events.on('state:changed', (snap) => {
         this.snapshot = snap;
+        this.preloadActiveRosterModels();
         this.syncHeroes();
         this.updateSlotPadVisuals();
         this.updateRangeRing();
@@ -170,6 +186,7 @@ export class VoxelStage {
       }),
       this.gameState.events.on('game:reset', () => {
         this.clearCombatEntities();
+        this.preloadActiveRosterModels();
         this.syncHeroes();
         this.updateSlotPadVisuals();
         this.updateRangeRing();
@@ -178,6 +195,7 @@ export class VoxelStage {
         this.beginWaveSpawning(waveNumber);
       }),
       this.gameState.events.on('hero:merged', ({ hero }) => {
+        this.assets.preloadHeroTier(hero.heroId, hero.star);
         if (hero.location === 'board') {
           const slot = this.gameState.map.buildSlots[hero.slotIndex];
           if (slot) {
@@ -187,6 +205,7 @@ export class VoxelStage {
       }),
     );
 
+    this.preloadActiveRosterModels();
     this.syncHeroes();
     this.updateSlotPadVisuals();
     this.engine.renderer.setAnimationLoop(this.tick);
@@ -202,8 +221,8 @@ export class VoxelStage {
   }
 
   private setupLights(): void {
-    const hemi = new THREE.HemisphereLight(0xdbeafe, 0x1e293b, 0.95);
-    const dir = new THREE.DirectionalLight(0xfffbeb, 1.35);
+    const hemi = new THREE.HemisphereLight(0xe0f2fe, 0x1e293b, 1.15);
+    const dir = new THREE.DirectionalLight(0xfffbeb, 1.45);
     dir.position.set(10, 18, 12);
     dir.castShadow = true;
     dir.shadow.mapSize.set(1024, 1024);
@@ -213,7 +232,9 @@ export class VoxelStage {
     dir.shadow.camera.right = 14;
     dir.shadow.camera.top = 12;
     dir.shadow.camera.bottom = -12;
-    this.engine.scene.add(hemi, dir);
+    const rim = new THREE.DirectionalLight(0x93c5fd, 0.45);
+    rim.position.set(-12, 12, -10);
+    this.engine.scene.add(hemi, dir, rim);
   }
 
   private rebuildMapGeometry(): void {
@@ -416,15 +437,75 @@ export class VoxelStage {
     this.rangeRingMesh = ring;
   }
 
+  private disposeHeroVisual(visual: RenderedHero): void {
+    visual.loadToken += 1;
+    if (visual.gltf) {
+      visual.anchor.remove(visual.gltf.root);
+      visual.gltf.dispose();
+      visual.gltf = null;
+    }
+    if (visual.fallbackRig) {
+      visual.anchor.remove(visual.fallbackRig.root);
+      WebGL2Engine.disposeObject3D(visual.fallbackRig.root);
+      visual.fallbackRig = null;
+      visual.sequencer = null;
+    }
+    if (visual.rankRing) {
+      visual.anchor.remove(visual.rankRing);
+      WebGL2Engine.disposeObject3D(visual.rankRing);
+      visual.rankRing = null;
+    }
+    this.heroesGroup.remove(visual.anchor);
+  }
+
   private clearHeroVisuals(): void {
     for (const visual of this.heroVisuals.values()) {
-      this.heroesGroup.remove(visual.rig.root);
-      WebGL2Engine.disposeObject3D(visual.rig.root);
+      this.disposeHeroVisual(visual);
     }
     this.heroVisuals.clear();
   }
 
-  private createHeroRig(heroId: string, star: 1 | 2 | 3): VoxelRig {
+  private preloadActiveRosterModels(): void {
+    const ownedCounts = new Map<string, number>();
+
+    for (const offer of this.snapshot.shop) {
+      if (offer.heroId) {
+        this.assets.preloadHeroTier(offer.heroId, 1);
+      }
+    }
+
+    const owned = [...this.snapshot.bench, ...this.snapshot.board];
+    for (const hero of owned) {
+      if (!hero) continue;
+      this.assets.preloadHeroTier(hero.heroId, hero.star);
+      const key = `${hero.heroId}:${hero.star}`;
+      const nextCount = (ownedCounts.get(key) ?? 0) + 1;
+      ownedCounts.set(key, nextCount);
+      // Proactively warm the next star tier when the player holds 2 copies (about to auto-merge)
+      if (nextCount >= 2 && hero.star < 3) {
+        this.assets.preloadHeroTier(hero.heroId, (hero.star + 1) as StarLevel);
+      }
+    }
+  }
+
+  private createRankRing(star: StarLevel): THREE.Mesh | null {
+    if (star === 1) return null;
+    const isThree = star === 3;
+    const ring = new THREE.Mesh(
+      new THREE.RingGeometry(isThree ? 0.46 : 0.43, isThree ? 0.56 : 0.51, isThree ? 6 : 24),
+      new THREE.MeshBasicMaterial({
+        color: isThree ? 0xfacc15 : 0x93c5fd,
+        side: THREE.DoubleSide,
+        transparent: true,
+        opacity: isThree ? 0.85 : 0.72,
+      }),
+    );
+    ring.rotation.x = -Math.PI / 2;
+    ring.position.y = 0.025;
+    return ring;
+  }
+
+  private createHeroRig(heroId: string, star: StarLevel): VoxelRig {
     const def = HERO_MAP[heroId];
     const primary =
       def?.origin === 'pyro' ? 0xef4444 : def?.origin === 'frost' ? 0x38bdf8 : 0xfacc15;
@@ -434,6 +515,33 @@ export class VoxelStage {
       { primary, secondary: 0x1e293b, accent },
       { star, heroClass: def?.heroClass ?? 'marksman' },
     );
+  }
+
+  private loadHeroGltfModel(visual: RenderedHero, heroId: string, star: StarLevel): void {
+    const token = ++visual.loadToken;
+    this.assets.preloadHeroTier(heroId, star);
+
+    void this.assets.instantiateCharacter(heroId, star).then((ctrl) => {
+      if (!ctrl) return;
+      if (visual.loadToken !== token || this.heroVisuals.get(visual.uid) !== visual) {
+        ctrl.dispose();
+        return;
+      }
+
+      if (visual.gltf) {
+        visual.anchor.remove(visual.gltf.root);
+        visual.gltf.dispose();
+      }
+      if (visual.fallbackRig) {
+        visual.anchor.remove(visual.fallbackRig.root);
+        WebGL2Engine.disposeObject3D(visual.fallbackRig.root);
+        visual.fallbackRig = null;
+        visual.sequencer = null;
+      }
+
+      visual.gltf = ctrl;
+      visual.anchor.add(ctrl.root);
+    });
   }
 
   private syncHeroes(): void {
@@ -447,44 +555,62 @@ export class VoxelStage {
       activeIds.add(hero.uid);
       let visual = this.heroVisuals.get(hero.uid);
       if (!visual) {
-        const rig = this.createHeroRig(hero.heroId, hero.star);
-        const sequencer = new ActionSequencer(rig);
-        this.heroesGroup.add(rig.root);
+        const anchor = new THREE.Group();
+        const fallbackRig = this.createHeroRig(hero.heroId, hero.star);
+        const sequencer = new ActionSequencer(fallbackRig);
+        const rankRing = this.createRankRing(hero.star);
+        anchor.add(fallbackRig.root);
+        if (rankRing) anchor.add(rankRing);
+        this.heroesGroup.add(anchor);
+
         visual = {
           uid: hero.uid,
+          heroId: hero.heroId,
           slotIndex,
           mapX: slot.x,
           mapY: slot.y,
-          rig,
+          anchor,
+          rankRing,
+          fallbackRig,
           sequencer,
+          gltf: null,
+          loadToken: 0,
           attackCooldown: 0,
           shotCounter: 0,
           wardenPulseTimer: 2.5,
           star: hero.star,
         };
         this.heroVisuals.set(hero.uid, visual);
+        this.loadHeroGltfModel(visual, hero.heroId, hero.star);
       } else if (visual.star !== hero.star) {
-        // Swap to the upgraded star tier's distinct Voxel form while preserving constant 1.0x size
-        const prevRotY = visual.rig.root.rotation.y;
-        this.heroesGroup.remove(visual.rig.root);
-        WebGL2Engine.disposeObject3D(visual.rig.root);
-
-        const nextRig = this.createHeroRig(hero.heroId, hero.star);
-        nextRig.root.rotation.y = prevRotY;
-        this.heroesGroup.add(nextRig.root);
-        visual.rig = nextRig;
-        visual.sequencer = new ActionSequencer(nextRig);
+        // Upgrade seamlessly to the new star tier's distinct 3D Voxel GLB model
         visual.star = hero.star;
+        if (visual.rankRing) {
+          visual.anchor.remove(visual.rankRing);
+          WebGL2Engine.disposeObject3D(visual.rankRing);
+        }
+        visual.rankRing = this.createRankRing(hero.star);
+        if (visual.rankRing) visual.anchor.add(visual.rankRing);
+
+        if (!visual.gltf && visual.fallbackRig) {
+          visual.anchor.remove(visual.fallbackRig.root);
+          WebGL2Engine.disposeObject3D(visual.fallbackRig.root);
+          const nextFallback = this.createHeroRig(hero.heroId, hero.star);
+          visual.fallbackRig = nextFallback;
+          visual.sequencer = new ActionSequencer(nextFallback);
+          visual.anchor.add(nextFallback.root);
+        }
+
+        this.loadHeroGltfModel(visual, hero.heroId, hero.star);
       }
 
       const pos = this.mapToWorld(slot.x, slot.y);
-      visual.rig.root.position.set(pos.x, 0.16, pos.z);
+      visual.anchor.position.set(pos.x, 0.16, pos.z);
     });
 
     for (const [uid, visual] of this.heroVisuals.entries()) {
       if (!activeIds.has(uid)) {
-        this.heroesGroup.remove(visual.rig.root);
-        WebGL2Engine.disposeObject3D(visual.rig.root);
+        this.disposeHeroVisual(visual);
         this.heroVisuals.delete(uid);
       }
     }
@@ -540,6 +666,21 @@ export class VoxelStage {
     for (const geo of geometries) geo.dispose();
   }
 
+  private disposeProjectileVisual(p: ActiveProjectile): void {
+    this.combatGroup.remove(p.obj);
+    if (p.ownsResources && p.obj instanceof THREE.Mesh) {
+      const mats = Array.isArray(p.obj.material) ? p.obj.material : [p.obj.material];
+      for (const m of mats) m.dispose();
+    }
+  }
+
+  private disposeVfxVisual(v: ActiveVfx): void {
+    this.vfxGroup.remove(v.obj);
+    if (v.ownsResources) {
+      WebGL2Engine.disposeObject3D(v.obj);
+    }
+  }
+
   private clearCombatEntities(): void {
     for (const e of this.enemies) {
       this.combatGroup.remove(e.group);
@@ -548,14 +689,12 @@ export class VoxelStage {
     this.enemies = [];
 
     for (const p of this.projectiles) {
-      this.combatGroup.remove(p.mesh);
-      (p.mesh.material as THREE.Material).dispose();
+      this.disposeProjectileVisual(p);
     }
     this.projectiles = [];
 
     for (const v of this.vfxList) {
-      this.vfxGroup.remove(v.obj);
-      WebGL2Engine.disposeObject3D(v.obj);
+      this.disposeVfxVisual(v);
     }
     this.vfxList = [];
 
@@ -801,11 +940,15 @@ export class VoxelStage {
       rt.attackCooldown = 1 / stats.attackSpeed;
       rt.shotCounter += 1;
 
-      // Turn hero rig toward target & trigger attack Move
+      // Turn hero toward target & trigger attack Move (Blender GLB AnimationMixer or fallback sequencer)
       const hWorld = this.mapToWorld(rt.mapX, rt.mapY);
       const tWorld = this.mapToWorld(bestTarget.x, bestTarget.y);
-      rt.rig.root.rotation.y = Math.atan2(tWorld.x - hWorld.x, tWorld.z - hWorld.z);
-      rt.sequencer.play(BASIC_ATTACK_MOVE);
+      rt.anchor.rotation.y = Math.atan2(tWorld.x - hWorld.x, tWorld.z - hWorld.z);
+      if (rt.gltf) {
+        rt.gltf.playAttack(stats.attackSpeed);
+      } else {
+        rt.sequencer?.play(BASIC_ATTACK_MOVE);
+      }
 
       const isCrit = stats.critChance > 0 && Math.random() < stats.critChance;
       const finalDmg = Math.round(stats.damage * (isCrit ? stats.critMultiplier : 1));
@@ -815,22 +958,40 @@ export class VoxelStage {
         cfg.origin === 'volt' && mods.voltTier >= 2 && rt.shotCounter % 3 === 0;
 
       const angle = Math.atan2(bestTarget.y - rt.mapY, bestTarget.x - rt.mapX);
-      const projMat = new THREE.MeshBasicMaterial({ color: isCrit ? 0xfef08a : cfg.color });
-      const mesh = new THREE.Mesh(this.projGeo, projMat);
-      mesh.position.set(hWorld.x, 0.72, hWorld.z);
-      if (cfg.heroClass === 'artillery') mesh.scale.setScalar(1.45);
-      this.combatGroup.add(mesh);
+      const vx = Math.cos(angle) * cfg.projectileSpeed;
+      const vy = Math.sin(angle) * cfg.projectileSpeed;
+      const flightY = cfg.heroClass === 'warden' ? 0.2 : 0.72;
+
+      const glbProj = this.assets.instantiateProjectileSync(cfg.id, hero.star);
+      let obj: THREE.Object3D;
+      let ownsResources = false;
+      if (glbProj) {
+        obj = glbProj;
+        if (isCrit) obj.scale.multiplyScalar(1.16);
+      } else {
+        const projMat = new THREE.MeshBasicMaterial({ color: isCrit ? 0xfef08a : cfg.color });
+        const fallbackMesh = new THREE.Mesh(this.projGeo, projMat);
+        if (cfg.heroClass === 'artillery') fallbackMesh.scale.setScalar(1.45);
+        obj = fallbackMesh;
+        ownsResources = true;
+      }
+
+      obj.position.set(hWorld.x, flightY, hWorld.z);
+      obj.rotation.y = Math.atan2(vx, vy);
+      this.combatGroup.add(obj);
 
       this.projectiles.push({
         x: rt.mapX,
         y: rt.mapY,
-        vx: Math.cos(angle) * cfg.projectileSpeed,
-        vy: Math.sin(angle) * cfg.projectileSpeed,
+        vx,
+        vy,
+        flightY,
         speed: cfg.projectileSpeed,
         target: bestTarget,
         targetX: bestTarget.x,
         targetY: bestTarget.y,
         sourceHeroCfg: cfg,
+        sourceStar: hero.star,
         damage: finalDmg,
         isCrit,
         armorPenetration: isCrit ? stats.armorPenetration : 0,
@@ -839,7 +1000,8 @@ export class VoxelStage {
         hitEnemyIds: new Set<number>(),
         triggersArtilleryStun,
         triggersVoltChain,
-        mesh,
+        obj,
+        ownsResources,
       });
     }
   }
@@ -859,7 +1021,8 @@ export class VoxelStage {
       p.x += p.vx * dtSec;
       p.y += p.vy * dtSec;
       const wPos = this.mapToWorld(p.x, p.y);
-      p.mesh.position.set(wPos.x, 0.72, wPos.z);
+      p.obj.position.set(wPos.x, p.flightY, wPos.z);
+      p.obj.rotation.y = Math.atan2(p.vx, p.vy);
 
       if (
         p.x < -50 ||
@@ -867,8 +1030,7 @@ export class VoxelStage {
         p.y < -50 ||
         p.y > this.gameState.map.height + 50
       ) {
-        this.combatGroup.remove(p.mesh);
-        (p.mesh.material as THREE.Material).dispose();
+        this.disposeProjectileVisual(p);
         this.projectiles.splice(i, 1);
         continue;
       }
@@ -894,8 +1056,7 @@ export class VoxelStage {
         this.resolveProjectileImpact(p, hitEnemy);
         p.pierceLeft -= 1;
         if (p.pierceLeft <= 0) {
-          this.combatGroup.remove(p.mesh);
-          (p.mesh.material as THREE.Material).dispose();
+          this.disposeProjectileVisual(p);
           this.projectiles.splice(i, 1);
         } else {
           p.target = null;
@@ -906,8 +1067,7 @@ export class VoxelStage {
         Math.hypot(p.x - p.targetX, p.y - p.targetY) <= 14
       ) {
         if (p.splashRadius > 0) this.applySplashDamage(p, p.targetX, p.targetY);
-        this.combatGroup.remove(p.mesh);
-        (p.mesh.material as THREE.Material).dispose();
+        this.disposeProjectileVisual(p);
         this.projectiles.splice(i, 1);
       }
     }
@@ -915,9 +1075,11 @@ export class VoxelStage {
 
   private resolveProjectileImpact(p: ActiveProjectile, primary: ActiveEnemy): void {
     const mods = this.snapshot.synergyModifiers;
+    const impactYaw = Math.atan2(p.vx, p.vy);
     if (p.splashRadius > 0) {
-      this.applySplashDamage(p, primary.x, primary.y);
+      this.applySplashDamage(p, primary.x, primary.y, impactYaw);
     } else {
+      this.spawnHeroImpactFx(p.sourceHeroCfg, p.sourceStar, primary.x, primary.y, 0, impactYaw);
       this.applyDamage(
         primary,
         p.damage,
@@ -933,9 +1095,14 @@ export class VoxelStage {
     }
   }
 
-  private applySplashDamage(p: ActiveProjectile, cx: number, cy: number): void {
+  private applySplashDamage(
+    p: ActiveProjectile,
+    cx: number,
+    cy: number,
+    impactYaw?: number,
+  ): void {
     const mods = this.snapshot.synergyModifiers;
-    this.spawnPulseRing(cx, cy, p.splashRadius, p.sourceHeroCfg.color);
+    this.spawnHeroImpactFx(p.sourceHeroCfg, p.sourceStar, cx, cy, p.splashRadius, impactYaw);
     for (const e of this.enemies) {
       if (e.dead) continue;
       if (Math.hypot(cx - e.x, cy - e.y) <= p.splashRadius + e.radius) {
@@ -999,7 +1166,15 @@ export class VoxelStage {
       const lineMat = new THREE.LineBasicMaterial({ color: 0xfef08a, transparent: true, opacity: 1 });
       const line = new THREE.Line(lineGeo, lineMat);
       this.vfxGroup.add(line);
-      this.vfxList.push({ obj: line, life: 0.18, maxLife: 0.18, growSpeed: 0 });
+      this.vfxList.push({
+        obj: line,
+        life: 0.18,
+        maxLife: 0.18,
+        growSpeed: 0,
+        baseScale: 1,
+        kind: 'line',
+        ownsResources: true,
+      });
     }
   }
 
@@ -1050,6 +1225,46 @@ export class VoxelStage {
     }
   }
 
+  private spawnHeroImpactFx(
+    heroCfg: HeroConfig,
+    star: StarLevel,
+    mapX: number,
+    mapY: number,
+    splashRadiusPx: number,
+    yaw?: number,
+  ): void {
+    const glbFx = this.assets.instantiateFxSync(heroCfg.id, star);
+    const bundle = getHeroModelBundle(heroCfg.id, star);
+    if (!glbFx || !bundle) {
+      if (splashRadiusPx > 0) {
+        this.spawnPulseRing(mapX, mapY, splashRadiusPx, heroCfg.color);
+      }
+      return;
+    }
+
+    const pos = this.mapToWorld(mapX, mapY);
+    const baseScale =
+      splashRadiusPx > 0
+        ? Math.max(bundle.fxBaseScale, splashRadiusPx * WORLD_SCALE * 0.92)
+        : bundle.fxBaseScale;
+
+    glbFx.position.set(pos.x, 0.12, pos.z);
+    glbFx.rotation.y = yaw ?? Math.random() * Math.PI * 2;
+    glbFx.scale.setScalar(baseScale * 0.35);
+    this.vfxGroup.add(glbFx);
+
+    const duration = splashRadiusPx > 0 ? 0.44 : 0.34;
+    this.vfxList.push({
+      obj: glbFx,
+      life: duration,
+      maxLife: duration,
+      growSpeed: 0,
+      baseScale,
+      kind: 'glb',
+      ownsResources: false,
+    });
+  }
+
   private spawnPulseRing(mapX: number, mapY: number, radiusPx: number, color: number): void {
     const r = Math.max(0.25, radiusPx * WORLD_SCALE);
     const ring = new THREE.Mesh(
@@ -1065,7 +1280,15 @@ export class VoxelStage {
     ring.rotation.x = -Math.PI / 2;
     ring.position.set(pos.x, 0.2, pos.z);
     this.vfxGroup.add(ring);
-    this.vfxList.push({ obj: ring, life: 0.24, maxLife: 0.24, growSpeed: 0.8 });
+    this.vfxList.push({
+      obj: ring,
+      life: 0.24,
+      maxLife: 0.24,
+      growSpeed: 0.8,
+      baseScale: 1,
+      kind: 'ring',
+      ownsResources: true,
+    });
   }
 
   private updateVfx(dtSec: number): void {
@@ -1073,9 +1296,22 @@ export class VoxelStage {
       const v = this.vfxList[i];
       v.life -= dtSec;
       if (v.life <= 0) {
-        this.vfxGroup.remove(v.obj);
-        WebGL2Engine.disposeObject3D(v.obj);
+        this.disposeVfxVisual(v);
         this.vfxList.splice(i, 1);
+      } else if (v.kind === 'glb') {
+        const progress = 1 - v.life / v.maxLife;
+        let scaleFactor: number;
+        if (progress < 0.22) {
+          // Crisp pop-in burst
+          scaleFactor = 0.35 + (progress / 0.22) * 0.73;
+        } else if (progress < 0.68) {
+          // Hold peak impact silhouette
+          scaleFactor = 1.08 - ((progress - 0.22) / 0.46) * 0.08;
+        } else {
+          // Clean shrink-out dissolve (no shared material mutation!)
+          scaleFactor = Math.max(0.05, 1.0 - ((progress - 0.68) / 0.32) * 0.95);
+        }
+        v.obj.scale.setScalar(v.baseScale * scaleFactor);
       } else {
         const ratio = v.life / v.maxLife;
         if (v.growSpeed > 0) v.obj.scale.addScalar(v.growSpeed * dtSec);
@@ -1130,7 +1366,11 @@ export class VoxelStage {
     const dtSec = rawDt * speed;
 
     for (const visual of this.heroVisuals.values()) {
-      visual.sequencer.update(rawDt, speed);
+      if (visual.gltf) {
+        visual.gltf.update(rawDt, speed);
+      } else if (visual.sequencer) {
+        visual.sequencer.update(rawDt, speed);
+      }
     }
 
     if (this.snapshot.phase === 'COMBAT') {
@@ -1150,8 +1390,7 @@ export class VoxelStage {
         this.enemies.length === 0
       ) {
         for (const p of this.projectiles) {
-          this.combatGroup.remove(p.mesh);
-          (p.mesh.material as THREE.Material).dispose();
+          this.disposeProjectileVisual(p);
         }
         this.projectiles = [];
         this.gameState.completeWave();
@@ -1166,6 +1405,9 @@ export class VoxelStage {
     for (const unsub of this.unsubscribers) unsub();
     this.unsubscribers = [];
     this.engine.canvas.removeEventListener('pointerdown', this.onPointerDown);
+    this.clearCombatEntities();
+    this.clearHeroVisuals();
+    this.assets.dispose();
     this.projGeo.dispose();
     this.hpBgGeo.dispose();
     this.hpFillGeo.dispose();

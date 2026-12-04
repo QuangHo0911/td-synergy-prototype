@@ -1,8 +1,12 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { EventBus } from '../core/EventBus';
 import { GameState } from '../core/GameState';
 import type { HeroInstance } from '../core/types';
 import { ECONOMY_CONFIG } from '../data/economy.data';
+import { HEROES } from '../data/heroes.data';
+import { ALL_HERO_MODEL_ASSET_IDS, ALL_HERO_MODEL_BUNDLES, getHeroModelBundle } from '../data/heroModels.data';
 import { MAP_1 } from '../data/maps/map1.data';
 import { ALL_MAPS, BOOST_ATTACK_SPEED, BOOST_DAMAGE, BOOST_RANGE, getMapByNumber } from '../data/maps/maps.data';
 import { calculateInterest, calculateSellValue } from './EconomySystem';
@@ -285,5 +289,28 @@ describe('10-Map Progression, Special Boost Slots & SaveSystem', () => {
     expect(rig3.formName).toBe('ascended');
     expect(countMeshes(rig2)).toBeGreaterThan(countMeshes(rig1));
     expect(countMeshes(rig3)).toBeGreaterThan(countMeshes(rig2));
+  });
+
+  it('maps all 12 heroes × 3 star tiers (108 GLB models) to valid binary glTF 2.0 files on disk', () => {
+    expect(ALL_HERO_MODEL_BUNDLES).toHaveLength(HEROES.length * 3);
+    expect(new Set(ALL_HERO_MODEL_ASSET_IDS).size).toBe(108);
+
+    const modelsDir = path.resolve(process.cwd(), 'public/assets/models');
+    for (const hero of HEROES) {
+      for (const star of [1, 2, 3] as const) {
+        const bundle = getHeroModelBundle(hero.id, star);
+        expect(bundle).toBeDefined();
+        expect(bundle!.characterScale).toBe(1.0);
+
+        for (const assetId of [bundle!.characterAssetId, bundle!.projectileAssetId, bundle!.fxAssetId]) {
+          const filePath = path.join(modelsDir, `${assetId}.glb`);
+          expect(fs.existsSync(filePath), `Missing GLB: ${filePath}`).toBe(true);
+          const header = fs.readFileSync(filePath).subarray(0, 8);
+          // glTF 2.0 binary magic 'glTF' (0x46546C67) and version 2
+          expect(header.readUInt32LE(0)).toBe(0x46546c67);
+          expect(header.readUInt32LE(4)).toBe(2);
+        }
+      }
+    }
   });
 });
