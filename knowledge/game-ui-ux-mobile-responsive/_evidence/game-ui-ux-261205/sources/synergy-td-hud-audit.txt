@@ -1,0 +1,10 @@
+Command: node scripts/audit_ui_responsive.mjs
+Exit: 0
+Ran: 2026-12-05T07:01:42+00:00
+
+=== SYNERGY TD RESPONSIVE UI/UX STATIC AUDIT ===
+Audit Summary: Synergy TD currently passes 0 of 8 mobile-first responsive HUD checks across index.html, src/style.css, src/ui/HudController.ts, and src/render/VoxelStage.ts.
+Viewport & Safe Area: index.html defines viewport "width=device-width, initial-scale=1.0" without viewport-fit=cover, and src/style.css uses height: 100vh on #app with 0 dynamic viewport units (dvh/svh) and 0 env(safe-area-inset-*) declarations.
+Responsive Layout & IA: src/style.css uses 0 mobile-first min-width queries and 2 desktop-first max-width queries (1120px, 920px), and hides #synergy-panel and #inspector-panel with display: none below 920px (hidesPanelsOnMobile=true), making hero inspection and the sell button unreachable on mobile.
+Touch Targets & Gesture Guards: .btn declares padding without a 44px min-height (btnHasMinHeight44=false), .bench-slot sets min-height: 44px only under max-width: 920px (benchSlotHasMinHeight44=true), and src/style.css contains 0 CSS touch-action declarations.
+Pointer & Drag Input: HudController.ts binds 15 click listeners and 0 pointer listeners, while VoxelStage.ts binds 1 pointerdown listener and 0 pointermove/pointerup listeners with setPointerCapture=false.

@@ -40,12 +40,18 @@
 
 ## 3. Vũ khí
 
-- **Tên & Kiểu dáng:** **Cung Lửa Rèn Hỏa (Pyro Recurve Bow)** — cung tái ngược (recurve) kích thước gọn nhẹ vừa tầm vung nhanh, phù hợp tốc độ bắn `1.25/s` của Xạ Thủ 1g.
+- **Tên & Kiểu dáng:** **Cung Lửa Rèn Hỏa (`Pyro Recurve Bow`)** — cung tái ngược (recurve) kích thước gọn nhẹ vừa tầm vung nhanh, phù hợp tốc độ bắn `1.25/s` của Xạ Thủ 1g.
 - **Cấu trúc chi tiết:**
-  - *Tay cầm (Grip):* Quấn vải đen than có hai khoen chặn bằng đồng đỏ sẫm và đinh tán hình thoi sắt đen đồng bộ với thiết kế projectile.
-  - *Cánh cung (Limbs):* Khung gỗ than rèn cong góc cạnh sắc nét, mặt ngoài ốp viền đỏ son và nẹp bạc mảnh; hai đầu cánh cung có khe thông lửa nhỏ tỏa ra ngọn lửa cam vàng nhẹ khi kéo cung.
-  - *Dây cung (Bowstring):* Sợi năng lượng lửa mỏng màu vàng kem phát sáng (`emissive`), nối giữa hai đầu cánh cung.
-- **Gắn kết & Tư thế:** Gắn cứng vào khớp `weapon` (tay trái cầm thân cung hướng về mục tiêu, tay phải kéo dây cung ở pha `windup` → thả tên ở pha `strike`).
+  - *Tay cầm (Grip):* Quấn vải đen than (`#262120`) có hai khoen chặn bằng đồng đỏ sẫm (`#8F2D21`) và đinh tán hình thoi sắt đen viền bạc (`#C8C4BE`) đồng bộ với thiết kế projectile.
+  - *Cánh cung (Limbs):* Khung gỗ than rèn cong góc cạnh sắc nét, mặt ngoài ốp viền đỏ son (`#C9492C`) và nẹp bạc mảnh (`#C8C4BE`); hai đầu cánh cung có khe thông lửa nhỏ tỏa ra ngọn lửa cam vàng nhẹ (`#FF9E1C`) khi kéo cung.
+  - *Dây cung (Bowstring):* Sợi năng lượng lửa mỏng màu vàng kem phát sáng (`#FFF099`, `emissive`), nối giữa hai đầu cánh cung.
+- **Thiết kế 3 góc chiếu vũ khí 1★ (`weapon_3view.jpg` — `Front / Top / Side`, sinh TRƯỚC nhân vật):**
+  - **Front / Elevation:** Mặt nhìn thẳng vào lưng/bụng cánh cung theo trục bắn (hẹp đối xứng): thấy rõ bề rộng cánh cung thuôn gọn về hai đầu, sống ốp đỏ son viền bạc mờ, 2 khoen đồng đỏ sẫm ôm tay cầm đen than, đinh tán hình thoi sắt-bạc ở chính giữa bệ đỡ tên và đường dây năng lượng vàng kem chạy thẳng dọc trục tâm.
+  - **Top / Plan:** Góc chiếu từ đỉnh cánh cung nhìn xuống: thấy rõ độ dày khung gỗ than vát cạnh, vị trí khe thông lửa ở chóp cánh cung trên có ngọn lửa cam vàng nhỏ vươn nhẹ, và khoảng cách đều giữa mũi cánh cung với sợi dây năng lượng.
+  - **Side / Profile:** Góc nghiêng toàn thân cung (dáng chữ B/recurve đặc trưng): thể hiện trọn vẹn đường cong tái ngược sắc nét hai đầu trên–dưới đối xứng, tay cầm quấn vải đen than ở giữa, viền ốp đỏ son–bạc dọc sống cánh cung, 2 khe lửa đầu mút và sợi dây năng lượng vàng kem căng thẳng phía sau.
+- **Tư thế cầm vũ khí trên Turnaround 6 góc (`heldHand: "left"`, `poseStyle`):**
+  - *Quy ước Trái/Phải (chống lật gương):* **Tay trái nhân vật (bên PHẢI ảnh Front)** cầm thẳng đứng (hoặc hơi nghiêng ngoài ~10°) vào phần tay cầm giữa của **Cung Lửa Rèn Hỏa** dọc bên ngoài cánh tay trái trong dáng A-pose (cánh cung hướng ra ngoài, hoàn toàn không vắt ngang hay che khuất giáp vai vân mây, dải vải kem chéo ngực hay thân áo haori). **Tay phải nhân vật (bên TRÁI ảnh Front)** duỗi mở tự nhiên ở trạng thái nghỉ.
+  - *Tư thế chiến đấu:* Gắn cứng vào khớp `weapon` tay trái hướng về mục tiêu, tay phải kéo dây cung ở pha `windup` → thả tên ở pha `strike`.
 
 ---
 
@@ -87,11 +93,14 @@ Tuân thủ tỷ lệ **60% Trung tính/Vùng nghỉ — 30% Màu chủ đạo T
 
 ---
 
-## 7. Checklist Input Tạo hình (Turnaround Prompt Notes)
+## 7. Checklist Input Tạo hình (Turnaround Prompt Notes — Weapon-First)
 
-- **Sheet 1 — Character (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng đứng A-pose đối xứng sạch sẽ, nét viền rõ, cel-shaded phẳng không bóng đổ phức tạp, nền trắng.
-- **Sheet 2 — Weapon & Projectile (`3-View Orthographic Sheet`):** `FRONT (Elevation)`, `TOP (Plan)`, `SIDE (Profile)` cho Cung Lửa và Mũi Tên Hỏa Luân.
-- **Sheet 3 — Impact Effect (`3-View Orthographic Sheet`):** `FRONT (Elevation)`, `SIDE (Profile)`, `TOP (Plan)` cho Vòng Lửa Rỗng Va Chạm.
+- **Quy ước Bất đối xứng (Asymmetry Lock):**
+  - *Bên TRÁI nhân vật (bên PHẢI ảnh `FRONT`):* Khuyên tai tua rua đỏ bên tai trái, giáp vai vân mây bằng bạc (1★–2★) / giáp vai mây hoàng kim lớn (3★), dải vải lanh trắng kem bắt đầu từ vai trái, và **tay trái cầm Cung Lửa** giữ dọc gọn bên hông trái không che ngực.
+  - *Bên PHẢI nhân vật (bên TRÁI ảnh `FRONT`):* Cụm vòng bạc–bùa tròn đỏ–tua rua đỏ ở hông phải, nẹp tay xạ thủ sắt đen (2★–3★), tay phải duỗi tự nhiên không cầm vũ khí trong A-pose.
+- **Sheet Vũ khí 3 góc (`3-View Orthographic`, sinh TRƯỚC từng bậc sao):** `weapon_3view.jpg` (1★), `weapon_2star_3view.jpg` (2★), `weapon_3star_3view.jpg` (3★) — đủ 3 góc `Front (Elevation)`, `Top (Plan)`, `Side (Profile)` cho Cung Lửa từng bậc sao.
+- **Sheet Nhân vật 6 góc có vũ khí (`6-View Orthographic Turnaround`):** `character_6view.jpg` (1★), `character_2star_6view.jpg` (2★), `character_3star_6view.jpg` (3★) — đủ 6 góc `Front (Z+)`, `Left (X-)`, `Back (Z-)`, `Right (X+)`, `Top (Y+)`, `Bottom (Y-)`; dáng đứng A-pose sạch sẽ, tay trái cầm đúng mẫu Cung Lửa của từng bậc sao mà không che thân áo, nét viền rõ, cel-shaded phẳng, nền trắng `#FFFFFF`.
+- **Sheet Projectile & Effect 3 góc (đã có):** `projectile_3view.jpg` / `projectile_2star_3view.jpg` / `projectile_3star_3view.jpg` (Mũi Tên Hỏa Luân) và `effect_3view.jpg` / `effect_2star_3view.jpg` / `effect_3star_3view.jpg` (Vòng Lửa Rỗng Va Chạm).
 
 ---
 
@@ -118,8 +127,13 @@ Tuân thủ tỷ lệ **60% Trung tính/Vùng nghỉ — 30% Màu chủ đạo T
 
 ### 8.3. Vũ khí
 
-- **Tên & Kiểu dáng:** **Cung Lửa Hai Khe Hỏa Tinh Nhuệ (Reinforced Pyro Recurve Bow)** — thân cung thon gọn, góc cạnh và sắc bén hơn bản `1★`.
-- **Chi tiết nâng cấp:** Khung cánh cung sắt rèn đen ốp viền đỏ sẫm & nẹp vàng đồng sắc nét; mỗi đầu cánh cung nâng cấp thành **khe thông lửa đôi (double flame vents)** phun hai tia lửa cam vàng rõ khi kéo cung; dây cung năng lượng mảnh sáng hơn (`#FFF4B3`).
+- **Tên & Kiểu dáng:** **Cung Lửa Hai Khe Hỏa Tinh Nhuệ (`Reinforced Pyro Recurve Bow`)** — thân cung thon gọn, góc cạnh và sắc bén hơn bản `1★`.
+- **Chi tiết nâng cấp:** Khung cánh cung sắt rèn đen (`#3D383A`) ốp viền đỏ sẫm (`#8F2D21`) & nẹp vàng đồng (`#D99B38`) sắc nét; mỗi đầu cánh cung nâng cấp thành **khe thông lửa đôi (double flame vents)** phun hai tia lửa cam vàng (`#FF9E1C` / `#FFF4B3`) rõ khi kéo cung; dây cung năng lượng mảnh sáng hơn (`#FFF4B3`).
+- **Thiết kế 3 góc chiếu vũ khí 2★ (`weapon_2star_3view.jpg` — `Front / Top / Side`, sinh TRƯỚC `character_2star_6view.jpg`):**
+  - **Front / Elevation:** Trục mặt trước đối xứng sắc cạnh với sống cánh cung bằng sắt rèn đen ốp viền vàng đồng hai mép, khóa bệ đỡ tên hình thoi sắt-vàng ở trung tâm và cặp khe lửa đôi tỏa ánh sáng đều ở đầu trên–dưới.
+  - **Top / Plan:** Góc từ đỉnh cung cho thấy cấu trúc vát giác hai lớp của đầu cánh cung sắt-đồng, hai khe xả lửa song song nhả tia lửa cam vàng và sợi dây năng lượng vàng trắng căng thẳng phía sau.
+  - **Side / Profile:** Đường cong recurve góc cạnh chiến thuật hơn bản `1★`, hiện rõ nẹp vàng đồng chạy dọc khung sắt đen–đỏ sẫm, tay cầm bọc da đen có khóa chốt vàng đồng hai đầu, 2 khe lửa đôi ở mỗi chóp cánh cung và dây cung năng lượng rực sáng.
+- **Tư thế cầm vũ khí 2★ (`heldHand: "left"`, `poseStyle`):** **Tay trái nhân vật (bên PHẢI ảnh Front)** nắm chắc thân **Cung Lửa Hai Khe Hỏa Tinh Nhuệ** giữ thẳng gọn bên hông trái (hơi chếch ngoài ~10°), tách biệt hoàn toàn khỏi giáp vai 2 tầng và vạt áo haori; tay phải mang nẹp xạ thủ duỗi mở tự nhiên ở bên hông phải.
 
 ### 8.4. Projectile 2★
 
@@ -169,8 +183,13 @@ Kế thừa toàn bộ bảng màu `1★` và bổ sung 4 sắc độ kim loại
 
 ### 9.3. Vũ khí
 
-- **Tên & Kiểu dáng:** **Hỏa Phụng Nhật Cung (Apex Solar Phoenix Recurve Bow)** — cung tái ngược biểu tượng tối thượng của Xạ Thủ Hỏa `3★`.
-- **Chi tiết nâng cấp:** Khung cung hắc diện thạch ốp vàng rèn tạo dáng cánh phượng hoàng uốn cong sắc nét; mỗi cánh cung có **3 khe xả năng lượng lửa rực sáng**; quanh tay cầm lơ lửng vòng rune lửa siêu nhỏ và dây cung chuyển thành **tia năng lượng trắng vàng chói (`#FFFBE0`)**.
+- **Tên & Kiểu dáng:** **Hỏa Phụng Nhật Cung (`Apex Solar Phoenix Recurve Bow`)** — cung tái ngược biểu tượng tối thượng của Xạ Thủ Hỏa `3★`.
+- **Chi tiết nâng cấp:** Khung cung hắc diện thạch (`#262120`) ốp vàng rèn (`#F2C14E`) tạo dáng cánh phượng hoàng uốn cong sắc nét; mỗi cánh cung có **3 khe xả năng lượng lửa rực sáng (`#FFB732` → `#FFFBE0`)**; quanh tay cầm lơ lửng vòng rune lửa siêu nhỏ và dây cung chuyển thành **tia năng lượng trắng vàng chói (`#FFFBE0`)**.
+- **Thiết kế 3 góc chiếu vũ khí 3★ (`weapon_3star_3view.jpg` — `Front / Top / Side`, sinh TRƯỚC `character_3star_6view.jpg`):**
+  - **Front / Elevation:** Trục mặt trước uy nghi với sống cánh phượng hoàng vàng rèn ôm lõi hắc diện thạch, vòng rune lửa phát sáng lơ lửng đồng tâm quanh khu vực tay cầm giữa và tia sáng từ 3 tầng khe xả trên mỗi đầu cánh cung.
+  - **Top / Plan:** Cho thấy bản cánh phượng hoàng vát lớp vàng-đen, vòng rune lửa tròn nhỏ xoay quanh trục tay cầm và chóp cánh cung vươn nhọn có 3 khe lửa rực sáng thẳng hàng với dây cung trắng vàng.
+  - **Side / Profile:** Đường cong recurve dáng đôi cánh phượng hoàng bùng mở rõ nét nhất: khung hắc diện thạch viền vàng rèn sắc lẹm, 3 khe xả năng lượng xếp bậc dọc mỗi cánh cung, vòng rune lửa nhỏ bao quanh báng cầm và dây cung tia năng lượng trắng vàng chói căng thẳng phía sau.
+- **Tư thế cầm vũ khí 3★ (`heldHand: "left"`, `poseStyle`):** **Tay trái nhân vật (bên PHẢI ảnh Front)** cầm thẳng đứng **Hỏa Phụng Nhật Cung** ở bên ngoài hông trái trong dáng A-pose sạch sẽ (giữ vòng rune và cánh cung hoàn toàn tách khỏi giáp vai hoàng kim song đôi và các đường rune phát sáng trên dải vải ngực); tay phải duỗi tự nhiên bên hông phải.
 
 ### 9.4. Projectile 3★
 

@@ -38,12 +38,18 @@
 
 ## 3. Vũ khí
 
-- **Tên & Kiểu dáng:** **Pháo Cuộn Xung Điện (Arc-Coil Pulse Cannon)** — khẩu pháo năng lượng cỡ vừa cầm bằng hai tay (gọn hơn Đại Bác của Vulcan, tương đương tốc độ bắn nhanh `0.72/s` của bậc `2g`).
+- **Tên & Kiểu dáng:** **Pháo Cuộn Xung Điện (Arc-Coil Pulse Cannon)** — khẩu pháo năng lượng cỡ vừa cơ động (gọn hơn Đại Bác của Vulcan, tương đương tốc độ bắn nhanh `0.72/s` của bậc `2g`, có tay cầm phụ phía dưới cho tư thế ngắm bắn hai tay trong chiến đấu nhưng ở dáng A-pose tiêu chuẩn được cầm gọn bằng tay phải bên hông).
 - **Cấu trúc chi tiết:**
-  - *Thân pháo:* Nòng trụ bằng thép tím đen, bọc ngoài bởi **3 vòng cuộn dây đồng thau nổi dày** xếp cách đều nhau, giữa các khe vòng phát sáng năng lượng vàng tím.
-  - *Đầu nòng (Emitter Claws):* Gồm **3 móng vuốt kim loại đồng thau góc cạnh** mở chĩa về phía trước, tụ một tia điện nhỏ ở giữa tâm nòng.
-  - *Nối năng lượng:* Một ống cáp bọc cao su ngắn có vòng vàng nối gọn từ đuôi pháo sang hông.
-- **Gắn kết & Tư thế:** Gắn cứng vào khớp `weapon`; pha `windup` 3 vòng cuộn dây sáng rực lên, pha `strike` bắn thẳng quả cầu sét cao áp từ giữa 3 móng vuốt.
+  - *Thân pháo:* Nòng trụ bằng thép tím đen (`#201E29` / `#39324D`), bọc ngoài bởi **3 vòng cuộn dây đồng thau nổi dày (`#C88A36`)** xếp cách đều nhau, giữa các khe vòng phát sáng năng lượng vàng tím (`#FFD926` / `#7E57C2`).
+  - *Đầu nòng (Emitter Claws):* Gồm **3 móng vuốt kim loại đồng thau góc cạnh (`#C88A36`)** bố trí đối xứng `120°` mở chĩa về phía trước, tụ một tia điện trắng-vàng (`#FFFCE6` / `#FFD926`) ở giữa tâm nòng.
+  - *Tay cầm & Nối năng lượng:* Báng cầm cách điện chính màu tím than ở phía sau (có vòng bảo vệ cò) kèm tay đỡ phụ nhỏ dưới thân nòng; một ống cáp bọc cao su ngắn có vòng vàng nối gọn từ đuôi pháo sang hông phải.
+- **Thiết kế 3 góc chiếu vũ khí (`weapon_3view.jpg` — Weapon-First trên nền `#FFFFFF`):**
+  - **Front / Elevation:** Góc nhìn chính diện đầu nòng pháo tròn đều — 3 móng vuốt đồng thau góc cạnh xếp đối xứng `120°` quanh miệng nòng thép tối phát lõi tia sét trắng-vàng (`#FFFCE6` / `#FFD926`), nhìn rõ vành tròn ngoài của 3 vòng cuộn dây đồng thau bọc thân pháo cùng khe ánh sáng vàng-tím bên dưới, và báng cầm thẳng đứng ngay trục dưới.
+  - **Top / Plan:** Mặt bằng nhìn từ trên xuống hướng đầu nòng sang phải — khối đuôi pháo bọc đồng có chấu nối cáp ngắn, thân nòng hình trụ thép đen ôm gọn bởi 3 vòng cuộn dây đồng thau nổi dày cách đều lộ khe phát sáng vàng-tím giữa các vòng, và cụm 3 móng vuốt đồng thau mở hướng về phía trước tụ cầu hồ quang nhỏ.
+  - **Side / Profile:** Mặt nghiêng hướng đầu nòng sang phải — thể hiện đầy đủ tỷ lệ gọn chắc của khẩu pháo: thân nòng trụ ngang, 3 vòng cuộn dây đồng thau nổi gân rõ ràng xen khe phát sáng vàng-tím, 3 móng vuốt phóng điện vươn sắc phía mũi, báng cầm cách điện chính + vành cò phía sau, tay đỡ phụ gọn dưới nòng và khớp cáp cao su ngắn ở đuôi.
+- **Armed Character Pose (`heldHand: "right"`):**
+  - **Quy ước Trái/Phải & Tư thế A-Pose (`poseStyle`):** **Tay phải đeo găng cách điện của nhân vật (bên trái ảnh Front)** nắm chắc báng cầm chính của **Pháo Cuộn Xung Điện**, giữ khẩu pháo chúc chéo gọn xuống dưới-ra ngoài dọc cạnh hông/đùi phải (không giơ ngang chắn trước ngực) để giữ lộ hoàn toàn áo khoác kỹ sư trắng ngà, áo gilê da, 2 ống tụ điện ngực và bộ biến áp Tesla đôi sau lưng; **tay trái nhân vật (bên phải ảnh Front)** buông mở tự nhiên trong tư thế A-pose. Đồng bộ rõ ràng ở đủ 6 góc (`Front`, `Back`, `Left`, `Right`, `Top`, `Bottom`).
+  - **Gắn kết & Tư thế chiến đấu:** Gắn cứng vào khớp `weapon` tay phải; khi chiến đấu (`windup` → `strike`) Tesla đỡ thêm tay trái vào tay nắm phụ phía dưới nòng, 3 vòng cuộn dây sáng rực lên rồi bắn thẳng quả cầu sét cao áp từ giữa 3 móng vuốt.
 
 ---
 
@@ -84,9 +90,9 @@
 
 ## 7. Checklist Input Tạo hình (Turnaround Prompt Notes)
 
-- **Sheet 1 — Character (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose chắc chắn, thể hiện rõ kính bảo hộ + 2 ăng-ten đồng và bộ cuộn biến áp đôi trên lưng ở `LEFT`, `BACK`, `RIGHT`, `TOP`.
-- **Sheet 2 — Weapon & Projectile (`3-View Orthographic Sheet`):** Pháo Cuộn Xung Điện 3 vòng đồng và Cầu Sét Cao Áp.
-- **Sheet 3 — Impact Effect (`3-View Orthographic Sheet`):** Vùng Sốc Điện Từ Xung Kích 2 vòng đồng tâm nối tia sét.
+- **Weapon-First Rule (1★ / 2★ / 3★):** Luôn sinh sheet vũ khí 3 góc (`weapon_3view.jpg`, `weapon_2star_3view.jpg`, `weapon_3star_3view.jpg`) **TRƯỚC**, sau đó truyền làm tham chiếu bắt buộc để sinh sheet nhân vật 6 góc (`character_6view.jpg`, `character_2star_6view.jpg`, `character_3star_6view.jpg`) cầm chính xác khẩu pháo ở tay phải.
+- **Character Sheets (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose chắc chắn, tay phải (bên trái ảnh Front) cầm Pháo Cuộn Xung Điện chúc chếch gọn bên hông phải không che ngực hay dàn tụ điện trước áo gilê, tay trái (bên phải ảnh Front) thả mở tự nhiên; thể hiện rõ kính bảo hộ + 2 ăng-ten đồng và bộ cuộn biến áp đôi / lò phản ứng tam trụ trên lưng ở `FRONT`, `LEFT`, `BACK`, `RIGHT`, `TOP`, `BOTTOM`.
+- **Weapon, Projectile & Impact Effect Sheets (`3-View Orthographic Sheet`):** Đủ 3 góc `Front / Elevation`, `Top / Plan`, `Side / Profile` trên nền trắng `#FFFFFF` cho vũ khí (`weapon_*_3view.jpg`), đạn (`projectile_*_3view.jpg`) và hiệu ứng (`effect_*_3view.jpg`).
 
 ---
 
@@ -110,8 +116,13 @@
 - **Quần & Ủng bọc giáp:** Quần kỹ sư ống đứng tối màu xỏ vào **đôi ủng cách điện bọc giáp** có **ngàm kẹp ống quyển bằng đồng thau** và đế cách điện dày viền đồng.
 
 ### 8.3. Vũ khí
-- **Tên & Kiểu dáng:** **Pháo Cuộn Xung Cao Áp (High-Voltage Arc-Coil Cannon)** — phiên bản gia cường của khẩu pháo 1★ với thân nòng dài và dày lực hơn.
-- **Cấu trúc chi tiết:** Bọc ngoài nòng thép tím đen là **4 vòng cuộn gia tốc đồng thau kép** có khe tản nhiệt phát sáng vàng-tím; đầu nòng nâng cấp thành **4 móng vuốt dẫn điện đồng thau** ôm lấy cầu plasma tích tụ sáng rực; dây cáp cao áp dày có khớp đồng khóa chắc vào hông.
+- **Tên & Kiểu dáng:** **Pháo Cuộn Xung Cao Áp (High-Voltage Arc-Coil Cannon — 2★)** — phiên bản gia cường của khẩu pháo 1★ với thân nòng dài và dày lực hơn.
+- **Cấu trúc chi tiết:** Bọc ngoài nòng thép tím đen (`#181622` / `#3E3559`) là **4 vòng cuộn gia tốc đồng thau tôi (`#D49538`) kép** có khe tản nhiệt phát sáng vàng-tím (`#FFE135` / `#8E5CE6`); đầu nòng nâng cấp thành **4 móng vuốt dẫn điện đồng thau đối xứng 4 hướng** ôm lấy cầu plasma tích tụ sáng rực (`#FFFDE8`); dây cáp cao áp dày có khớp đồng khóa chắc vào hông phải.
+- **Thiết kế 3 góc chiếu vũ khí 2★ (`weapon_2star_3view.jpg` — Weapon-First):**
+  - **Front / Elevation:** Đầu nòng cao áp đối xứng 4 hướng với 4 móng vuốt đồng thau góc cạnh kẹp quanh cầu plasma trắng-vàng rực sáng, 4 vòng cuộn gia tốc kép có khía tản nhiệt đồng xếp tầng phía sau và tay cầm bọc giáp bên dưới.
+  - **Top / Plan:** Mặt bằng hướng đầu nòng sang phải thể hiện thân nòng dài và dày hơn 1★, 4 cặp vòng cuộn gia tốc đồng thau xen khe tản nhiệt sáng vàng-tím, 4 móng vuốt dẫn điện vươn mạnh ôm cầu điện tích và khối khóa cáp sau đuôi.
+  - **Side / Profile:** Mặt nghiêng hướng sang phải nổi bật 4 vòng cuộn gia tốc kép có lá tản nhiệt sắc khối, 4 móng vuốt đầu nòng, báng cầm gia cố ốp đồng phía sau, tay nắm phụ gân thép dưới nòng và khớp cáp cao áp đuôi pháo.
+- **Armed Character Pose 2★ (`heldHand: "right"`):** Tay phải đeo găng cách điện ốp đồng (bên trái ảnh Front) cầm gọn **Pháo Cuộn Xung Cao Áp 2★** chúc chếch ra ngoài cạnh đùi phải trong tư thế A-pose, không che chắn 4 ống tụ điện ngực, áo trench-labcoat trắng ngà hay giáp vai Faraday; tay trái buông mở tự nhiên.
 
 ### 8.4. Projectile 2★ (`prop_tesla_plasma_orb_2star`)
 - **Tên:** **Cầu Sét Siêu Tụ 2★ (Overcharged Plasma Orb)**
@@ -157,7 +168,12 @@
 - **Quần & Ủng Đại Sư:** Quần tối màu giữ trục nền vững, kết hợp **ủng bọc giáp Đại Sư** có tấm giáp ống quyển vàng đồng đánh bóng và đường chỉ mạch năng lượng tím-vàng phát sáng dọc khe giáp.
 
 ### 9.3. Vũ khí
-- **Tên & Kiểu dáng:** **Pháo Cộng Hưởng Đại Sư (Sovereign Resonance Arc Cannon)** — siêu pháo cộng hưởng magitech với thân thép tím đen viền vàng đồng đánh bóng, dọc nòng là rãnh lõi plasma hở phát sáng trắng-vàng, 4 vòng tụ năng lượng lơ lửng nhẹ quanh nòng và 4 móng vuốt mạ vàng phóng hồ quang liên tục.
+- **Tên & Kiểu dáng:** **Pháo Cộng Hưởng Đại Sư (Sovereign Resonance Arc Cannon — 3★)** — siêu pháo cộng hưởng magitech với thân thép tím đen (`#151320` / `#362B5C`) viền vàng đồng đánh bóng (`#F0B941`), dọc nòng là **rãnh lõi plasma hở phát sáng trắng-vàng (`#FFFFF2` / `#FFE84D`)**, **4 vòng tụ năng lượng lơ lửng nhẹ quanh nòng** và **4 móng vuốt mạ vàng phóng hồ quang tím-vàng (`#A46CFF` / `#FFE84D`) liên tục**.
+- **Thiết kế 3 góc chiếu vũ khí 3★ (`weapon_3star_3view.jpg` — Weapon-First):**
+  - **Front / Elevation:** Mặt cắt đầu nòng siêu pháo với 4 móng vuốt vàng đồng đánh bóng xòe đối xứng 4 trục, 4 vòng tụ cộng hưởng vàng-tím lơ lửng đồng tâm bao quanh thân nòng, tâm lõi sao plasma trắng-vàng chói lòa giật hồ quang tím-vàng liên tục.
+  - **Top / Plan:** Mặt bằng hướng mũi pháo sang phải lộ rãnh lõi plasma hở sáng rực chạy suốt sống trên thân nòng viền vàng đồng, 4 vòng tụ năng lượng tách nổi nhẹ bao quanh thân nòng, 4 móng vuốt cộng hưởng mạ vàng ở đầu nòng và cụm tụ đuôi khảm cổ ngữ Faraday.
+  - **Side / Profile:** Mặt nghiêng hướng sang phải thể hiện dáng siêu pháo Đại Sư hùng dũng với thân thép tím đen viền vàng sáng, rãnh lõi plasma hở xuyên dọc giữa nòng, 4 vòng tụ lơ lửng cách đều có tia hồ quang nhỏ liên kết, 4 móng vuốt phóng điện phía mũi, báng cầm Đại Sư mạ vàng và tay đỡ phụ gọn dưới thân.
+- **Armed Character Pose 3★ (`heldHand: "right"`):** Tay phải găng giáp Đại Sư phát sáng mạch điện (bên trái ảnh Front) cầm gọn **Pháo Cộng Hưởng Đại Sư 3★** chúc chếch thoáng ra ngoài cạnh chân phải trong dáng A-pose chuẩn, để lộ hoàn toàn áo khoác Đại Sư khắc mạch sáng Faraday, 4 lõi tụ plasma ngực và Lò Phản Ứng Tesla Tam Trụ sau lưng; tay trái buông mở tự nhiên ở đủ 6 góc.
 
 ### 9.4. Projectile 3★ (`prop_tesla_plasma_orb_3star`)
 - **Tên:** **Lõi Kỳ Dị Siêu Điện Áp (Apex Overdrive Singularity Plasma Core)**

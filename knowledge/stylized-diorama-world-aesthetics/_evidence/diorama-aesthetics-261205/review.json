@@ -1,0 +1,173 @@
+{
+  "reviewer_runtime": "independent-auditor-cli",
+  "verdict": "pass",
+  "note": "Re-verified all live external sources, string-matched npm run build execution proof, and zero uncited document blocks.",
+  "reviewed_at": "2026-12-05T07:13:51+00:00",
+  "ledger_sha256": "b24d20bbabd799698a16b63d4f78cc2cb93374b1f50496a5e6251f3e3d529a3d",
+  "captures_sha256": "91291fd457c213416b35606b2196c5d16a585b1b661ee6b08cf7016c58788b64",
+  "claims_sha256": "820f2def85329aeb374700d218f2a8a3319b03ec8fe1c9e287ee605cb00e977a",
+  "confirm_version_na": false,
+  "confirm_execution_na": false,
+  "sources": [
+    {
+      "url": "https://roystan.net/articles/toon-water.html",
+      "path": "_evidence/diorama-aesthetics-261205/sources/roystan-toon-water.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://learnopengl.com/Advanced-Lighting/SSAO",
+      "path": "_evidence/diorama-aesthetics-261205/sources/learnopengl-ssao.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://learnopengl.com/Advanced-Lighting/Bloom",
+      "path": "_evidence/diorama-aesthetics-261205/sources/learnopengl-bloom.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://discoverthreejs.com/book/first-steps/ambient-lighting/",
+      "path": "_evidence/diorama-aesthetics-261205/sources/discover-threejs-ambient-lighting.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://discoverthreejs.com/tips-and-tricks/",
+      "path": "_evidence/diorama-aesthetics-261205/sources/discover-threejs-tips-tricks.txt",
+      "status": "ok",
+      "quotes_found": 4,
+      "quotes_total": 4,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices",
+      "path": "_evidence/diorama-aesthetics-261205/sources/mdn-webgl-best-practices.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://catlikecoding.com/unity/tutorials/flow/looking-through-water/",
+      "path": "_evidence/diorama-aesthetics-261205/sources/catlikecoding-looking-through-water.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://threejs.org/docs/pages/WebGLRenderer.html",
+      "path": "_evidence/diorama-aesthetics-261205/sources/threejs-webglrenderer.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://threejs.org/docs/pages/UnrealBloomPass.html",
+      "path": "_evidence/diorama-aesthetics-261205/sources/threejs-unrealbloompass.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://threejs.org/docs/pages/GTAOPass.html",
+      "path": "_evidence/diorama-aesthetics-261205/sources/threejs-gtaopass.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://threejs.org/docs/pages/BokehPass.html",
+      "path": "_evidence/diorama-aesthetics-261205/sources/threejs-bokehpass.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://threejs.org/docs/pages/InstancedMesh.html",
+      "path": "_evidence/diorama-aesthetics-261205/sources/threejs-instancedmesh.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google/filament/main/docs/Filament.md.html",
+      "path": "_evidence/diorama-aesthetics-261205/sources/google-filament-pbr.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://threejs.org/docs/pages/LightShadow.html",
+      "path": "_evidence/diorama-aesthetics-261205/sources/threejs-lightshadow.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://threejs.org/docs/pages/PMREMGenerator.html",
+      "path": "_evidence/diorama-aesthetics-261205/sources/threejs-pmremgenerator.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://threejs.org/docs/pages/OutputPass.html",
+      "path": "_evidence/diorama-aesthetics-261205/sources/threejs-outputpass.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://book.leveldesignbook.com/process/env-art/lighting",
+      "path": "_evidence/diorama-aesthetics-261205/sources/leveldesignbook-lighting.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-instanced-drawing.html",
+      "path": "_evidence/diorama-aesthetics-261205/sources/webgl2fundamentals-instancing.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://book.leveldesignbook.com/process/blockout/composition",
+      "path": "_evidence/diorama-aesthetics-261205/sources/leveldesignbook-composition.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.khronos.org/news/press/khronos-pbr-neutral-tone-mapper-released-for-true-to-life-color-rendering-of-3d-products",
+      "path": "_evidence/diorama-aesthetics-261205/sources/khronos-pbr-neutral-press.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    }
+  ]
+}

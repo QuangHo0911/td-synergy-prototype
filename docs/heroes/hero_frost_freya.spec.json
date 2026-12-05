@@ -1,0 +1,128 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "hero_frost_freya",
+    "displayName": "Freya — Northern Frost Crossbow Hunter",
+    "category": "character",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "hero_frost_freya.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Neo-Eastern fantasy cel-shaded 2D orthographic sheet, voxel-ready",
+    "silhouetteSummary": "Sleek asymmetric northern frost hunter (2g) instantly readable from top-down via a bright snow-fur white shoulder collar, twin swept-back cyan fox-ear ice crystals on her brow, a thick platinum braid draped over her right shoulder, a left-hip frost quiver, and a T-shaped Twin-Limb Frost Crossbow in her right hand.",
+    "valueGradient": {
+      "lowerBase": "Deep midnight-slate riding trousers and dark knee-high laced snow boots grounded firmly at the base (Value 16-26%).",
+      "midBody": "Fitted midnight-slate hunter tunic with silver V-trim, glacier-azure asymmetric shoulder capelet, frosted steel-blue leather belt, and left-hip 3-bolt quiver (Value 38-58%).",
+      "upperFocal": "Bright snow-fur white collar and headband, icy-platinum hair, glowing arctic-cyan fox-ear crystals, and luminous crystal crossbow limbs (Value 80-98%)."
+    },
+    "areasOfRest": [
+      "Clean deep midnight-slate riding trousers and outer knee-high boot shafts",
+      "Smooth glacier-azure back drape of the asymmetric shoulder capelet"
+    ],
+    "detailDensityZones": [
+      "Snow-fur headband, swept-back twin cyan fox-ear crystals, and right-shoulder platinum braid",
+      "Snow-fur collar, left angular cyan crystal pauldron, silver V-trimmed chest, and left-hip 3-bolt frost quiver",
+      "Twin-Limb Frost Crossbow gripped in character's right hand"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Full A-pose front elevation: snow-fur and silver headband with twin swept cyan fox-ear ice crystals, thick platinum braid over character's right shoulder, snow-fur collar and asymmetric glacier-azure capelet, silver V-trimmed dark tunic, angular cyan crystal pauldron on character's left shoulder, 3-bolt quiver at character's left hip, and Twin-Limb Frost Crossbow gripped cleanly in character's right hand (viewer's left) angled downward-outward without blocking torso.",
+      "back": "Full A-pose back elevation: rear of snow-fur collar and diagonal glacier-azure capelet drape, silver rear headband clasp, left-hip 3-bolt frost quiver on character's left (viewer's left), and Twin-Limb Frost Crossbow gripped in character's right hand (viewer's right).",
+      "left": "Character's left profile: silver ice-drop left earring, angular cyan ice-crystal left shoulder guard, longer left edge of capelet, 3-bolt frost quiver in foreground on left hip, and relaxed open left shooting glove.",
+      "right": "Character's right profile: thick platinum braid draped down front-right chest, shorter right capelet cut for draw clearance, and Twin-Limb Frost Crossbow held cleanly in profile in character's right hand.",
+      "top": "Top-down plan view (Y+): bright snow-fur collar ring, twin cyan fox-ear crystals sweeping diagonally backward, left cyan crystal pauldron, and right-hand Twin-Limb Frost Crossbow T-silhouette extending cleanly outward.",
+      "bottom": "Bottom-up plan view (Y-): flat dark knee-high boot soles, dark riding trouser undersides, asymmetric capelet hem, bottom of left-hip quiver on character's left, and underside of Twin-Limb Frost Crossbow in character's right hand."
+    },
+    "asymmetryNotes": "Character's RIGHT side (viewer's LEFT in Front): thick platinum braid draped over right shoulder, shorter capelet trim, Twin-Limb Frost Crossbow gripped in right hand angled cleanly away from torso. Character's LEFT side (viewer's RIGHT in Front): silver ice-drop earring, angular cyan crystal pauldron, longer capelet drape over elbow, 3-bolt frost quiver on left hip, relaxed open left hand."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Pale icy-platinum hair with side-swept left bang and thick right-shoulder braid tied with a silver ring, white snow-fur and silver headband carrying two sharp hexagonal translucent arctic-cyan ice crystals sweeping diagonally back like snow-fox ears; sharp ice-blue eyes on cool-porcelain skin and a single silver ice-drop earring on character's left ear.",
+    "bodyOrOutfit": "Asymmetric glacier-azure shoulder capelet (past left elbow, cropped short on right) framed by a plush white snow-fur collar, fitted deep midnight-slate hunter tunic with silver V-trim and silver buttons, angular arctic-cyan ice-crystal guard on character's left shoulder, dark slate shooting gloves, diagonal frosted steel-blue leather belt with diamond silver buckle, and dark beveled 3-bolt hip quiver on character's left hip.",
+    "baseOrFeet": "Sleek deep midnight-slate riding trousers tucked into dark knee-high laced snow boots trimmed with frosted grey-blue fur cuffs.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Twin-Limb Frost Crossbow",
+      "heldHand": "right",
+      "poseStyle": "Gripped cleanly by the stock grip in character's right hand (viewer's left in Front), angled downward-outward in A-pose completely clear of the tunic, capelet, and legs; left hand hangs open and relaxed near the left-hip quiver.",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Head-on symmetrical T-silhouette showing curved faceted glacier-azure and arctic-cyan crystal limbs, diamond moonlit-silver center mount, glowing cyan bolt bore, and dark frosted-cedar stock below.",
+        "top": "Top-down plan (pointing right) showing dark frosted-cedar stock with silver side brackets, glowing cyan central rail groove, swept-back faceted crystal twin limbs, and taut glowing glacial-pure-ice energy bowstring.",
+        "side": "Side profile (pointing right) showing streamlined dark cedar stock, ergonomic dark-slate pistol grip and trigger guard, silver side plating, glowing cyan top rail channel, and faceted crystal bow limb profile."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": true,
+      "name": "Piercing Icicle Bolt (prop_freya_icicle_bolt)",
+      "views": {
+        "front": "Sharp 4-point diamond/star crystal cross-section with glacial-pure-ice core, arctic-cyan edges, and slim horizontal moonlit-silver stabilizer fins.",
+        "top": "Elongated faceted ice spear-bolt pointing right with two swept-back silver tail fins, crisp straight icy slipstream wake, and two tiny detached snow crystals.",
+        "side": "Sleek horizontal piercing spear profile aligned with top view, edge-on silver tail fins, and trailing frost slipstream."
+      }
+    },
+    "effect": {
+      "included": true,
+      "name": "Shatter Pierce Flash (vfx_freya_pierce_shatter)",
+      "views": {
+        "front": "Sharp white-cyan 4-point cross-flare impact flash surrounded by 4-6 angular radiating crystal shards above a pale blue ground frost mist ring.",
+        "top": "Directional narrow forward cone of 4-6 faceted cyan ice shards bursting from a bright white-cyan cross-flare over a frosty slow mist ring.",
+        "side": "Forward-piercing light flash and tight horizontal crystal shard cone skimming above a low ground frost mist layer."
+      }
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Deep Midnight Slate", "hex": "#1C2536", "surfaceType": "matte", "usage": "Riding trousers, knee-high snow boots, inner hunter tunic, shooting gloves" },
+    { "role": "rest_mid", "name": "Frosted Steel Blue", "hex": "#3A4E6C", "surfaceType": "matte", "usage": "Crossbow cedar stock, diagonal leather belt, quiver body, boot fur cuffs" },
+    { "role": "rest_highlight", "name": "Snow Fur White", "hex": "#EEF4FA", "surfaceType": "matte", "usage": "Collar fur, headband fur, icy-platinum hair" },
+    { "role": "primary", "name": "Glacier Azure", "hex": "#3B9ED8", "surfaceType": "matte", "usage": "Asymmetric shoulder capelet and outer crystal crossbow limbs" },
+    { "role": "metal", "name": "Moonlit Silver", "hex": "#C9D6E2", "surfaceType": "metal", "usage": "Headband frame, belt buckle, tunic V-trim, crossbow brackets, bolt fins" },
+    { "role": "skin", "name": "Cool Porcelain", "hex": "#E9DCD8", "surfaceType": "matte", "usage": "Face and neck" },
+    { "role": "emissive_accent", "name": "Arctic Cyan", "hex": "#5CE1FF", "surfaceType": "emissive", "usage": "Fox-ear ice crystals, left crystal pauldron, crossbow rail, icicle bolts" },
+    { "role": "emissive_core", "name": "Glacial Pure Ice", "hex": "#E6FBFF", "surfaceType": "emissive", "usage": "Crossbow energy bowstring, bolt core, cross-flare impact center" }
+  ],
+  "variants": [
+    {
+      "tierId": "1star",
+      "title": "Base Frost Hunter",
+      "visualEscalationSummary": "Baseline snow-fur headband with single-tier cyan fox-ear crystals, glacier-azure capelet, left crystal pauldron, 3-bolt quiver, wielding Twin-Limb Frost Crossbow in right hand."
+    },
+    {
+      "tierId": "2star",
+      "title": "Elite Frost Marksman (Băng Tiễn Tinh Nhuệ)",
+      "visualEscalationSummary": "Upgrades to ornate burnished-silver diadem (#DCE7F2) with larger 2-tier cryo-surge cyan fox-ear crystals (#4AE8FF), wider sculpted snow-fur mantle with snowflake brooch, royal glacier-blue split-tail ranger coat (#2574B8), prominent left crystal wing pauldron plus compact right silver-ice guard, silver-plated shin boots, armored 5-bolt hexagonal quiver, and Elite Twin-Arc Frost Crossbow (double-tier crystal limbs with silver barbs, full silver-armored stock, crystal front sight)."
+    },
+    {
+      "tierId": "3star",
+      "title": "Apex Aurora Sniper (Tuyết Hồ Thần Xạ)",
+      "visualEscalationSummary": "Apex platinum-silver (#E8F1FA) and pale frost-gold (#EDE3C8) royal diadem with radiant white-cyan aura around tall fox-ear crystals, 2 floating diamond frost-rune prisms behind shoulders, shimmering translucent aurora-cyan/mint light-ribbons (#64F4FF/#7CFCD8), luminous ice-blue seams and glowing snowflake filigree on coat, gauntlets, shin guards, and 5-bolt quiver, wielding Apex Aurora Frost Great-Crossbow (platinum-gold snowflake-engraved frame, glowing rail-channel, rotating hexagonal cyan rune ring at muzzle, double aurora-crystal limbs)."
+    }
+  ],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, flat 2D cel-shading, zero perspective distortion, dashed technical alignment guides",
+    "sheetPlan": [
+      "weapon_3view.jpg (1-star 3-view Front/Top/Side standalone Twin-Limb Frost Crossbow — generate FIRST)",
+      "character_6view.jpg (1-star 6-view Front/Left/Back/Right/Top/Bottom armed Freya holding Twin-Limb Frost Crossbow in right hand)",
+      "weapon_2star_3view.jpg (2-star 3-view Front/Top/Side standalone Elite Twin-Arc Frost Crossbow — generate FIRST)",
+      "character_2star_6view.jpg (2-star 6-view Front/Left/Back/Right/Top/Bottom armed 2-star Freya holding Elite Twin-Arc Frost Crossbow in right hand)",
+      "weapon_3star_3view.jpg (3-star 3-view Front/Top/Side standalone Apex Aurora Frost Great-Crossbow — generate FIRST)",
+      "character_3star_6view.jpg (3-star 6-view Front/Left/Back/Right/Top/Bottom armed 3-star Freya holding Apex Aurora Frost Great-Crossbow in right hand)",
+      "projectile_3view.jpg (1-star 3-view Front/Top/Side Piercing Icicle Bolt)",
+      "projectile_2star_3view.jpg (2-star 3-view Front/Top/Side Dual-Finned Frost Lance Bolt)",
+      "projectile_3star_3view.jpg (3-star 3-view Front/Top/Side Apex Aurora Piercing Lance)",
+      "effect_3view.jpg (1-star 3-view Front/Top/Side Shatter Pierce Flash)",
+      "effect_2star_3view.jpg (2-star 3-view Front/Top/Side Double-Cross Shatter Cone)",
+      "effect_3star_3view.jpg (3-star 3-view Front/Top/Side Grand Cryo-Piercing Starburst Nova)"
+    ]
+  }
+}

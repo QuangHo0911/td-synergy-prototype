@@ -38,11 +38,18 @@
 
 ## 3. Vũ khí
 
-- **Tên & Kiểu dáng:** **Khiên Lửa Răng Cưa & Đoản Đao Than (Blaze Buckler & Ember Cleaver)** — cặp vũ khí cận chiến đặc trưng của Hộ Vệ 1g.
+- **Tên & Kiểu dáng:** **Khiên Lửa Răng Cưa & Đoản Đao Than (`Blaze Buckler & Ember Cleaver`)** — cặp vũ khí cận chiến đặc trưng của Hộ Vệ 1g.
 - **Cấu trúc chi tiết:**
-  - *Khiên (Tay trái — `leftArm`):* Tấm **khiên lục giác dày** bằng sắt đen, mặt khiên dập nổi biểu tượng ngọn lửa đồng; 6 cạnh ngoài của khiên gắn răng cưa ngắn nung nóng rực đỏ cam (`emissive`).
-  - *Đoản đao (Tay phải — `weapon`):* Thanh đoản đao lưỡi bản rộng ngắn gọn kiểu dao chém lửa, thân lưỡi màu thép đen có **rìa chém nung đỏ cam rực** như thanh sắt mới ra khỏi lò, chuôi quấn vải trắng kem.
-- **Gắn kết & Tư thế:** Khiên gắn cứng ở cẳng tay trái che phía trước, đoản đao gắn ở khớp `weapon` tay phải; khi tấn công xoay hông chém quét vòng tròn kết hợp đập khiên tạo sóng lửa.
+  - *Khiên (Tay trái nhân vật — `leftArm`):* Tấm **khiên lục giác dày** bằng sắt đen (`#252326`), mặt khiên dập nổi biểu tượng ngọn lửa đồng (`#4F3D36`) kèm đinh tán thép sáng (`#B8B5B2`); 6 cạnh ngoài của khiên gắn răng cưa ngắn nung nóng rực đỏ cam (`#FF841A`, `emissive`).
+  - *Đoản đao (Tay phải nhân vật — `weapon`):* Thanh đoản đao lưỡi bản rộng ngắn gọn kiểu dao chém lửa, thân lưỡi màu thép đen (`#252326`) có **rìa chém nung đỏ cam rực (`#FF841A` → `#FFF2A6`)** như thanh sắt mới ra khỏi lò, chuôi quấn vải trắng kem (`#EDE5D5`).
+- **Thiết kế 3 góc chiếu vũ khí 1★ (`weapon_3view.jpg` — `Front / Top / Side`, sinh TRƯỚC nhân vật):**
+  - *Bố cục sheet 3 góc:* Đặt cặp vũ khí song song gọn gàng (Khiên Lửa bên trái khung, Đoản Đao Than bên phải khung, cùng tỷ lệ chuẩn) trên nền trắng `#FFFFFF` có đường gióng nét đứt.
+  - **Front / Elevation:** Mặt chính diện khiên lục giác cân đối lộ rõ phù điêu ngọn lửa đồng chính giữa, 6 đinh tán thép sáng ở 6 góc và 6 cụm răng cưa nung cam đỏ quanh viền; bên cạnh là bản mặt rộng của Đoản Đao Than dựng thẳng mũi hướng lên (hoặc chếch nhẹ) lộ rõ thân thép đen, mép chém nung cam sáng rực và chuôi quấn dây kem.
+  - **Top / Plan:** Góc chiếu từ đỉnh xuống cho thấy độ dày khối vát cạnh của tấm khiên lục giác (cùng quai đeo cẳng tay bằng sắt-da ở mặt sau) và sống lưỡi đao dày chắc thuôn mỏng dần về phía lưỡi chém nóng đỏ.
+  - **Side / Profile:** Góc nghiêng của khiên cho thấy độ cong nhẹ hướng ra ngoài, quai nắm + dây đeo cẳng tay sau lưng khiên và chiều nhô của răng cưa lửa; góc nghiêng đoản đao cho thấy mặt cắt sống đao, ngạnh chắn tay nhỏ bằng đồng tối và cán cầm quấn vải trắng kem.
+- **Tư thế cầm vũ khí trên Turnaround 6 góc (`heldHand: "two_handed"`, `poseStyle`):**
+  - *Quy ước Trái/Phải (chống lật gương):* **Tay phải nhân vật (bên TRÁI ảnh Front)** nắm chặt chuôi **Đoản Đao Than**, hướng lưỡi chếch xuống dưới ra ngoài góc ~30° dọc bên hông phải, hoàn toàn tách khỏi chân và ngực. **Cẳng tay trái nhân vật (bên PHẢI ảnh Front)** đeo **Khiên Lửa Lục Giác** áp gọn mặt ngoài cẳng tay trái, duỗi chếch xuống ra ngoài trong dáng A-pose (không che chắn giáp ngực đồng hay dây thừng eo).
+  - *Tư thế chiến đấu:* Khi tấn công xoay hông chém quét vòng tròn kết hợp đập khiên tạo sóng lửa.
 
 ---
 
@@ -81,11 +88,14 @@
 
 ---
 
-## 7. Checklist Input Tạo hình (Turnaround Prompt Notes)
+## 7. Checklist Input Tạo hình (Turnaround Prompt Notes — Weapon-First)
 
-- **Sheet 1 — Character (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose chắc nịch gọn gàng, băng đô trắng kem và áo choàng ngắn một bên vai đọc thật rõ ở `TOP (Y+)`.
-- **Sheet 2 — Weapon & Projectile (`3-View Orthographic Sheet`):** Khiên Lửa Lục Giác, Đoản Đao Than và Sóng Chém Hỏa Hoàn.
-- **Sheet 3 — Impact Effect (`3-View Orthographic Sheet`):** Vòng Xung Kích Nứt Giáp có mảnh lục giác vỡ bật lên.
+- **Quy ước Bất đối xứng (Asymmetry Lock):**
+  - *Bên PHẢI nhân vật (bên TRÁI ảnh `FRONT`):* Giáp vai đơn (1★) / giáp vai sừng sắt (2★–3★), tay phải cầm **Đoản Đao Than** duỗi sạch ra ngoài không che thân.
+  - *Bên TRÁI nhân vật (bên PHẢI ảnh `FRONT`):* 2 vạch sơn chiến binh đỏ son trên gò má trái, áo choàng ngắn đỏ cam bên vai trái, cẳng tay trái đeo **Khiên Lửa Lục Giác** hướng gọn ra ngoài không che giáp ngực.
+- **Sheet Vũ khí 3 góc (`3-View Orthographic`, sinh TRƯỚC từng bậc sao):** `weapon_3view.jpg` (1★), `weapon_2star_3view.jpg` (2★), `weapon_3star_3view.jpg` (3★) — đủ 3 góc `Front (Elevation)`, `Top (Plan)`, `Side (Profile)` cho cả Khiên Lửa và Đoản Đao.
+- **Sheet Nhân vật 6 góc có vũ khí (`6-View Orthographic Turnaround`):** `character_6view.jpg` (1★), `character_2star_6view.jpg` (2★), `character_3star_6view.jpg` (3★) — đủ 6 góc `Front (Z+)`, `Left (X-)`, `Back (Z-)`, `Right (X+)`, `Top (Y+)`, `Bottom (Y-)`; dáng A-pose chắc nịch gọn gàng, đeo đúng cặp vũ khí tương ứng của từng bậc sao mà không che khuất giáp ngực hay dây thừng eo.
+- **Sheet Projectile & Effect 3 góc (đã có):** `projectile_3view.jpg` / `projectile_2star_3view.jpg` / `projectile_3star_3view.jpg` (Sóng Chém Hỏa Hoàn) và `effect_3view.jpg` / `effect_2star_3view.jpg` / `effect_3star_3view.jpg` (Vòng Xung Kích Nứt Giáp).
 
 ---
 
@@ -106,8 +116,14 @@
 - **Đai lưng, Giáp hông & Giáp chân:** Dây thừng bện màu kem dày dặn hơn, bổ sung khuy đồng giữ nút thắt trước eo. Giáp hông nâng cấp thành **bộ kusazuri 3 tầng xếp lớp gia cố** màu đen than viền đỏ cam và đinh tán thép; quần chiến đấu tối màu kết hợp **dây đai giáp đùi tối màu** và **giáp ống chân nặng bọc mũi đồng ở đầu gối & cổ chân (bronze-capped greaves)** nối liền giày chiến đấu đế thấp vững chãi.
 
 ### 8.3. Vũ khí
-- **Khiên Lửa Răng Cưa Gia Cố (Reinforced Blaze Buckler):** Tấm khiên lục giác mở rộng bản mặt và độ dày, thêm khung gờ thép sáng vát cạnh ở 6 góc, biểu tượng ngọn lửa đồng chính giữa đúc nổi sắc nét hơn, các răng cưa nung đỏ cam (`#FF9526`) dài và sắc bén hơn.
-- **Đoản Đao Than Rèn Kỹ (Tempered Ember Cleaver):** Bản lưỡi dày hơn với rãnh thoát nhiệt dọc sống đao, mép chém nung đỏ cam tỏa nhiệt rộng hơn và bổ sung ngạnh chắn tay đúc đồng rèn.
+- **Tên cặp vũ khí 2★:** **Khiên Lửa Răng Cưa Gia Cố & Đoản Đao Than Rèn Kỹ (`Reinforced Blaze Buckler & Tempered Ember Cleaver`)**
+- **Khiên Lửa Răng Cưa Gia Cố (Reinforced Blaze Buckler):** Tấm khiên lục giác mở rộng bản mặt và độ dày, thêm khung gờ thép sáng vát cạnh (`#CFCBC6`) ở 6 góc, biểu tượng ngọn lửa đồng (`#B8783A`) chính giữa đúc nổi sắc nét hơn, các răng cưa nung đỏ cam (`#FF9526`) dài và sắc bén hơn.
+- **Đoản Đao Than Rèn Kỹ (Tempered Ember Cleaver):** Bản lưỡi dày hơn với rãnh thoát nhiệt dọc sống đao, mép chém nung đỏ cam (`#FF9526` → `#FFF2A6`) tỏa nhiệt rộng hơn và bổ sung ngạnh chắn tay đúc đồng rèn (`#B8783A`).
+- **Thiết kế 3 góc chiếu vũ khí 2★ (`weapon_2star_3view.jpg` — `Front / Top / Side`, sinh TRƯỚC `character_2star_6view.jpg`):**
+  - **Front / Elevation:** Mặt khiên lục giác lớn hơn bản 1★ với khung nẹp thép sáng vát góc ở 6 cạnh, biểu tượng ngọn lửa đồng đúc nổi sắc nét chính giữa và 6 cụm răng cưa nung cam rực dài hơn; bên cạnh là Đoản Đao Than Rèn Kỹ bản lưỡi rộng hơn, nổi bật rãnh thoát nhiệt dọc thân thép đen, lưỡi chém rực cam sáng và ngạnh chắn tay đồng rèn góc cạnh.
+  - **Top / Plan:** Hiện rõ bề dày hai tầng của thân khiên + vành nẹp thép sáng, hệ dây đai + tay nắm gia cố mặt sau, và độ dày chắc của sống đao rãnh nhiệt cùng ngạnh chắn đồng loe ngang.
+  - **Side / Profile:** Góc nghiêng khiên thể hiện khối giáp mặt lồi góc cạnh, độ nhô của răng cưa nóng chảy và quai đeo cẳng tay thép-da; góc nghiêng đao hiện rõ mặt cắt ngạnh chắn đồng rèn, sống lưỡi dày và chuôi quấn vải kem có núm đồng.
+- **Tư thế cầm vũ khí 2★ (`heldHand: "two_handed"`, `poseStyle`):** Cẳng tay trái (bên PHẢI ảnh Front) mang **Khiên Lửa Răng Cưa Gia Cố** áp ngoài cẳng tay duỗi chếch ra ngoài; tay phải (bên TRÁI ảnh Front) cầm **Đoản Đao Than Rèn Kỹ** hướng mũi chếch xuống dưới ra ngoài trong dáng A-pose sạch sẽ, không che khuất giáp ngực phân mảnh hay 3 tầng kusazuri.
 
 ### 8.4. Projectile 2★
 - **Tên:** **Sóng Chém Song Nhẫn Hỏa Hoàn (`prop_ember_cleave_wave_2star`)**
@@ -149,8 +165,14 @@
 - **Viền Vàng-Thép & Giáp Chân:** Toàn bộ nẹp thép 2★ trên giáp vai sừng mở rộng, giáp ngực và mũi gối giáp ống được nâng cấp thành **viền vàng kim pha sắt rèn (`#E6B85C`)**; nút thắt dây thừng trắng kem ở eo gắn thêm ấn khóa lửa vàng rực, trong khi giáp ống chân đen than điểm xuyết đường mạch dung nham mảnh chạy dọc sống ống quyển.
 
 ### 9.3. Vũ khí
-- **Khiên Xích Viêm Bất Khuất (Apex Sun-Blaze Buckler):** Khiên lục giác hạng nặng nẹp vàng-thép, mặt khiên khắc mạch cổ ngữ dung nham tỏa từ biểu tượng ngọn lửa trắng vàng trung tâm; 6 cạnh răng cưa hóa thành lưỡi lửa rắn nung trắng vàng rực chói.
-- **Đoản Đao Xích Viêm (Solar Ember Cleaver):** Thân đao thép đen rực sáng các đường mạch dung nham dọc rãnh lưỡi, toàn bộ mép chém cháy rực lõi trắng vàng (`#FFF9D6`), chắn tay chạm hình ngọn lửa vàng rèn.
+- **Tên cặp vũ khí 3★:** **Khiên Xích Viêm Bất Khuất & Đoản Đao Xích Viêm (`Apex Sun-Blaze Buckler & Solar Ember Cleaver`)**
+- **Khiên Xích Viêm Bất Khuất (Apex Sun-Blaze Buckler):** Khiên lục giác hạng nặng nẹp vàng-thép (`#E6B85C`), mặt khiên khắc mạch cổ ngữ dung nham (`#FF7A14`) tỏa từ biểu tượng ngọn lửa trắng vàng (`#FFF9D6` / `#FFD84D`) trung tâm; 6 cạnh răng cưa hóa thành lưỡi lửa rắn nung trắng vàng rực chói.
+- **Đoản Đao Xích Viêm (Solar Ember Cleaver):** Thân đao thép đen rực sáng các đường mạch dung nham (`#FF7A14`) dọc rãnh lưỡi, toàn bộ mép chém cháy rực lõi trắng vàng (`#FFF9D6`), chắn tay chạm hình ngọn lửa vàng rèn (`#E6B85C`).
+- **Thiết kế 3 góc chiếu vũ khí 3★ (`weapon_3star_3view.jpg` — `Front / Top / Side`, sinh TRƯỚC `character_3star_6view.jpg`):**
+  - **Front / Elevation:** Mặt khiên lục giác hạng nặng với khung viền vàng-thép sắc cạnh, biểu tượng ngọn lửa trắng vàng rực tâm tỏa 6 nhánh mạch cổ ngữ dung nham ra các góc và 6 cụm răng cưa hóa lưỡi lửa rắn rực sáng; bên cạnh là Đoản Đao Xích Viêm có chắn tay chạm hình ngọn lửa vàng rèn, thân lưỡi khắc mạch cổ ngữ cam rực và toàn bộ mép chém bùng sáng lõi trắng vàng.
+  - **Top / Plan:** Cho thấy tầng giáp nổi mạ vàng-thép trên mặt khiên, độ nhô sắc bén của các lưỡi lửa rắn 6 cạnh, quai đeo cẳng tay bọc thép đen-vàng phía sau, cùng sống đao dày khắc rãnh dung nham và chắn tay ngọn lửa vàng mở rộng.
+  - **Side / Profile:** Mặt nghiêng khiên rõ độ dày khối lục giác nhiều tầng, ánh sáng tỏa ra từ tâm và răng cưa lửa; mặt nghiêng đao thể hiện đường vát lưỡi sắc lẹm, chắn tay chạm lửa vàng và chuôi bọc vải kem đính núm khóa lửa vàng rực.
+- **Tư thế cầm vũ khí 3★ (`heldHand: "two_handed"`, `poseStyle`):** Giữ đúng dáng A-pose tối thượng sạch sẽ — cẳng tay trái (bên PHẢI ảnh Front) mang **Khiên Xích Viêm Bất Khuất** chếch gọn ra ngoài, tay phải (bên TRÁI ảnh Front) nắm chặt **Đoản Đao Xích Viêm** hạ chếch xuống ngoài hông phải, để lộ trọn vẹn mạch cổ ngữ dung nham trên giáp ngực, nút thắt eo khóa vàng và áo choàng viền quầng lửa.
 
 ### 9.4. Projectile 3★
 - **Tên:** **Song Trảm Thái Dương Hỏa Hoàn (`prop_ember_sun_crescent_3star` — Apex Blazing Sun-Crescent Twin Slash)**

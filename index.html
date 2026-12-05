@@ -2,7 +2,7 @@
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Synergy TD — 3D Voxel Tower Defense</title>
   </head>
   <body>
@@ -22,6 +22,26 @@
         </div>
         <div class="top-right">
           <div id="next-wave-preview" class="wave-preview"></div>
+          <button
+            id="btn-mobile-synergy"
+            type="button"
+            class="btn btn-secondary btn-mobile-sheet-toggle"
+            aria-expanded="false"
+            aria-controls="synergy-panel"
+            title="Mở bảng Tộc & Hệ"
+          >
+            ✨ Hệ
+          </button>
+          <button
+            id="btn-mobile-inspector"
+            type="button"
+            class="btn btn-secondary btn-mobile-sheet-toggle"
+            aria-expanded="false"
+            aria-controls="inspector-panel"
+            title="Mở bảng Chi tiết Hero & Bán"
+          >
+            ℹ Chi tiết
+          </button>
           <button id="btn-speed" class="btn btn-secondary" title="Chuyển tốc độ chiến đấu">1x</button>
           <button id="btn-start-wave" class="btn btn-primary">▶ Start Wave</button>
           <button id="btn-restart" class="btn btn-ghost">↻ Restart</button>
@@ -30,9 +50,22 @@
 
       <!-- Main Stage Area -->
       <main id="stage-wrapper">
-        <!-- Left Panel: Traits & Synergies -->
-        <aside id="synergy-panel" class="hud-panel">
-          <h3>Tộc &amp; Hệ (Synergies)</h3>
+        <!-- Mobile Bottom Sheet Backdrop (single-level, hidden on desktop >= 1024px) -->
+        <div id="mobile-sheet-backdrop" class="mobile-sheet-backdrop hidden" aria-hidden="true"></div>
+
+        <!-- Left Panel (Desktop) / Bottom Sheet (Mobile < 1024px): Traits & Synergies -->
+        <aside id="synergy-panel" class="hud-panel mobile-sheet" aria-label="Tộc và Hệ">
+          <div class="sheet-header">
+            <h3>Tộc &amp; Hệ (Synergies)</h3>
+            <button
+              id="btn-close-synergy-sheet"
+              type="button"
+              class="btn btn-ghost btn-sheet-close"
+              aria-label="Đóng bảng Tộc và Hệ"
+            >
+              ✕
+            </button>
+          </div>
           <div id="synergy-list"></div>
           <div class="legend-box">
             <h4>Ký hiệu &amp; Ô Cường hóa</h4>
@@ -80,9 +113,19 @@
           </div>
         </div>
 
-        <!-- Right Panel: Hero Inspector & Map Hint -->
-        <aside id="inspector-panel" class="hud-panel">
-          <h3>Chi tiết / Chiến thuật</h3>
+        <!-- Right Panel (Desktop) / Bottom Sheet (Mobile < 1024px): Hero Inspector & Map Hint -->
+        <aside id="inspector-panel" class="hud-panel mobile-sheet" aria-label="Chi tiết Hero và Chiến thuật">
+          <div class="sheet-header">
+            <h3>Chi tiết / Chiến thuật</h3>
+            <button
+              id="btn-close-inspector-sheet"
+              type="button"
+              class="btn btn-ghost btn-sheet-close"
+              aria-label="Đóng bảng Chi tiết"
+            >
+              ✕
+            </button>
+          </div>
           <div id="map-hint-banner" class="map-hint-banner"></div>
           <div id="inspector-content" class="inspector-empty"></div>
         </aside>
@@ -93,7 +136,7 @@
         <section class="bench-section">
           <div class="section-header">
             <span>Hàng chờ (Bench)</span>
-            <small id="bench-hint">Click để chọn đặt lên map</small>
+            <small id="bench-hint">Chạm hoặc kéo thả Hero lên bản đồ</small>
           </div>
           <div id="bench-slots" class="bench-grid"></div>
         </section>
@@ -108,6 +151,9 @@
         </section>
       </footer>
     </div>
+
+    <!-- Floating Drag Indicator Pill (follows pointer above finger during drag-and-drop) -->
+    <div id="drag-ghost-pill" class="drag-ghost-pill hidden" aria-hidden="true"></div>
 
     <script type="module" src="/src/main.ts"></script>
   </body>

@@ -1,0 +1,1762 @@
+Source-URL: https://developer.mozilla.org/en-US/docs/Web/CSS/env
+Fetched: 2026-12-05T07:00:35+00:00
+
+Skip to main content
+Skip to search
+HTML
+HTML: Markup language
+HTML reference
+Elements
+Global attributes
+Attributes
+See all…
+HTML guides
+Responsive images
+HTML cheatsheet
+Date & time formats
+See all…
+Markup languages
+SVG
+MathML
+XML
+CSS
+CSS: Styling language
+CSS reference
+Properties
+Selectors
+At-rules
+Values
+See all…
+CSS guides
+Box model
+Animations
+Flexbox
+Colors
+See all…
+Layout cookbook
+Column layouts
+Centering an element
+Card component
+See all…
+JavaScriptJS
+JavaScript: Scripting language
+JS reference
+Standard built-in objects
+Expressions & operators
+Statements & declarations
+Functions
+See all…
+JS guides
+Control flow & error handling
+Loops and iteration
+Working with objects
+Using classes
+See all…
+Web APIs
+Web APIs: Programming interfaces
+Web API reference
+File system API
+Fetch API
+Geolocation API
+HTML DOM API
+Push API
+Service worker API
+See all…
+Web API guides
+Using the Web animation API
+Using the Fetch API
+Working with the History API
+Using the Web speech API
+Using web workers
+All
+All web technology
+Technologies
+Accessibility
+HTTP
+URI
+Web extensions
+WebAssembly
+WebDriver
+See all…
+Topics
+Media
+Performance
+Privacy
+Security
+Progressive web apps
+Learn
+Learn web development
+Frontend developer course
+Getting started modules
+Core modules
+MDN Curriculum
+Check out the video course from Scrimba, our partner
+Learn HTML
+Structuring content with HTML module
+Learn CSS
+CSS styling basics module
+CSS layout module
+Learn JavaScript
+Dynamic scripting with JavaScript module
+Tools
+Discover our tools
+MCP server
+Playground
+HTTP Observatory
+Border-image generator
+Border-radius generator
+Box-shadow generator
+Color format converter
+Color mixer
+Shape generator
+About
+Get to know MDN better
+About MDN
+Advertise with us
+Community
+MDN on GitHub
+Blog
+Toggle sidebar
+Web
+CSS
+Reference
+Values
+env()
+Theme
+OS default
+Light
+Dark
+English (US)
+Remember language
+Learn more
+Deutsch
+English (US)
+Español
+Français
+日本語
+한국어
+Português (do Brasil)
+中文 (简体)
+env() CSS function
+Baseline
+Widely available
+*
+This feature is well established and works across many devices and browser versions. It’s been available across browsers since January 2020.
+* Some parts of this feature may have varying levels of support.
+See full compatibility
+Learn more
+The env() CSS function can be used to insert the value of a user-agent defined environment variable into your CSS. Alternatively env() can be used to make dynamic values in external SVG files which updated using the link-parameters CSS property.
+In this article
+Syntax
+Description
+Formal syntax
+Examples
+Specifications
+Browser compatibility
+See also
+Syntax
+css
+/* Without a fallback value */
+env(safe-area-inset-top);
+env(titlebar-area-width);
+env(viewport-segment-right 0 0);
+/* With a fallback value */
+env(safe-area-inset-right, 1em);
+env(titlebar-area-y, 40px);
+env(viewport-segment-width 0 0, 40%);
+svg
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<path fill="env(--color, black)" d="..." />
+</svg>
+Parameters
+The env( <environment-variable> | <dashed-ident>, <fallback> | <declaration-value> ) function accepts the following parameters:
+<environment-variable>
+A <custom-ident> specifying the name of the environment variable to be inserted. If the name provided represents an array-like environment variable, the name is followed by <integer> values identifying the specific instance the name is referencing. The case-sensitive environment variable name can be one of the following:
+safe-area-inset-top, safe-area-inset-right, safe-area-inset-bottom, safe-area-inset-left
+The safe distance from the top, right, bottom, or left inset edge of the viewport, defining where it is safe to place content into without risking it being cut off by the shape of a non‑rectangular display. The four values form a rectangle, inside which all content is visible. The values are 0 if the viewport is a rectangle and no features — such as toolbars or dynamic keyboards — are occupying viewport space; otherwise, it is a px value greater than 0.
+safe-area-max-inset-top, safe-area-max-inset-right, safe-area-max-inset-bottom, safe-area-max-inset-left
+The static maximum values of their dynamic safe-area-inset-* variable counterparts when all dynamic user interface features are retracted. While the safe-area-inset-* values change as the currently-visible content area changes, the safe-area-max-inset-* values are constants.
+titlebar-area-x, titlebar-area-y, titlebar-area-width, titlebar-area-height
+The dimensions of a visible titlebar-area-* area. These variables are available when using the window-controls-overlay display_override manifest field. The variables' values can be used to ensure content doesn't overlap window control buttons (that is, minimize, maximize, and close) with progressive web apps (PWA) installed on desktop devices.
+keyboard-inset-top, keyboard-inset-right, keyboard-inset-bottom, keyboard-inset-left, keyboard-inset-width, keyboard-inset-height
+The insets from the edge of the viewport and dimensions of the device's on-screen virtual keyboard. Defined in the VirtualKeyboard API.
+preferred-text-scale
+The user's preferred font scaling factor, a number set in browser or OS-level preferences. This can be used to size content proportionally to browser or OS-set font sizes.
+viewport-segment-width, viewport-segment-height, viewport-segment-top, viewport-segment-right, viewport-segment-bottom, viewport-segment-left
+The dimensions and offset positions of specific viewport segments. The viewport-segment-* keyword is followed by two space-separated <integer> values that indicate the segment's horizontal and vertical position, or indices. The viewport-segment keywords are only defined when the viewport is made up of two or more segments, as with foldable or hinged devices.
+<dashed-ident>
+A <dashed-ident> is a user-defined variable that can be used as an identifier in the param() CSS function to update the value.
+<fallback> Optional
+A fallback value to be inserted if the environment variable referenced in the first argument does not exist. Everything after the first comma is deemed to be the fallback value. This can be a single value, another env() function, or a comma-separated list of values.
+<declaration_value> Optional
+A <declaration_value> is the default value of the SVG attribute being set dynamically. If the <declaration-value> is omitted, it represents an empty value.
+Description
+The env() function is used to insert the value of a globally-scoped, user-agent-defined environment variable into your CSS. The env() function can be used as a property value or in place of any part of a property value or descriptor (for example, in Media query rules).
+The function accepts an <environment-variable> as its first argument. This is a case-sensitive <custom-ident> equal to the name of the environment variable to be substituted, but it can also include additional space-separated values if required. For example, env(viewport-segment-width 0 0) would return the width of the top or left segment in the case of a device with multiple viewport segments.
+The second argument, if provided, is the fallback value, which is used if the environment variable referenced in the first argument is not supported or doesn't exist. The fallback can be another environment variable, even with its own fallback.
+The syntax of the fallback is similar to the fallback syntax of the var() function used to insert CSS custom properties in that it allows for multiple commas. Anything between the first comma and the end of the function is considered the fallback value. However, if the env() function is used within a property value or descriptor that doesn't include commas, a fallback value that includes commas will not be valid.
+A property or descriptor containing a syntactically valid env() function is assumed to be valid at parse time, when the browser first reads and interprets the downloaded CSS text. It is only syntax-checked at compute time, after each env() function has been substituted with its browser-provided value (or the fallback value if the environment variable passed as the first parameter is not a recognized environment variable name). If the value is invalid and no fallback is provided, the property or descriptor containing the env() function is invalid at computed-value time.
+When an env() substitution is invalid, and an invalid fallback is included, or the fallback is omitted, the declaration is not ignored. Instead, the initial or inherited value of the property is used. The property is set to a new value, but it may not be the expected one.
+Use cases
+Originally provided by the iOS browser to allow developers to place their content in a safe area of the viewport, and not be obscured by device notches or rounded corners, the safe-area-inset-* values can be used to help ensure content is visible to viewers. This feature was later expanded beyond its initial purpose to enable use cases such as stopping device notifications from covering up some of the app user interface.
+Another use case for env() variables is for desktop Progressive web apps (PWAs) that use the Window Controls Overlay feature to take advantage of the full application window surface area. Using the titlebar-area-* values, developers can position elements where the title bar would have been and ensure content is not obscured by window control buttons.
+The viewport-segment-* variable names can be used to set your containers to fit neatly into the available segments of a multi-viewport-segment device such as a hinged or foldable device. The integers following the viewport-segment-* name indicate which segment of the multiple segments the environment variable is referencing.
+The preferred-text-scale variable can be used to size website text or other UI features proportionally to browser or OS-set font sizes. For example, you could set the body font size to be a percentage based on the user-defined text scale:
+css
+body {
+font-size: calc(100% * env(preferred-text-scale));
+}
+Sizes can also be set to be proportional to browser or OS-level font size by including <meta name="text-scale" content="scale"> inside the document <head>. The <meta> tag should be used in favor of the env(preferred-text-scale) when possible, as the <meta> tag is supported across a wider range of platforms and is also simpler to use.
+Warning:
+Be careful using env(preferred-text-scale) when <meta name="text-scale" content="scale"> is set as this will result in text scaling being applied twice when combined with relative sizes, such as em and rem. For example, when the <meta> is set, a declaration such as font-size: calc(2rem * env(preferred-text-scale)) will cause small font sizes to be made even smaller and large font sizes larger.
+Names followed by integers
+When the environment variable is array-like, meaning the name may reference more than once value, such as is the case with devices with multiple viewport segments, the <environment-variable> parameter includes both the name of the variable and the indices of the specific instance of the variable the function is referencing. For example, in the case of the viewport-segment-* variables, the variable names are passed to the env() function along with two integers indicating the indices of the segment to return the value for. These values are both integers of 0 or greater. The first integer represents the horizontal index of the segment, with 0 being the left-most segment, and the second value represents the vertical index of the segment, with 0 representing the bottom-most segment:
+In a horizontal side-by-side layout, the left segment is represented by 0 0, and the right segment is represented by 1 0.
+In a vertical top-to-bottom layout, the top segment is represented by 0 0, and the bottom segment is represented by 0 1.
+In devices with more than two segments, the numbers may be greater. For example, a device with three horizontal segments may have the center segment represented by 1 0, and the right-hand segment represented by 2 0.
+For example, the following returns the width of the right-hand segment on a two-segment foldable device where the segments are oriented horizontally:
+css
+env(viewport-segment-width 1 0)
+See the Viewport segment API demo for a full working demo (source code). Also check out Using the Viewport Segments API for a full demo explanation.
+Formal syntax
+<env()> =
+env( <custom-ident> <integer [0,∞]>* , <declaration-value>? )
+<integer> =
+<number-token>
+This syntax reflects the latest standard as per CSS Environment Variables Module Level 1, CSS Values and Units Module Level 4. Not all browsers may have implemented every part. See Browser compatibility for support information.
+Examples
+Using env() to ensure buttons are not obscured by device UI
+In the following example, env() is used to ensure that fixed app toolbar buttons are not obscured by device notifications appearing at the bottom of the screen. On the desktop safe-area-inset-bottom is 0. However, in devices that display notifications at the bottom of the screen, such as iOS, it contains a value that leaves space for the notification to display. This can then be used in the value for padding-bottom to create a gap that appears natural on that device.
+HTML
+We have a <main> section containing a fake application and a <footer> containing two <button> elements:
+html
+<main>Main content of app here</main>
+<footer>
+<button>Go here</button>
+<button>Or here</button>
+</footer>
+CSS
+Using CSS flexible box layout, we create a footer that is only as tall as it needs to be, while the main section containing the application fills up the rest of the viewport:
+css
+body {
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+font: 1em system-ui;
+}
+main {
+flex: 1;
+background-color: #eeeeee;
+padding: 1em;
+}
+footer {
+flex: none;
+display: flex;
+gap: 1em;
+justify-content: space-evenly;
+background: black;
+}
+button {
+padding: 1em;
+background: white;
+color: black;
+margin: 0;
+width: 100%;
+border: none;
+font: 1em system-ui;
+}
+We set position: sticky to stick the footer to the bottom of the viewport. We then use the padding shorthand to add padding to the footer. We include the value of the safe-area-inset-bottom environment value to an initial 1em of bottom padding. A larger black area will display on devices that have a positive value for this variable, ensuring the buttons in the footer are never obscured.
+css
+footer {
+position: sticky;
+bottom: 0;
+padding: 1em 1em calc(1em + env(safe-area-inset-bottom));
+}
+Results
+Using a fallback value
+This example makes use of the optional second parameter of env(), which provides a fallback value in case the environment variable is not available.
+HTML
+We include a paragraph of text:
+html
+<p>
+If the <code>env()</code> function is supported in your browser, this
+paragraph's text will have 50px of padding between it and the left border —
+but not the top, right and bottom. This is because the accompanying CSS is the
+equivalent of <code>padding: 0 0 0 50px</code>, because, unlike other CSS
+properties, user agent property names are case-sensitive.
+</p>
+CSS
+We set a width of 300px and a border. We then add padding, using the env() function with a fallback for the size of the padding on each side. We intentionally set an invalid value for the left padding (remember, environment variable names are case-sensitive), to demonstrate the use of the fallback value.
+css
+p {
+width: 300px;
+border: 2px solid red;
+padding: env(safe-area-inset-top, 50px) env(safe-area-inset-right, 50px)
+env(safe-area-inset-bottom, 50px) env(SAFE-AREA-INSET-LEFT, 50px);
+}
+Results
+Using env() to ensure content is not obscured by window control buttons in desktop PWAs
+In the following example, env() ensures that content displayed in a desktop Progressive Web App that uses the Window Controls Overlay API is not obscured by the operating system's window control buttons. The titlebar-area-* values define a rectangle where the title bar would normally have been displayed. On devices that do not support the Window Controls Overlay feature, such as mobile devices, the fallback values are used.
+Here is what a PWA installed on a desktop device normally looks like:
+With the Window Controls Overlay feature, the web content covers the whole app window surface area, with the window controls and PWA buttons displayed as overlays:
+html
+<header>Title of the app here</header>
+<main>Main content of app here</main>
+css
+header {
+position: fixed;
+left: env(titlebar-area-x);
+top: env(titlebar-area-y);
+width: env(titlebar-area-width);
+height: env(titlebar-area-height);
+}
+main {
+margin-top: env(titlebar-area-height);
+}
+Note:
+Using position:fixed makes sure the header does not scroll with the rest of the content, and instead stays aligned with the window control buttons, even on device/browsers that support elastic overscroll (also known as rubber banding).
+Viewport segments
+The Viewport segment API demo and Using the Viewport Segments API guide provides a demonstration and explanation of using the env() function with the viewport-segments-* environment variables.
+Specifications
+Specification
+CSS Environment Variables Module Level 1
+# env-function
+Browser compatibility
+See also
+Using environment variables
+CSS environment variables module
+var()
+CSS custom properties for cascading variables module
+Custom properties (--*): CSS variables
+<meta name="text-scale">
+Using CSS custom properties (variables)
+Viewport Segments API
+Customize the window controls overlay of your PWA's title bar
+Display content in the title bar
+Breaking Out of the Box
+Help improve MDN
+Was this page helpful to you?
+Yes
+No
+Learn how to contribute
+This page was last modified on Nov 10, 2026 by MDN contributors.
+View this page on GitHub • Report a problem with this content
+Filter sidebar
+Clear filter input
+CSS
+Guides
+Modules
+Anchor positioning
+Animation triggers
+Animations
+Backgrounds and borders
+Basic user interface
+Borders and box decorations
+Box alignment
+Box model
+Box sizing
+Cascading and inheritance
+Color adjustment
+Colors
+Compositing and blending
+Conditional rules
+Containment
+Counter styles
+CSSOM view
+Custom functions and mixins
+Custom highlight API
+Custom properties for cascading variables
+Display
+Easing functions
+Environment variables
+Filter effects
+Flexible box layout
+Font loading
+Fonts
+Fragmentation
+Gaps
+Generated content
+Grid layout
+Images
+Inline layout
+Lists and counters
+Logical properties and values
+Masking
+Media queries
+Motion path
+Multi-column layout
+Namespaces
+Nesting
+Overflow
+Overscroll behavior
+Paged media
+Positioned layout
+Properties and values API
+Pseudo-elements
+Round display
+Ruby layout
+Scoping
+Scroll anchoring
+Scroll snap
+Scroll-driven animations
+Scrollbars styling
+Selectors
+Shadow parts
+Shapes
+Syntax
+Table
+Text
+Text decoration
+Transforms
+Transitions
+Values and units
+View transitions
+Viewport
+WebXR DOM overlays
+Will change
+Writing modes
+Anchor positioning
+Using anchor positioning
+Handling overflow
+Anchored container queries
+Animations
+Animatable properties
+Using animations
+Backgrounds and borders
+Using multiple backgrounds
+Resizing background images
+Scaling SVG backgrounds
+Borders and box decorations
+border-shape nav menu
+Box alignment
+Overview
+In block layout
+In flexbox
+In grid layout
+In multi-column layout
+Box model
+Introduction
+Margin collapsing
+Box sizing
+Aspect ratios
+Cascade
+Introduction
+Inheritance
+Specificity
+Property value processing
+Shorthand properties
+Cascading variables
+Using custom properties
+Colors
+Applying color
+Color values
+Using relative colors
+Using color wisely
+Accessibility: Colors and luminance
+Accessibility: Color contrast
+Columns
+Basic concepts
+Styling columns
+Using multi-column layouts
+Spanning and balancing columns
+Handling overflow
+Handling content breaks
+Conditional rules
+Using feature queries
+Using container scroll-state queries
+Containment
+Container queries
+Using containment
+Using container size and style queries
+Counters
+Using counters
+CSSOM view
+Coordinate systems (API)
+Viewport concepts
+Custom functions and mixins
+Using CSS custom functions
+Display
+Block and inline layout
+Flow layout
+Flow layout and overflow
+Flow layout and writing modes
+In flow and out of flow
+Layout and the containing block
+Formatting contexts
+Block formatting context
+Inline formatting context
+Using multi-keyword syntax
+Visual formatting model
+Environment variables
+Using environment variables
+Filter effects
+Using filter effects
+Flexbox
+Basic concepts
+Flexbox and other layouts
+Aligning flex items
+Ordering flex items
+Controlling flex item ratios
+Wrapping flex items
+Typical use cases
+Fonts
+OpenType features
+Variable fonts
+WOFF
+Gaps
+Gaps and gap decorations
+Defining gaps
+Defining gap rules
+Defining rule insets
+Grid
+Basic concepts
+Grid and other layouts
+Using line-based placement
+Grid template areas
+Using named grid lines
+Using auto-placement
+Aligning items
+Logical values and writing modes
+Grid layout and accessibility
+Common grid layouts
+Subgrid
+Grid lanes layout
+Images
+Using gradients
+Using object-view-box
+Styling replaced elements
+Implementing image sprites
+Lists
+Indenting lists
+Logical properties
+Basic concepts
+For floating and positioning
+For margins, borders, and padding
+For sizing
+Masking
+Introduction
+Clipping
+Multiple masks
+Mask properties
+Media queries
+Using media queries
+For accessibility
+Testing
+Printing
+Nesting
+Nesting at-rules
+Nesting and specificity
+Using nesting
+Overflow
+Creating carousels
+Positioning
+Stacking context
+Stacking floating elements
+Understanding z-index
+Using z-index
+Stacking without z-index
+Properties and Values API
+CSS Houdini
+Registering custom properties in CSS
+Scroll anchoring
+Overview
+Scroll-driven animations
+Scroll-driven animation timelines
+Understanding timeline insets
+Understanding timeline range names
+Scroll snap
+Basic concepts
+Using scroll snap events
+Selectors
+Selectors and combinators
+Selector structure
+Privacy and :visited
+Using :target
+Shapes
+Overview
+Box-value shapes
+Image-based shapes
+Using shape-outside
+Shape generator
+Syntax
+Introduction
+Comments
+At-rules
+Error handling
+Text
+Wrapping and breaking text
+Handling whitespace
+Text decoration
+Text shadows
+Transforms
+Using transforms
+Transitions
+Using transitions
+Values and units
+Value definition syntax
+Numeric data types
+Textual data types
+Using math functions
+Using typed arithmetic
+Writing modes
+Introduction
+Vertical form controls
+How to
+Layout cookbook
+Media objects
+Column layouts
+Center an element
+Sticky footers
+Split navigation
+Breadcrumb navigation
+List group with badges
+Pagination
+Card
+Grid wrapper
+Contribute a recipe
+Cookbook template
+Tools
+Border-image generator
+Border-radius generator
+Box-shadow generator
+Color format converter
+Color mixer
+Shape generator
+Reference
+Properties
+-moz-*
+-moz-float-edge
+-moz-force-broken-image-icon
+-moz-orient
+-moz-user-focus
+-moz-user-input
+-webkit-*
+-webkit-border-before
+-webkit-box-reflect
+-webkit-mask-box-image
+-webkit-mask-composite
+-webkit-mask-position-x
+-webkit-mask-position-y
+-webkit-mask-repeat-x
+-webkit-mask-repeat-y
+-webkit-tap-highlight-color
+-webkit-text-fill-color
+-webkit-text-security
+-webkit-text-stroke
+-webkit-text-stroke-color
+-webkit-text-stroke-width
+-webkit-touch-callout
+Custom properties (--*): CSS variables
+accent-color
+align-*
+align-content
+align-items
+align-self
+alignment-baseline
+all
+anchor-name
+anchor-scope
+animation-*
+animation-composition
+animation-delay
+animation-direction
+animation-duration
+animation-fill-mode
+animation-iteration-count
+animation-name
+animation-play-state
+animation-range
+animation-range-end
+animation-range-start
+animation-timeline
+animation-timing-function
+animation-trigger
+animation
+appearance
+aspect-ratio
+backdrop-filter
+backface-visibility
+background-*
+background-attachment
+background-blend-mode
+background-clip
+background-color
+background-image
+background-origin
+background-position
+background-position-x
+background-position-y
+background-repeat
+background-repeat-x
+background-repeat-y
+background-size
+background
+baseline-shift
+baseline-source
+block-size
+border-*
+border-block
+border-block-color
+border-block-end
+border-block-end-color
+border-block-end-style
+border-block-end-width
+border-block-start
+border-block-start-color
+border-block-start-style
+border-block-start-width
+border-block-style
+border-block-width
+border-bottom
+border-bottom-color
+border-bottom-left-radius
+border-bottom-right-radius
+border-bottom-style
+border-bottom-width
+border-collapse
+border-color
+border-end-end-radius
+border-end-start-radius
+border-image
+border-image-outset
+border-image-repeat
+border-image-slice
+border-image-source
+border-image-width
+border-inline
+border-inline-color
+border-inline-end
+border-inline-end-color
+border-inline-end-style
+border-inline-end-width
+border-inline-start
+border-inline-start-color
+border-inline-start-style
+border-inline-start-width
+border-inline-style
+border-inline-width
+border-left
+border-left-color
+border-left-style
+border-left-width
+border-radius
+border-right
+border-right-color
+border-right-style
+border-right-width
+border-shape
+border-spacing
+border-start-end-radius
+border-start-start-radius
+border-style
+border-top
+border-top-color
+border-top-left-radius
+border-top-right-radius
+border-top-style
+border-top-width
+border-width
+border
+bottom
+box-*
+box-align
+box-decoration-break
+box-direction
+box-flex
+box-flex-group
+box-lines
+box-ordinal-group
+box-orient
+box-pack
+box-shadow
+box-sizing
+break-*
+break-after
+break-before
+break-inside
+caption-side
+caret-*
+caret-animation
+caret-color
+caret-shape
+caret
+clear
+clip-path
+clip-rule
+clip
+color-*
+color-interpolation
+color-interpolation-filters
+color-scheme
+color
+column-*
+column-count
+column-fill
+column-gap
+column-height
+column-rule
+column-rule-break
+column-rule-color
+column-rule-inset-cap
+column-rule-inset-cap-end
+column-rule-inset-cap-start
+column-rule-inset-junction
+column-rule-inset-junction-end
+column-rule-inset-junction-start
+column-rule-style
+column-rule-visibility-items
+column-rule-width
+column-span
+column-width
+column-wrap
+columns
+contain-*
+contain-intrinsic-block-size
+contain-intrinsic-height
+contain-intrinsic-inline-size
+contain-intrinsic-size
+contain-intrinsic-width
+contain
+container-name
+container-type
+container
+content-visibility
+content
+corner-*
+corner-block-end-shape
+corner-block-start-shape
+corner-bottom-left-shape
+corner-bottom-right-shape
+corner-bottom-shape
+corner-end-end-shape
+corner-end-start-shape
+corner-inline-end-shape
+corner-inline-start-shape
+corner-left-shape
+corner-right-shape
+corner-shape
+corner-start-end-shape
+corner-start-start-shape
+corner-top-left-shape
+corner-top-right-shape
+corner-top-shape
+counter-*
+counter-increment
+counter-reset
+counter-set
+cursor
+cx
+cy
+d
+direction
+display
+dominant-baseline
+dynamic-range-limit
+empty-cells
+field-sizing
+fill-opacity
+fill-rule
+fill
+filter
+flex-*
+flex-basis
+flex-direction
+flex-flow
+flex-grow
+flex-line-count
+flex-shrink
+flex-wrap
+flex
+float
+flood-color
+flood-opacity
+font-*
+font-family
+font-feature-settings
+font-kerning
+font-language-override
+font-optical-sizing
+font-palette
+font-size
+font-size-adjust
+font-smooth
+font-stretch
+font-style
+font-synthesis
+font-synthesis-position
+font-synthesis-small-caps
+font-synthesis-style
+font-synthesis-weight
+font-variant
+font-variant-alternates
+font-variant-caps
+font-variant-east-asian
+font-variant-emoji
+font-variant-ligatures
+font-variant-numeric
+font-variant-position
+font-variation-settings
+font-weight
+font-width
+font
+forced-color-adjust
+frame-sizing
+gap
+grid-*
+grid-area
+grid-auto-columns
+grid-auto-flow
+grid-auto-rows
+grid-column
+grid-column-end
+grid-column-start
+grid-row
+grid-row-end
+grid-row-start
+grid-template
+grid-template-areas
+grid-template-columns
+grid-template-rows
+grid
+hanging-punctuation
+height
+hyphenate-*
+hyphenate-character
+hyphenate-limit-chars
+hyphenate-limit-lines
+hyphens
+image-*
+image-orientation
+image-rendering
+image-resolution
+initial-letter
+inline-size
+inset-*
+inset-block
+inset-block-end
+inset-block-start
+inset-inline
+inset-inline-end
+inset-inline-start
+inset
+interactivity
+interest-*
+interest-delay
+interest-delay-end
+interest-delay-start
+interpolate-size
+isolation
+justify-*
+justify-content
+justify-items
+justify-self
+left
+letter-spacing
+lighting-color
+line-*
+line-break
+line-clamp
+line-height
+line-height-step
+link-parameters
+list-*
+list-style
+list-style-image
+list-style-position
+list-style-type
+margin-*
+margin-block
+margin-block-end
+margin-block-start
+margin-bottom
+margin-inline
+margin-inline-end
+margin-inline-start
+margin-left
+margin-right
+margin-top
+margin-trim
+margin
+marker-*
+marker-end
+marker-mid
+marker-start
+marker
+mask-*
+mask-border
+mask-border-mode
+mask-border-outset
+mask-border-repeat
+mask-border-slice
+mask-border-source
+mask-border-width
+mask-clip
+mask-composite
+mask-image
+mask-mode
+mask-origin
+mask-position
+mask-repeat
+mask-size
+mask-type
+mask
+math-*
+math-depth
+math-shift
+math-style
+max-*
+max-block-size
+max-height
+max-inline-size
+max-width
+min-*
+min-block-size
+min-height
+min-inline-size
+min-width
+mix-blend-mode
+object-*
+object-fit
+object-position
+object-view-box
+offset-*
+offset-anchor
+offset-distance
+offset-path
+offset-position
+offset-rotate
+offset
+opacity
+order
+orphans
+outline-*
+outline-color
+outline-offset
+outline-style
+outline-width
+outline
+overflow-*
+overflow-anchor
+overflow-block
+overflow-clip-margin
+overflow-inline
+overflow-wrap
+overflow-x
+overflow-y
+overflow
+overlay
+overscroll-*
+overscroll-behavior
+overscroll-behavior-block
+overscroll-behavior-inline
+overscroll-behavior-x
+overscroll-behavior-y
+padding-*
+padding-block
+padding-block-end
+padding-block-start
+padding-bottom
+padding-inline
+padding-inline-end
+padding-inline-start
+padding-left
+padding-right
+padding-top
+padding
+page-*
+page-break-after
+page-break-before
+page-break-inside
+page
+paint-order
+path-length
+perspective-origin
+perspective
+place-*
+place-content
+place-items
+place-self
+pointer-events
+position-*
+position-anchor
+position-area
+position-try
+position-try-fallbacks
+position-try-order
+position-visibility
+position
+print-color-adjust
+quotes
+r
+reading-flow
+reading-order
+resize
+right
+rotate
+row-*
+row-gap
+row-rule
+row-rule-break
+row-rule-color
+row-rule-inset-cap
+row-rule-inset-cap-end
+row-rule-inset-cap-start
+row-rule-inset-junction
+row-rule-inset-junction-end
+row-rule-inset-junction-start
+row-rule-style
+row-rule-visibility-items
+row-rule-width
+ruby-*
+ruby-align
+ruby-overhang
+ruby-position
+rule-*
+rule-break
+rule-color
+rule-inset-cap
+rule-inset-junction
+rule-overlap
+rule-style
+rule-visibility-items
+rule-width
+rule
+rx
+ry
+scale
+scroll-*
+scroll-behavior
+scroll-initial-target
+scroll-margin
+scroll-margin-block
+scroll-margin-block-end
+scroll-margin-block-start
+scroll-margin-bottom
+scroll-margin-inline
+scroll-margin-inline-end
+scroll-margin-inline-start
+scroll-margin-left
+scroll-margin-right
+scroll-margin-top
+scroll-marker-group
+scroll-padding
+scroll-padding-block
+scroll-padding-block-end
+scroll-padding-block-start
+scroll-padding-bottom
+scroll-padding-inline
+scroll-padding-inline-end
+scroll-padding-inline-start
+scroll-padding-left
+scroll-padding-right
+scroll-padding-top
+scroll-snap-align
+scroll-snap-stop
+scroll-snap-type
+scroll-target-group
+scroll-timeline
+scroll-timeline-axis
+scroll-timeline-name
+scrollbar-*
+scrollbar-color
+scrollbar-gutter
+scrollbar-width
+shape-*
+shape-image-threshold
+shape-margin
+shape-outside
+shape-rendering
+speak-as
+stop-color
+stop-opacity
+stroke-*
+stroke-dasharray
+stroke-dashoffset
+stroke-linecap
+stroke-linejoin
+stroke-miterlimit
+stroke-opacity
+stroke-width
+stroke
+tab-size
+table-layout
+text-*
+text-align
+text-align-last
+text-anchor
+text-autospace
+text-autospace-size
+text-box
+text-box-edge
+text-box-trim
+text-combine-upright
+text-decoration
+text-decoration-color
+text-decoration-inset
+text-decoration-line
+text-decoration-skip
+text-decoration-skip-ink
+text-decoration-style
+text-decoration-thickness
+text-emphasis
+text-emphasis-color
+text-emphasis-position
+text-emphasis-style
+text-fit
+text-indent
+text-justify
+text-orientation
+text-overflow
+text-rendering
+text-shadow
+text-size-adjust
+text-spacing-trim
+text-transform
+text-underline-offset
+text-underline-position
+text-wrap
+text-wrap-mode
+text-wrap-style
+timeline-*
+timeline-scope
+timeline-trigger
+timeline-trigger-activation-range
+timeline-trigger-activation-range-end
+timeline-trigger-activation-range-start
+timeline-trigger-active-range
+timeline-trigger-active-range-end
+timeline-trigger-active-range-start
+timeline-trigger-name
+timeline-trigger-source
+top
+touch-action
+transform-*
+transform-box
+transform-origin
+transform-style
+transform
+transition-*
+transition-behavior
+transition-delay
+transition-duration
+transition-property
+transition-timing-function
+transition
+translate
+trigger-scope
+unicode-bidi
+user-modify
+user-select
+vector-effect
+vertical-align
+view-*
+view-timeline
+view-timeline-axis
+view-timeline-inset
+view-timeline-name
+view-transition-class
+view-transition-name
+view-transition-scope
+visibility
+white-space
+white-space-collapse
+widows
+width
+will-change
+word-break
+word-spacing
+wrap-inside
+writing-mode
+x
+y
+z-index
+zoom
+Selectors
+& nesting selector
+Attribute selectors
+Class selectors
+ID selectors
+Keyframe selectors
+Namespace separator
+Selector list
+Type selectors
+Universal selectors
+Combinators
+Child combinator
+Column combinator
+Descendant combinator
+Next-sibling combinator
+Subsequent-sibling combinator
+Pseudo-classes
+:-moz-*
+:-moz-broken
+:-moz-drag-over
+:-moz-first-node
+:-moz-handler-blocked
+:-moz-handler-crashed
+:-moz-handler-disabled
+:-moz-last-node
+:-moz-loading
+:-moz-locale-dir(ltr)
+:-moz-locale-dir(rtl)
+:-moz-only-whitespace
+:-moz-submit-invalid
+:-moz-suppressed
+:-moz-user-disabled
+:-moz-window-inactive
+:active-view-transition
+:active-view-transition-type()
+:active
+:any-link
+:autofill
+:blank
+:buffering
+:checked
+:current
+:default
+:defined
+:dir()
+:disabled
+:empty
+:enabled
+:first-child
+:first-of-type
+:first
+:focus-visible
+:focus-within
+:focus
+:fullscreen
+:future
+:has-slotted
+:has()
+:heading
+:heading()
+:host-context()
+:host
+:host()
+:hover
+:in-range
+:indeterminate
+:interest-source
+:interest-target
+:invalid
+:is()
+:lang()
+:last-child
+:last-of-type
+:left
+:link
+:local-link
+:modal
+:muted
+:not()
+:nth-*
+:nth-child()
+:nth-last-child()
+:nth-last-of-type()
+:nth-of-type()
+:only-child
+:only-of-type
+:open
+:optional
+:out-of-range
+:past
+:paused
+:picture-in-picture
+:placeholder-shown
+:playing
+:popover-open
+:read-only
+:read-write
+:required
+:right
+:root
+:scope
+:seeking
+:stalled
+:state()
+:target-*
+:target-after
+:target-before
+:target-current
+:target
+:user-invalid
+:user-valid
+:valid
+:visited
+:volume-locked
+:where()
+:xr-overlay
+Pseudo-elements
+::-moz-*
+::-moz-color-swatch
+::-moz-focus-inner
+::-moz-list-bullet
+::-moz-list-number
+::-moz-meter-bar
+::-moz-progress-bar
+::-moz-range-progress
+::-moz-range-thumb
+::-moz-range-track
+::-webkit-*
+::-webkit-inner-spin-button
+::-webkit-meter-bar
+::-webkit-meter-even-less-good-value
+::-webkit-meter-inner-element
+::-webkit-meter-optimum-value
+::-webkit-meter-suboptimum-value
+::-webkit-progress-bar
+::-webkit-progress-inner-element
+::-webkit-progress-value
+::-webkit-scrollbar
+::-webkit-search-cancel-button
+::-webkit-search-results-button
+::-webkit-slider-runnable-track
+::-webkit-slider-thumb
+::after
+::backdrop
+::before
+::checkmark
+::column
+::cue
+::details-content
+::file-selector-button
+::first-letter
+::first-line
+::grammar-error
+::highlight()
+::marker
+::part()
+::picker-icon
+::picker()
+::placeholder
+::scroll-*
+::scroll-button()
+::scroll-marker
+::scroll-marker-group
+::search-text
+::selection
+::slotted()
+::spelling-error
+::target-text
+::view-*
+::view-transition
+::view-transition-group()
+::view-transition-image-pair()
+::view-transition-new()
+::view-transition-old()
+At-rules
+@charset
+@color-profile
+@container
+@counter-style
+additive-symbols
+fallback
+negative
+pad
+prefix
+range
+speak-as
+suffix
+symbols
+system
+@custom-media
+@document
+@font-face
+ascent-override
+descent-override
+font-display
+font-family
+font-feature-settings
+font-stretch
+font-style
+font-variation-settings
+font-weight
+font-width
+line-gap-override
+size-adjust
+src
+unicode-range
+@font-feature-values
+font-display
+@font-palette-values
+base-palette
+font-family
+override-colors
+@function
+@import
+@keyframes
+@layer
+@media
+-moz-device-pixel-ratio
+-webkit-animation
+-webkit-device-pixel-ratio
+-webkit-transform-2d
+-webkit-transform-3d
+-webkit-transition
+any-hover
+any-pointer
+aspect-ratio
+color
+color-gamut
+color-index
+device-aspect-ratio
+device-height
+device-posture
+device-width
+display-mode
+dynamic-range
+forced-colors
+grid
+height
+horizontal-viewport-segments
+hover
+inverted-colors
+monochrome
+orientation
+overflow-block
+overflow-inline
+pointer
+prefers-color-scheme
+prefers-contrast
+prefers-reduced-data
+prefers-reduced-motion
+prefers-reduced-transparency
+resolution
+scan
+scripting
+shape
+update
+vertical-viewport-segments
+video-dynamic-range
+width
+@namespace
+@page
+page-orientation
+size
+@position-try
+@property
+inherits
+initial-value
+syntax
+@scope
+@starting-style
+@supports
+@view-transition
+Values
+!important
+fit-content
+inherit
+initial
+max-content
+min-content
+revert
+revert-layer
+revert-rule
+unset
+Types
+<absolute-size>
+<alpha-value>
+<angle-percentage>
+<angle>
+<animation-action>
+<axis>
+<baseline-position>
+<basic-shape>
+<blend-mode>
+<box-edge>
+<calc-keyword>
+<calc-sum>
+<color-interpolation-method>
+<color>
+<content-distribution>
+<content-position>
+<corner-shape-value>
+<custom-ident>
+<dashed-function>
+<dashed-ident>
+<dimension>
+<display-box>
+<display-inside>
+<display-internal>
+<display-legacy>
+<display-listitem>
+<display-outside>
+<easing-function>
+<filter-function>
+<flex>
+<frequency-percentage>
+<frequency>
+<generic-family>
+<gradient>
+<hex-color>
+<hue-interpolation-method>
+<hue>
+<ident>
+<image>
+<integer>
+<length-percentage>
+<length>
+<line-style>
+<line-width>
+<named-color>
+<number>
+<overflow-position>
+<overflow>
+<percentage>
+<position-area>
+<position>
+<random-key>
+<ratio>
+<relative-size>
+<resolution>
+<rule-list>
+<self-position>
+<shape>
+<string>
+<system-color>
+<text-edge>
+<time-percentage>
+<time>
+<timeline-range-name>
+<transform-function>
+<url>
+Functions
+-moz-image-rect()
+abs()
+acos()
+alpha()
+anchor-size()
+anchor()
+asin()
+atan()
+atan2()
+attr()
+blur()
+brightness()
+calc-size()
+calc()
+circle()
+clamp()
+color-mix()
+color()
+conic-gradient()
+contrast-color()
+contrast()
+cos()
+counter()
+counters()
+cross-fade()
+cubic-bezier()
+device-cmyk()
+drop-shadow()
+dynamic-range-limit-mix()
+element()
+ellipse()
+env()
+exp()
+fit-content()
+grayscale()
+hsl()
+hue-rotate()
+hwb()
+hypot()
+if()
+image-set()
+image()
+inset()
+invert()
+lab()
+lch()
+light-dark()
+linear-gradient()
+linear()
+log()
+matrix()
+matrix3d()
+max()
+min()
+minmax()
+mod()
+oklab()
+oklch()
+opacity()
+paint()
+param()
+path()
+perspective()
+polygon()
+pow()
+progress()
+radial-gradient()
+random-item()
+random()
+ray()
+rect()
+rem()
+repeat()
+repeating-conic-gradient()
+repeating-linear-gradient()
+repeating-radial-gradient()
+rgb()
+rotate()
+rotate3d()
+rotateX()
+rotateY()
+rotateZ()
+round()
+saturate()
+scale()
+scale3d()
+scaleX()
+scaleY()
+scaleZ()
+sepia()
+shape()
+sibling-count()
+sibling-index()
+sign()
+sin()
+skew()
+skewX()
+skewY()
+sqrt()
+steps()
+superellipse()
+symbols()
+tan()
+translate()
+translate3d()
+translateX()
+translateY()
+translateZ()
+type()
+url()
+var()
+xywh()
+Your blueprint for a better internet.
+MDN
+About
+Blog
+Mozilla careers
+Advertise with us
+MDN Plus
+Product help
+Contribute
+MDN Community
+Community resources
+Writing guidelines
+MDN Discord
+MDN on GitHub
+Developers
+Web technologies
+Learn web development
+Guides
+Tutorials
+Glossary
+Hacks blog
+Website Privacy Notice
+Telemetry Settings
+Legal
+Community Participation Guidelines
+Portions of this content are ©1998–2026 by individual mozilla.org contributors. Content available under a Creative Commons license.

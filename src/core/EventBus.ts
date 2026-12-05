@@ -1,11 +1,22 @@
 import type { GameSnapshot, HeroInstance, MapConfig, StarLevel } from './types';
 
+export interface HeroDragPayload {
+  heroUid: string;
+  clientX: number;
+  clientY: number;
+  pointerType: string;
+  cancelled?: boolean;
+}
+
 export interface GameEventMap {
   'state:changed': GameSnapshot;
   'map:changed': { map: MapConfig };
   'wave:start': { waveNumber: number };
   'wave:ended': { waveNumber: number; waveReward: number; interest: number };
   'hero:merged': { hero: HeroInstance; newStar: StarLevel };
+  'hero:drag-start': HeroDragPayload;
+  'hero:drag-move': HeroDragPayload;
+  'hero:drag-end': HeroDragPayload;
   'toast': { message: string; tone?: 'info' | 'success' | 'warn' | 'error' };
   'game:reset': undefined;
 }

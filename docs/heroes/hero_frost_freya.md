@@ -40,10 +40,16 @@
 
 - **Tên & Kiểu dáng:** **Nỏ Băng Song Cánh (Twin-Limb Frost Crossbow)** — cây nỏ chiến kích thước trung bình-dài, cấu trúc sắc gọn tạo chữ `T` rất dễ nhận từ góc nhìn Top-Down.
 - **Cấu trúc chi tiết:**
-  - *Thân nỏ:* Gỗ tuyết tùng xám sẫm ốp nẹp bạc lạnh, báng nỏ gọn kê sát vai phải, dọc rãnh bắn có khe phát sáng xanh cyan giữ định hướng mũi tên.
-  - *Cánh nỏ:* Hai cánh nỏ cong sắc cạnh tạc từ **khối pha lê băng góc cạnh màu xanh lam sáng** bọc khớp nối bạc ở giữa.
-  - *Dây nỏ:* Sợi băng năng lượng mảnh màu trắng-cyan phát sáng (`emissive`).
-- **Gắn kết & Tư thế:** Gắn cứng vào khớp `weapon` (tay phải giữ báng & cò, tay trái đỡ thân nỏ; pha `windup` kéo sáng dây nỏ, pha `strike` phóng thẳng mũi tên xuyên mục tiêu).
+  - *Thân nỏ:* Gỗ tuyết tùng xám sẫm (`#3A4E6C`) ốp nẹp bạc lạnh (`#C9D6E2`), báng nỏ gọn kê sát vai phải, dọc rãnh bắn có khe phát sáng xanh cyan (`#5CE1FF`) giữ định hướng mũi tên.
+  - *Cánh nỏ:* Hai cánh nỏ cong sắc cạnh tạc từ **khối pha lê băng góc cạnh màu xanh lam sáng (`#3B9ED8` / `#5CE1FF`)** bọc khớp nối bạc hình thoi ở giữa.
+  - *Dây nỏ:* Sợi băng năng lượng mảnh màu trắng-cyan phát sáng (`#E6FBFF`, `emissive`).
+- **Thiết kế 3 góc chiếu vũ khí (`weapon_3view.jpg` — 3-View Orthographic Weapon Breakdown):**
+  - **Front / Elevation:** Nhìn thẳng đầu nòng tạo chữ `T` đối xứng sắc nét với hai cánh pha lê băng cong vát cạnh màu xanh lam-cyan, khớp nối bạc hình thoi ở tâm, miệng rãnh bắn phát sáng cyan và báng gỗ xám đậm phía dưới.
+  - **Top / Plan:** Nhìn từ trên xuống (mũi nỏ hướng sang phải) thể hiện rõ thân gỗ tuyết tùng xám bọc nẹp bạc, rãnh dẫn tên phát sáng cyan chạy dọc sống trên, hai cánh pha lê cong quét ngược đối xứng và dây năng lượng băng trắng-cyan kéo căng.
+  - **Side / Profile:** Góc nghiêng ngang (mũi nỏ hướng sang phải) thể hiện dáng báng nỏ thuôn gọn, tay cầm công thái học và vòng bảo vệ cò màu chàm tối, mảng ốp bạc thân nỏ, rãnh sáng cyan trên đỉnh và mặt cắt vát cánh nỏ pha lê.
+- **Gắn kết & Tư thế cầm vũ khí (`Armed Character Pose`):**
+  - **`heldHand`:** `"right"` (tay phải nhân vật — bên trái người xem trong ảnh `Front`).
+  - **`poseStyle`:** Trong bảng 6 góc A-pose (`character_6view.jpg`), tay phải nhân vật nắm gọn báng **Nỏ Băng Song Cánh** buông chếch xuống-ra ngoài bên hông phải sao cho thân và cánh nỏ hoàn toàn tách khỏi thân áo và chân (không chắn ngực/tunic), tay trái nhân vật (bên phải ảnh `Front`) thả tự nhiên gọn cạnh ống tên hông trái; khi chiến đấu (pha `windup` → `strike`), tay phải giữ báng & cò, tay trái đỡ thân nỏ kéo sáng dây năng lượng phóng mũi tên xuyên mục tiêu.
 
 ---
 
@@ -84,9 +90,17 @@
 
 ## 7. Checklist Input Tạo hình (Turnaround Prompt Notes)
 
-- **Sheet 1 — Character (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose gọn sắc, làm nổi bật cổ lông tuyết trắng, đôi tinh thể băng trên đầu và bím tóc thả lệch vai phải.
-- **Sheet 2 — Weapon & Projectile (`3-View Orthographic Sheet`):** Nỏ Băng Song Cánh và Mũi Tên Pha Lê Xuyên Phá.
-- **Sheet 3 — Impact Effect (`3-View Orthographic Sheet`):** Mảnh Băng Vỡ Xuyên Thấu (cross-flare + mảnh pha lê bắn hình nón).
+- **Quy tắc Weapon-First & Phân biệt Trái/Phải:** Luôn sinh bộ sheet vũ khí 3 góc (`weapon_3view.jpg`, `weapon_2star_3view.jpg`, `weapon_3star_3view.jpg`) **TRƯỚC**, rồi đặt chính xác cây nỏ vào **tay phải nhân vật (bên trái người xem trong ảnh `Front`)** ở các sheet 6 góc (`character_6view.jpg`, `character_2star_6view.jpg`, `character_3star_6view.jpg`). Phía **phải của nhân vật** (trái ảnh `Front`): bím tóc bạch kim thả lệch vai phải, vạt capelet ngắn gọn, Nỏ Băng cầm ở tay phải. Phía **trái của nhân vật** (phải ảnh `Front`): giáp vai pha lê băng cyan, khuyên tai mũi băng, ống tên hông trái, tay trái thả mở tự nhiên.
+- **Mô tả 6 góc Character (`6-View Orthographic Turnaround`):**
+  - **Front (`Z+`):** Dáng A-pose thon gọn sắc bén; băng đầu lông tuyết + đôi tinh thể tai cáo cyan, bím tóc bạch kim lệch vai phải, áo tunic chữ V bạc, giáp vai pha lê trái, ống tên hông trái và Nỏ Băng cầm gọn ở tay phải (bên trái ảnh) không che thân.
+  - **Back (`Z-`):** Lưng cổ lông tuyết trắng và vạt capelet xanh băng cắt chéo, khóa băng đầu sau gáy, ống tên bên hông trái (bên trái ảnh), Nỏ Băng ở tay phải (bên phải ảnh).
+  - **Left (`X-`):** Nghiêng hông trái nhân vật: giáp vai pha lê băng cyan, khuyên tai trái, ống tên băng bên hông trái nổi bật ở tiền cảnh, tay trái thả lỏng.
+  - **Right (`X+`):** Nghiêng hông phải nhân vật: bím tóc bạch kim dày buông phía trước vai phải, mép capelet ngắn gọn, Nỏ Băng cầm rõ dáng nghiêng ở tay phải.
+  - **Top (`Y+`):** Góc Top-Down đọc ngay vòng cổ lông tuyết trắng, cặp tai cáo tinh thể băng chĩa chéo ra sau, giáp vai trái cyan và hình chữ `T` của Nỏ Băng vươn gọn bên phải.
+  - **Bottom (`Y-`):** Góc đáy thấy rõ hai đế bốt đi tuyết tối màu phẳng, gầm quần chàm, đáy ống tên bên trái và mặt dưới thân Nỏ Băng bên tay phải.
+- **Sheet Plan đầy đủ (1★ / 2★ / 3★):**
+  - `weapon_3view.jpg` → `character_6view.jpg` (1★) · `weapon_2star_3view.jpg` → `character_2star_6view.jpg` (2★) · `weapon_3star_3view.jpg` → `character_3star_6view.jpg` (3★).
+  - Companion Sheets: `projectile_3view.jpg`, `projectile_2star_3view.jpg`, `projectile_3star_3view.jpg`, `effect_3view.jpg`, `effect_2star_3view.jpg`, `effect_3star_3view.jpg`.
 
 ---
 
@@ -121,9 +135,14 @@
 
 - **Tên & Kiểu dáng:** **Nỏ Băng Tinh Nhuệ Song Cánh Kép (Elite Twin-Arc Frost Crossbow)** — nâng cấp trực tiếp từ Nỏ Băng 1★ với cấu trúc chữ `T` rộng hơn, khung bạc điêu khắc sắc bén hơn.
 - **Cấu trúc chi tiết:**
-  - *Thân nỏ:* Gỗ tuyết tùng đen bọc khung giáp bạc toàn thân, rãnh bắn mở rộng với lõi rãnh phát sáng cyan mạnh hơn và vòng ngắm tinh thể băng nhỏ ở đầu nỏ.
+  - *Thân nỏ:* Gỗ tuyết tùng đen (`#141C2B`) bọc khung giáp bạc toàn thân (`#DCE7F2`), rãnh bắn mở rộng với lõi rãnh phát sáng cyan mạnh hơn (`#4AE8FF`) và vòng ngắm tinh thể băng nhỏ ở đầu nỏ.
   - *Cánh nỏ:* Nâng cấp thành **cánh pha lê băng 2 tầng có ngạnh bạc bảo vệ**, độ cong sắc cạnh hơn giúp silhouette vũ khí dày lực hơn khi ngắm bắn.
-  - *Dây nỏ:* Dây năng lượng băng trắng-cyan dày và sáng rõ hơn, kèm 2 tia lửa băng nhỏ ở đầu móc kéo.
+  - *Dây nỏ:* Dây năng lượng băng trắng-cyan (`#F0FDFF` / `#4AE8FF`) dày và sáng rõ hơn, kèm 2 tia lửa băng nhỏ ở đầu móc kéo.
+- **Thiết kế 3 góc chiếu vũ khí 2★ (`weapon_2star_3view.jpg` — 3-View Orthographic Weapon Breakdown):**
+  - **Front / Elevation:** Bóng chữ `T` rộng hơn 1★ với **2 tầng cánh pha lê băng xếp kép** viền ngạnh bạc sắc bén, vòng ngắm tinh thể băng sáng trên đầu nòng, rãnh bắn cyan chói và báng bọc giáp bạc bên dưới.
+  - **Top / Plan:** Mũi nỏ hướng sang phải thấy rõ thân nỏ bọc khung bạc điêu khắc chữ V, rãnh năng lượng cyan sáng dọc thân, hai cặp cánh pha lê song cung đối xứng và dây băng năng lượng đôi tia sáng.
+  - **Side / Profile:** Góc nghiêng ngang nổi bật tầng cánh pha lê kép trên-dưới, vòng ngắm tinh thể băng trước đầu nòng, báng nỏ góc cạnh bọc nẹp bạc và tay cầm công thái học màu chàm đêm.
+- **Tư thế cầm vũ khí 2★ (`Armed Character Pose`):** `heldHand: "right"` — trong `character_2star_6view.jpg`, Freya đứng A-pose sắc bén cầm **Nỏ Băng Tinh Nhuệ Song Cánh Kép** gọn bằng tay phải (bên trái ảnh `Front`) chếch xuống-ra ngoài tách hoàn toàn khỏi vạt áo đuôi én và thân áo chữ V bạc; tay trái thả lỏng gần ống tên 5 mũi bọc giáp bạc bên hông trái.
 
 ### 8.4 Projectile 2★
 
@@ -181,11 +200,16 @@
 
 ### 9.3 Vũ khí
 
-- **Tên & Kiểu dáng:** **Thần Nỏ Cực Quang Tuyết Hồ (Apex Aurora Frost Great-Crossbow)** — tiến hóa tối thượng từ Nỏ 2★ với tỷ lệ uy nghi, khung bạch kim viền vàng trắng và cánh pha lê phát quang cực quang.
+- **Tên & Kiểu dáng:** **Thần Nỏ Cực Quang Tuyết Hồ (Apex Aurora Frost Great-Crossbow)** — tiến hóa tối thượng từ Nỏ 2★ với tỷ lệ uy nghi, khung bạch kim (`#E8F1FA`) viền vàng trắng (`#EDE3C8`) và cánh pha lê phát quang cực quang (`#64F4FF` / `#7CFCD8`).
 - **Cấu trúc chi tiết:**
   - *Thân nỏ:* Khung bạch kim & vàng trắng điêu khắc hoa văn bông tuyết, rãnh bắn rực sáng như đường ray năng lượng (rail-channel) kèm **vòng cổ ngữ lục giác bằng ánh sáng cyan xoay ở đầu nòng**.
   - *Cánh nỏ:* Hai cặp cánh pha lê băng rực rỡ ánh trắng-cyan pha sắc cực quang ngọc lam, có vầng hào quang mảnh ôm sát mép cánh.
-  - *Dây nỏ:* Tia năng lượng cực quang trắng-xanh phát sáng mạnh, kéo theo các hạt băng tinh thể lấp lánh mỗi khi lên dây.
+  - *Dây nỏ:* Tia năng lượng cực quang trắng-xanh (`#F5FFFF` / `#64F4FF`) phát sáng mạnh, kéo theo các hạt băng tinh thể lấp lánh mỗi khi lên dây.
+- **Thiết kế 3 góc chiếu vũ khí 3★ (`weapon_3star_3view.jpg` — 3-View Orthographic Weapon Breakdown):**
+  - **Front / Elevation:** Đại nỏ chữ `T` uy nghi đối xứng với hai tầng cánh pha lê cực quang phát sáng viền bạch kim-vàng trắng, chính giữa đầu nòng nổi bật **vòng cổ ngữ lục giác ánh sáng cyan xoay đồng tâm** bao quanh nòng rail phát sáng trắng lóa.
+  - **Top / Plan:** Mũi nỏ hướng sang phải cho thấy thân nỏ bạch kim chạm hoa văn bông tuyết vàng trắng, đường ray năng lượng cực quang chạy suốt chiều dài thân, cánh nỏ kép vươn cong sắc lẹm và dây năng lượng cực quang tỏa hạt băng.
+  - **Side / Profile:** Góc nghiêng ngang phô diễn khung đại nỏ thanh thoát nhưng uy lực với vòng cổ ngữ lục giác dựng vuông góc trước đầu nòng, tầng cánh pha lê cực quang kép, báng nỏ mạ bạch kim-vàng trắng và rãnh năng lượng phát sáng liên tục.
+- **Tư thế cầm vũ khí 3★ (`Armed Character Pose`):** `heldHand: "right"` — trong `character_3star_6view.jpg`, Freya đứng A-pose hoàng gia cầm **Thần Nỏ Cực Quang Tuyết Hồ** gọn bằng tay phải (bên trái ảnh `Front`) hướng chếch xuống-ra ngoài tách hẳn khỏi áo choàng viền phát sáng và dải ruy-băng cực quang, giữ thông thoáng toàn bộ thân áo, 2 lăng trụ cổ ngữ lơ lửng sau vai và ống tên 5 mũi cực quang bên hông trái.
 
 ### 9.4 Projectile 3★
 

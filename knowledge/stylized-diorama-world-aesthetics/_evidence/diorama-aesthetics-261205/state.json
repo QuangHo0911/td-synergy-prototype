@@ -1,0 +1,29 @@
+{
+  "run_id": "diorama-aesthetics-261205",
+  "round": 0,
+  "status": "RUNNING",
+  "budget_used": 29,
+  "budget_total": 400,
+  "remaining_budget_calls": 371,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [
+    "threejs-agx-tonemapping-and-srgb-color",
+    "threejs-hemisphere-and-soft-shadow-rig",
+    "threejs-ao-and-selective-emissive-bloom",
+    "webgl2-depth-faded-water-and-shore-foam",
+    "stylized-silhouette-value-hierarchy-and-instancing",
+    "synergy-td-threejs-187-postprocessing-baseline"
+  ],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": 0.6111111111111112,
+  "researcher_runtime": "antigravity-gemini",
+  "resolutions": [
+    {
+      "atom": "a15",
+      "reason": "Tiered hybrid AO resolves the conflict: pre-bake medium-scale crevice/vertex AO onto static diorama terrain across all devices for near-zero mobile cost, add soft radial contact shadows under moving units, and enable denoised GTAOPass exclusively on high-tier desktop GPU profiles."
+    }
+  ],
+  "consecutive_low_delta_rounds": 0,
+  "is_target_version_matched": true
+}

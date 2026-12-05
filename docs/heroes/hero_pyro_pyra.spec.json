@@ -1,0 +1,132 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "hero_pyro_pyra",
+    "displayName": "Pyra — Solar Lotus Pyro Mage",
+    "category": "character",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "hero_pyro_pyra.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Neo-Eastern fantasy cel-shaded 2D orthographic sheet, voxel-ready",
+    "silhouetteSummary": "Slender, regal 2g fire mage immediately distinguished in Top-Down (Y+) by a high dark hair bun pierced with an antique-gold solar hairpin, a segmented floating ring of 5 glowing ember orbs behind her nape, a bright high-standing ivory silk collar, wide butterfly-wing scarlet furisode sleeves, and the tall upright Solar Censer Staff held in her right hand.",
+    "valueGradient": {
+      "lowerBase": "Darkest deep crimson-plum split skirt over deep wine-charcoal leggings, dark socks, and pointed low mage shoes (Value 15-28%).",
+      "midBody": "Scarlet flame furisode mage robe with wide butterfly sleeves and a deep wine-charcoal wide obi sash knotted in back (Value 40-60%).",
+      "upperFocal": "Brightest high-standing ivory silk collar with antique gold trim, golden solar hairpin, floating 5-ember halo ring, and incandescent fireball suspended inside the staff censer head (Value 78-98%)."
+    },
+    "areasOfRest": [
+      "Smooth deep crimson-plum split lower skirt panels",
+      "Clean deep wine-charcoal wide obi sash and rear square bow",
+      "Clean ivory silk high collar and unpatterned upper robe chest"
+    ],
+    "detailDensityZones": [
+      "High bun, antique-gold solar hairpin, and floating 5-ember halo ring",
+      "Fire-lotus petal and golden cloud borders along wide furisode sleeve hems",
+      "Left-hip ivory-and-scarlet paper talismans",
+      "Openwork bronze censer head cradling a floating fireball atop the Solar Censer Staff"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Full neutral A-pose front elevation (Z+): smooth dark charcoal hair in high bun pierced horizontally by antique-gold solar hairpin, 5 floating orange-gold ember orbs curving behind the nape, warm fair face with glowing bronze-gold eyes and tiny red eye-corner dots, ivory silk high standing collar with gold trim, scarlet furisode robe with wide butterfly sleeves edged in fire-lotus motifs, wide wine-charcoal obi waist sash, 2 ivory-and-red talisman strips hanging on character's left hip (viewer's right), deep crimson-plum split skirt over black leggings and pointed dark shoes; character's right hand (viewer's left) grips the Solar Censer Staff vertically upright cleanly outside her right sleeve without blocking her torso, while her left hand (viewer's right) hangs gracefully relaxed.",
+      "back": "Full neutral A-pose back elevation (Z-): high rear hair bun with full horizontal gold solar hairpin, clear rear view of the 5-ember floating halo ring, high ivory collar back, neat square boxed obi knot at lower back, full scarlet-to-plum robe and split skirt drape, left-hip talismans (viewer's left), upright Solar Censer Staff cleanly outside character's right arm (viewer's right).",
+      "left": "Character's left profile (X-): sweeping front wavy hair lock fading to plum at tips, teardrop gold earring, wide furisode sleeve side profile, 2 ivory-and-red paper talismans hanging at left hip in foreground, relaxed open left hand, split skirt revealing dark leggings.",
+      "right": "Character's right profile (X+): matching right wavy hair lock and teardrop earring, wide furisode sleeve, upright Solar Censer Staff held cleanly in character's right hand showing full hexagonal ebony shaft, bronze bands, hanging cream-red ribbons, and glowing censer orb above right shoulder height.",
+      "side": null,
+      "top": "Top-down plan view (Y+): crisp dark top hair bun pierced by horizontal antique-gold solar hairpin, arc of 5 glowing amber embers hovering behind the head, bright ivory collar ring, wide flared scarlet butterfly sleeves, and crossed-ring censer staff head with floating fireball positioned cleanly outside character's right hand.",
+      "bottom": "Bottom-up plan view (Y-): pointed dark mage shoe soles, dark leggings, split skirt lower hem, wide underside of both furisode sleeves, left-hip talisman tips, and ebony staff butt cap on character's right side."
+    },
+    "asymmetryNotes": "Character's RIGHT side (viewer's LEFT in Front view): upright Solar Censer Staff gripped cleanly in right hand outside the right furisode sleeve so the staff shaft and glowing censer head never overlap the torso or halo. Character's LEFT side (viewer's RIGHT in Front view): 2 layered ivory-and-red paper talisman strips (3 strips at 2-star and 3-star) hanging from the obi at left hip, open relaxed left hand."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Silky deep wine-charcoal hair (#2A1C1E) gathered into a high top-rear bun with two long wavy shoulder locks softly tipped in crimson plum, pierced horizontally by an antique-gold stylized sun-disc hairpin (#E0B45C) with pointed spider-lily ends, backed by a floating segmented halo ring of 5 glowing solar-orange embers (#FF8C1A), warm fair skin (#E6BEA5), luminous bronze-gold eyes with small red corner dots, and symmetrical small gold teardrop earrings.",
+    "bodyOrOutfit": "High-standing ivory silk inner collar (#F2EAE0) edged in scarlet and thin gold trim, tailored scarlet flame furisode mage robe (#D43D2A) flaring into wide butterfly sleeves transitioning to crimson plum (#592024) with orange-gold fire-lotus and cloud hem motifs, wide deep wine-charcoal obi sash (#2A1C1E) tied in a tidy rear square bow, and 2 ivory-and-red stamped fire talisman strips suspended at character's left hip.",
+    "baseOrFeet": "Long deep crimson-plum side-slit skirt (#592024) over snug deep wine-charcoal leggings (#2A1C1E), short black socks, and pointed low black mage shoes accented with dark crimson trim.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Solar Censer Staff",
+      "heldHand": "right",
+      "poseStyle": "Held vertically upright (or angled ~6 degrees outward) in character's right hand (viewer's left in Front view) cleanly outside the right arm and butterfly furisode sleeve in A-pose so the hexagonal shaft stays clear of the robe and the glowing censer head floats cleanly beside right-head height without blocking the torso or rear halo.",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Full vertical elevation of the head-height Solar Censer Staff: top openwork burnt-copper censer cage (#9E472A) with antique-gold accents (#E0B45C) formed by two lightly crossed rings cradling a floating incandescent cream-to-orange fireball (#FFF4B3 -> #FF8C1A), two short ivory-and-scarlet silk talisman ribbons fluttering symmetrically below the collar neck, polished hexagonal ebony shaft (#2A1C1E) ringed by spaced bronze bands, and crimson-plum cloth-wrapped grip.",
+        "top": "Top-down orthographic plan directly over the censer crown revealing the crisp perpendicular cross-intersection of the two carved bronze rings framing the bright centered fireball, with the two short silk ribbons splayed cleanly beneath.",
+        "side": "90-degree side profile clearly showing the depth of the crossed bronze censer rings, clean gap around the floating fireball, hexagonal shaft thickness, stepped bronze ferrules, and vertical drape of the dual silk ribbons."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": true,
+      "name": "Meteor Fire Orb (prop_pyra_fire_orb)",
+      "views": {
+        "front": "Dense blazing spherical fireball with incandescent cream core (#FFF4B3), swirling solar-orange flames (#FF8C1A), and two thin tilted X-crossed orbital rings (one burnt-copper ring and one pure fire ring).",
+        "top": "Heavy teardrop fireball silhouette trailing a corkscrew flame-and-soot-smoke comet tail accompanied by 3-4 orbiting ember motes.",
+        "side": "Matching heavy orb side profile with X-crossed orbital bands and spiraling fiery-smoke wake conveying weighty mid-speed AoE magic."
+      }
+    },
+    "effect": {
+      "included": true,
+      "name": "Fire Lotus Burst (vfx_pyra_lotus_burst)",
+      "views": {
+        "front": "Upward V-blooming 6-petal fire lotus with a slender central golden light pillar anchored by a thin grounded brown-charcoal smoke ring.",
+        "top": "Circular magic splash footprint (splashRadius 48) stamped with a crisp golden-orange ground rune circle, blooming outward into 6 symmetrical scarlet-to-amber fire lotus petals around an incandescent cream center and 6 compact outer ash puffs.",
+        "side": "Elevated V-shaped blooming flame-lotus profile with bright central vertical light spire and clean low smoke base."
+      }
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Deep Wine Charcoal", "hex": "#2A1C1E", "surfaceType": "matte", "usage": "Hair, leggings, pointed mage shoes, wide obi sash, hexagonal ebony staff shaft" },
+    { "role": "rest_mid", "name": "Crimson Plum", "hex": "#592024", "surfaceType": "matte", "usage": "Side-slit lower skirt, sleeve hem gradient, staff grip wrap" },
+    { "role": "rest_highlight", "name": "Ivory Silk", "hex": "#F2EAE0", "surfaceType": "matte", "usage": "High-standing collar, hip paper talismans, staff silk ribbons" },
+    { "role": "primary", "name": "Scarlet Flame", "hex": "#D43D2A", "surfaceType": "matte", "usage": "Furisode mage robe, butterfly sleeves, outer lotus burst petals" },
+    { "role": "secondary", "name": "Burnt Copper", "hex": "#9E472A", "surfaceType": "metal", "usage": "Staff censer cage rings, shaft ferrules, projectile orbital band" },
+    { "role": "metal", "name": "Antique Gold", "hex": "#E0B45C", "surfaceType": "metal", "usage": "Solar hairpin, collar trim, teardrop earrings" },
+    { "role": "skin", "name": "Warm Fair", "hex": "#E6BEA5", "surfaceType": "matte", "usage": "Face, neck, graceful hands" },
+    { "role": "emissive_accent", "name": "Solar Orange", "hex": "#FF8C1A", "surfaceType": "emissive", "usage": "Floating 5-ember halo ring, sleeve flame motifs, fire orb and lotus mid glow" },
+    { "role": "emissive_core", "name": "Incandescent Cream", "hex": "#FFF4B3", "surfaceType": "emissive", "usage": "Floating staff fireball core, meteor orb core, lotus burst center" }
+  ],
+  "variants": [
+    {
+      "tierId": "1star",
+      "title": "Base Solar Mage",
+      "visualEscalationSummary": "Regal 2g fire mage baseline with antique-gold solar hairpin, 5-ember floating halo, ivory high collar, scarlet furisode robe, 2 hip talismans, and 1-star weapon: Solar Censer Staff (2-ring bronze censer head with floating fireball)."
+    },
+    {
+      "tierId": "2star",
+      "title": "Elite Flame-Lotus Magus",
+      "visualEscalationSummary": "Upgrades to ornate lotus solar crown-hairpin (#F0C66A), tighter brighter 7-ember floating halo (#FFA62B), higher gold-trimmed ivory collar, structured scarlet-and-gold semi-armored shoulder capelet, gilded lotus obi buckle with layered rear sashes, 3 layered hip talismans, deeper obsidian-wine gold-embroidered skirt (#1F1215), bronze-plated low-heel boots (#7A3A24), and 2-star weapon: Elite Solar Censer Staff (carved bronze-banded ebony shaft with dark bronze butt spike, twin lotus-petal gilded bronze censer rings, gold-tasseled silk ribbons, larger blazing orb)."
+    },
+    {
+      "tierId": "3star",
+      "title": "Imperial Solar Flame Empress",
+      "visualEscalationSummary": "Apex imperial tier featuring a pierced pure-gold lotus sun-crown hairpin (#F7D272), a seamless blazing solar halo ring with sharp corona spikes (#FFFCE0) replacing floating embers, ornate gilded chest/shoulder filigree glowing with inner molten solar veins (#FF6B1A), luminous white-gold fire-lotus runes etched along collar, butterfly sleeves, and eclipse-obsidian skirt (#170C10), a translucent floating ribbon of celestial firelight (#FFB833) curving behind her shoulders, radiant sun-core obi clasp, and 3-star weapon: Imperial Solar Censer Staff (rune-veined obsidian-and-gold shaft, 3-ring nested golden astrolabe censer with corona spikes cradling a blinding white-gold miniature sun and translucent firelight ribbons)."
+    }
+  ],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, flat 2D cel-shading, zero perspective distortion, pure white #FFFFFF background, dashed technical alignment guides",
+    "sheetPlan": [
+      "weapon_3view.jpg (1-star 3-view Front/Top/Side standalone Solar Censer Staff — generate FIRST)",
+      "character_6view.jpg (1-star 6-view Front/Left/Back/Right/Top/Bottom armed Pyra holding Solar Censer Staff in right hand)",
+      "weapon_2star_3view.jpg (2-star 3-view Front/Top/Side standalone Elite Solar Censer Staff — generate FIRST)",
+      "character_2star_6view.jpg (2-star 6-view Front/Left/Back/Right/Top/Bottom armed 2-star Pyra holding 2-star staff in right hand)",
+      "weapon_3star_3view.jpg (3-star 3-view Front/Top/Side standalone Imperial Solar Censer Staff — generate FIRST)",
+      "character_3star_6view.jpg (3-star 6-view Front/Left/Back/Right/Top/Bottom armed 3-star Pyra holding 3-star staff in right hand)",
+      "projectile_3view.jpg (existing 1-star 3-view Meteor Fire Orb)",
+      "effect_3view.jpg (existing 1-star 3-view Fire Lotus Burst)",
+      "projectile_2star_3view.jpg (existing 2-star 3-view Reinforced Double-Ringed Solar Orb)",
+      "effect_2star_3view.jpg (existing 2-star 3-view Crisp 8-Petal Crimson Lotus Burst)",
+      "projectile_3star_3view.jpg (existing 3-star 3-view Apex Solar Eclipse Nova Orb)",
+      "effect_3star_3view.jpg (existing 3-star 3-view Grand Imperial Flame-Lotus Cataclysm)"
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+Source-URL: https://web.dev/blog/viewport-units
+Fetched: 2026-12-05T07:00:05+00:00
+
+Skip to main content
+Resources
+Web Platform
+Dive into the web platform, at your pace.
+HTML
+CSS
+JavaScript
+User experience
+Learn how to build better user experiences.
+Performance
+Accessibility
+Identity
+Learn
+Get up to speed on web development.
+Learn HTML
+Learn CSS
+Learn JavaScript
+Learn AI
+Learn Performance
+Learn Accessibility
+More courses
+Additional resources
+Explore content collections, patterns, and more.
+AI and the web
+Explore
+PageSpeed Insights
+Podcasts & shows
+Developer Newsletter
+About web.dev
+Discover
+Baseline
+How to use Baseline
+Blog
+Case Studies
+/
+English
+Deutsch
+Español – América Latina
+Français
+Indonesia
+Italiano
+Polski
+Português – Brasil
+Tiếng Việt
+Türkçe
+Русский
+עברית
+العربيّة
+فارسی
+हिंदी
+বাংলা
+ภาษาไทย
+中文 – 简体
+中文 – 繁體
+日本語
+한국어
+Sign in
+Blog
+Resources
+More
+Discover
+Baseline
+How to use Baseline
+Blog
+Case Studies
+Web Platform
+HTML
+CSS
+JavaScript
+User experience
+Performance
+Accessibility
+Identity
+Learn
+Learn HTML
+Learn CSS
+Learn JavaScript
+Learn AI
+Learn Performance
+Learn Accessibility
+More courses
+Additional resources
+AI and the web
+Explore
+PageSpeed Insights
+Podcasts & shows
+Developer Newsletter
+About web.dev
+Modern Web Guidance is now stable! Upgrade your coding agents with expert-vetted web development best practices. Read the announcement.
+Home
+Blog
+The large, small, and dynamic viewport units
+Stay organized with collections
+Save and categorize content based on your preferences.
+New CSS units that account for mobile viewports with dynamic toolbars.
+Bramus
+Celebration: This web feature is now available in all three browser engines!
+The viewport and its units
+To size something as tall as the viewport, you can use the vw and vh units.
+vw = 1% of the width of the viewport size.
+vh = 1% of the height of the viewport size.
+Give an element a width of 100vw and a height of 100vh, and it will cover the viewport entirely.
+A light blue element set to be 100vw by 100vh, covering the entire viewport.
+The viewport itself is indicated using a blue dashed border.
+The vw and vh units landed in browsers with these additional units
+vi = 1% of the size of the viewport’s inline axis.
+vb = 1% of the size of the viewport’s block axis.
+vmin = the smaller of vw or vh.
+vmax = the larger of vw or vh.
+These units have good browser support.
+Browser Support
+20
+12
+19
+6
+The need for new viewport units
+While the existing units work well on desktop, it’s a different story on mobile devices. There, the viewport size is influenced by the presence or absence of dynamic toolbars. These are user interfaces such as address bars and tab bars.
+Although the viewport size can change, the vw and vh sizes do not. As a result, elements sized to be 100vh tall will bleed out of the viewport.
+100vh on mobile is too tall on load.
+When scrolling down these dynamic toolbars will retract. In this state, elements sized to be 100vh tall will cover the entire viewport.
+100vh on mobile is “correct” when the User-Agent user interfaces are retracted.
+To solve this problem, the various states of the viewport have been specified at the CSS Working Group.
+Large viewport: The viewport sized assuming any UA interfaces that are dynamically expanded and retracted to be retracted.
+Small Viewport: The viewport sized assuming any UA interfaces that are dynamically expanded and retracted to be expanded.
+Visualizations of the large and small viewports.
+The new viewports also have units assigned to them:
+Units representing the large viewport have the lv prefix. The units are lvw, lvh, lvi, lvb, lvmin, and lvmax.
+Units representing the small viewport have the sv prefix. The units are svw, svh, svi, svb, svmin, and svmax.
+The sizes of these viewport-percentage units are fixed (and therefore stable) unless the viewport itself is resized.
+Two mobile browser visualizations positioned next to each other.
+One has an element sized to be 100svh and the other 100lvh.
+In addition to the large and small viewports, there‘s also a dynamic viewport which has dynamic consideration of the UA UI:
+When the dynamic toolbars are expanded, the dynamic viewport is equal to the size of the small viewport.
+When the dynamic toolbars are retracted, the dynamic viewport is equal to the size of the large viewport.
+Its accompanied units have the dv prefix: dvw, dvh, dvi, dvb, dvmin, and dvmax. Their sizes are clamped between their lv* and sv* counterparts.
+100dvh adapts itself to be either the large or small viewport size.
+These units ship in Chrome 108, joining Safari and Firefox which already have support.
+Browser Support
+108
+108
+101
+15.4
+Note: In browsers that don't have dynamic UA UI–such as Chrome on desktop–the size of the large, small, and dynamic viewports are the same.
+Caveats
+There's a few caveats to know about Viewport Units:
+None of the viewport units take the size of scrollbars into account. On systems that have classic scrollbars enabled, an element sized to 100vw will therefore be a little bit too wide. This is as per specification.
+The values for the dynamic viewport do not update at 60fps. In all browsers updating is throttled as the UA UI expands or retracts. Some browsers even debounce updating entirely depending on the gesture (a slow scroll versus a swipe) used.
+The on-screen keyboard (also known as the virtual keyboard) is not considered part of the UA UI. Therefore it does not affect the size of the viewport units. In Chrome you can opt-in to a behavior where the presence of the virtual keyboard does affect the viewport units.
+Additional resources
+To learn more about viewports and these units check out this episode of HTTP 203. In it, Bramus tells Jake all about the various viewports and explains how exactly the sizes of these units are determined.
+Additional reading material:
+CSS Values 4 Specification: Viewport-relative lengths
+ChromeStatus Entry
+Layout Viewport explainer
+Viewport Units explainer
+Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License, and code samples are licensed under the Apache 2.0 License. For details, see the Google Developers Site Policies. Java is a registered trademark of Oracle and/or its affiliates.
+Last updated 2022-11-29 UTC.
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2022-11-29 UTC."],[],[]]
+web.dev
+web.dev
+We want to help you build beautiful, accessible, fast, and secure websites that work cross-browser, and for all of your users. This site is our home for content to help you on that journey, written by members of the Chrome team, and external experts.
+Contribute
+File a bug
+See open issues
+Related Content
+Chrome for Developers
+Chromium updates
+Case studies
+Podcasts & shows
+Follow
+@ChromiumDev on X
+YouTube
+Chrome for Developers on LinkedIn
+RSS
+Terms
+Privacy
+Manage cookies
+English
+Deutsch
+Español – América Latina
+Français
+Indonesia
+Italiano
+Polski
+Português – Brasil
+Tiếng Việt
+Türkçe
+Русский
+עברית
+العربيّة
+فارسی
+हिंदी
+বাংলা
+ภาษาไทย
+中文 – 简体
+中文 – 繁體
+日本語
+한국어

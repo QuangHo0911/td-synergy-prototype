@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import type { HeroDragPayload } from '../core/EventBus';
 import type { GameState } from '../core/GameState';
 import type {
   EnemyTypeId,
@@ -24,6 +25,7 @@ import { VoxelRig } from './VoxelRig';
 import { WebGL2Engine } from './WebGL2Engine';
 
 const WORLD_SCALE = 0.02;
+const TOUCH_DRAG_OFFSET_Y = 56;
 
 interface RenderedHero {
   uid: string;
@@ -148,6 +150,14 @@ export class VoxelStage {
   private mapLoadToken = 0;
   private has3dMapLoaded = false;
   private rangeRingMesh: THREE.Mesh | null = null;
+  private dragHologramGroup: THREE.Group | null = null;
+  private dragRangeRingMesh: THREE.Mesh | null = null;
+  private dragRangeRingRadius = -1;
+  private dragHoveredSlotIndex: number | null = null;
+  private activeDragHeroUid: string | null = null;
+  private activeCanvasPointerId: number | null = null;
+  private readonly dragGroundPlane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -0.25);
+  private readonly dragRayHitPoint = new THREE.Vector3();
   private readonly assets = new VoxelAssetLibrary();
   private readonly heroVisuals = new Map<string, RenderedHero>();
 
@@ -166,6 +176,9 @@ export class VoxelStage {
   private readonly hpFillGeo = new THREE.PlaneGeometry(0.75, 0.1);
   private readonly hpBgMat = new THREE.MeshBasicMaterial({ color: 0x0f172a, side: THREE.DoubleSide });
   private readonly enemyStatusRingGeo = new THREE.RingGeometry(0.32, 0.44, 16);
+  private readonly contactShadowGeo = new THREE.CircleGeometry(0.46, 20);
+  private readonly contactShadowTex: THREE.CanvasTexture;
+  private readonly contactShadowMat: THREE.MeshBasicMaterial;
 
   constructor(container: HTMLElement, gameState: GameState) {
     this.gameState = gameState;
@@ -174,11 +187,19 @@ export class VoxelStage {
     this.engine = new WebGL2Engine({
       container,
       backgroundColor: gameState.map.palette.bg,
-      maxPixelRatio: 2,
+      maxPixelRatio: 1.5,
+    });
+
+    this.contactShadowTex = this.createContactShadowTexture();
+    this.contactShadowMat = new THREE.MeshBasicMaterial({
+      map: this.contactShadowTex,
+      transparent: true,
+      opacity: 0.42,
+      depthWrite: false,
     });
 
     const aspect = Math.max(1, container.clientWidth) / Math.max(1, container.clientHeight);
-    this.camera = new THREE.PerspectiveCamera(36, aspect, 0.1, 120);
+    this.camera = new THREE.PerspectiveCamera(36, aspect, 1.5, 130);
     this.fitCameraToViewport(Math.max(1, container.clientWidth), Math.max(1, container.clientHeight));
     this.engine.attachCamera(this.camera, (w, h) => this.fitCameraToViewport(w, h));
 
@@ -187,6 +208,9 @@ export class VoxelStage {
     this.rebuildMapGeometry();
 
     this.engine.canvas.addEventListener('pointerdown', this.onPointerDown);
+    this.engine.canvas.addEventListener('pointermove', this.onPointerMove);
+    this.engine.canvas.addEventListener('pointerup', this.onPointerUp);
+    this.engine.canvas.addEventListener('pointercancel', this.onPointerCancel);
 
     this.unsubscribers.push(
       this.gameState.events.on('state:changed', (snap) => {
@@ -197,16 +221,27 @@ export class VoxelStage {
         this.updateRangeRing();
       }),
       this.gameState.events.on('map:changed', () => {
+        this.clearDragPreview();
         this.clearCombatEntities();
         this.clearHeroVisuals();
         this.rebuildMapGeometry();
       }),
       this.gameState.events.on('game:reset', () => {
+        this.clearDragPreview();
         this.clearCombatEntities();
         this.preloadActiveRosterModels();
         this.syncHeroes();
         this.updateSlotPadVisuals();
         this.updateRangeRing();
+      }),
+      this.gameState.events.on('hero:drag-start', (payload) => {
+        this.handleHeroDragUpdate(payload);
+      }),
+      this.gameState.events.on('hero:drag-move', (payload) => {
+        this.handleHeroDragUpdate(payload);
+      }),
+      this.gameState.events.on('hero:drag-end', (payload) => {
+        this.handleHeroDragEnd(payload);
       }),
       this.gameState.events.on('wave:start', ({ waveNumber }) => {
         this.beginWaveSpawning(waveNumber);
@@ -238,6 +273,33 @@ export class VoxelStage {
     );
   }
 
+  private createContactShadowTexture(): THREE.CanvasTexture {
+    const size = 64;
+    const canvas = document.createElement('canvas');
+    canvas.width = size;
+    canvas.height = size;
+    const ctx = canvas.getContext('2d');
+    if (ctx) {
+      const grad = ctx.createRadialGradient(size / 2, size / 2, 2, size / 2, size / 2, size / 2);
+      grad.addColorStop(0, 'rgba(14, 38, 52, 0.92)');
+      grad.addColorStop(0.55, 'rgba(14, 38, 52, 0.42)');
+      grad.addColorStop(1, 'rgba(14, 38, 52, 0.0)');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, size, size);
+    }
+    const tex = new THREE.CanvasTexture(canvas);
+    tex.colorSpace = THREE.SRGBColorSpace;
+    return tex;
+  }
+
+  private createContactShadowDisc(scale = 1): THREE.Mesh {
+    const disc = new THREE.Mesh(this.contactShadowGeo, this.contactShadowMat);
+    disc.rotation.x = -Math.PI / 2;
+    disc.position.y = 0.032;
+    disc.scale.setScalar(scale);
+    return disc;
+  }
+
   private setupLights(): void {
     const hemi = new THREE.HemisphereLight(0xe0f2fe, 0x1e293b, 1.15);
     const dir = new THREE.DirectionalLight(0xfffbeb, 1.45);
@@ -246,13 +308,12 @@ export class VoxelStage {
     dir.shadow.mapSize.set(1024, 1024);
     dir.shadow.camera.near = 2;
     dir.shadow.camera.far = 45;
-    dir.shadow.camera.left = -14;
-    dir.shadow.camera.right = 14;
-    dir.shadow.camera.top = 12;
-    dir.shadow.camera.bottom = -12;
-    const rim = new THREE.DirectionalLight(0x93c5fd, 0.45);
-    rim.position.set(-12, 12, -10);
-    this.engine.scene.add(hemi, dir, rim);
+    dir.shadow.camera.left = -13;
+    dir.shadow.camera.right = 13;
+    dir.shadow.camera.top = 10;
+    dir.shadow.camera.bottom = -10;
+    dir.shadow.bias = -0.0005;
+    this.engine.scene.add(hemi, dir);
   }
 
   private clearMapVisuals(): void {
@@ -286,7 +347,7 @@ export class VoxelStage {
     const map = this.gameState.map;
     this.engine.scene.background = new THREE.Color(map.palette.bg);
 
-    // Build instant procedural fallback terrain/roads/portals while the 3D Voxel Diorama GLB loads
+    // All 10 Maps: Build instant procedural fallback terrain/roads/portals while the Blender 3D Voxel Diorama GLB loads
     const fallbackGroup = new THREE.Group();
     this.mapFallbackGroup = fallbackGroup;
     this.mapGroup.add(fallbackGroup);
@@ -434,6 +495,10 @@ export class VoxelStage {
       }
 
       this.mapGlbRoot = glbRoot;
+      glbRoot.updateMatrixWorld(true);
+      glbRoot.traverse((node) => {
+        if (node !== glbRoot) node.matrixAutoUpdate = false;
+      });
       this.mapGroup.add(glbRoot);
       this.has3dMapLoaded = true;
 
@@ -471,7 +536,12 @@ export class VoxelStage {
         mat.emissive.setHex(0xfacc15);
         mat.emissiveIntensity = 0.75;
         mat.opacity = this.has3dMapLoaded ? 0.65 : 1;
-      } else if (!occupied && selectingBench) {
+      } else if (!occupied && this.dragHoveredSlotIndex === slotIndex) {
+        mat.color.setHex(slot.boost ? slot.boost.color : 0x4ade80);
+        mat.emissive.setHex(0x86efac);
+        mat.emissiveIntensity = 1.25;
+        mat.opacity = this.has3dMapLoaded ? 0.85 : 1;
+      } else if (!occupied && (selectingBench || this.activeDragHeroUid !== null)) {
         mat.color.setHex(slot.boost ? slot.boost.color : 0x10b981);
         mat.emissive.setHex(0x34d399);
         mat.emissiveIntensity = 0.85;
@@ -645,6 +715,7 @@ export class VoxelStage {
         const fallbackRig = this.createHeroRig(hero.heroId, hero.star);
         const sequencer = new ActionSequencer(fallbackRig);
         const rankRing = this.createRankRing(hero.star);
+        anchor.add(this.createContactShadowDisc(1.05));
         anchor.add(fallbackRig.root);
         if (rankRing) anchor.add(rankRing);
         this.heroesGroup.add(anchor);
@@ -801,6 +872,8 @@ export class VoxelStage {
     const maxHp = Math.round(cfg.maxHp * hpScale);
 
     const group = new THREE.Group();
+    const shadowScale = typeId === 'boss' ? 1.65 : typeId === 'armored' ? 1.15 : typeId === 'swarm' ? 0.72 : 0.92;
+    group.add(this.createContactShadowDisc(shadowScale));
     const modelHolder = new THREE.Group();
     const initDx = nextPt.x - start.x;
     const initDy = nextPt.y - start.y;
@@ -1502,15 +1575,232 @@ export class VoxelStage {
     }
   }
 
-  private readonly onPointerDown = (event: PointerEvent): void => {
+  private raycastStageAtScreenPoint(
+    clientX: number,
+    clientY: number,
+    pointerType: string,
+    applyTouchOffset: boolean,
+  ): {
+    inCanvas: boolean;
+    slotIndex: number | null;
+    worldPos: THREE.Vector3 | null;
+  } {
     const rect = this.engine.canvas.getBoundingClientRect();
-    this.pointer.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
-    this.pointer.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+    const effectiveY =
+      applyTouchOffset && pointerType === 'touch' ? clientY - TOUCH_DRAG_OFFSET_Y : clientY;
+
+    const inCanvas =
+      clientX >= rect.left &&
+      clientX <= rect.right &&
+      effectiveY >= rect.top &&
+      effectiveY <= rect.bottom;
+
+    if (!inCanvas || rect.width <= 0 || rect.height <= 0) {
+      return { inCanvas: false, slotIndex: null, worldPos: null };
+    }
+
+    this.pointer.x = ((clientX - rect.left) / rect.width) * 2 - 1;
+    this.pointer.y = -((effectiveY - rect.top) / rect.height) * 2 + 1;
     this.raycaster.setFromCamera(this.pointer, this.camera);
 
     const hits = this.raycaster.intersectObjects(this.slotMeshes, false);
-    const slotIndex = hits[0]?.object.userData?.slotIndex as number | undefined;
-    if (slotIndex === undefined) {
+    const directSlot = hits[0]?.object.userData?.slotIndex as number | undefined;
+    if (directSlot !== undefined) {
+      const slot = this.gameState.map.buildSlots[directSlot];
+      const pos = slot ? this.mapToWorld(slot.x, slot.y) : null;
+      if (pos) {
+        pos.y = getMapSlotSurfaceY(this.gameState.map, directSlot, this.has3dMapLoaded);
+      }
+      return { inCanvas: true, slotIndex: directSlot, worldPos: pos };
+    }
+
+    const groundHit = this.raycaster.ray.intersectPlane(this.dragGroundPlane, this.dragRayHitPoint);
+    if (!groundHit) {
+      return { inCanvas: true, slotIndex: null, worldPos: null };
+    }
+
+    // Generous magnetic snap to nearest empty build pad on touch drag (reduces finger precision error)
+    const snapRadius = pointerType === 'touch' ? 1.15 : 0.72;
+    let nearestSlot: number | null = null;
+    let nearestDist = snapRadius;
+    for (let i = 0; i < this.gameState.map.buildSlots.length; i += 1) {
+      if (this.snapshot.board[i] !== null) continue;
+      const slot = this.gameState.map.buildSlots[i];
+      const pos = this.mapToWorld(slot.x, slot.y);
+      const dist = Math.hypot(pos.x - groundHit.x, pos.z - groundHit.z);
+      if (dist < nearestDist) {
+        nearestDist = dist;
+        nearestSlot = i;
+      }
+    }
+
+    if (nearestSlot !== null) {
+      const slot = this.gameState.map.buildSlots[nearestSlot];
+      const pos = this.mapToWorld(slot.x, slot.y);
+      pos.y = getMapSlotSurfaceY(this.gameState.map, nearestSlot, this.has3dMapLoaded);
+      return { inCanvas: true, slotIndex: nearestSlot, worldPos: pos };
+    }
+
+    return { inCanvas: true, slotIndex: null, worldPos: groundHit.clone() };
+  }
+
+  private ensureDragHologram(colorHex: number): THREE.Group {
+    if (!this.dragHologramGroup) {
+      const group = new THREE.Group();
+      const base = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.42, 0.5, 0.14, 16),
+        new THREE.MeshBasicMaterial({
+          color: colorHex,
+          transparent: true,
+          opacity: 0.45,
+        }),
+      );
+      base.position.y = 0.08;
+      base.name = 'holo-base';
+
+      const body = new THREE.Mesh(
+        new THREE.BoxGeometry(0.56, 0.92, 0.56),
+        new THREE.MeshBasicMaterial({
+          color: colorHex,
+          transparent: true,
+          opacity: 0.42,
+        }),
+      );
+      body.position.y = 0.62;
+      body.name = 'holo-body';
+
+      const crown = new THREE.Mesh(
+        new THREE.OctahedronGeometry(0.24, 0),
+        new THREE.MeshBasicMaterial({
+          color: 0xffffff,
+          transparent: true,
+          opacity: 0.75,
+        }),
+      );
+      crown.position.y = 1.28;
+      crown.name = 'holo-crown';
+
+      group.add(base, body, crown);
+      this.vfxGroup.add(group);
+      this.dragHologramGroup = group;
+    }
+
+    for (const child of this.dragHologramGroup.children) {
+      if (child.name === 'holo-base' || child.name === 'holo-body') {
+        const mat = (child as THREE.Mesh).material as THREE.MeshBasicMaterial;
+        mat.color.setHex(colorHex);
+      }
+    }
+    return this.dragHologramGroup;
+  }
+
+  private updateDragRangeRing(worldPos: THREE.Vector3, radiusWorld: number, colorHex: number): void {
+    const quantizedRadius = Math.round(radiusWorld * 100) / 100;
+    if (!this.dragRangeRingMesh || Math.abs(this.dragRangeRingRadius - quantizedRadius) > 0.02) {
+      if (this.dragRangeRingMesh) {
+        this.vfxGroup.remove(this.dragRangeRingMesh);
+        WebGL2Engine.disposeObject3D(this.dragRangeRingMesh);
+        this.dragRangeRingMesh = null;
+      }
+      const ringGeo = new THREE.RingGeometry(Math.max(0.12, quantizedRadius - 0.08), quantizedRadius, 48);
+      const ringMat = new THREE.MeshBasicMaterial({
+        color: colorHex,
+        side: THREE.DoubleSide,
+        transparent: true,
+        opacity: 0.65,
+      });
+      const ring = new THREE.Mesh(ringGeo, ringMat);
+      ring.rotation.x = -Math.PI / 2;
+      this.vfxGroup.add(ring);
+      this.dragRangeRingMesh = ring;
+      this.dragRangeRingRadius = quantizedRadius;
+    }
+
+    const mat = this.dragRangeRingMesh.material as THREE.MeshBasicMaterial;
+    mat.color.setHex(colorHex);
+    this.dragRangeRingMesh.position.set(worldPos.x, worldPos.y + 0.04, worldPos.z);
+    this.dragRangeRingMesh.visible = true;
+  }
+
+  private clearDragPreview(): void {
+    this.activeDragHeroUid = null;
+    this.dragHoveredSlotIndex = null;
+    if (this.dragHologramGroup) {
+      this.vfxGroup.remove(this.dragHologramGroup);
+      WebGL2Engine.disposeObject3D(this.dragHologramGroup);
+      this.dragHologramGroup = null;
+    }
+    if (this.dragRangeRingMesh) {
+      this.vfxGroup.remove(this.dragRangeRingMesh);
+      WebGL2Engine.disposeObject3D(this.dragRangeRingMesh);
+      this.dragRangeRingMesh = null;
+      this.dragRangeRingRadius = -1;
+    }
+    this.updateSlotPadVisuals();
+  }
+
+  private handleHeroDragUpdate(payload: HeroDragPayload): void {
+    const hero = this.gameState.findHeroByUid(payload.heroUid);
+    if (!hero || hero.location !== 'bench') {
+      this.clearDragPreview();
+      return;
+    }
+
+    this.activeDragHeroUid = hero.uid;
+    const hit = this.raycastStageAtScreenPoint(payload.clientX, payload.clientY, payload.pointerType, true);
+    if (!hit.inCanvas || !hit.worldPos) {
+      this.dragHoveredSlotIndex = null;
+      if (this.dragHologramGroup) this.dragHologramGroup.visible = false;
+      if (this.dragRangeRingMesh) this.dragRangeRingMesh.visible = false;
+      this.updateSlotPadVisuals();
+      return;
+    }
+
+    const validEmptySlot = hit.slotIndex !== null && this.snapshot.board[hit.slotIndex] === null;
+    this.dragHoveredSlotIndex = validEmptySlot ? hit.slotIndex : null;
+
+    const slotBoost = validEmptySlot && hit.slotIndex !== null
+      ? this.gameState.map.buildSlots[hit.slotIndex]?.boost
+      : undefined;
+    const stats = computeEffectiveHeroStats(hero, this.snapshot.synergyModifiers, slotBoost);
+    const heroCfg = HERO_MAP[hero.heroId];
+    const tintColor = validEmptySlot
+      ? (slotBoost ? slotBoost.color : heroCfg?.color ?? 0x4ade80)
+      : 0xef4444;
+
+    const holo = this.ensureDragHologram(tintColor);
+    holo.visible = true;
+    holo.position.copy(hit.worldPos);
+    this.updateDragRangeRing(hit.worldPos, stats.range * WORLD_SCALE, tintColor);
+    this.updateSlotPadVisuals();
+  }
+
+  private handleHeroDragEnd(payload: HeroDragPayload): void {
+    if (!payload.cancelled) {
+      const hit = this.raycastStageAtScreenPoint(payload.clientX, payload.clientY, payload.pointerType, true);
+      if (hit.inCanvas && hit.slotIndex !== null) {
+        if (this.snapshot.selected?.uid !== payload.heroUid) {
+          this.gameState.selectHero(payload.heroUid);
+        }
+        this.gameState.placeSelectedHeroOnSlot(hit.slotIndex);
+      }
+    }
+    this.clearDragPreview();
+  }
+
+  private readonly onPointerDown = (event: PointerEvent): void => {
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
+
+    this.activeCanvasPointerId = event.pointerId;
+    try {
+      this.engine.canvas.setPointerCapture(event.pointerId);
+    } catch {
+      // Ignore synthetic events without active pointer id
+    }
+
+    const hit = this.raycastStageAtScreenPoint(event.clientX, event.clientY, event.pointerType, false);
+    const slotIndex = hit.slotIndex;
+    if (slotIndex === null) {
       this.gameState.clearSelection();
       return;
     }
@@ -1529,6 +1819,44 @@ export class VoxelStage {
         tone: 'info',
       });
     }
+  };
+
+  private readonly onPointerMove = (event: PointerEvent): void => {
+    if (this.activeDragHeroUid !== null) return;
+    if (this.snapshot.selected?.kind !== 'bench') {
+      if (this.dragHoveredSlotIndex !== null) {
+        this.dragHoveredSlotIndex = null;
+        this.updateSlotPadVisuals();
+      }
+      return;
+    }
+
+    const hit = this.raycastStageAtScreenPoint(event.clientX, event.clientY, event.pointerType, false);
+    const nextHover =
+      hit.slotIndex !== null && this.snapshot.board[hit.slotIndex] === null ? hit.slotIndex : null;
+    if (nextHover !== this.dragHoveredSlotIndex) {
+      this.dragHoveredSlotIndex = nextHover;
+      this.updateSlotPadVisuals();
+    }
+  };
+
+  private readonly onPointerUp = (event: PointerEvent): void => {
+    if (this.activeCanvasPointerId !== event.pointerId) return;
+    this.activeCanvasPointerId = null;
+    try {
+      if (this.engine.canvas.hasPointerCapture(event.pointerId)) {
+        this.engine.canvas.releasePointerCapture(event.pointerId);
+      }
+    } catch {
+      // Safe fallback
+    }
+  };
+
+  private readonly onPointerCancel = (event: PointerEvent): void => {
+    if (this.activeCanvasPointerId !== event.pointerId) return;
+    this.activeCanvasPointerId = null;
+    this.dragHoveredSlotIndex = null;
+    this.updateSlotPadVisuals();
   };
 
   private fitCameraToViewport(width: number, height: number): void {
@@ -1586,6 +1914,10 @@ export class VoxelStage {
     for (const unsub of this.unsubscribers) unsub();
     this.unsubscribers = [];
     this.engine.canvas.removeEventListener('pointerdown', this.onPointerDown);
+    this.engine.canvas.removeEventListener('pointermove', this.onPointerMove);
+    this.engine.canvas.removeEventListener('pointerup', this.onPointerUp);
+    this.engine.canvas.removeEventListener('pointercancel', this.onPointerCancel);
+    this.clearDragPreview();
     this.clearCombatEntities();
     this.clearHeroVisuals();
     this.clearMapVisuals();
@@ -1595,6 +1927,9 @@ export class VoxelStage {
     this.hpFillGeo.dispose();
     this.hpBgMat.dispose();
     this.enemyStatusRingGeo.dispose();
+    this.contactShadowGeo.dispose();
+    this.contactShadowMat.dispose();
+    this.contactShadowTex.dispose();
     this.engine.dispose();
   }
 }

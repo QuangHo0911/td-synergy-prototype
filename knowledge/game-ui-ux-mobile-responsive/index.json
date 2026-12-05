@@ -1,0 +1,1924 @@
+[
+  {
+    "id": "bottom-sheet-failure-modes-and-explicit-close",
+    "path": "claims/bottom-sheet-failure-modes-and-explicit-close.md",
+    "sha256": "7fac0cd572eb7e9fd3a2b570212eb789ec720cc1d6419c68b3567c2d86fbe2c0",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-bottom-sheet"
+      },
+      {
+        "link_type": "about",
+        "target_id": "progressive-disclosure-hud"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "responsive-game-hud-and-layout"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-vs-pointer-hud-patterns-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "bottom-sheets-preserve-context-for-secondary-hud",
+    "path": "claims/bottom-sheets-preserve-context-for-secondary-hud.md",
+    "sha256": "e7b51a8889d62430e2eb0199991b68633976ebd5333e4534ed6c9b06a512fbc5",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-bottom-sheet"
+      },
+      {
+        "link_type": "about",
+        "target_id": "progressive-disclosure-hud"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "responsive-game-hud-and-layout"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-vs-pointer-hud-patterns-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "center-vs-corner-tap-accuracy-gradient",
+    "path": "claims/center-vs-corner-tap-accuracy-gradient.md",
+    "sha256": "d886cf9d795f7aef8a1be0eba9c09dfdf2447cd706063afbd7554da0fe736639",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-uxmatters-com-mt-archives-2017-03-design-for-fingers"
+      },
+      {
+        "link_type": "about",
+        "target_id": "mobile-ergonomics-and-thumb-zones"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-touch-interaction-design"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-vs-pointer-hud-patterns-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "corner-hiding-dangerous-actions-grip-fallacy",
+    "path": "claims/corner-hiding-dangerous-actions-grip-fallacy.md",
+    "sha256": "c7f82dbb0157f9687cc934c58393cad3e15639fb2abddf3092faade09a021ffb",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-uxmatters-com-mt-archives-2013-02-how-do-users-really"
+      },
+      {
+        "link_type": "about",
+        "target_id": "mobile-ergonomics-and-thumb-zones"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-touch-interaction-design"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "css-touch-action-prevents-gesture-hijacking",
+    "path": "claims/css-touch-action-prevents-gesture-hijacking.md",
+    "sha256": "1e5be57689a6aed3c9db05df8dacf3c9c3361aa7322ee139c63268771f3767da",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-css-touch-action"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-pointer-events-and-touch-action"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-touch-interaction-design"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "diegetic-ui-taxonomy-four-quadrants",
+    "path": "claims/diegetic-ui-taxonomy-four-quadrants.md",
+    "sha256": "a044099be47f3affeb5ce69ad2ac2a27dbf899e548d1048b20e8398e38229f26",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-gamedeveloper-com-design-game-ui-discoveries-what"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-hud-video-games"
+      },
+      {
+        "link_type": "about",
+        "target_id": "diegetic-ui-taxonomy"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "game-ui-information-architecture"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-vs-pointer-hud-patterns-comparison"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "dragging-must-have-single-pointer-tap-alternative",
+    "path": "claims/dragging-must-have-single-pointer-tap-alternative.md",
+    "sha256": "7ee98c9555d73e38cc69e7f592ed6054e074cd1ce91a4b4bb083f312bc6ca444",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "w3c-github-io-wcag-guidelines-22"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "gameaccessibilityguidelines-com-full-list"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-pointer-events-and-touch-action"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-touch-interaction-design"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-vs-pointer-hud-patterns-comparison"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "dynamic-viewport-and-safe-area-prevent-hud-clipping",
+    "path": "claims/dynamic-viewport-and-safe-area-prevent-hud-clipping.md",
+    "sha256": "3e38a9e24cb4a1bcae00740ee4f1b028ddacd307f174921eed2b90eaf0dd5bae",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-blog-viewport-units"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-css-env"
+      },
+      {
+        "link_type": "about",
+        "target_id": "css-responsive-viewport-and-safe-area"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "responsive-game-hud-and-layout"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "dynamic-viewport-dvh-throttling-reflow-hazard",
+    "path": "claims/dynamic-viewport-dvh-throttling-reflow-hazard.md",
+    "sha256": "1014d29400097dad88a1070e6ced7cd4a96420bc37184acf5c26f287affd0908",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-blog-viewport-units"
+      },
+      {
+        "link_type": "about",
+        "target_id": "css-responsive-viewport-and-safe-area"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "responsive-game-hud-and-layout"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "fitts-law-governs-hud-target-size-and-distance",
+    "path": "claims/fitts-law-governs-hud-target-size-and-distance.md",
+    "sha256": "fae43e5a632bd2f208db4df379a661e5f9014a7f43d330ab43d48be695c863b3",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-fitts-law"
+      },
+      {
+        "link_type": "about",
+        "target_id": "mobile-ergonomics-and-thumb-zones"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-touch-interaction-design"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "functionality-preservation-overrides-diegetic-novelty",
+    "path": "claims/functionality-preservation-overrides-diegetic-novelty.md",
+    "sha256": "aa867e4014d5a3f852cf989cb9499afba42310df10cb6d3d17b1f03ea7f00f31",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-gamedeveloper-com-design-game-ui-discoveries-what"
+      },
+      {
+        "link_type": "about",
+        "target_id": "diegetic-ui-taxonomy"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "game-ui-information-architecture"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-vs-pointer-hud-patterns-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "google-48px-touch-target-benchmark",
+    "path": "claims/google-48px-touch-target-benchmark.md",
+    "sha256": "c93a930f38e37100013d5024fbcecd2a8b82b2d7628b94d76acc6e917adc5b3a",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-accessible-tap-targets"
+      },
+      {
+        "link_type": "about",
+        "target_id": "mobile-ergonomics-and-thumb-zones"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-touch-interaction-design"
+      },
+      {
+        "link_type": "contradicts",
+        "source_id": "physical-vs-pixel-touch-target-contradiction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "minimize-extraneous-cognitive-load",
+    "path": "claims/minimize-extraneous-cognitive-load.md",
+    "sha256": "70476ef27d040aeda97cca933e39cec62c38e55b89583f231e37d2efa126d120",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-minimize-cognitive-load"
+      },
+      {
+        "link_type": "about",
+        "target_id": "progressive-disclosure-hud"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "game-ui-information-architecture"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "mobile-grip-distribution-and-dynamic-shifting",
+    "path": "claims/mobile-grip-distribution-and-dynamic-shifting.md",
+    "sha256": "e408ea4ac08f9a3bfdf6aae36e6eeace6153ced2477683d7e22de5baab9daa74",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-uxmatters-com-mt-archives-2013-02-how-do-users-really"
+      },
+      {
+        "link_type": "about",
+        "target_id": "mobile-ergonomics-and-thumb-zones"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-touch-interaction-design"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "mobile-touch-targets-require-44-to-48px-minimum",
+    "path": "claims/mobile-touch-targets-require-44-to-48px-minimum.md",
+    "sha256": "2c5a2149fbcc57a2d90ca3f46da5b8ad272c6783f671f91d81ebee986d97c616",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "w3c-github-io-wcag-guidelines-22"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-accessible-tap-targets"
+      },
+      {
+        "link_type": "about",
+        "target_id": "mobile-ergonomics-and-thumb-zones"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-touch-interaction-design"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "physical-vs-pixel-touch-target-contradiction",
+    "path": "claims/physical-vs-pixel-touch-target-contradiction.md",
+    "sha256": "ddeca4300d07345a585243e965e4abab014c89ef9a30cd42242b5cb7210cd321",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-uxmatters-com-mt-archives-2017-03-design-for-fingers"
+      },
+      {
+        "link_type": "contradicts",
+        "target_id": "google-48px-touch-target-benchmark"
+      },
+      {
+        "link_type": "about",
+        "target_id": "mobile-ergonomics-and-thumb-zones"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-touch-interaction-design"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "touch-vs-pointer-hud-patterns-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "pointer-events-and-touch-action-unify-drag-and-tap",
+    "path": "claims/pointer-events-and-touch-action-unify-drag-and-tap.md",
+    "sha256": "38c83740b06990b6e03b97612a861ceefdb4e5fe5e607af8af7e4aba4797fe09",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "w3c-github-io-pointerevents"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-api-pointer-events"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-pointer-events-and-touch-action"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-touch-interaction-design"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "progressive-disclosure-reduces-cognitive-load",
+    "path": "claims/progressive-disclosure-reduces-cognitive-load.md",
+    "sha256": "b7e5ce4e083fd1791c6197326837bfacb4d082ebf1999e4134cfea5763e3e583",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nngroup-com-articles-progressive-disclosure"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-hud-video-games"
+      },
+      {
+        "link_type": "about",
+        "target_id": "progressive-disclosure-hud"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "game-ui-information-architecture"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "synergy-td-hud-responsive-audit-baseline",
+    "path": "claims/synergy-td-hud-responsive-audit-baseline.md",
+    "sha256": "7801357b3df5c8a926bc38e07943937d6b5ad4fb7123d952e616808576f94fa7",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-game-ui-ux-261205-sources-synergy-td-hud"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "synergy-td-mobile-panel-display-none-blocker",
+    "path": "claims/synergy-td-mobile-panel-display-none-blocker.md",
+    "sha256": "58740a99b261226c5e1940f3355ba07d95766ad3c34adfca99570857ae0fca59",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-game-ui-ux-261205-sources-synergy-td-hud"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "synergy-td-touch-target-and-drag-gap",
+    "path": "claims/synergy-td-touch-target-and-drag-gap.md",
+    "sha256": "37252bc8d37fefea2c1a85d344ac4da312b8731f3b77e0880892bd49b452e01d",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-game-ui-ux-261205-sources-synergy-td-hud"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "synergy-td-viewport-and-safe-area-gap",
+    "path": "claims/synergy-td-viewport-and-safe-area-gap.md",
+    "sha256": "d7403f3a66f6874639cb2fc8e77b29a546e7bb571c6e1d6ba0338c6a96548990",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-game-ui-ux-261205-sources-synergy-td-hud"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "touch-action-none-accessibility-zoom-hazard",
+    "path": "claims/touch-action-none-accessibility-zoom-hazard.md",
+    "sha256": "cad094612b1cdb3edf3a40b9b9c9e0206c4ab3b0bbb175287804ae8940b039cd",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-css-touch-action"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-pointer-events-and-touch-action"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "mobile-first-touch-interaction-design"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "viewport-meta-and-reflow-enable-cross-device-layout",
+    "path": "claims/viewport-meta-and-reflow-enable-cross-device-layout.md",
+    "sha256": "e20152ceb092142a33aad773accfd08598c325f6434684a8963f1828bd7acee1",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "web-dev-articles-responsive-web-design-basics"
+      },
+      {
+        "link_type": "about",
+        "target_id": "css-responsive-viewport-and-safe-area"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "responsive-game-hud-and-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "css-responsive-viewport-and-safe-area",
+    "path": "entities/css-responsive-viewport-and-safe-area.md",
+    "sha256": "11b1d1a04d51e5c3bb13cc1e44f84b49516637447fafd0d5998d7c225097b1ea",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "ux-framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "dynamic-viewport-and-safe-area-prevent-hud-clipping"
+      },
+      {
+        "link_type": "about",
+        "source_id": "dynamic-viewport-dvh-throttling-reflow-hazard"
+      },
+      {
+        "link_type": "about",
+        "source_id": "responsive-game-hud-and-layout"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      },
+      {
+        "link_type": "about",
+        "source_id": "viewport-meta-and-reflow-enable-cross-device-layout"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 5
+  },
+  {
+    "id": "diegetic-ui-taxonomy",
+    "path": "entities/diegetic-ui-taxonomy.md",
+    "sha256": "c40753d75e6e6334282d9d837d5eb4d6a9acc8dd8e56cf443490e55cbc40a6ff",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "ux-framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "diegetic-ui-taxonomy-four-quadrants"
+      },
+      {
+        "link_type": "about",
+        "source_id": "functionality-preservation-overrides-diegetic-novelty"
+      },
+      {
+        "link_type": "about",
+        "source_id": "game-ui-information-architecture"
+      },
+      {
+        "link_type": "about",
+        "source_id": "touch-vs-pointer-hud-patterns-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 4
+  },
+  {
+    "id": "mobile-ergonomics-and-thumb-zones",
+    "path": "entities/mobile-ergonomics-and-thumb-zones.md",
+    "sha256": "b3f72deb3965844e83581a609d628fe238694f0fd8eb6914f9f92ad7eb8a8516",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "ux-framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "center-vs-corner-tap-accuracy-gradient"
+      },
+      {
+        "link_type": "about",
+        "source_id": "corner-hiding-dangerous-actions-grip-fallacy"
+      },
+      {
+        "link_type": "about",
+        "source_id": "fitts-law-governs-hud-target-size-and-distance"
+      },
+      {
+        "link_type": "about",
+        "source_id": "google-48px-touch-target-benchmark"
+      },
+      {
+        "link_type": "about",
+        "source_id": "mobile-first-touch-interaction-design"
+      },
+      {
+        "link_type": "about",
+        "source_id": "mobile-grip-distribution-and-dynamic-shifting"
+      },
+      {
+        "link_type": "about",
+        "source_id": "mobile-touch-targets-require-44-to-48px-minimum"
+      },
+      {
+        "link_type": "about",
+        "source_id": "physical-vs-pixel-touch-target-contradiction"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      },
+      {
+        "link_type": "about",
+        "source_id": "touch-vs-pointer-hud-patterns-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 10
+  },
+  {
+    "id": "progressive-disclosure-hud",
+    "path": "entities/progressive-disclosure-hud.md",
+    "sha256": "d4e6ff7679f4aa9f178757bbeac08cf62c09308cbcd45a849142b59006e538e6",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "ux-framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "bottom-sheet-failure-modes-and-explicit-close"
+      },
+      {
+        "link_type": "about",
+        "source_id": "bottom-sheets-preserve-context-for-secondary-hud"
+      },
+      {
+        "link_type": "about",
+        "source_id": "game-ui-information-architecture"
+      },
+      {
+        "link_type": "about",
+        "source_id": "minimize-extraneous-cognitive-load"
+      },
+      {
+        "link_type": "about",
+        "source_id": "progressive-disclosure-reduces-cognitive-load"
+      },
+      {
+        "link_type": "about",
+        "source_id": "responsive-game-hud-and-layout"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      },
+      {
+        "link_type": "about",
+        "source_id": "touch-vs-pointer-hud-patterns-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 8
+  },
+  {
+    "id": "w3c-pointer-events-and-touch-action",
+    "path": "entities/w3c-pointer-events-and-touch-action.md",
+    "sha256": "2cce78ddb10cb2db7d51d51ea9ce2e0acdaa5c06b7c7297cf8f9b409a0e954ae",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "ux-framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "css-touch-action-prevents-gesture-hijacking"
+      },
+      {
+        "link_type": "about",
+        "source_id": "dragging-must-have-single-pointer-tap-alternative"
+      },
+      {
+        "link_type": "about",
+        "source_id": "mobile-first-touch-interaction-design"
+      },
+      {
+        "link_type": "about",
+        "source_id": "pointer-events-and-touch-action-unify-drag-and-tap"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      },
+      {
+        "link_type": "about",
+        "source_id": "touch-action-none-accessibility-zoom-hazard"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 6
+  },
+  {
+    "id": "game-ui-information-architecture",
+    "path": "game-ui-information-architecture.md",
+    "sha256": "5cf4e987deee2b2488a8d14e4747ec8975b16eaadce7b6e9977804a19ea9c400",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "concept",
+    "superseded_by": null,
+    "domain": "game-ui-ux",
+    "trust_tier": "draft",
+    "when": [
+      "Designing or refactoring a game's HUD hierarchy, deciding which stats belong in world-space vs screen-space, or decluttering strategy/TD interfaces."
+    ],
+    "description": "Defines game HUD Information Architecture using Fagerholt & Lorentzon's four-quadrant diegetic taxonomy, functionality preservation, cognitive load limits, and progressive disclosure.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "diegetic-ui-taxonomy-four-quadrants"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "functionality-preservation-overrides-diegetic-novelty"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "minimize-extraneous-cognitive-load"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "progressive-disclosure-reduces-cognitive-load"
+      },
+      {
+        "link_type": "about",
+        "target_id": "diegetic-ui-taxonomy"
+      },
+      {
+        "link_type": "about",
+        "target_id": "progressive-disclosure-hud"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "touch-vs-pointer-hud-patterns-comparison"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "responsive-game-hud-and-layout"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "mobile-first-touch-interaction-design",
+    "path": "mobile-first-touch-interaction-design.md",
+    "sha256": "1d7a39ec94dcda1b77bd41688dc5ceb30365ee44716ed4d91302f355fde1a94a",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "game-ui-ux",
+    "trust_tier": "draft",
+    "when": [
+      "Sizing mobile game controls, placing high-frequency buttons, implementing 3D canvas drag-and-drop alongside tap-to-place, or fixing touch gesture hijacking."
+    ],
+    "description": "Actionable ergonomics and input engineering guide covering touch target sizes (WCAG 2.2 / Google 48px vs physical mm zones), Fitts's Law, mobile grip distributions, drag alternatives, Pointer Events, and CSS touch-action.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "center-vs-corner-tap-accuracy-gradient"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "corner-hiding-dangerous-actions-grip-fallacy"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "css-touch-action-prevents-gesture-hijacking"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dragging-must-have-single-pointer-tap-alternative"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "fitts-law-governs-hud-target-size-and-distance"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "google-48px-touch-target-benchmark"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "mobile-grip-distribution-and-dynamic-shifting"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "mobile-touch-targets-require-44-to-48px-minimum"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "physical-vs-pixel-touch-target-contradiction"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "pointer-events-and-touch-action-unify-drag-and-tap"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "touch-action-none-accessibility-zoom-hazard"
+      },
+      {
+        "link_type": "about",
+        "target_id": "mobile-ergonomics-and-thumb-zones"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-pointer-events-and-touch-action"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "touch-vs-pointer-hud-patterns-comparison"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "responsive-game-hud-and-layout"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      }
+    ],
+    "source_count": 6,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "responsive-game-hud-and-layout",
+    "path": "responsive-game-hud-and-layout.md",
+    "sha256": "254386d5e271c730ca343f8e90b2f7f5431b4458f34ca517a6da1c853a293cca",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "game-ui-ux",
+    "trust_tier": "draft",
+    "when": [
+      "Architecting cross-device WebGL + HTML HUD layouts, fixing mobile 100vh toolbar clipping or notch overlap, or converting desktop sidebars into mobile drawers/bottom sheets."
+    ],
+    "description": "Engineering guide for responsive WebGL + HTML overlay game HUDs across mobile portrait, mobile landscape, and desktop using viewport meta, svh/dvh units, env(safe-area-inset-*), and mobile bottom sheets.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "bottom-sheet-failure-modes-and-explicit-close"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "bottom-sheets-preserve-context-for-secondary-hud"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dynamic-viewport-and-safe-area-prevent-hud-clipping"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dynamic-viewport-dvh-throttling-reflow-hazard"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "viewport-meta-and-reflow-enable-cross-device-layout"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "game-ui-information-architecture"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "mobile-first-touch-interaction-design"
+      },
+      {
+        "link_type": "about",
+        "target_id": "css-responsive-viewport-and-safe-area"
+      },
+      {
+        "link_type": "about",
+        "target_id": "progressive-disclosure-hud"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "touch-vs-pointer-hud-patterns-comparison"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-api-pointer-events",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-api-pointer-events.md",
+    "sha256": "3e225467bac3bb553225dca7a4e881c17c71892c95d4771be7a4a6a8a4f265c6",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "pointer-events-and-touch-action-unify-drag-and-tap"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-css-env",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-css-env.md",
+    "sha256": "191e8422007678dd18568ec1cc1cb9a5059a62307ede7120b21b03a85e430e48",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "dynamic-viewport-and-safe-area-prevent-hud-clipping"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-css-touch-action",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-css-touch-action.md",
+    "sha256": "f27d5123a4147770abc15ef21730089599950e8ff501d901df5a683aec67d746",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "css-touch-action-prevents-gesture-hijacking"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "touch-action-none-accessibility-zoom-hazard"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "en-wikipedia-org-wiki-hud-video-games",
+    "path": "sources/en-wikipedia-org-wiki-hud-video-games.md",
+    "sha256": "dcc0ce791ee7e917d8cd724c32c4cb575dc1274ced12dfb521c65ed21d4d23d0",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "diegetic-ui-taxonomy-four-quadrants"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "progressive-disclosure-reduces-cognitive-load"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "gameaccessibilityguidelines-com-full-list",
+    "path": "sources/gameaccessibilityguidelines-com-full-list.md",
+    "sha256": "5ea308cae713336c97e23bebd95afb1620b72e01bb06dfa68114feee8321d010",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "dragging-must-have-single-pointer-tap-alternative"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "local-evidence-game-ui-ux-261205-sources-synergy-td-hud",
+    "path": "sources/local-evidence-game-ui-ux-261205-sources-synergy-td-hud.md",
+    "sha256": "60bc9637148de0f5c2c9898505f70e9eb374cfef811752fae1a05cf61afafad6",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "synergy-td-hud-responsive-audit-baseline"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "synergy-td-mobile-panel-display-none-blocker"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "synergy-td-touch-target-and-drag-gap"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "synergy-td-viewport-and-safe-area-gap"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "w3c-github-io-pointerevents",
+    "path": "sources/w3c-github-io-pointerevents.md",
+    "sha256": "2da4ae5d61e6016abc6076802670b8e22d7703b9973a530a0e1c50d179b60728",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "pointer-events-and-touch-action-unify-drag-and-tap"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "w3c-github-io-wcag-guidelines-22",
+    "path": "sources/w3c-github-io-wcag-guidelines-22.md",
+    "sha256": "577b5a707c65efbc4a1835f373574b0ed2e5652df1e76437655c56b65c74b106",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "dragging-must-have-single-pointer-tap-alternative"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "mobile-touch-targets-require-44-to-48px-minimum"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "web-dev-articles-accessible-tap-targets",
+    "path": "sources/web-dev-articles-accessible-tap-targets.md",
+    "sha256": "0ee40c753962a3ab83df98177644b9aad46d38496667f2d9139ebc899808ead7",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "google-48px-touch-target-benchmark"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "mobile-touch-targets-require-44-to-48px-minimum"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "web-dev-articles-responsive-web-design-basics",
+    "path": "sources/web-dev-articles-responsive-web-design-basics.md",
+    "sha256": "a5a67fd0b5b4e77bb84fdd17749b2700f751b217254a6cf2e96cde79007d9129",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "viewport-meta-and-reflow-enable-cross-device-layout"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "web-dev-blog-viewport-units",
+    "path": "sources/web-dev-blog-viewport-units.md",
+    "sha256": "96ba4bf7f0fd5c30ade73dd51145c4db63e9d6cdecedd9fe7c827b3ac6d7c92e",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "dynamic-viewport-and-safe-area-prevent-hud-clipping"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "dynamic-viewport-dvh-throttling-reflow-hazard"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-gamedeveloper-com-design-game-ui-discoveries-what",
+    "path": "sources/www-gamedeveloper-com-design-game-ui-discoveries-what.md",
+    "sha256": "f24140997d0261f2f1eed74dddc4e7c9122cd572ab082fa107708da39e6afe2b",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "diegetic-ui-taxonomy-four-quadrants"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "functionality-preservation-overrides-diegetic-novelty"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-nngroup-com-articles-bottom-sheet",
+    "path": "sources/www-nngroup-com-articles-bottom-sheet.md",
+    "sha256": "38e2077739cb27aa052f331a57d6050f647cf583893603ec9ce03bc4bfcfd714",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "bottom-sheet-failure-modes-and-explicit-close"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "bottom-sheets-preserve-context-for-secondary-hud"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-nngroup-com-articles-fitts-law",
+    "path": "sources/www-nngroup-com-articles-fitts-law.md",
+    "sha256": "0b99fa19ac8715181be51ad488904b9f3397d355ceb5d80f310bc6ceece758aa",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "fitts-law-governs-hud-target-size-and-distance"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-minimize-cognitive-load",
+    "path": "sources/www-nngroup-com-articles-minimize-cognitive-load.md",
+    "sha256": "d5fed856138615e6bea8ba88006acff9e870d1d3854df9b0d8386a519a79aeca",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "minimize-extraneous-cognitive-load"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-nngroup-com-articles-progressive-disclosure",
+    "path": "sources/www-nngroup-com-articles-progressive-disclosure.md",
+    "sha256": "0b628269a521c00b0b139e3c59acdebfd23c7f974e3f36ec8044bee4e81fcb61",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "progressive-disclosure-reduces-cognitive-load"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-uxmatters-com-mt-archives-2013-02-how-do-users-really",
+    "path": "sources/www-uxmatters-com-mt-archives-2013-02-how-do-users-really.md",
+    "sha256": "1195155a27b853677d65f70d1a6f5dc786555e2a68884ee2b16263898d43bef8",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "corner-hiding-dangerous-actions-grip-fallacy"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "mobile-grip-distribution-and-dynamic-shifting"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-uxmatters-com-mt-archives-2017-03-design-for-fingers",
+    "path": "sources/www-uxmatters-com-mt-archives-2017-03-design-for-fingers.md",
+    "sha256": "83cb7479047b608c64f6ab294d46e7fdb4aefd4995faaec5062da9e90813f356",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "center-vs-corner-tap-accuracy-gradient"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "physical-vs-pixel-touch-target-contradiction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "synergy-td-responsive-ui-architecture",
+    "path": "synergy-td-responsive-ui-architecture.md",
+    "sha256": "ff15834fc4c6ab1c7887e87c84680a6e14c75c6c4ff0e5c06d21f1d1e4e74c3b",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "decision-record",
+    "superseded_by": null,
+    "domain": "synergy-td",
+    "trust_tier": "draft",
+    "when": [
+      "Implementing or reviewing responsive HUD changes in Synergy TD (index.html, src/style.css, src/ui/HudController.ts, src/render/VoxelStage.ts)."
+    ],
+    "description": "Audits Synergy TD's current HUD baseline (0/8 checks passing) and locks concrete mobile-first IA, touch target, dual tap/drag Pointer Events, svh/safe-area, and bottom-sheet architecture decisions.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "bottom-sheet-failure-modes-and-explicit-close"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "bottom-sheets-preserve-context-for-secondary-hud"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dragging-must-have-single-pointer-tap-alternative"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dynamic-viewport-and-safe-area-prevent-hud-clipping"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dynamic-viewport-dvh-throttling-reflow-hazard"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "mobile-touch-targets-require-44-to-48px-minimum"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "pointer-events-and-touch-action-unify-drag-and-tap"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "progressive-disclosure-reduces-cognitive-load"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "synergy-td-hud-responsive-audit-baseline"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "synergy-td-mobile-panel-display-none-blocker"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "synergy-td-touch-target-and-drag-gap"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "synergy-td-viewport-and-safe-area-gap"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "game-ui-information-architecture"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "mobile-first-touch-interaction-design"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "responsive-game-hud-and-layout"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "touch-vs-pointer-hud-patterns-comparison"
+      },
+      {
+        "link_type": "about",
+        "target_id": "progressive-disclosure-hud"
+      },
+      {
+        "link_type": "about",
+        "target_id": "mobile-ergonomics-and-thumb-zones"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-pointer-events-and-touch-action"
+      },
+      {
+        "link_type": "about",
+        "target_id": "css-responsive-viewport-and-safe-area"
+      }
+    ],
+    "links_in": [],
+    "source_count": 6,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "touch-vs-pointer-hud-patterns-comparison",
+    "path": "touch-vs-pointer-hud-patterns-comparison.md",
+    "sha256": "7c12d0422228c4347fe339ff178b2b22da488740705d2ecffaf10e53eead5bf7",
+    "ontology_sha256": "5062521076a646a52e2374813b839b1a1f1ccf7ad5ed8d7483b0f5a37c61822b",
+    "object_type": "comparison",
+    "superseded_by": null,
+    "domain": "game-ui-ux",
+    "trust_tier": "draft",
+    "when": [
+      "Evaluating UX trade-offs when unifying a desktop and mobile web strategy/TD interface under one codebase."
+    ],
+    "description": "Compares mobile touch-first HUD patterns against desktop pointer patterns across placement input (drag vs tap-to-place), secondary inspection surfaces (bottom sheets vs persistent sidebars), and diegetic vs non-diegetic readability.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "bottom-sheet-failure-modes-and-explicit-close"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "bottom-sheets-preserve-context-for-secondary-hud"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "center-vs-corner-tap-accuracy-gradient"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "diegetic-ui-taxonomy-four-quadrants"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dragging-must-have-single-pointer-tap-alternative"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "functionality-preservation-overrides-diegetic-novelty"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "physical-vs-pixel-touch-target-contradiction"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "game-ui-information-architecture"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "mobile-first-touch-interaction-design"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "responsive-game-hud-and-layout"
+      },
+      {
+        "link_type": "about",
+        "target_id": "diegetic-ui-taxonomy"
+      },
+      {
+        "link_type": "about",
+        "target_id": "mobile-ergonomics-and-thumb-zones"
+      },
+      {
+        "link_type": "about",
+        "target_id": "progressive-disclosure-hud"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-responsive-ui-architecture"
+      }
+    ],
+    "source_count": 6,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  }
+]

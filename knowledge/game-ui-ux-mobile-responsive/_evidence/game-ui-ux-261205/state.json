@@ -1,0 +1,30 @@
+{
+  "run_id": "game-ui-ux-261205",
+  "round": 0,
+  "status": "RUNNING",
+  "budget_used": 19,
+  "budget_total": 400,
+  "remaining_budget_calls": 381,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [
+    "diegetic-ui-taxonomy-four-quadrants",
+    "progressive-disclosure-reduces-cognitive-load",
+    "mobile-touch-targets-require-44-to-48px-minimum",
+    "pointer-events-and-touch-action-unify-drag-and-tap",
+    "dynamic-viewport-and-safe-area-prevent-hud-clipping",
+    "synergy-td-hud-responsive-audit-baseline"
+  ],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": 0.5,
+  "researcher_runtime": "antigravity-gemini",
+  "resolutions": [
+    {
+      "atom": "a19",
+      "reason": "Both stand under a layered responsive system: enforce 44-48 CSS px (>=8px gap) as the deterministic browser/WCAG implementation floor because CSS cannot reliably read physical screen millimeters, while applying Hoober's spatial ergonomics by placing high-frequency controls in the center/lower reach zone and giving edge/corner buttons wider hitboxes."
+    }
+  ],
+  "version_applicability": "not_applicable",
+  "version_reason": "Cross-platform Game UI/UX, Information Architecture, Interaction Design, and Web Responsive standards (WCAG 2.2, W3C Pointer Events, CSS Viewport/Safe-Area); not bound to a single versioned software library.",
+  "consecutive_low_delta_rounds": 0
+}

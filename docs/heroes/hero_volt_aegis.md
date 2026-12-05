@@ -42,9 +42,15 @@
 
 - **Tên & Kiểu dáng:** **Đại Khiên Lôi Đỉnh & Chiến Búa Lôi Thần (Thunderplate Shield & Storm War-Hammer)** — cặp thánh khí cận chiến nặng tay, bề thế nhất hệ Hộ Vệ.
 - **Cấu trúc chi tiết:**
-  - *Đại Khiên Lôi Đỉnh (Tay trái — `leftArm`):* Tấm **khiên vuông vát 8 cạnh cỡ lớn** bằng đồng đen bọc khung vàng đồng dày, chính giữa khiên xẻ một **khe rãnh hình tia sét ziczac phát sáng vàng trắng rực rỡ**.
-  - *Chiến Búa Lôi Thần (Tay phải — `weapon`):* Cán thép dài vừa quấn vải tím đậm, đầu búa là **khối hộp bát giác nặng màu đồng đen viền vàng** chạm khắc rãnh tia sét xung quanh phát hồ quang vàng trắng chạy quanh mặt đập.
-- **Gắn kết & Tư thế:** Khiên gắn cứng cẳng tay trái, búa chiến gắn khớp `weapon` tay phải; khi đánh (`windup` → `strike`) Aegis giơ cao búa tụ sét rồi nện mạnh xuống đất (hoặc quét ngang cùng khiên) phóng sóng chấn lôi càn quét.
+  - *Đại Khiên Lôi Đỉnh (Tay trái nhân vật — `leftArm`):* Tấm **khiên vuông vát 8 cạnh cỡ lớn** bằng đồng đen (`#181524`) bọc khung vàng đồng dày (`#D9A738`), chính giữa khiên xẻ một **khe rãnh hình tia sét ziczac phát sáng vàng trắng rực rỡ (`#FFE029` / `#FFFEE8`)**.
+  - *Chiến Búa Lôi Thần (Tay phải nhân vật — `weapon`):* Cán thép dài vừa quấn vải tím đậm (`#332552`), đầu búa là **khối hộp bát giác nặng màu đồng đen (`#181524`) viền vàng (`#D9A738`)** chạm khắc rãnh tia sét xung quanh phát hồ quang vàng trắng (`#FFE029` / `#FFFEE8`) chạy quanh mặt đập.
+- **Thiết kế 3 góc chiếu vũ khí (`weapon_3view.jpg` — Weapon-First, vẽ cặp Búa & Khiên đặt song song trên nền `#FFFFFF`):**
+  - **Front / Elevation:** Hai vũ khí đặt thẳng đứng cạnh nhau: bên trái là **Chiến Búa Lôi Thần** với đầu búa khối bát giác đồng đen viền vàng đồng, rãnh sét phát sáng vàng chanh & tia hồ quang trắng-vàng quấn quanh mặt đập, cán quấn vải tím đậm có chuôi bịt vàng; bên phải là **Đại Khiên Lôi Đỉnh** chính diện hình bát giác vát cạnh lớn bằng đồng đen đóng khung vàng đồng dày, chính giữa khoét khe tia sét dọc phát sáng vàng trắng rực rỡ.
+  - **Top / Plan:** Mặt đỉnh đầu búa lộ tiết diện bát giác đối xứng viền vàng với rãnh sét chạy ngang đỉnh; cạnh trên Đại Khiên lộ bề dày tấm giáp phẳng vát cạnh viền vàng phía trước cùng hệ thống quai da & tay nắm cẳng tay tối màu gắn ở mặt lưng khiên.
+  - **Side / Profile:** Mặt nghiêng Chiến Búa thể hiện rõ đầu búa 2 mặt đập đối xứng dày dặn, cổ búa bọc vàng, thân cán thẳng quấn vải tím và đối trọng chuôi; mặt nghiêng Đại Khiên thể hiện độ cong nông bề thế, mép vát vàng dày, khe sét chìm ở mặt trước và giá đỡ cẳng tay + tay cầm đứng ở mặt sau.
+- **Armed Character Pose (`heldHand: "two_handed"`):**
+  - **Quy ước Trái/Phải & Tư thế A-Pose (`poseStyle`):** Cả hai tay đều mang vũ khí — **Chiến Búa Lôi Thần** nắm gọn trong **tay phải nhân vật (bên trái ảnh Front)** hướng chúc chéo xuống ngoài cạnh chân phải; **Đại Khiên Lôi Đỉnh** gắn chắc ở **cẳng tay/bàn tay trái nhân vật (bên phải ảnh Front)** xoay mở nhẹ ra phía ngoài cạnh hông trái. Giữ khoảng thoáng hoàn toàn trước ngực, dây thừng trắng shimenawa và giáp váy hông để không che khuất thân nhân vật ở đủ 6 góc (`Front`, `Back`, `Left`, `Right`, `Top`, `Bottom`).
+  - **Gắn kết & Tư thế chiến đấu:** Khiên gắn cứng cẳng tay trái, búa chiến gắn khớp `weapon` tay phải; khi đánh (`windup` → `strike`) Aegis giơ cao búa tụ sét rồi nện mạnh xuống đất (hoặc quét ngang cùng khiên) phóng sóng chấn lôi càn quét.
 
 ---
 
@@ -85,9 +91,9 @@
 
 ## 7. Checklist Input Tạo hình (Turnaround Prompt Notes)
 
-- **Sheet 1 — Character (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose vai rộng oai vệ (tỉ lệ bề thế tương đương Vulcan), thể hiện rõ mái tóc trắng dựng bão, mão sừng sét, dây thừng trắng shimenawa và vòng Đại Trống Lôi 6 mảnh sau vai ở đầy đủ 6 góc.
-- **Sheet 2 — Weapon & Projectile (`3-View Orthographic Sheet`):** Đại Khiên Lôi Đỉnh, Chiến Búa Lôi Thần và Sóng Chấn Lôi Càn Quét.
-- **Sheet 3 — Impact Effect (`3-View Orthographic Sheet`):** Thiên Lôi Giáng Trụ & Lưới Trói Điện 4 cọc sét.
+- **Weapon-First Rule (1★ / 2★ / 3★):** Luôn sinh sheet vũ khí 3 góc (`weapon_3view.jpg`, `weapon_2star_3view.jpg`, `weapon_3star_3view.jpg` gồm cả Chiến Búa & Đại Khiên) **TRƯỚC**, sau đó truyền làm tham chiếu bắt buộc cho sheet nhân vật 6 góc (`character_6view.jpg`, `character_2star_6view.jpg`, `character_3star_6view.jpg`).
+- **Character Sheets (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose vai rộng oai vệ (tỉ lệ bề thế tương đương Vulcan), tay phải (bên trái ảnh Front) cầm Chiến Búa Lôi Thần chúc chéo ra ngoài, cẳng tay trái (bên phải ảnh Front) đeo Đại Khiên Lôi Đỉnh xoay thoáng bên hông không che thân; thể hiện rõ mái tóc trắng dựng bão, mão sừng sét, dây thừng trắng shimenawa và vòng Đại Trống Lôi 6 mảnh sau vai ở đầy đủ 6 góc.
+- **Weapon, Projectile & Impact Effect Sheets (`3-View Orthographic Sheet`):** Đủ 3 góc `Front / Elevation`, `Top / Plan`, `Side / Profile` trên nền trắng `#FFFFFF` cho vũ khí (`weapon_*_3view.jpg`), đạn (`projectile_*_3view.jpg`) và hiệu ứng (`effect_*_3view.jpg`).
 
 ---
 
@@ -113,8 +119,14 @@
 - **Găng tay giáp & Giáp chân Long Lân (Dragon-Plate Greaves):** Trang bị thêm **găng tay chiến giáp bọc khớp ngón tay** màu đồng đen viền vàng ở hai cẳng tay; giáp váy hông kusazuri dày tầng viền vàng sắc cạnh; **giáp ống chân chiến tướng khảm họa tiết vảy rồng vàng–đồng đen** đế nặng cực kỳ vững chãi.
 
 ### 8.3. Vũ khí
-- **Đại Khiên Lôi Đỉnh 2★:** Khung vàng đồng dày hơn với 4 góc đúc mũi gai sấm sét, khe sét chính giữa phân nhánh rực sáng mạnh hơn.
-- **Chiến Búa Lôi Thần 2★:** Đầu búa bát giác mở rộng thành khối lôi ấn chạm nổi viền vàng kép, vòng hồ quang quấn quanh mặt đập dày và sáng gắt hơn.
+- **Tên:** **Đại Khiên Lôi Đỉnh 2★ & Chiến Búa Lôi Thần 2★ (Warlord Spiked Thunderplate Shield & Imperial Storm War-Hammer)**
+- **Đại Khiên Lôi Đỉnh 2★:** Khung vàng đồng hoàng kim (`#E8BA44`) dày hơn trên nền thép đồng đen (`#161322`) với **4 góc đúc mũi gai sấm sét nhọn**, khe sét chính giữa phân nhánh rực sáng mạnh hơn (`#FFE029` / `#FFFEE8`).
+- **Chiến Búa Lôi Thần 2★:** Đầu búa bát giác mở rộng thành khối lôi ấn chạm nổi viền vàng kép (`#E8BA44`), vòng hồ quang vàng-tím (`#FFE029` / `#8B5CF6`) quấn quanh mặt đập dày và sáng gắt hơn, chuôi búa gắn mũi gai đồng bọc chàm sâu (`#3B2366`).
+- **Thiết kế 3 góc chiếu vũ khí 2★ (`weapon_2star_3view.jpg` — Weapon-First):**
+  - **Front / Elevation:** Chiến Búa 2★ đặt thẳng đứng bên trái với đầu lôi ấn bát giác chạm nổi viền vàng kép, vòng sét vàng-tím cuộn dày quanh hai mặt đập và cổ/chuôi có gai vàng; Đại Khiên 2★ đặt chính diện bên phải với khung vàng đồng dày đúc 4 mũi gai sét ở 4 góc vát và khe sét trung tâm chẻ nhánh rực sáng.
+  - **Top / Plan:** Đỉnh đầu búa lộ 2 sống gờ vàng đồng song song kẹp rãnh sét rực sáng; cạnh trên khiên lộ rõ mũi gai góc nhô sắc cạnh, bản giáp dày hơn và bộ quai gài giáp cẳng tay gia cố phía sau.
+  - **Side / Profile:** Mặt nghiêng búa cho thấy các bậc viền vàng kép sắc khối trên đầu búa và cán bọc chàm đậm gắn chuôi gai; mặt nghiêng khiên cho thấy độ dày giáp nghiêng vát cạnh, 4 gai góc nhô rõ và cụm giá ôm găng giáp tay trái phía lưng khiên.
+- **Armed Character Pose 2★ (`heldHand: "two_handed"`):** Giữ đúng quy ước A-pose thoáng thân — tay phải nhân vật (bên trái ảnh Front) cầm chắc **Chiến Búa Lôi Thần 2★** chúc xuống hướng ra ngoài, cẳng tay trái nhân vật (bên phải ảnh Front) đeo **Đại Khiên Lôi Đỉnh 2★** mở thoáng cạnh hông trái, không che phủ phù điêu đầu sư tử trên giáp ngực hay 4 lá bùa shide ở thắt lưng.
 
 ### 8.4. Projectile 2★ — Sóng Chấn Lôi Song Tầng (`prop_aegis_thunder_wave_2s`)
 - **Thiết kế 3 góc chiếu (`FRONT Elevation` / `TOP Plan` / `SIDE Profile`) — Đối xứng tuyệt đối:**
@@ -157,8 +169,14 @@
 - **Giáp hông Kusazuri & Giáp chân Long Lân Quang Ấn:** Các đường viền của phiến giáp váy kusazuri và hoa văn vảy rồng trên giáp ống chân đều chạy **chỉ ánh sáng vàng rực mảnh sắc nét**, giữ chặt nền đồng đen thẫm bên dưới để tạo độ tương phản thần giáp cực cao.
 
 ### 9.3. Vũ khí
-- **Đại Khiên Lôi Đỉnh 3★ (Celestial Aegis):** Khe sét chính giữa nứt mở thành lõi thiên quang trắng vàng rực cháy, dọc khung khiên vàng hoàng kim phát các đường cổ tự sét và hồ quang tím-vàng xoay quanh.
-- **Chiến Búa Lôi Thần 3★ (Sovereign Mjolnir):** Đầu búa nặng khắc rãnh ánh sáng trắng vàng chói lòa, kéo theo luồng linh khí thiên lôi cuộn quanh thân búa sẵn sàng bổ nát chiến trường.
+- **Tên:** **Đại Khiên Thiên Lôi 3★ & Chiến Búa Lôi Đế 3★ (Celestial Aegis & Sovereign Mjolnir)**
+- **Đại Khiên Lôi Đỉnh 3★ (Celestial Aegis):** Khe sét chính giữa nứt mở thành lõi thiên quang trắng vàng rực cháy (`#FFFCE0` / `#FFE84D`), dọc khung khiên vàng hoàng kim phát các đường cổ tự sét và hồ quang tím-vàng (`#A855F7` / `#FFE84D`) xoay quanh cùng 4 mũi gai sét mạ vàng sắc bén.
+- **Chiến Búa Lôi Thần 3★ (Sovereign Mjolnir):** Đầu búa nặng bằng đồng đen (`#161322`) bọc viền vàng thiên quang (`#FFE84D`) khắc rãnh ánh sáng trắng vàng chói lòa (`#FFFCE0`), kéo theo luồng linh khí thiên lôi vàng-tím (`#FFE84D` / `#A855F7`) cuộn quanh thân búa sẵn sàng bổ nát chiến trường.
+- **Thiết kế 3 góc chiếu vũ khí 3★ (`weapon_3star_3view.jpg` — Weapon-First):**
+  - **Front / Elevation:** Chiến Búa Lôi Đế 3★ thẳng đứng bên trái với đầu búa đa tầng chạm cổ tự phát sáng trắng-vàng chói, rãnh năng lượng chạy dọc cán giáp tím đế vương (`#2D1854`) xuống chuôi có cánh vàng và dải linh khí hồ quang tím-vàng ôm quanh; Đại Khiên Thiên Lôi 3★ chính diện bên phải với khung vàng chạm rune sáng, 4 mũi gai sét mạ vàng, vết nứt lõi thiên quang trắng-vàng chói lòa ở tâm và cung cổ tự hồ quang tím-vàng lơ lửng sát viền ngoài.
+  - **Top / Plan:** Đỉnh Sovereign Mjolnir lộ khe thiên quang trung tâm rực trắng-vàng cùng vòng bán nguyệt hồ quang tím-vàng lơ lửng hai bên đầu búa; đỉnh Celestial Aegis lộ mép giáp khắc rune sáng, 4 gai sét vươn rõ, và khung khóa găng giáp sau lưng khiên.
+  - **Side / Profile:** Mặt nghiêng Sovereign Mjolnir nổi bật cấu trúc đầu búa giật cấp uy lực, khe sáng dọc cán và chuôi cánh vàng; mặt nghiêng Celestial Aegis cho thấy mặt khiên vát sâu tỏa ánh thiên quang, gai sét góc nhô sắc cạnh, vệt hào quang mảnh ôm ngoài và bộ khóa cẳng tay phía sau.
+- **Armed Character Pose 3★ (`heldHand: "two_handed"`):** Tư thế A-pose thần uy cân bằng — tay phải nhân vật (bên trái ảnh Front) cầm **Sovereign Mjolnir 3★** chúc chéo gọn ra ngoài chân phải, cẳng tay trái nhân vật (bên phải ảnh Front) đeo **Celestial Aegis 3★** xoay mở thoáng bên hông trái; toàn bộ giáp ngực phát sáng, dây shimenawa linh quang và vòng 6 trống lôi thăng hoa phía sau được nhìn rõ 100% ở đủ 6 góc.
 
 ### 9.4. Projectile 3★ — Thiên Lôi Bá Vương Trảm Ba (`prop_aegis_thunder_wave_3s`)
 - **Tên tiếng Anh:** *Apex Heavenly Thunderclap Sovereign Wave*

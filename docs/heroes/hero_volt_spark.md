@@ -40,9 +40,15 @@
 
 - **Tên & Kiểu dáng:** **Đũa Phép Chạc Sét (Forked Spark Wand)** — gậy phép ngắn gọn dài khoảng nửa thân người, rất linh hoạt cho tốc độ phóng phép `1.15/s`.
 - **Cấu trúc chi tiết:**
-  - *Thân đũa:* Gỗ tối màu bọc xoắn một sợi dây đồng mảnh dẫn điện, đuôi đũa đính hạt đồng tròn.
-  - *Đỉnh đũa (Forked Head):* Chẻ đôi thành **hai nhánh đồng thau góc cạnh hình chữ Y (hoặc chạc ba mini)**, giữa hai đầu nhánh luôn có một **tia hồ quang sét nhỏ màu trắng-vàng** nhảy tanh tách làm điểm hội tụ phép.
-- **Gắn kết & Tư thế:** Gắn cứng vào khớp `weapon` tay phải; khi đánh (`windup` → `strike`) Spark vẩy nhanh cổ tay phóng từng tia chớp gãy khúc dồn dập.
+  - *Thân đũa:* Gỗ tối màu (`#221B33`) bọc xoắn một sợi dây đồng mảnh dẫn điện (`#C79A3B`), đuôi đũa đính hạt đồng tròn.
+  - *Đỉnh đũa (Forked Head):* Chẻ đôi thành **hai nhánh đồng thau góc cạnh hình chữ Y (`#C79A3B`)**, giữa hai đầu nhánh luôn có một **tia hồ quang sét nhỏ màu trắng-vàng (`#FFFEE0` / `#FFE838`)** nhảy tanh tách làm điểm hội tụ phép.
+- **Thiết kế 3 góc chiếu vũ khí (`weapon_3view.jpg` — Weapon-First trên nền `#FFFFFF`):**
+  - **Front / Elevation:** Đũa phép dựng thẳng đứng chính diện — đầu đũa chẻ đối xứng thành chạc chữ Y góc cạnh bằng đồng thau bóng (`#C79A3B`) có tia hồ quang ziczac trắng-vàng (`#FFFEE0` / `#FFE838`) nối giữa hai đầu nhánh, thân gỗ tối màu (`#221B33`) quấn xoắn sợi đồng mảnh đều tay, đuôi đũa gắn hạt đồng tròn gọn gàng.
+  - **Top / Plan:** Góc nhìn đỉnh chạc chữ Y từ trên xuống thể hiện rõ hai nhánh đồng thau mở rộng đều sang trái-phải, tia hồ quang trắng-vàng bắt ngang khoảng trống chính tâm và tiết diện tròn của cổ đồng + thân đũa nằm thẳng bên dưới.
+  - **Side / Profile:** Mặt nghiêng vuông góc mặt chạc — nhìn thấy thân gỗ thuôn nhẹ quấn sợi đồng xoắn, hạt đồng tròn ở đuôi, và cạnh sắc góc của nhánh đồng chữ Y xếp chồng thẳng hàng kèm điểm sáng hồ quang trên đỉnh.
+- **Armed Character Pose (`heldHand: "right"`):**
+  - **Quy ước Trái/Phải & Tư thế A-Pose (`poseStyle`):** **Tay phải nhân vật (bên trái ảnh Front)** nắm gọn thân **Đũa Phép Chạc Sét** hướng hơi chéo ra ngoài-lên trên hoặc chúc chếch gọn bên hông phải, tách thoáng hoàn toàn khỏi áo choàng poncho răng cưa, nơ bùa cổ trắng ngà và đôi chân; **tay trái nhân vật (bên phải ảnh Front)** buông mở tự nhiên theo tư thế A-pose. Nhất quán ở cả 6 góc (`Front`, `Back`, `Left`, `Right`, `Top`, `Bottom`).
+  - **Gắn kết & Tư thế chiến đấu:** Gắn cứng vào khớp `weapon` tay phải; khi đánh (`windup` → `strike`) Spark vẩy nhanh cổ tay phóng từng tia chớp gãy khúc dồn dập.
 
 ---
 
@@ -83,9 +89,9 @@
 
 ## 7. Checklist Input Tạo hình (Turnaround Prompt Notes)
 
-- **Sheet 1 — Character (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose nhỏ nhắn năng động (~88% chiều cao Ignis), làm nổi bật mũ chóp gấp khúc hình tia sét và poncho gấu răng cưa ở cả 6 góc.
-- **Sheet 2 — Weapon & Projectile (`3-View Orthographic Sheet`):** Đũa Phép Chạc Sét chữ Y và Tia Chớp Gãy Khúc 3 đoạn.
-- **Sheet 3 — Impact Effect (`3-View Orthographic Sheet`):** Té Sét Tĩnh Điện 5–6 nhánh ziczac bung tỏa gọn.
+- **Weapon-First Rule (1★ / 2★ / 3★):** Luôn sinh sheet vũ khí 3 góc (`weapon_3view.jpg`, `weapon_2star_3view.jpg`, `weapon_3star_3view.jpg`) **TRƯỚC**, sau đó truyền làm tham chiếu bắt buộc để sinh sheet nhân vật 6 góc (`character_6view.jpg`, `character_2star_6view.jpg`, `character_3star_6view.jpg`) cầm chính xác cây đũa/trượng ở tay phải.
+- **Character Sheets (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose nhỏ nhắn năng động (~88% chiều cao Ignis), tay phải (bên trái ảnh Front) cầm gọn Đũa/Trượng tách thoáng bên hông phải không che thân, tay trái (bên phải ảnh Front) thả mở tự nhiên; làm nổi bật mũ chóp gấp khúc hình tia sét, poncho/áo choàng gấu răng cưa và sọc tất bất đối xứng ở cả 6 góc.
+- **Weapon, Projectile & Impact Effect Sheets (`3-View Orthographic Sheet`):** Đủ 3 góc `Front / Elevation`, `Top / Plan`, `Side / Profile` trên nền trắng `#FFFFFF` cho vũ khí (`weapon_*_3view.jpg`), đạn (`projectile_*_3view.jpg`) và hiệu ứng (`effect_*_3view.jpg`).
 
 ---
 
@@ -116,8 +122,13 @@
 ### 8.3. Vũ khí
 - **Tên & Kiểu dáng:** **Trượng Ngắn Song Chạc Lôi (Twin-Forked Arc Wand — 2★)** — dài hơn bản 1★ khoảng 15%, cân đối và sắc bén hơn.
 - **Cấu trúc chi tiết:**
-  - *Thân đũa:* Gỗ mun tím đen bọc hai dải đồng thau xoắn kép đan chéo có rãnh phát sáng vàng chanh mờ; chuôi đũa gắn mấu nhọn hình tia sét bằng đồng.
-  - *Đỉnh đũa:* Mở rộng thành **chạc chữ Y đôi có cánh phụ góc cạnh bằng đồng thau**, ôm lấy **một vòng đồng hội tụ nhỏ** ở tâm nơi tia hồ quang trắng-vàng nhảy liên tục kèm các tia tĩnh điện mảnh màu tím điện (`#9D6BFF`).
+  - *Thân đũa:* Gỗ mun tím đen (`#221B33`) bọc hai dải đồng thau rèn (`#D4A43C`) xoắn kép đan chéo có rãnh phát sáng vàng chanh mờ (`#FFE838`); chuôi đũa gắn mấu nhọn hình tia sét bằng đồng.
+  - *Đỉnh đũa:* Mở rộng thành **chạc chữ Y đôi có cánh phụ góc cạnh bằng đồng thau (`#D4A43C`)**, ôm lấy **một vòng đồng hội tụ nhỏ** ở tâm nơi tia hồ quang trắng-vàng (`#FFFEE0` / `#FFE838`) nhảy liên tục kèm các tia tĩnh điện mảnh màu tím điện (`#8B5CF6`).
+- **Thiết kế 3 góc chiếu vũ khí 2★ (`weapon_2star_3view.jpg` — Weapon-First):**
+  - **Front / Elevation:** Trượng ngắn dựng thẳng đứng lộ rõ đỉnh song chạc chữ Y có hai cánh phụ góc cạnh đối xứng bằng đồng thau sáng ôm vòng hội tụ trung tâm rực tia sét trắng-vàng xen ánh tím điện, thân gỗ mun bọc dải đồng xoắn kép có rãnh sáng vàng và mấu chuôi hình tia sét sắc gọn.
+  - **Top / Plan:** Góc nhìn đỉnh từ trên xuống thể hiện hai tầng cánh chạc chữ Y xòe đối xứng quanh vòng hội tụ trung tâm và tia hồ quang giao cắt qua lõi.
+  - **Side / Profile:** Mặt nghiêng thẳng cho thấy độ dày bản chạc đồng góc cạnh, vòng hội tụ nhìn cạnh mảnh ở giữa, đường xoắn kép đồng thau bọc thân gỗ mun và mũi chuôi tia sét sắc cạnh.
+- **Armed Character Pose 2★ (`heldHand: "right"`):** Tay phải đeo găng giáp đồng (bên trái ảnh Front) cầm gọn **Trượng Ngắn Song Chạc Lôi 2★** dựng chếch nhẹ bên ngoài hông phải trong tư thế A-pose, không che khuất áo choàng 2 tầng răng cưa, kẹp vai đồng thau hay khăn bùa cổ trắng ngà; tay trái thả mở tự nhiên.
 
 ### 8.4. Projectile 2★ (`prop_spark_twin_dart_2star`)
 - **Tên:** **Phi Tiêu Sét Song Ngạnh (Twin-Pronged Jagged Lightning Dart)**
@@ -170,8 +181,13 @@
 ### 9.3. Vũ khí
 - **Tên & Kiểu dáng:** **Lôi Thánh Chạc Trượng (Apex Tri-Spark Scepter — 3★)** — nâng cấp thành quyền trượng phép gọn sắc nét, cân đối với dáng người nhỏ nhắn nhưng mang tầm vóc bậc 3★.
 - **Cấu trúc chi tiết:**
-  - *Thân trượng:* Lõi gỗ mun tối màu ốp khung vàng kim dọc thân, bọc xoắn dải năng lượng vàng-tím phát quang; chuôi trượng gắn đầu giáo tia sét vàng kim nhỏ.
-  - *Đỉnh trượng:* Ba nhánh chạc sét vàng kim góc cạnh ôm lấy **một vòng cổ ngữ ánh sáng xoay lơ lửng** chứa lõi cầu sao trắng-vàng rực sáng, liên tục phóng tia hồ quang điện vàng chanh và tím điện giữa ba đầu chạc.
+  - *Thân trượng:* Lõi gỗ mun tối màu (`#221B33`) ốp khung vàng kim sáng (`#FFD54F`) dọc thân, bọc xoắn dải năng lượng vàng-tím phát quang (`#FFF36B` / `#A855F7`); chuôi trượng gắn đầu giáo tia sét vàng kim nhỏ.
+  - *Đỉnh trượng:* **Ba nhánh chạc sét vàng kim góc cạnh (`#FFD54F`)** ôm lấy **một vòng cổ ngữ ánh sáng xoay lơ lửng** chứa lõi cầu sao trắng-vàng rực sáng (`#FFFFFF` / `#FFF36B`), liên tục phóng tia hồ quang điện vàng chanh và tím điện (`#A855F7`) giữa ba đầu chạc.
+- **Thiết kế 3 góc chiếu vũ khí 3★ (`weapon_3star_3view.jpg` — Weapon-First):**
+  - **Front / Elevation:** Quyền trượng dựng thẳng đứng nổi bật đỉnh 3 nhánh chạc sét vàng kim vươn sắc bén ôm vòng cổ ngữ phát sáng lơ lửng và lõi cầu sao trắng-vàng chói lòa phát tia sét tím-vàng, thân gỗ mun nẹp sườn vàng kim quấn dải năng lượng xoắn vàng-tím xuống chuôi mũi giáo tia sét.
+  - **Top / Plan:** Mặt bằng nhìn từ đỉnh xuống lộ bố cục đối xứng 3 cánh `120°` của ba nhánh chạc sét vàng kim bao quanh vòng cổ ngữ tròn sáng rực và hạt sao trắng-vàng chính tâm.
+  - **Side / Profile:** Mặt nghiêng cho thấy chiều sâu 3D của 3 nhánh chạc (1 nhánh chính diện + 2 nhánh lùi sau), vòng cổ ngữ lơ lửng nghiêng góc nhẹ quanh lõi cầu sao, thân trượng nẹp vàng xoắn tia sáng và chuôi giáo tia sét cân đối.
+- **Armed Character Pose 3★ (`heldHand: "right"`):** Tay phải bọc giáp vàng kim (bên trái ảnh Front) cầm gọn **Lôi Thánh Chạc Trượng 3★** dựng chếch thoáng bên hông phải trong dáng A-pose, không che phủ hoa văn chỉ sét phát quang trên áo choàng 2 tầng, viên lõi tinh thể nơ cổ hay hào quang sao ba tia quanh chóp mũ; tay trái buông mở tự nhiên ở đủ 6 góc.
 
 ### 9.4. Projectile 3★ (`prop_spark_tri_bolt_comet_3star`)
 - **Tên:** **Sao Chổi Tam Lôi Cực Hạn (Apex Supercharged Tri-Bolt Comet)**

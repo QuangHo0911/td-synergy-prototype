@@ -38,11 +38,17 @@
 
 ## 3. Vũ khí
 
-- **Tên & Kiểu dáng:** **Đại Khiên Tường Băng & Chùy Chiến Tuyết (Glacier Tower Shield & Frost Mace)** — cặp vũ khí bảo hộ nặng tay chuẩn hệ Hộ Vệ `2g`.
+- **Tên & Kiểu dáng:** **Đại Khiên Tường Băng & Chùy Chiến Tuyết (Glacier Tower Shield & Frost Mace)** — cặp vũ khí bảo hộ nặng tay chuẩn hệ Hộ Vệ `2g` (dual-weapon setup).
 - **Cấu trúc chi tiết:**
-  - *Đại Khiên (Tay trái — `leftArm`):* Tấm **khiên tháp hình lục giác dài cao bản rộng** (che từ vai đến quá gối), khung ngoài bằng thép xanh bạc dày vát cạnh, chính giữa khảm **tấm pha lê băng nguyên khối mài vát phát sáng xanh cyan** có vân nứt lạnh.
-  - *Chùy Chiến (Tay phải — `weapon`):* Cán thép ngắn bọc da tối, đầu chùy là **khối bát giác sắt đen đóng bọc gai băng sắc cạnh** phát ánh sáng lạnh ở lõi.
-- **Gắn kết & Tư thế:** Khiên gắn chắc ở cẳng tay trái dựng chắn phía trước, chùy gắn khớp `weapon` tay phải; khi đánh Boreal đập mạnh cạnh khiên/chùy xuống đất tung sóng băng trượt sát mặt đất.
+  - *Đại Khiên (Tay trái nhân vật — `leftArm`, bên phải người xem trong góc `Front`):* Tấm **khiên tháp hình lục giác dài cao bản rộng** (che từ vai đến quá gối), khung ngoài bằng thép xanh bạc (`#435973` / `#C6D5E3`) dày vát cạnh, chính giữa khảm **tấm pha lê băng nguyên khối mài vát phát sáng xanh cyan (`#3588C4` / `#52DCFF`)** có vân nứt lạnh.
+  - *Chùy Chiến (Tay phải nhân vật — `weapon`, bên trái người xem trong góc `Front`):* Cán thép ngắn bọc da tối (`#1B2330`), đầu chùy là **khối bát giác sắt đen đóng bọc gai băng sắc cạnh (`#52DCFF` / `#E8FCFF`)** phát ánh sáng lạnh ở lõi.
+- **Thiết kế 3 góc chiếu vũ khí (`weapon_3view.jpg` — 3-View Orthographic Weapon Breakdown):**
+  - **Front / Elevation:** Hiển thị cặp vũ khí đặt song song cạnh nhau rõ tách bạch: bên trái tấm là **Đại Khiên Tường Băng** nhìn thẳng chính diện hình lục giác cao bản rộng, khung thép xanh vát cạnh viền bạc, tâm khảm tinh thể băng lục giác nguyên khối phát sáng cyan; bên phải là **Chùy Chiến Tuyết** dựng thẳng đứng cho thấy khối đầu chùy bát giác sắt đen bọc 8 gai băng đối xứng quanh lõi phát sáng, cổ chùy viền bạc và cán bọc da tối có chuôi tròn.
+  - **Top / Plan:** Nhìn từ đỉnh xuống cho thấy độ dày uốn cong nhẹ hình cung của mặt trước **Đại Khiên** kèm quai nắm thép sau lưng khiên, và mặt cắt ngôi sao/bát giác tỏa gai băng 4 hướng của đỉnh **Chùy Chiến Tuyết**.
+  - **Side / Profile:** Góc nghiêng ngang thể hiện mặt cắt hông **Đại Khiên** dày vát cạnh (mặt pha lê nhô nổi phía trước, tay nắm và đai ôm cẳng tay sắt phía sau) cùng mặt hông **Chùy Chiến Tuyết** thể hiện tỷ lệ chiều dài cán, cổ nối bạc và độ vươn của các gai băng.
+- **Gắn kết & Tư thế cầm vũ khí (`Armed Character Pose`):**
+  - **`heldHand`:** `"two_handed"` (dual-weapon: Đại Khiên gắn cẳng tay trái + Chùy Chiến cầm tay phải).
+  - **`poseStyle`:** Trong bảng 6 góc A-pose (`character_6view.jpg`), tay phải nhân vật (bên trái ảnh `Front`) nắm chặt cán **Chùy Chiến Tuyết** buông chếch xuống-ra ngoài ngang hông phải; cánh tay trái nhân vật (bên phải ảnh `Front`) đeo **Đại Khiên Tường Băng** nghiêng mở gọn sang bên hông trái (không chắn ngang ngực hay thân giáp) để toàn bộ huy hiệu khiên ngực, áo choàng lông sói và giáp váy hông hoàn toàn lộ rõ ở đủ 6 góc; khi chiến đấu Boreal đập mạnh cạnh khiên/chùy xuống đất tung sóng băng trượt sát mặt đất.
 
 ---
 
@@ -83,9 +89,17 @@
 
 ## 7. Checklist Input Tạo hình (Turnaround Prompt Notes)
 
-- **Sheet 1 — Character (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose vai rộng chắc chắn, nổi bật mũ trụ sừng tuần lộc băng và áo choàng lông sói trắng xám ở góc `TOP (Y+)`.
-- **Sheet 2 — Weapon & Projectile (`3-View Orthographic Sheet`):** Đại Khiên Tường Băng lục giác, Chùy Chiến Tuyết và Xung Băng Trượt Mặt Đất.
-- **Sheet 3 — Impact Effect (`3-View Orthographic Sheet`):** Vòng Hào Quang Đóng Băng & Gông Băng lục giác sát đất.
+- **Quy tắc Weapon-First & Phân biệt Trái/Phải:** Luôn sinh bộ sheet vũ khí 3 góc (`weapon_3view.jpg`, `weapon_2star_3view.jpg`, `weapon_3star_3view.jpg`) **TRƯỚC**, sau đó đưa đúng vũ khí vào tay nhân vật ở các sheet 6 góc (`character_6view.jpg`, `character_2star_6view.jpg`, `character_3star_6view.jpg`). Tay phải nhân vật (bên trái ảnh `Front`) cầm **Chùy Chiến**, cánh tay trái nhân vật (bên phải ảnh `Front`) mang **Đại Khiên** đặt mở gọn sang bên hông trái để không che chắn ngực giáp và thân người.
+- **Mô tả 6 góc Character (`6-View Orthographic Turnaround`):**
+  - **Front (`Z+`):** Dáng A-pose vai rộng vững chãi; mũ trụ mở mặt sừng tuần lộc băng, áo choàng lông sói trắng xám, huy hiệu khiên lõi cyan trước ngực, giáp váy hông tối màu, Chùy Chiến ở tay phải (bên trái ảnh) và Đại Khiên đặt gọn bên cánh tay trái (bên phải ảnh).
+  - **Back (`Z-`):** Lưng áo choàng lông sói ngắn đến ngang lưng, mặt sau cầu vai thép, lưng giáp váy hông và mặt sau Đại Khiên (có đai tay nắm) bên cánh tay trái (bên trái ảnh), Chùy Chiến bên tay phải (bên phải ảnh).
+  - **Left (`X-`):** Nghiêng hông trái của nhân vật thấy rõ mặt ngoài Đại Khiên Tường Băng đặt gọn song song cánh tay trái, cầu vai thép trái, sừng băng bên trái và giáp ống chân.
+  - **Right (`X+`):** Nghiêng hông phải của nhân vật thấy rõ tay phải nắm Chùy Chiến Tuyết chếch xuống-ra ngoài, cầu vai thép phải, mép lông sói và giáp ống chân.
+  - **Top (`Y+`):** Góc Top-Down đọc ngay mũ trụ sừng tuần lộc băng cyan, vòng áo choàng lông sói trắng xám rộng hai vai, Chùy Chiến nhô bên phải và mép trên Đại Khiên lục giác bên trái.
+  - **Bottom (`Y-`):** Góc đáy thấy rõ hai đế giày giáp sắt tối màu phẳng, gầm giáp váy hông, chuôi Chùy Chiến bên tay phải và cạnh đáy Đại Khiên bên tay trái.
+- **Sheet Plan đầy đủ (1★ / 2★ / 3★):**
+  - `weapon_3view.jpg` → `character_6view.jpg` (1★) · `weapon_2star_3view.jpg` → `character_2star_6view.jpg` (2★) · `weapon_3star_3view.jpg` → `character_3star_6view.jpg` (3★).
+  - Companion Sheets: `projectile_3view.jpg`, `projectile_2star_3view.jpg`, `projectile_3star_3view.jpg`, `effect_3view.jpg`, `effect_2star_3view.jpg`, `effect_3star_3view.jpg`.
 
 ---
 
@@ -113,8 +127,13 @@
 ### 8.3 Vũ khí
 
 - **Đại Khiên Băng Thành & Chùy Băng Phá Giáp (Bastion Glacier Shield & Rime-Breaker Mace):**
-  - *Đại Khiên (Tay trái):* Phiên bản lớn và dày dặn hơn của Đại Khiên 1★, khung thép xanh-bạc đúc nổi góc cạnh như cổng thành, bổ sung các ngạnh băng sắc nhọn ở đỉnh và đáy khiên; lõi pha lê lục giác ở tâm rộng và sâu hơn, tỏa sáng mạnh.
-  - *Chùy Chiến (Tay phải):* Cán thép bọc da dài hơn đôi chút với chuôi chùy bọc bạc; đầu chùy nặng hơn với cụm gai băng vát sắc nhọn vươn dài xung quanh lõi tinh thể băng rực sáng.
+  - *Đại Khiên (Tay trái nhân vật):* Phiên bản lớn và dày dặn hơn của Đại Khiên 1★, khung thép xanh-bạc (`#3A5575` / `#D8E6F2`) đúc nổi góc cạnh như cổng thành, bổ sung các ngạnh băng sắc nhọn ở đỉnh và đáy khiên; lõi pha lê lục giác ở tâm rộng và sâu hơn, tỏa sáng mạnh (`#4CE2FF` / `#F2FEFF`).
+  - *Chùy Chiến (Tay phải nhân vật):* Cán thép bọc da dài hơn đôi chút với chuôi chùy bọc bạc; đầu chùy nặng hơn với cụm gai băng vát sắc nhọn vươn dài xung quanh lõi tinh thể băng rực sáng.
+- **Thiết kế 3 góc chiếu vũ khí 2★ (`weapon_2star_3view.jpg` — 3-View Orthographic Weapon Breakdown):**
+  - **Front / Elevation:** Đại Khiên Băng Thành hình lục giác kiểu cổng pháo đài rộng dày với ngạnh pha lê vươn ở đỉnh và đáy, khung bạc chạm gờ nổi bao lõi băng lục giác sáng rực; đặt cạnh Chùy Băng Phá Giáp dựng đứng với đầu chùy nhiều tầng gai băng vát sắc dài hơn 1★ và chuôi thép bạc.
+  - **Top / Plan:** Nhìn từ trên xuống thấy bề ngang khung khiên uốn cung dày với sống băng nhô ở mép trên và bộ quai ôm cẳng tay bọc thép sau lưng khiên; đỉnh Chùy Băng tỏa hình hoa gai pha lê 8 cánh đối xứng quanh lõi sáng.
+  - **Side / Profile:** Góc nghiêng ngang nổi bật độ dày khối cổng thành và chóp ngạnh đỉnh/đáy của Đại Khiên, cùng dáng cân đối dài lực hơn của Chùy Băng Phá Giáp với cổ bọc bạc và mặt cắt gai băng sâu.
+- **Tư thế cầm vũ khí 2★ (`Armed Character Pose`):** `heldHand: "two_handed"` — kế thừa tư thế A-pose sạch của 1★ trong `character_2star_6view.jpg`: tay phải (bên trái ảnh `Front`) nắm **Chùy Băng Phá Giáp** hướng chếch xuống-ra ngoài, cánh tay trái (bên phải ảnh `Front`) đeo **Đại Khiên Băng Thành** mở gọn sang bên hông trái không che khuất giáp ngực, cặp khóa đầu sói hay giáp váy nhiều tầng.
 
 ### 8.4 Projectile 2★
 
@@ -170,8 +189,13 @@
 ### 9.3 Vũ khí
 
 - **Thánh Khiên Bắc Cực & Chiến Chùy Băng Vương (Sovereign Arctic Aegis & Permafrost Monarch Mace):**
-  - *Thánh Khiên (Tay trái):* Đại khiên lục giác khổng lồ khung thép-bạch kim chạm viền vàng nhạt, bề mặt khảm hệ thống mạch rune băng rực sáng bao quanh khối pha lê lục giác tỏa hào quang trắng-cyan; mép khiên có các lưỡi tinh thể băng lơ lửng nhẹ.
-  - *Chiến Chùy (Tay phải):* Đầu chùy cấu tạo như tháp tinh thể băng phát sáng rực rỡ bọc trong khung lồng bạch kim-vàng nhạt, tỏa hơi lạnh và mảnh băng nhỏ quay quanh lõi.
+  - *Thánh Khiên (Tay trái nhân vật):* Đại khiên lục giác khổng lồ khung thép-bạch kim (`#33537A` / `#E8F1FA`) chạm viền vàng nhạt (`#E6D7A8`), bề mặt khảm hệ thống mạch rune băng rực sáng (`#4AE8FF` / `#78FFD6`) bao quanh khối pha lê lục giác tỏa hào quang trắng-cyan (`#FFFFFF`); mép khiên có các lưỡi tinh thể băng lơ lửng nhẹ.
+  - *Chiến Chùy (Tay phải nhân vật):* Đầu chùy cấu tạo như tháp tinh thể băng phát sáng rực rỡ bọc trong khung lồng bạch kim-vàng nhạt, tỏa hơi lạnh và mảnh băng nhỏ quay quanh lõi.
+- **Thiết kế 3 góc chiếu vũ khí 3★ (`weapon_3star_3view.jpg` — 3-View Orthographic Weapon Breakdown):**
+  - **Front / Elevation:** Thánh Khiên Bắc Cực uy nghi với khung bạch kim viền vàng nhạt chạm khắc cổ ngữ băng phát sáng, lõi pha lê đa diện cực quang chói ở trung tâm và 4 lưỡi pha lê lơ lửng đối xứng dọc rìa; bên cạnh là Chiến Chùy Băng Vương dựng thẳng với đầu tháp pha lê lồng khung bạch kim-vàng nhạt, mảnh băng nhỏ lơ lửng quanh đỉnh và cán khắc mạch sáng.
+  - **Top / Plan:** Nhìn từ trên xuống thấy vòm khiên dày nổi khối với các lưỡi tinh thể viền nổi nhẹ quanh mép ngoài và quai bọc bạch kim mặt sau; đỉnh Chiến Chùy tỏa khối lồng bát giác bạch kim ôm lõi pha lê trắng sáng và vòng mảnh băng đồng tâm.
+  - **Side / Profile:** Góc nghiêng ngang lộ rõ chiều sâu kiến trúc đa tầng của Thánh Khiên (lõi tinh thể vươn nổi phía trước, lưỡi băng rìa nổi song song, hệ tay nắm thép sau lưng) cùng mặt bên Chiến Chùy Băng Vương vươn cao sắc bén, chuôi chùy gắn chóp băng phát sáng.
+- **Tư thế cầm vũ khí 3★ (`Armed Character Pose`):** `heldHand: "two_handed"` — trong `character_3star_6view.jpg`, Boreal đứng A-pose uy nghiêm với tay phải (bên trái ảnh `Front`) nắm **Chiến Chùy Băng Vương** chếch xuống-ra ngoài và cánh tay trái (bên phải ảnh `Front`) giữ **Thánh Khiên Bắc Cực** mở gọn sang bên hông trái, giữ hoàn toàn thông thoáng lõi khiên ngực phát sáng, mạch rune giáp và vòng hào quang cổ ngữ lơ lửng sau mũ trụ.
 
 ### 9.4 Projectile 3★
 

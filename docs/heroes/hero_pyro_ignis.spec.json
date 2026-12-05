@@ -1,0 +1,132 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "hero_pyro_ignis",
+    "displayName": "Ignis — Pyro Swift Marksman",
+    "category": "character",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "hero_pyro_ignis.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Neo-Eastern fantasy cel-shaded 2D orthographic sheet, voxel-ready",
+    "silhouetteSummary": "Agile, athletic 1g rogue archer immediately readable in Top-Down (Y+) via twin luminous living-flame horns on his forehead, spiky obsidian-brown hair, an asymmetric warm-cream sash across his left shoulder with a weathered-silver cloud pauldron, wide draping vermilion haori sleeves, and the Pyro Recurve Bow gripped cleanly in his left hand.",
+    "valueGradient": {
+      "lowerBase": "Darkest wide obsidian charcoal hakama trousers, black tabi socks, and low cream-soled sandals anchored firmly to the ground (Value 15-25%).",
+      "midBody": "Vermilion off-shoulder haori cloak with bold amber flame motifs over a fitted matte charcoal inner tank top (Value 35-55%).",
+      "upperFocal": "Brightest warm linen-cream cross sash, weathered silver cloud-engraved left pauldron, blazing amber-to-pale-yellow living flame horns, and glowing bowstring/vents (Value 75-98%)."
+    },
+    "areasOfRest": [
+      "Wide obsidian charcoal hakama trousers with low-contrast soot-brown swirl pattern",
+      "Clean matte charcoal inner tank top across the chest",
+      "Clean warm linen-cream shoulder sash band"
+    ],
+    "detailDensityZones": [
+      "Twin living-flame horns, spiky hair, and left-ear red tassel earring",
+      "Weathered silver cloud-motif left shoulder pauldron and arm flame tattoos",
+      "Right-hip silver ring, crimson charm disc, and red tassel cluster",
+      "Pyro Recurve Bow held cleanly in character's left hand"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Full neutral A-pose front elevation (Z+): twin curved living-flame horns above brows, spiky dark charcoal-brown hair, single red tassel earring on character's left ear (viewer's right), matte black high-neck sleeveless inner tunic with V-crossed cream cords, warm linen-cream sash draped from character's left shoulder to right lower hem, weathered silver cloud pauldron on character's left shoulder (viewer's right), off-shoulder vermilion haori draped across arms with wide sleeves, right-hip silver ring and crimson charm tassel (viewer's left), wide black hakama and tabi sandals; character's left hand (viewer's right) grips the Pyro Recurve Bow vertically-angled cleanly outside the left side without blocking the torso, while character's right hand (viewer's left) hangs relaxed and open.",
+      "back": "Full neutral A-pose back elevation (Z-): spiky rear hair crown, twin flame horns rising cleanly above brow line, rear of weathered silver left pauldron (viewer's left), swallowtail rear vermilion haori hem featuring bold amber flame-wave motifs, back of brown-black waist belt, wide charcoal hakama legs, Pyro Recurve Bow held cleanly in character's left hand (viewer's left).",
+      "left": "Character's left profile (X-): red tassel earring, weathered silver cloud pauldron in foreground, red-orange flame tattoos along exposed upper arm into dark fingerless archer glove, wide vermilion haori sleeve, Pyro Recurve Bow held cleanly in side profile in character's left hand showing recurve limb silhouette and glowing pale-yellow bowstring.",
+      "right": "Character's right profile (X+): exposed right shoulder and flame-tattooed arm without pauldron, right-hip silver ring + round red charm + red tassel cluster in foreground, relaxed open drawing hand, far-side recurve bow tips visible cleanly clear of the legs.",
+      "side": null,
+      "top": "Top-down plan view (Y+): blazing twin yellow-amber flame horns curving forward-upward, spiky dark hair silhouette, bright silver cloud pauldron and cream sash on character's left shoulder, wide vermilion haori sleeves flaring symmetrically outward, and Pyro Recurve Bow upper limb and flame vent extending cleanly outside character's left hand.",
+      "bottom": "Bottom-up plan view (Y-): cream-soled sandals and black tabi undersides, wide hollow charcoal hakama trouser cuffs, swallowtail haori lower edge, red hip tassel tip on character's right, and lower tip/vent of Pyro Recurve Bow gripped by character's left hand."
+    },
+    "asymmetryNotes": "Character's LEFT side (viewer's RIGHT in Front view): red tassel earring, weathered silver cloud-engraved shoulder pauldron, start of diagonal linen-cream sash, and Pyro Recurve Bow gripped cleanly in left hand outside left torso. Character's RIGHT side (viewer's LEFT in Front view): bare/tactical right shoulder (adds forged gunmetal bracer at 2-star), silver ring + crimson round charm + red tassel cluster on right hip, open relaxed drawing hand."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Layered spiky dark obsidian-charcoal hair (#262120) with center-parted bangs framing the cheeks, twin symmetrical living-flame horns rising from the forehead above the brows (pale yellow core #FFF099 -> blazing amber body #FF9E1C -> fiery tips), warm tan skin (#B87D5C), fierce amber eyes, and a single red tassel earring on character's left ear.",
+    "bodyOrOutfit": "Matte obsidian charcoal sleeveless high-neck tunic with crossed cream chest cords and small red charm, red-orange flame tattoos spiraling down both arms into dark fingerless archer gloves, diagonal warm linen-cream sash (#EFE9DD) bordered in crimson from left shoulder to right hem, weathered silver cloud-carved left pauldron (#C8C4BE), off-shoulder vermilion haori cloak (#C9492C) with wide flame-patterned sleeves and swallowtail back, dark brown-black belt with right-hip silver ring, round crimson charm, and red tassel.",
+    "baseOrFeet": "Wide baggy obsidian charcoal hakama trousers (#262120) cuffed snugly at the ankles with subtle low-contrast soot-brown swirl patterns (#4A3E3B), black split-toe tabi socks, and sturdy cream-soled war sandals with dark straps.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Pyro Recurve Bow",
+      "heldHand": "left",
+      "poseStyle": "Gripped vertically (tilted ~10 degrees outward) in character's left hand (viewer's right in Front view) cleanly outside the left arm and haori sleeve in A-pose so neither the recurve limbs nor the glowing bowstring overlap the chest, sash, or torso; character's right drawing hand hangs open and relaxed.",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Symmetrical narrow front elevation along the shooting axis showing tapered charcoal-wood recurve limbs plated in vermilion (#C9492C) and weathered silver trim (#C8C4BE), central black-wrapped grip framed by dark crimson-iron collars (#8F2D21) and a diamond iron-silver arrow-rest rivet, with the thin glowing pale-yellow energy bowstring (#FFF099) running vertically down center.",
+        "top": "Top-down orthographic plan looking down the upper recurve tip: chamfered dark limb cross-section, silver-vermilion outer plating, glowing amber flame vent slit emitting a crisp flame wisp, and clear spacing back to the taut glowing bowstring.",
+        "side": "Full recurve side profile displaying the sharp symmetrical double-curved bow silhouette, central charcoal cloth-wrapped grip with crimson-iron collars, angular vermilion-and-silver limb plates, glowing amber flame vents at both limb tips, and the taut luminous solar pale-yellow energy bowstring."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": true,
+      "name": "Fire Ring Arrow (prop_fire_projectile)",
+      "views": {
+        "front": "Bright solar pale-yellow fireball core (#FFF099) encircled by a dark crimson-iron ring (#8F2D21) studded with 4 silver-trimmed diamond iron rivets at cardinal points, sprouting 4 sharp blazing flame fins in a crisp plus (+) cross.",
+        "top": "Aerodynamic blazing spearhead tip ahead of the crimson-iron ring, swept-back split flame tail and 4 angled flame fins trailing 2-3 detached ember sparks.",
+        "side": "Sleek horizontal arrow profile aligned with the top view showing tapered flame tip, edge-on iron ring and cardinal diamond rivets, swept flame fins, and forked ember wake."
+      }
+    },
+    "effect": {
+      "included": true,
+      "name": "Hollow Fire Impact Ring (vfx_fire_impact_ring)",
+      "views": {
+        "front": "Open U-shaped hollow flame crown anchored at ground level by dense dark soot-brown smoke clouds (#4A3E3B), with graceful curved pointed flame tongues leaping upward on both sides and teardrop sparks hovering above.",
+        "top": "Hollow circular blast ring keeping the center completely clear to read the struck enemy: jagged yellow-white inner rim (#FFF099), blazing amber body (#FF9E1C), vermilion outer rim (#C9492C) with 4 long curved corner flame lashes and 4 outer soot-brown smoke puffs.",
+        "side": "Matching open U-shaped hollow flame crown profile rising cleanly from grounded soot-brown smoke clouds with floating droplet sparks at the peaks."
+      }
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Obsidian Charcoal", "hex": "#262120", "surfaceType": "matte", "usage": "Hakama trousers, inner sleeveless tunic, spiky hair, tabi socks, bow core" },
+    { "role": "rest_mid", "name": "Warm Soot Brown", "hex": "#4A3E3B", "surfaceType": "matte", "usage": "Low-contrast hakama swirl pattern, waist belt, impact smoke clouds" },
+    { "role": "rest_highlight", "name": "Warm Linen Cream", "hex": "#EFE9DD", "surfaceType": "matte", "usage": "Diagonal shoulder sash, chest cords, sandal soles" },
+    { "role": "primary", "name": "Vermilion Haori", "hex": "#C9492C", "surfaceType": "matte", "usage": "Off-shoulder haori cloak, red trim, bow limb plating, outer flame petals" },
+    { "role": "secondary", "name": "Dark Crimson Iron", "hex": "#8F2D21", "surfaceType": "metal", "usage": "Projectile iron ring, hip charm, bow grip collars" },
+    { "role": "metal", "name": "Weathered Silver", "hex": "#C8C4BE", "surfaceType": "metal", "usage": "Cloud-carved left shoulder pauldron, hip ring, diamond rivets, bow trim" },
+    { "role": "skin", "name": "Warm Tan", "hex": "#B87D5C", "surfaceType": "matte", "usage": "Face, neck, exposed shoulders, arms, feet" },
+    { "role": "emissive_accent", "name": "Blazing Amber", "hex": "#FF9E1C", "surfaceType": "emissive", "usage": "Living flame horns, haori flame motifs, bow tip vents, mid flame ring" },
+    { "role": "emissive_core", "name": "Solar Pale Yellow", "hex": "#FFF099", "surfaceType": "emissive", "usage": "Flame horn core, glowing bowstring, projectile core, inner impact rim" }
+  ],
+  "variants": [
+    {
+      "tierId": "1star",
+      "title": "Base Pyro Marksman",
+      "visualEscalationSummary": "Agile 1g archer with twin living-flame horns, single silver cloud left pauldron, warm linen sash, vermilion haori, obsidian hakama, and 1-star weapon: Pyro Recurve Bow (single flame vent per tip)."
+    },
+    {
+      "tierId": "2star",
+      "title": "Elite Flame Archer",
+      "visualEscalationSummary": "Adds larger sharper flame horns anchored by a gunmetal-and-gold forehead clasp (#3D383A/#D99B38), 2-tier burnished-gold-trimmed silver left pauldron, gunmetal right archer bracer, chest diamond clasp, sharper dual-bordered haori sleeves, double hip charm rings with segmented black metal tassets, iron-plated shin suneate, and 2-star weapon: Reinforced Pyro Recurve Bow (forged gunmetal frame with burnished gold trim and double flame vents per tip)."
+    },
+    {
+      "tierId": "3star",
+      "title": "Awakened Fire God Marksman",
+      "visualEscalationSummary": "Apex evolution adding a multi-branched white-gold flame-horn crown (#FFFBE0) with forged solar gold diadem (#F2C14E), floating segmented ember-ring halo behind the head, molten glowing eyes and arm flame tattoos, paired gilded solar-gold shoulder pauldrons with emissive vents, glowing fire-rune lines (#FFB732) woven directly into the cream sash, haori borders, and gilded tassets/greaves, delicate rising ember wisps, and 3-star weapon: Apex Solar Phoenix Recurve Bow (obsidian-and-solar-gold phoenix-wing limbs, triple flame vents per limb, floating micro fire-rune grip ring, blazing white-gold energy bowstring)."
+    }
+  ],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, flat 2D cel-shading, zero perspective distortion, pure white #FFFFFF background, dashed technical alignment guides",
+    "sheetPlan": [
+      "weapon_3view.jpg (1-star 3-view Front/Top/Side standalone Pyro Recurve Bow — generate FIRST)",
+      "character_6view.jpg (1-star 6-view Front/Left/Back/Right/Top/Bottom armed Ignis holding Pyro Recurve Bow in left hand)",
+      "weapon_2star_3view.jpg (2-star 3-view Front/Top/Side standalone Reinforced Pyro Recurve Bow — generate FIRST)",
+      "character_2star_6view.jpg (2-star 6-view Front/Left/Back/Right/Top/Bottom armed 2-star Ignis holding 2-star bow in left hand)",
+      "weapon_3star_3view.jpg (3-star 3-view Front/Top/Side standalone Apex Solar Phoenix Recurve Bow — generate FIRST)",
+      "character_3star_6view.jpg (3-star 6-view Front/Left/Back/Right/Top/Bottom armed 3-star Ignis holding 3-star bow in left hand)",
+      "projectile_3view.jpg (existing 1-star 3-view Fire Ring Arrow)",
+      "effect_3view.jpg (existing 1-star 3-view Hollow Fire Impact Ring)",
+      "projectile_2star_3view.jpg (existing 2-star 3-view Elite Fire Ring Arrow)",
+      "effect_2star_3view.jpg (existing 2-star 3-view Eight-Spiked Hollow Fire Ring)",
+      "projectile_3star_3view.jpg (existing 3-star 3-view Apex Solar Phoenix Ring Arrow)",
+      "effect_3star_3view.jpg (existing 3-star 3-view Grand Solar Caldera Impact Ring)"
+    ]
+  }
+}

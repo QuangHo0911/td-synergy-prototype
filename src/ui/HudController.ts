@@ -15,13 +15,41 @@ const SHAPE_SYMBOL: Record<HeroShape, string> = {
   hexagon: '⬡',
 };
 
+const DRAG_THRESHOLD_PX = 8;
+const TOUCH_GHOST_OFFSET_Y = 56;
+const MOUSE_GHOST_OFFSET_Y = 24;
+const MOBILE_BREAKPOINT_PX = 1024;
+
+type MobileSheetMode = 'none' | 'synergy' | 'inspector';
+
+interface ActiveBenchDrag {
+  pointerId: number;
+  pointerType: string;
+  heroUid: string;
+  startX: number;
+  startY: number;
+  isDragging: boolean;
+}
+
 export class HudController {
   private readonly state: GameState;
   private latestSnapshot!: GameSnapshot;
   private mapSelectOpen = false;
+  private activeMobileSheet: MobileSheetMode = 'none';
+  private activeBenchDrag: ActiveBenchDrag | null = null;
+  private lastSelectedBoardUid: string | null = null;
 
   // Cached DOM references
   private btnMapSelect = document.getElementById('btn-map-select') as HTMLButtonElement;
+  private btnMobileSynergy = document.getElementById('btn-mobile-synergy') as HTMLButtonElement;
+  private btnMobileInspector = document.getElementById('btn-mobile-inspector') as HTMLButtonElement;
+  private btnCloseSynergySheet = document.getElementById('btn-close-synergy-sheet') as HTMLButtonElement;
+  private btnCloseInspectorSheet = document.getElementById('btn-close-inspector-sheet') as HTMLButtonElement;
+  private elMobileSheetBackdrop = document.getElementById('mobile-sheet-backdrop')!;
+  private elSynergyPanel = document.getElementById('synergy-panel')!;
+  private elInspectorPanel = document.getElementById('inspector-panel')!;
+  private elDragGhostPill = document.getElementById('drag-ghost-pill')!;
+
   private elWave = document.getElementById('stat-wave')!;
   private elPhase = document.getElementById('stat-phase')!;
   private elHp = document.getElementById('stat-hp')!;
@@ -63,6 +91,7 @@ export class HudController {
 
     this.state.events.on('state:changed', (snap) => {
       this.latestSnapshot = snap;
+      this.syncMobileInspectorAutoOpen(snap);
       this.render(snap);
     });
 
@@ -74,8 +103,47 @@ export class HudController {
     this.render(this.latestSnapshot);
   }
 
+  private isMobileViewport(): boolean {
+    return window.innerWidth < MOBILE_BREAKPOINT_PX;
+  }
+
+  private setMobileSheet(mode: MobileSheetMode): void {
+    this.activeMobileSheet = mode;
+    const isSynergyOpen = mode === 'synergy';
+    const isInspectorOpen = mode === 'inspector';
+    const anyOpen = isSynergyOpen || isInspectorOpen;
+
+    this.elSynergyPanel.classList.toggle('sheet-open', isSynergyOpen);
+    this.elInspectorPanel.classList.toggle('sheet-open', isInspectorOpen);
+    this.elMobileSheetBackdrop.classList.toggle('hidden', !anyOpen);
+
+    this.btnMobileSynergy.classList.toggle('is-active', isSynergyOpen);
+    this.btnMobileSynergy.setAttribute('aria-expanded', String(isSynergyOpen));
+    this.btnMobileInspector.classList.toggle('is-active', isInspectorOpen);
+    this.btnMobileInspector.setAttribute('aria-expanded', String(isInspectorOpen));
+  }
+
+  private toggleMobileSheet(target: 'synergy' | 'inspector'): void {
+    this.setMobileSheet(this.activeMobileSheet === target ? 'none' : target);
+  }
+
+  private syncMobileInspectorAutoOpen(snap: GameSnapshot): void {
+    const selectedBoardUid = snap.selected?.kind === 'board' ? snap.selected.uid : null;
+    if (this.isMobileViewport()) {
+      if (selectedBoardUid && selectedBoardUid !== this.lastSelectedBoardUid) {
+        this.setMobileSheet('inspector');
+      } else if (!snap.selected && this.activeMobileSheet === 'inspector') {
+        this.setMobileSheet('none');
+      }
+    }
+    this.lastSelectedBoardUid = selectedBoardUid;
+  }
+
   private bindEvents(): void {
-    this.btnMapSelect.addEventListener('click', () => this.openMapSelect());
+    this.btnMapSelect.addEventListener('click', () => {
+      this.setMobileSheet('none');
+      this.openMapSelect();
+    });
     this.btnCloseMapSelect.addEventListener('click', () => this.closeMapSelect());
     this.btnResetSave.addEventListener('click', () => {
       if (window.confirm('Đặt lại toàn bộ tiến trình mở khóa map & sao đã lưu?')) {
@@ -84,9 +152,22 @@ export class HudController {
       }
     });
 
-    this.btnStartWave.addEventListener('click', () => this.state.startWave());
+    // ADR-UI-02: Single-level mobile bottom sheets with explicit Close (X) & backdrop dismissal
+    this.btnMobileSynergy.addEventListener('click', () => this.toggleMobileSheet('synergy'));
+    this.btnMobileInspector.addEventListener('click', () => this.toggleMobileSheet('inspector'));
+    this.btnCloseSynergySheet.addEventListener('click', () => this.setMobileSheet('none'));
+    this.btnCloseInspectorSheet.addEventListener('click', () => this.setMobileSheet('none'));
+    this.elMobileSheetBackdrop.addEventListener('click', () => this.setMobileSheet('none'));
+
+    this.btnStartWave.addEventListener('click', () => {
+      this.setMobileSheet('none');
+      this.state.startWave();
+    });
     this.btnSpeed.addEventListener('click', () => this.state.toggleSpeed());
-    this.btnRestart.addEventListener('click', () => this.state.reset());
+    this.btnRestart.addEventListener('click', () => {
+      this.setMobileSheet('none');
+      this.state.reset();
+    });
     this.btnOverlayRestart.addEventListener('click', () => this.state.reset());
     this.btnOverlayMaps.addEventListener('click', () => this.openMapSelect());
     this.btnOverlayNext.addEventListener('click', () => {
@@ -97,10 +178,31 @@ export class HudController {
     this.btnRoll.addEventListener('click', () => this.state.rollShop());
     this.btnLock.addEventListener('click', () => this.state.toggleLockShop());
 
+    // ADR-UI-04: Unified W3C Pointer Events on persistent bench container (supports both Tap-to-Place & Drag-and-Drop)
+    this.elBenchSlots.addEventListener('pointerdown', this.onBenchPointerDown);
+    this.elBenchSlots.addEventListener('pointermove', this.onBenchPointerMove);
+    this.elBenchSlots.addEventListener('pointerup', this.onBenchPointerUp);
+    this.elBenchSlots.addEventListener('pointercancel', this.onBenchPointerCancel);
+    this.elBenchSlots.addEventListener('contextmenu', (ev) => {
+      const slotEl = (ev.target as HTMLElement | null)?.closest<HTMLElement>('.bench-slot.filled');
+      const heroUid = slotEl?.dataset.heroUid;
+      if (!heroUid) return;
+      ev.preventDefault();
+      this.state.sellHero(heroUid);
+    });
+
+    window.addEventListener('resize', () => {
+      if (!this.isMobileViewport() && this.activeMobileSheet !== 'none') {
+        this.setMobileSheet('none');
+      }
+    });
+
     window.addEventListener('keydown', (ev) => {
       if (ev.key === 'Escape') {
         if (this.mapSelectOpen) {
           this.closeMapSelect();
+        } else if (this.activeMobileSheet !== 'none') {
+          this.setMobileSheet('none');
         } else {
           this.state.clearSelection();
         }
@@ -114,9 +216,145 @@ export class HudController {
         this.state.toggleLockShop();
       } else if (ev.code === 'Space' && this.latestSnapshot?.phase === 'PREP') {
         ev.preventDefault();
+        this.setMobileSheet('none');
         this.state.startWave();
       }
     });
+  }
+
+  private readonly onBenchPointerDown = (ev: PointerEvent): void => {
+    if (ev.pointerType === 'mouse' && ev.button !== 0) return;
+    if (this.latestSnapshot.phase === 'VICTORY' || this.latestSnapshot.phase === 'DEFEAT') return;
+
+    const slotEl = (ev.target as HTMLElement | null)?.closest<HTMLElement>('.bench-slot.filled');
+    const heroUid = slotEl?.dataset.heroUid;
+    if (!heroUid) return;
+
+    this.activeBenchDrag = {
+      pointerId: ev.pointerId,
+      pointerType: ev.pointerType,
+      heroUid,
+      startX: ev.clientX,
+      startY: ev.clientY,
+      isDragging: false,
+    };
+
+    try {
+      this.elBenchSlots.setPointerCapture(ev.pointerId);
+    } catch {
+      // Ignore synthetic events without active pointer id
+    }
+  };
+
+  private readonly onBenchPointerMove = (ev: PointerEvent): void => {
+    const drag = this.activeBenchDrag;
+    if (!drag || drag.pointerId !== ev.pointerId) return;
+
+    const dx = ev.clientX - drag.startX;
+    const dy = ev.clientY - drag.startY;
+    if (!drag.isDragging && Math.hypot(dx, dy) >= DRAG_THRESHOLD_PX) {
+      drag.isDragging = true;
+      this.setMobileSheet('none');
+
+      if (this.latestSnapshot.selected?.uid !== drag.heroUid) {
+        this.state.selectHero(drag.heroUid);
+      }
+
+      this.updateDragGhostPill(drag.heroUid, ev.clientX, ev.clientY, drag.pointerType, true);
+      this.state.events.emit('hero:drag-start', {
+        heroUid: drag.heroUid,
+        clientX: ev.clientX,
+        clientY: ev.clientY,
+        pointerType: drag.pointerType,
+      });
+    }
+
+    if (drag.isDragging) {
+      ev.preventDefault();
+      this.updateDragGhostPill(drag.heroUid, ev.clientX, ev.clientY, drag.pointerType, true);
+      this.state.events.emit('hero:drag-move', {
+        heroUid: drag.heroUid,
+        clientX: ev.clientX,
+        clientY: ev.clientY,
+        pointerType: drag.pointerType,
+      });
+    }
+  };
+
+  private readonly onBenchPointerUp = (ev: PointerEvent): void => {
+    const drag = this.activeBenchDrag;
+    if (!drag || drag.pointerId !== ev.pointerId) return;
+
+    this.releaseBenchPointerCapture(ev.pointerId);
+    this.activeBenchDrag = null;
+    this.hideDragGhostPill();
+
+    if (drag.isDragging) {
+      this.state.events.emit('hero:drag-end', {
+        heroUid: drag.heroUid,
+        clientX: ev.clientX,
+        clientY: ev.clientY,
+        pointerType: drag.pointerType,
+        cancelled: false,
+      });
+    } else {
+      // Single-pointer tap-to-select fallback (WCAG 2.2 SC 2.5.7)
+      this.state.selectHero(drag.heroUid);
+    }
+  };
+
+  private readonly onBenchPointerCancel = (ev: PointerEvent): void => {
+    const drag = this.activeBenchDrag;
+    if (!drag || drag.pointerId !== ev.pointerId) return;
+
+    this.releaseBenchPointerCapture(ev.pointerId);
+    this.activeBenchDrag = null;
+    this.hideDragGhostPill();
+
+    if (drag.isDragging) {
+      this.state.events.emit('hero:drag-end', {
+        heroUid: drag.heroUid,
+        clientX: ev.clientX,
+        clientY: ev.clientY,
+        pointerType: drag.pointerType,
+        cancelled: true,
+      });
+    }
+  };
+
+  private releaseBenchPointerCapture(pointerId: number): void {
+    try {
+      if (this.elBenchSlots.hasPointerCapture(pointerId)) {
+        this.elBenchSlots.releasePointerCapture(pointerId);
+      }
+    } catch {
+      // Safe fallback when pointer already released
+    }
+  }
+
+  private updateDragGhostPill(
+    heroUid: string,
+    clientX: number,
+    clientY: number,
+    pointerType: string,
+    visible: boolean,
+  ): void {
+    const hero = this.state.findHeroByUid(heroUid);
+    if (!hero || !visible) {
+      this.hideDragGhostPill();
+      return;
+    }
+    const cfg = HERO_MAP[hero.heroId];
+    const offsetY = pointerType === 'touch' ? TOUCH_GHOST_OFFSET_Y : MOUSE_GHOST_OFFSET_Y;
+    this.elDragGhostPill.textContent = `${SHAPE_SYMBOL[cfg.shape]} ${cfg.name} ${'★'.repeat(hero.star)}`;
+    this.elDragGhostPill.style.borderColor = cfg.cssColor;
+    this.elDragGhostPill.style.left = `${clientX}px`;
+    this.elDragGhostPill.style.top = `${Math.max(24, clientY - offsetY)}px`;
+    this.elDragGhostPill.classList.remove('hidden');
+  }
+
+  private hideDragGhostPill(): void {
+    this.elDragGhostPill.classList.add('hidden');
   }
 
   public openMapSelect(): void {
@@ -145,6 +383,7 @@ export class HudController {
   private renderTopBar(snap: GameSnapshot): void {
     const placedCount = snap.board.filter((h) => h !== null).length;
     const totalStars = this.state.saveSystem.getTotalStars();
+    const activeSynergyCount = snap.activeTraits.filter((t) => t.activeTier > 0).length;
 
     this.btnMapSelect.textContent = `🗺 Map ${snap.mapNumber} · ★ ${totalStars}/${TOTAL_MAPS * 3}`;
     this.elWave.textContent = `Wave ${snap.wave} / ${snap.maxWaves}`;
@@ -154,6 +393,18 @@ export class HudController {
     this.elHp.textContent = `❤ ${snap.baseHp} / ${snap.maxBaseHp}`;
     this.elGold.innerHTML = `🪙 ${snap.gold}g <span class="interest-hint">(+${snap.nextInterest}g lãi)</span>`;
     this.elBoard.textContent = `⚔ ${placedCount} / ${snap.board.length} Hero`;
+
+    // Update mobile sheet trigger badges
+    this.btnMobileSynergy.textContent = activeSynergyCount > 0 ? `✨ Hệ (${activeSynergyCount})` : '✨ Hệ';
+    const selectedHero = snap.selected ? this.state.findHeroByUid(snap.selected.uid) : undefined;
+    if (selectedHero) {
+      const cfg = HERO_MAP[selectedHero.heroId];
+      this.btnMobileInspector.textContent = `ℹ ${cfg.name} ${'★'.repeat(selectedHero.star)}`;
+      this.btnMobileInspector.classList.add('has-selection');
+    } else {
+      this.btnMobileInspector.textContent = 'ℹ Chi tiết';
+      this.btnMobileInspector.classList.remove('has-selection');
+    }
 
     this.btnSpeed.textContent = `${snap.speedMultiplier}x`;
     this.btnStartWave.disabled = snap.phase !== 'PREP';
@@ -252,7 +503,7 @@ export class HudController {
       this.elInspector.className = 'inspector-empty';
       this.elInspector.innerHTML = `
         <p>1. Mua Hero ở <b>Shop</b> bên dưới (phím tắt <code>D</code> để Roll).</p>
-        <p>2. Click Hero ở <b>Bench</b>, rồi click vào <b>bệ trống phát sáng</b> trên bản đồ để đặt.</p>
+        <p>2. <b>Kéo-thả</b> hoặc <b>Chạm chọn</b> Hero ở <b>Bench</b> rồi chạm vào <b>bệ trống phát sáng</b> trên bản đồ để đặt.</p>
         <p>3. Gom <b>3 bản sao</b> giống nhau sẽ tự gộp lên <b>2★ / 3★</b>.</p>
         <p>4. Hero đã đặt sẽ <b>khóa vị trí</b>. Bấm <code>Space</code> để bắt đầu Wave.</p>
       `;
@@ -292,7 +543,7 @@ export class HudController {
         ${stats.critChance > 0 ? `<div><span>Chí mạng:</span> <b>${Math.round(stats.critChance * 100)}% (×${stats.critMultiplier})</b></div>` : ''}
       </div>
       <div class="insp-actions">
-        ${hero.location === 'bench' ? `<div class="place-prompt">👉 Click vào 1 bệ trống màu xanh trên bản đồ để đặt!</div>` : ''}
+        ${hero.location === 'bench' ? `<div class="place-prompt">👉 Chạm hoặc kéo thả vào 1 bệ trống màu xanh trên bản đồ!</div>` : ''}
         <button id="btn-sell-selected" class="btn btn-danger">
           💰 Bán Hero (+${sellValue}g — ${hero.location === 'bench' ? '100%' : '70%'})
         </button>
@@ -301,6 +552,9 @@ export class HudController {
 
     document.getElementById('btn-sell-selected')?.addEventListener('click', () => {
       this.state.sellHero(hero.uid);
+      if (this.isMobileViewport()) {
+        this.setMobileSheet('none');
+      }
     });
   }
 
@@ -308,29 +562,26 @@ export class HudController {
     this.elBenchSlots.innerHTML = '';
     const hasSelectedBench = snap.selected?.kind === 'bench';
     this.elBenchHint.textContent = hasSelectedBench
-      ? 'Đang chọn Hero → Click bệ trống trên bản đồ!'
-      : 'Click chọn để đặt • Chuột phải để bán nhanh (100%)';
+      ? 'Đang chọn Hero → Chạm bệ trống trên map hoặc kéo thả!'
+      : 'Chạm chọn hoặc kéo thả lên map • Chuột phải bán nhanh';
 
     snap.bench.forEach((hero, idx) => {
       const slot = document.createElement('div');
       const isSelected = hero && snap.selected?.uid === hero.uid;
-      slot.className = `bench-slot ${hero ? 'filled' : 'empty'} ${isSelected ? 'selected' : ''}`;
+      const isDragging = hero && this.activeBenchDrag?.isDragging && this.activeBenchDrag.heroUid === hero.uid;
+      slot.className = `bench-slot ${hero ? 'filled' : 'empty'} ${isSelected ? 'selected' : ''} ${isDragging ? 'dragging' : ''}`;
 
       if (!hero) {
         slot.innerHTML = `<span class="slot-num">${idx + 1}</span>`;
       } else {
         const cfg = HERO_MAP[hero.heroId];
+        slot.dataset.heroUid = hero.uid;
         slot.style.borderColor = isSelected ? '#fde047' : cfg.cssColor;
         slot.innerHTML = `
           <div class="bench-stars">${'★'.repeat(hero.star)}</div>
           <div class="bench-shape" style="color: ${cfg.cssColor}">${SHAPE_SYMBOL[cfg.shape]}</div>
           <div class="bench-name">${cfg.name}</div>
         `;
-        slot.addEventListener('click', () => this.state.selectHero(hero.uid));
-        slot.addEventListener('contextmenu', (ev) => {
-          ev.preventDefault();
-          this.state.sellHero(hero.uid);
-        });
       }
 
       this.elBenchSlots.appendChild(slot);
@@ -384,6 +635,7 @@ export class HudController {
 
   private renderOverlay(snap: GameSnapshot): void {
     if (snap.phase === 'VICTORY') {
+      this.setMobileSheet('none');
       this.elOverlay.classList.remove('hidden');
       const filled = '★'.repeat(snap.earnedStars);
       const empty = '☆'.repeat(3 - snap.earnedStars);
@@ -393,6 +645,7 @@ export class HudController {
       this.elOverlaySubtitle.textContent = `Thủ thành công ${snap.maxWaves} Wave với ${snap.baseHp}/${snap.maxBaseHp} HP (${snap.earnedStars}★).${hasNext ? ` Map ${snap.mapNumber + 1} đã mở khóa!` : ' Bạn đã chinh phục toàn bộ 10 Bản đồ!'}`;
       this.btnOverlayNext.classList.toggle('hidden', !hasNext);
     } else if (snap.phase === 'DEFEAT') {
+      this.setMobileSheet('none');
       this.elOverlay.classList.remove('hidden');
       this.elOverlayStars.innerHTML = '';
       this.elOverlayTitle.textContent = `💀 THẤT BẠI — MAP ${snap.mapNumber}`;

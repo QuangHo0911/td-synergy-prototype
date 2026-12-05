@@ -40,9 +40,15 @@
 
 - **Tên & Kiểu dáng:** **Quyền Trượng Bông Tuyết Vĩnh Cửu (Eternal Snowflake Scepter)** — trường trượng cao vượt đỉnh đầu nhân vật, dáng thanh cao nhưng phần đỉnh lớn nổi bật.
 - **Cấu trúc chi tiết:**
-  - *Thân trượng:* Hợp kim bạc trắng xoắn góc cạnh kết hợp đoạn băng cứng xanh lam, tay cầm bọc vải chàm đậm.
-  - *Đỉnh trượng (Focal Head):* Một **khung bông tuyết lục giác lớn bằng bạc và pha lê** (đường kính ngang đầu nhân vật), chính giữa khung có một **tinh thể bát diện màu xanh cyan phát sáng chói** lơ lửng tự xoay.
-- **Gắn kết & Tư thế:** Gắn vào khớp `weapon` tay phải; khi thi triển đòn đánh (`windup` → `strike`) Glacia nâng cao quyền trượng khiến bông tuyết lóe sáng rồi vung nhẹ về phía trước triệu hồi tinh cầu bão tuyết.
+  - *Thân trượng:* Hợp kim bạc trắng (`#D4E0EC`) xoắn góc cạnh kết hợp đoạn băng cứng xanh lam (`#4EA8DE`), tay cầm bọc vải chàm đậm (`#1B223D`), đuôi trượng vuốt nhọn bọc bạc.
+  - *Đỉnh trượng (Focal Head):* Một **khung bông tuyết lục giác lớn bằng bạc và pha lê** (đường kính ngang đầu nhân vật), chính giữa khung có một **tinh thể bát diện màu xanh cyan phát sáng chói (`#64E9FF` / `#EDFDFF`)** lơ lửng tự xoay.
+- **Thiết kế 3 góc chiếu vũ khí (`weapon_3view.jpg` — 3-View Orthographic Weapon Breakdown):**
+  - **Front / Elevation:** Trường trượng dựng thẳng đứng toàn chiều dài, làm rõ đỉnh khung bông tuyết 6 cánh bằng bạc và pha lê đối xứng ôm viên tinh thể bát diện cyan lơ lửng chính tâm, thân trượng bạc xoắn cạnh kẹp lõi băng xanh lam, bọc tay cầm vải chàm đậm và mũi đuôi bọc bạc.
+  - **Top / Plan:** Nhìn thẳng từ đỉnh trượng xuống thấy cạnh trên sắc gọn của khung bông tuyết bạc-pha lê, độ dày vát cạnh của 6 cánh hoa tuyết và khối bát diện phát sáng trắng-cyan ở chính giữa tâm trục.
+  - **Side / Profile:** Góc nghiêng ngang 90° so với mặt trước cho thấy độ mỏng thanh tao của mặt khung bông tuyết nhìn nghiêng cạnh, viên tinh thể bát diện lơ lửng nổi bật giữa khe hở trung tâm và đường xoắn góc cạnh dọc thân trượng.
+- **Gắn kết & Tư thế cầm vũ khí (`Armed Character Pose`):**
+  - **`heldHand`:** `"right"` (tay phải nhân vật — bên trái người xem trong ảnh `Front`).
+  - **`poseStyle`:** Trong bảng 6 góc A-pose (`character_6view.jpg`), tay phải nhân vật nắm giữa thân **Quyền Trượng Bông Tuyết Vĩnh Cửu** dựng thẳng đứng (vertical upright) chếch nhẹ ra phía ngoài chân phải sao cho đầu bông tuyết cao vượt nhẹ vai/đầu và thân trượng hoàn toàn tách rời khỏi thân áo đại lễ, tay áo rộng và vạt váy (không chắn ngang ngực hay trâm cài); tay trái nhân vật (bên phải ảnh `Front`) thả mở thanh thoát trong A-pose; khi thi triển đòn đánh (`windup` → `strike`), Glacia nâng cao quyền trượng khiến bông tuyết lóe sáng rồi vung nhẹ về phía trước triệu hồi tinh cầu bão tuyết.
 
 ---
 
@@ -83,9 +89,17 @@
 
 ## 7. Checklist Input Tạo hình (Turnaround Prompt Notes)
 
-- **Sheet 1 — Character (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose vương giả, thể hiện rõ vương miện 5 chóp băng, cổ dựng cánh pha lê và dải lụa băng vắt tay ở đủ 6 góc.
-- **Sheet 2 — Weapon & Projectile (`3-View Orthographic Sheet`):** Quyền Trượng Bông Tuyết Lục Giác và Tinh Cầu Bão Tuyết Bát Diện.
-- **Sheet 3 — Impact Effect (`3-View Orthographic Sheet`):** Bão Tuyết Lục Giác Diện Rộng (bông tuyết mặt đất + phễu lốc tuyết).
+- **Quy tắc Weapon-First & Phân biệt Trái/Phải:** Luôn sinh bộ sheet vũ khí 3 góc (`weapon_3view.jpg`, `weapon_2star_3view.jpg`, `weapon_3star_3view.jpg`) **TRƯỚC**, sau đó đặt chính xác cây quyền trượng dựng thẳng đứng trong **tay phải nhân vật (bên trái người xem trong ảnh `Front`)** ở các sheet 6 góc (`character_6view.jpg`, `character_2star_6view.jpg`, `character_3star_6view.jpg`). Tay phải nhân vật (bên trái ảnh `Front`) cầm Quyền Trượng dựng đứng ngoài thân; tay trái nhân vật (bên phải ảnh `Front`) thả tự nhiên thanh thoát cùng dải lụa băng vắt khuỷu tay.
+- **Mô tả 6 góc Character (`6-View Orthographic Turnaround`):**
+  - **Front (`Z+`):** Dáng A-pose vương giả thanh cao; vương miện 5 chóp băng sắc cạnh, cổ áo cánh pha lê viền lông tuyết trắng, trâm bông tuyết bạc trước ngực, áo đại lễ chuyển sắc xanh băng → chàm đêm, tay áo rộng, dải lụa băng vắt qua hai khuỷu tay và Quyền Trượng dựng thẳng ở tay phải (bên trái ảnh) không che thân áo.
+  - **Back (`Z-`):** Mái tóc dài bạc-trắng suôn ngang lưng, mặt sau cổ dựng cánh pha lê, dải lụa băng uốn vòng qua lưng và hai khuỷu tay, lưng váy dài xanh chàm đậm và Quyền Trượng bên tay phải (bên phải ảnh).
+  - **Left (`X-`):** Nghiêng hông trái nhân vật: hoa tai giọt băng trái, tay áo xòe rộng bên trái, dải lụa băng vòng qua khuỷu tay trái, tay trái thả thanh thoát, bóng đỉnh trượng bên phải lộ gọn phía xa.
+  - **Right (`X+`):** Nghiêng hông phải nhân vật: tay phải nắm Quyền Trượng Bông Tuyết dựng thẳng đứng rõ toàn bộ thân trượng và đỉnh bông tuyết lục giác ở tiền cảnh, cổ cánh pha lê và dải lụa băng vắt khuỷu phải.
+  - **Top (`Y+`):** Góc Top-Down đọc tức thì vương miện tinh thể 5 chóp sáng rực, vòng cổ cánh pha lê + lông tuyết trắng, dải lụa băng mở rộng hai bên vai-khuỷu tay và đỉnh bông tuyết Quyền Trượng nổi rõ bên phải.
+  - **Bottom (`Y-`):** Góc đáy thấy rõ vành gấu váy dài chàm đêm, hai mũi/đế giày bệt xanh đêm tối màu phẳng, gầm tay áo xòe và chuôi Quyền Trượng ở bên tay phải.
+- **Sheet Plan đầy đủ (1★ / 2★ / 3★):**
+  - `weapon_3view.jpg` → `character_6view.jpg` (1★) · `weapon_2star_3view.jpg` → `character_2star_6view.jpg` (2★) · `weapon_3star_3view.jpg` → `character_3star_6view.jpg` (3★).
+  - Companion Sheets: `projectile_3view.jpg`, `projectile_2star_3view.jpg`, `projectile_3star_3view.jpg`, `effect_3view.jpg`, `effect_2star_3view.jpg`, `effect_3star_3view.jpg`.
 
 ---
 
@@ -110,7 +124,12 @@
 
 ### 8.3. Vũ khí
 - **Tên & Nâng cấp:** **Quyền Trượng Bông Tuyết Hoàng Gia (Imperial Frost Scepter)** — kế thừa dáng trường trượng 1★ nhưng tinh xảo và uy nghi hơn.
-- **Chi tiết nâng cấp:** Thân trượng bạc bạch kim xoắn kép ôm lõi băng xanh lam trong suốt, có thêm khớp chắn tay hình cánh băng vát nhọn; đỉnh trượng mở rộng thành **khung bông tuyết lục giác hai tầng bằng bạc và pha lê** bao quanh một **vòng con quay bạc mảnh** quay quanh tinh thể bát diện cyan sáng rực.
+- **Chi tiết nâng cấp:** Thân trượng bạc bạch kim (`#E6F0FA`) xoắn kép ôm lõi băng xanh lam trong suốt (`#3AD8F5`), có thêm khớp chắn tay hình cánh băng vát nhọn; đỉnh trượng mở rộng thành **khung bông tuyết lục giác hai tầng bằng bạc và pha lê** bao quanh một **vòng con quay bạc mảnh** quay quanh tinh thể bát diện cyan sáng rực (`#64E9FF` / `#EDFDFF`).
+- **Thiết kế 3 góc chiếu vũ khí 2★ (`weapon_2star_3view.jpg` — 3-View Orthographic Weapon Breakdown):**
+  - **Front / Elevation:** Trường trượng dựng thẳng đứng nổi bật đỉnh **bông tuyết lục giác hai tầng** bằng bạc bạch kim & pha lê, chính giữa là vòng con quay bạc nghiêng nhẹ bao bọc tinh thể bát diện cyan sáng rực, khớp chắn tay cánh băng vát nhọn dưới cổ trượng và thân xoắn kép ôm lõi băng.
+  - **Top / Plan:** Nhìn từ đỉnh xuống thể hiện độ dày phân tầng 2 lớp của khung bông tuyết, góc nghiêng tinh tế của vòng con quay bạc và viên tinh thể bát diện rực sáng tại trục tâm.
+  - **Side / Profile:** Góc nghiêng ngang cho thấy mặt cắt hai lớp khung bông tuyết, đường vòng con quay bạc nhô rõ chiều sâu 3D quanh lõi pha lê lơ lửng, cánh chắn tay vát sắc và thân trượng xoắn kép thẳng tắp.
+- **Tư thế cầm vũ khí 2★ (`Armed Character Pose`):** `heldHand: "right"` — trong `character_2star_6view.jpg`, Glacia giữ A-pose hoàng gia với tay phải (bên trái ảnh `Front`) nắm thân **Quyền Trượng Bông Tuyết Hoàng Gia** dựng thẳng đứng bên ngoài hông phải, để lộ nguyên vẹn corset giáp bạc, cầu vai bông tuyết, trâm ngực và dải lụa băng có đối trọng pha lê.
 
 ### 8.4. Projectile 2★
 - **Tên:** **Tinh Cầu Bão Tuyết Gia Cường (`prop_glacia_blizzard_orb_2star`)**
@@ -156,7 +175,12 @@
 
 ### 9.3. Vũ khí
 - **Tên & Nâng cấp:** **Thần Trượng Độ Không Tuyệt Đối (Absolute-Zero Sovereign Scepter)** — nâng cấp đỉnh cao từ quyền trượng 2★.
-- **Chi tiết nâng cấp:** Thân trượng bạch kim điểm viền vàng nhạt quấn quanh lõi năng lượng cực quang phát sáng; đỉnh trượng là **vầng hào quang bông tuyết lục giác hoàng gia đa tầng phát sáng rực rỡ** bao bọc một **ngôi sao tinh thể đa diện trắng chói** cùng hai vòng năng lượng cực quang giao cắt xoay lơ lửng không tiếp xúc.
+- **Chi tiết nâng cấp:** Thân trượng bạch kim (`#E6F0FA`) điểm viền vàng nhạt (`#F5E6B3`) quấn quanh lõi năng lượng cực quang phát sáng (`#7BF6FF`); đỉnh trượng là **vầng hào quang bông tuyết lục giác hoàng gia đa tầng phát sáng rực rỡ** bao bọc một **ngôi sao tinh thể đa diện trắng chói (`#FAFEFF`)** cùng hai vòng năng lượng cực quang giao cắt xoay lơ lửng không tiếp xúc.
+- **Thiết kế 3 góc chiếu vũ khí 3★ (`weapon_3star_3view.jpg` — 3-View Orthographic Weapon Breakdown):**
+  - **Front / Elevation:** Thần trượng dựng thẳng đứng uy quyền với đỉnh hào quang bông tuyết lục giác đa tầng chạm khắc bạch kim-vàng nhạt, lõi sao tinh thể đa diện trắng lóa chính tâm bao bởi **hai vòng năng lượng cực quang cyan-oải hương giao cắt không tiếp xúc**, cổ trượng gắn cánh băng phát sáng và thân trượng quấn mạch sáng cực quang.
+  - **Top / Plan:** Nhìn từ đỉnh xuống thể hiện rõ độ rộng đa tầng của vầng hào quang bông tuyết, góc giao cắt 3D của hai vòng năng lượng cực quang xoay quanh ngôi sao tinh thể trung tâm và phần cánh cổ trượng đối xứng bên dưới.
+  - **Side / Profile:** Góc nghiêng ngang phô diễn chiều sâu không gian của cặp vòng năng lượng giao cắt lơ lửng quanh lõi sao trắng, cấu trúc khung bông tuyết đa tầng sắc cạnh và thân trượng mạ bạch kim-vàng nhạt thanh thoát có đuôi nhọn phát sáng.
+- **Tư thế cầm vũ khí 3★ (`Armed Character Pose`):** `heldHand: "right"` — trong `character_3star_6view.jpg`, Glacia đứng A-pose Đế Vương với tay phải (bên trái ảnh `Front`) nắm **Thần Trượng Độ Không Tuyệt Đối** dựng thẳng đứng chếch nhẹ ngoài chân phải, tách biệt hoàn toàn với đôi cánh pha lê vai phát sáng, dải lụa ánh sáng cực quang, vầng hào quang Bông Tuyết sau vương miện và chòm sao cổ ngữ trên váy.
 
 ### 9.4. Projectile 3★
 - **Tên:** **Tinh Tú Bão Tuyết Vĩnh Hằng (`prop_glacia_apex_star_prism_3star`)** — nâng cấp vượt bậc về quy mô và hiệu ứng so với bản 2★.

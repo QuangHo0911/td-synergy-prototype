@@ -1,0 +1,39 @@
+# ontology.proposal.yaml: copy to knowledge/game-ui-ux-mobile-responsive/ontology.yaml only after owner approval
+pack:
+  root: knowledge/game-ui-ux-mobile-responsive
+  topic: "Mobile-First Game UI/UX: Information Architecture, Interaction Design & Responsive Web HUD"
+  question: "How should a responsive WebGL/HTML-overlay game (specifically Synergy TD) structure its Information Architecture, mobile-first touch interaction design, and responsive HUD layouts across portrait/landscape phones and desktop without sacrificing gameplay clarity or ergonomics?"
+  documents:
+    - { id: game-ui-information-architecture, object_type: concept, focus: "Game UI Information Architecture: diegetic/spatial/meta/non-diegetic UI taxonomy, visual hierarchy, cognitive load, Hick's Law, and progressive disclosure for strategy/TD HUDs" }
+    - { id: mobile-first-touch-interaction-design, object_type: guide, focus: "Mobile-first ergonomics and touch interaction: thumb zones, touch target sizing (WCAG 2.2 / Apple HIG / Material 3), Fitts's Law, fat-finger occlusion & drag offset, W3C Pointer Events and CSS touch-action for 3D raycasted drag vs tap-to-place" }
+    - { id: responsive-game-hud-and-layout, object_type: guide, focus: "Responsive web game HUD architecture across breakpoints (portrait/landscape phone, tablet, desktop): CSS dynamic viewport units (dvh/svh), safe-area insets, media/container queries, hybrid WebGL Canvas + HTML overlay scaling, drawers/bottom sheets, and responsive failure modes" }
+    - { id: touch-vs-pointer-hud-patterns-comparison, object_type: comparison, focus: "Comparing mobile-first touch HUD patterns vs desktop pointer patterns: tap-to-place vs drag-and-drop with offset, collapsible bottom sheets/drawers vs persistent sidebars, and diegetic world-space cues vs screen-space HUD panels" }
+    - { id: synergy-td-responsive-ui-architecture, object_type: decision-record, focus: "Applying verified Game UI/UX, IA, interaction, and responsive standards directly to Synergy TD (index.html, src/style.css, src/ui/HudController.ts) across < 1024px mobile portrait/landscape and >= 1024px desktop" }
+
+object_types:
+  ux-framework:
+    folder: entities
+    properties:
+      - { name: family, type: enum, values: [information-architecture, interaction-ergonomics, web-platform-spec] }
+
+link_types:
+  - { link_type: about, from: [sourced-document, claim], to: [entity, ux-framework], cardinality: many-to-many }
+
+entities:
+  - { id: diegetic-ui-taxonomy, object_type: ux-framework, family: information-architecture }
+  - { id: progressive-disclosure-hud, object_type: ux-framework, family: information-architecture }
+  - { id: mobile-ergonomics-and-thumb-zones, object_type: ux-framework, family: interaction-ergonomics }
+  - { id: w3c-pointer-events-and-touch-action, object_type: ux-framework, family: web-platform-spec }
+  - { id: css-responsive-viewport-and-safe-area, object_type: ux-framework, family: web-platform-spec }
+
+applicability:
+  version_applicability: not_applicable
+  version_reason: "Cross-platform Game UI/UX, Information Architecture, Interaction Design, and Web Responsive standards (WCAG 2.2, W3C Pointer Events, CSS Viewport/Safe-Area, Apple HIG, Material 3); not bound to a single versioned third-party software library."
+  execution_applicability: applicable
+  execution_reason: "Includes first-party executable static UI/CSS/DOM audit captures against Synergy TD's existing HUD files (index.html, src/style.css, src/ui/HudController.ts) alongside independent published W3C, MDN, WCAG, Apple, Google, and game UX sources."
+
+rationale:
+  - ux-framework entity type: Diegetic UI taxonomy, progressive disclosure HUDs, mobile thumb-zone ergonomics, W3C Pointer Events, and CSS responsive viewports/safe areas are shared across 2-4 documents each; canonical entity ids enable cross-document `about` queries.
+  - family enum: cleanly separates information-architecture, interaction-ergonomics, and web-platform-spec so agents can query theory vs touch ergonomics vs browser/CSS implementation specs without free-text drift.
+  - 5 focused documents: separates IA theory (`concept`), mobile touch ergonomics (`guide`), responsive web HUD layout (`guide`), touch-vs-pointer trade-offs (`comparison` with `compares` links), and concrete Synergy TD HUD decisions (`decision-record`).
+  - costs: adds 1 entity folder rule (`entities/`), 1 enum property (`family`) required on every `ux-framework` object, and `about` links from documents/claims.

@@ -1,0 +1,30 @@
+Command: node -e '
+const fs = require('"'"'fs'"'"');
+const eng = fs.readFileSync('"'"'src/render/WebGL2Engine.ts'"'"', '"'"'utf8'"'"');
+const stage = fs.readFileSync('"'"'src/render/VoxelStage.ts'"'"', '"'"'utf8'"'"');
+console.log('"'"'WebGL2Engine uses PCFShadowMap:'"'"', eng.includes('"'"'THREE.PCFShadowMap'"'"'));
+console.log('"'"'WebGL2Engine uses ACESFilmicToneMapping:'"'"', eng.includes('"'"'THREE.ACESFilmicToneMapping'"'"'));
+console.log('"'"'WebGL2Engine uses EffectComposer:'"'"', eng.includes('"'"'EffectComposer'"'"'));
+console.log('"'"'WebGL2Engine uses PMREMGenerator:'"'"', eng.includes('"'"'PMREMGenerator'"'"'));
+console.log('"'"'VoxelStage uses HemisphereLight:'"'"', stage.includes('"'"'HemisphereLight'"'"'));
+console.log('"'"'VoxelStage uses InstancedMesh:'"'"', stage.includes('"'"'InstancedMesh'"'"'));
+console.log('"'"'VoxelStage uses ShaderMaterial:'"'"', stage.includes('"'"'ShaderMaterial'"'"'));
+console.log('"'"'VoxelStage camera FOV lines:'"'"', stage.split('"'"'\n'"'"').filter(l => l.includes('"'"'PerspectiveCamera'"'"') || l.includes('"'"'DirectionalLight'"'"') || l.includes('"'"'HemisphereLight'"'"')).map(l => l.trim()).slice(0, 8));
+'
+Exit: 0
+Ran: 2026-12-05T07:02:53+00:00
+
+WebGL2Engine uses PCFShadowMap: true
+WebGL2Engine uses ACESFilmicToneMapping: true
+WebGL2Engine uses EffectComposer: false
+WebGL2Engine uses PMREMGenerator: false
+VoxelStage uses HemisphereLight: true
+VoxelStage uses InstancedMesh: true
+VoxelStage uses ShaderMaterial: false
+VoxelStage camera FOV lines: [
+  'public readonly camera: THREE.PerspectiveCamera;',
+  'this.camera = new THREE.PerspectiveCamera(36, aspect, 0.1, 120);',
+  'const hemi = new THREE.HemisphereLight(0xe0f2fe, 0x1e293b, 1.15);',
+  'const dir = new THREE.DirectionalLight(0xfffbeb, 1.45);',
+  'const rim = new THREE.DirectionalLight(0x93c5fd, 0.45);'
+]
