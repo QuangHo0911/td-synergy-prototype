@@ -1,0 +1,84 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "map_02",
+    "displayName": "Map 2: Khúc Cua Đá Cuội (Cobblestone Hairpin Bends)",
+    "category": "prop_environment",
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "markdownPath": "map_02.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Clash-style miniature 3D tabletop diorama 2D orthographic sheet, cel-shaded with crisp dark meadow-slate ink outlines, voxel-ready chunky beveled timber and stone geometry",
+    "silhouetteSummary": "Floating chamfered emerald tabletop island (860x540, ratio 1.59:1) defined by a tight double U-turn cobblestone hairpin road, framed by low stone retaining walls, chunky rounded tree clusters, an elevated Timber Lumber Mill & Crane / Waterwheel on the upper-left plateau, felled logs and archery target near the southern central bend, 6 rune-lit Hero pedestals (including prime inner U-bend slots), and a Rustic Timber Watch-Gate on the right edge.",
+    "valueGradient": {
+      "lowerBase": "Dark meadow-shadow cliff recesses (#1E3A2F), stepped grey limestone island rim (#6E7B85), and clean turquoise shallow-water base bevel (#38BDF8).",
+      "midBody": "Uncluttered lush emerald meadow plateau (#5DBB47) with subtle shaded meadow turf (#244739), framing the bright readable sandy-cobble double U-turn road (#D6C29F) lined with cobble slate retaining curbs (#57534E).",
+      "upperFocal": "Elevated upper-left Timber Lumber Mill & Crane (#8B5A2B, #C47A3C, #3B82F6 banner), southern-bend red-and-white archery target (#D9463E), right-edge Rustic Timber Watch-Gate, and glowing emerald rune rings (#4ADE80) inside all 6 Hero pedestals."
+    },
+    "areasOfRest": [
+      "Clean unobstructed lush emerald grass peninsulas inside both U-bends around slots 2, 3, 4, and 5",
+      "Smooth low-noise sandy-cobble hairpin road surface for crisp enemy wave readability",
+      "Flat turquoise shallow-water island perimeter border"
+    ],
+    "detailDensityZones": [
+      "Upper-left plateau featuring the Timber Lumber Mill, wooden crane boom, toothed waterwheel, and blue guild crest banner",
+      "Low chamfered stone retaining walls hugging the four tight cobblestone hairpin turns",
+      "Southern central-bend diorama vignette with felled oak logs and red-and-white archery training target",
+      "Right-edge Rustic Timber Watch-Gate at (860,410) and six circular/octagonal stone Hero build pedestals"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "3_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "top", "side"],
+    "views": {
+      "front": "Orthographic Front Elevation looking north across the full 860-unit southern edge: thick stepped grey limestone cliff slab (~72 units tall) beveling into a flat turquoise shallow-water rim. Foreground southern meadow displays the rounded lower-left tree grove, the miniature red-and-white archery target and stacked felled oak logs near bottom-center (x~360), and low chamfered stone retaining walls hugging the hairpin turn. Rising prominently in the upper-left background is the Timber Lumber Mill & Crane tower (~105 units tall) with cantilevered wooden boom, iron pulley gear, waterwheel rim, and blue banner. Across the flat deck sit the 6 flush stone Hero pedestals (~6 units high), and on viewer's right rises the Rustic Timber Watch-Gate (~90 units tall) with pitched cedar roof and emerald beacon lantern.",
+      "top": "Orthographic Top Plan (Y+) showing the exact 860x540 (1.59:1) tabletop island rimmed by stepped limestone cliffs and turquoise water. Traces the exact tight double U-turn cobblestone hairpin road: (0,120)->(260,120)->(260,420)->(460,420)->(460,120)->(670,120)->(670,410)->(860,410), starting at the top-left Spawn Arch (0,120) and terminating at the bottom-right Rustic Timber Watch-Gate (860,410), with low stone retaining curbs hugging every hairpin turn. Places all 6 circular/octagonal stone Hero pedestals with glowing emerald rune rings at exact gameplay coordinates: O1 (165,225), O2 (360,280) prime inner U-bend 1, O3 (360,155), O4 (565,260) prime inner U-bend 2, O5 (565,395), and O6 (755,315). Upper-left plateau (x:35..220, y:12..82) holds the Timber Lumber Mill, angled crane boom, and side waterwheel; southern central bend (x:325..395, y:462..516) holds felled oak logs and archery training target; chunky rounded emerald tree clusters frame outer non-playable corners.",
+      "side": "Orthographic Side / End Profile looking west across the 540-unit island depth from the Base edge: reveals the uniform stepped limestone cliff slab above the turquoise shallow-water bevel, the flat playable grass deck, and layered front-to-back landmark heights — Rustic Timber Watch-Gate centered at y=410 in the near foreground, rounded emerald tree clusters framing the upper-right border (y:20..240), low stone retaining walls and flush Hero pedestals across the central deck, and the elevated silhouette of the Timber Lumber Mill, waterwheel, and crane boom rising on the far northern-left plateau (y:12..82)."
+    },
+    "asymmetryNotes": "Fixed tabletop orientation (never mirror): Viewer's LEFT (X=0) is Spawn at (0,120) crowned by the upper-left Timber Lumber Mill & Crane (x:35..220, y:12..82); Viewer's RIGHT (X=860) is the Rustic Timber Watch-Gate Base at (860,410); prime inner U-bend pedestals sit at (360,280) and (565,260), with archery target and felled logs south of U-bend 1 at (325..395, 462..516)."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Flat playable 860x540 emerald grass deck (#5DBB47) carved by the tight double U-turn sandy-cobble road (#D6C29F), 6 flush octagonal stone Hero pedestals with glowing emerald rune inlays (#4ADE80), elevated Timber Lumber Mill & Crane roof/boom on the upper-left plateau, and pitched shingle roof of the Rustic Timber Watch-Gate on the right edge.",
+    "bodyOrOutfit": "Low chamfered stone retaining walls (#6E7B85 / #57534E) hugging all four hairpin turns, Timber Lumber Mill wooden frame with toothed waterwheel and blue banner crest, central-bend archery target and felled oak logs, Quarry Trailhead Spawn Arch, oak palisade Watch-Gate, and chunky rounded emerald tree clusters framing outer corners.",
+    "baseOrFeet": "Chunky multi-tier stepped grey limestone island cliff rim (#6E7B85) with deep meadow-shadow overhangs (#1E3A2F) resting cleanly inside a flat beveled turquoise shallow-water frame (#38BDF8) with millrace outflow notch on the upper-left edge.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": false
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": false
+    },
+    "effect": {
+      "included": false
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Deep Meadow Shadow", "hex": "#1E3A2F", "surfaceType": "matte", "usage": "Cel-shaded dark ink outlines, shaded cliff recesses, deep foliage shadows" },
+    { "role": "rest_mid", "name": "Shaded Meadow Turf", "hex": "#244739", "surfaceType": "matte", "usage": "Subtle meadow turf variation and mossy borders along retaining walls" },
+    { "role": "rest_mid", "name": "Cobble Road Slate", "hex": "#57534E", "surfaceType": "matte", "usage": "Hairpin road kerbs, stone retaining wall caps, pedestal bevels, mill wheel stone" },
+    { "role": "rest_highlight", "name": "Warm Sandy Cobble", "hex": "#D6C29F", "surfaceType": "matte", "usage": "Primary readable double U-turn cobblestone hairpin road surface" },
+    { "role": "primary", "name": "Lush Diorama Grass", "hex": "#5DBB47", "surfaceType": "matte", "usage": "Broad flat tabletop meadow lawn (Area of Rest) and puffy rounded treetops" },
+    { "role": "secondary", "name": "Stepped Cliff Stone", "hex": "#6E7B85", "surfaceType": "matte", "usage": "Stepped limestone island cliff base, Lumber Mill footing, retaining wall masonry" },
+    { "role": "secondary", "name": "Shallow Turquoise Water", "hex": "#38BDF8", "surfaceType": "matte", "usage": "Tabletop island shallow-water bevel border and mill waterwheel race" },
+    { "role": "secondary", "name": "Warm Oak Timber", "hex": "#8B5A2B", "surfaceType": "matte", "usage": "Lumber Mill structure, crane boom, waterwheel paddles, felled logs, Watch-Gate posts" },
+    { "role": "secondary", "name": "Milled Cedar Plank", "hex": "#C47A3C", "surfaceType": "matte", "usage": "Watch-Gate pitched roof, mill platform planks, stacked cut timber" },
+    { "role": "metal", "name": "Mill Iron Hardware", "hex": "#B8C7D4", "surfaceType": "metal", "usage": "Crane pulley brackets, wheel hubs, and Watch-Gate ironwork" },
+    { "role": "secondary", "name": "Craft Crest Blue", "hex": "#3B82F6", "surfaceType": "matte", "usage": "Lumber Mill hanging banner emblem and Watch-Gate pennant" },
+    { "role": "secondary", "name": "Target Crimson", "hex": "#D9463E", "surfaceType": "matte", "usage": "Archery training target bullseye rings and miniature trail markers" },
+    { "role": "emissive_accent", "name": "Pedestal Rune Emerald", "hex": "#4ADE80", "surfaceType": "emissive", "usage": "Glowing circular rune rings on all 6 Hero pedestals and Watch-Gate beacon" }
+  ],
+  "variants": [],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark meadow-slate ink outlines (#1E3A2F), flat 2D cel-shaded Clash-style miniature 3D tabletop diorama orthographic sheet, voxel-ready chunky beveled timber and stone geometry, zero perspective distortion, dashed technical alignment guides separating Front Elevation, Top Plan, and Side Profile",
+    "sheetPlan": [
+      "map_02_3view.jpg (3-view Front Elevation / Top Plan / Side Profile stylized tabletop diorama)"
+    ]
+  }
+}

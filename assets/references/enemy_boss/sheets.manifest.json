@@ -1,0 +1,64 @@
+{
+  "$contract": "orthographic-sheet-bundle-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "enemy_boss",
+    "displayName": "Boss Khổng Lồ — Crimson Dreadlord Titan",
+    "category": "creature",
+    "outputDir": "/Users/apple/game-builder/assets/references/enemy_boss",
+    "lastUpdated": "2026-12-05"
+  },
+  "sourceSpec": {
+    "markdownPath": "/Users/apple/game-builder/docs/specs/enemy_boss.md",
+    "specManifestPath": "/Users/apple/game-builder/docs/specs/enemy_boss.spec.json"
+  },
+  "weaponCoupling": {
+    "hasHandheldWeapon": true,
+    "heldHand": "right",
+    "weaponFirstOrderFollowed": true
+  },
+  "sheets": [
+    {
+      "sheetId": "enemy_boss_weapon",
+      "kind": "weapon",
+      "tierId": "base",
+      "viewTier": "3_view_orthographic",
+      "viewsVerified": [
+        "front",
+        "top",
+        "side"
+      ],
+      "imagePath": "/Users/apple/game-builder/assets/references/enemy_boss/weapon_3view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS_WITH_CAVEATS",
+      "auditNotes": "Monumental 16:9 pure #FFFFFF 3-view Crimson Dreadlord Greataxe with obsidian-iron shaft, horned golden-ivory skull hub, magma-scarlet runes, and pale-gold notched bevels. Minor caveat: front vertical bevel overlays skull nasal bridge and upper/lower side blades are closely matched in scale."
+    },
+    {
+      "sheetId": "enemy_boss_creature",
+      "kind": "creature",
+      "tierId": "base",
+      "viewTier": "6_view_orthographic",
+      "viewsVerified": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "imagePath": "/Users/apple/game-builder/assets/references/enemy_boss/character_6view.jpg",
+      "weaponEmbedded": true,
+      "referencedWeaponSheetId": "enemy_boss_weapon",
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS_WITH_CAVEATS",
+      "auditNotes": "Towering 6-view Crimson Dreadlord Titan on pure #FFFFFF gripping the exact Crimson Dreadlord Greataxe in his right hand cleanly across all 6 panels, complete with horned skull chestplate, glowing magma back spine vents, and spiked dread-boots. Minor caveats: RIGHT (X+) faces viewer-left while displaying the foreground greataxe, and the gold trophy chain sits on his right pauldron rather than left."
+    }
+  ],
+  "visualAudit": {
+    "allSheetsInspected": true,
+    "pureWhiteBackgroundVerified": true,
+    "summary": "Standalone 3-view Greataxe sheet and armed 6-view Crimson Dreadlord Titan turnaround visually verified via read_file on pure white background with minor asymmetry caveats documented."
+  }
+}

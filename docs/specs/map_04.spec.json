@@ -1,0 +1,141 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "map_04",
+    "displayName": "Map 4: Hẻm Núi Chia Đôi (Split Frost Canyon)",
+    "category": "prop_environment",
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "markdownPath": "map_04.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized tactile miniature tabletop frost diorama 2D orthographic sheet, cel-shaded voxel-ready bevels",
+    "silhouetteSummary": "Rectangular 860x540 (1.59:1) stepped snow-capped glacier island plinth split lengthwise by a central sunken Glacial Fissure dividing a short North ridge road from a winding South canyon road, anchored by a frosted Western Spawn Archway on the left and a taller Frost-Plated Sanctuary Citadel Gate on the right.",
+    "valueGradient": {
+      "lowerBase": "Dark recessed Deep Glacial Slate (#1E2D42) diorama footing and deep chasm floor grounding the island.",
+      "midBody": "Stepped beveled Glacier Cliff Slate (#263B57), dark evergreen frost pines (#1F4E5F), and readable Packed Frost-Cobble pathways (#64748B over #475569 curbs).",
+      "upperFocal": "Crisp Snow-Shelf White (#E8F1F8) overhanging ledges, faceted Translucent Glacier Blue (#3B82F6) crystal spires and citadel blocks, and glowing Arctic Cyan (#38BDF8 / #DFF7FF) runes."
+    },
+    "areasOfRest": [
+      "Smooth snow-dusted plateau terraces framing the 6 octagonal tower build slots",
+      "Clean unobstructed packed frost-cobble ribbons along North and South paths",
+      "Broad beveled glacial blue-slate cliff faces along the diorama plinth sides"
+    ],
+    "detailDensityZones": [
+      "Western Frosted Spawn Archway at (0,260) and carved stone fork pillar at (180,260)",
+      "Central sunken Glacial Fissure (x=240..610, y=235..285) lined with angled ice crystal teeth and cyan rift glow",
+      "Eastern Frost-Plated Sanctuary Citadel Gate at (860,270) with stepped ice-crystal buttresses",
+      "Outer North and South snow ledges with protruding icicle spires and miniature snow-dusted pines"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "3_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "top", "side"],
+    "views": {
+      "front": "Pure orthographic Front (Elevation) looking North from South rim (y=540) aligned 1:1 beneath Top Plan (West x=0 on viewer's left, East x=860 on viewer's right): shows stepped #1E2D42/#263B57 glacial cliff plinth with overhanging #E8F1F8 snow shelf and protruding #3B82F6 icicle fangs along the front rim, Western Frosted Spawn Archway at left (x=0) and fork pillar at x=180, mid-board translucent cyan chasm crystals peeking above the canyon divide, snow-dusted #1F4E5F evergreen pines along the rear North ridge, and the elevated Frost-Plated Sanctuary Citadel Gate crowning the right edge (x=860).",
+      "top": "Pure orthographic Top (Plan) (Y+) showing exact 860x540 board (West x=0 left, East x=860 right, North y=0 top, South y=540 bottom): packed frost-cobble road (#64748B/#475569) entering at Western Spawn Gate (0,260), splitting at stone fork sign (180,260) into Nhánh Bắc (180,125)->(660,125)->(660,270)->(860,270) and Nhánh Nam (180,420)->(430,420)->(430,310)->(660,310)->(660,270)->(860,270) into the Eastern Sanctuary Citadel Gate (860,270); central sunken Glacial Fissure chasm dividing North and South branches; all 6 octagonal build slots cleanly placed at Ô 1 Bắc (310,195), Ô 2 Bắc (525,195), Ô 3 Nam (295,345), Ô 4 Nam (535,380), Ô 5 Giao (660,195), Ô 6 Giao (750,345); stepped white snow ledges, icicle spires, and dark frost pines framing outer North/South borders.",
+      "side": "Pure orthographic Side / End (Profile) looking West from East end (x=860) showing exact 540-unit depth (South rim y=540 on viewer's left, North rim y=0 on viewer's right): head-on symmetrical profile of the Frost-Plated Sanctuary Citadel Gate centered at y=270 with twin snow-capped slate towers, faceted #3B82F6 ice armor plates, and glowing #38BDF8 portal arch; lower winding South canyon terrace with icicle overhangs on viewer's left, elevated North high-ridge snow terrace with snow-dusted pines on viewer's right, grounded on the uniform #1E2D42/#263B57 beveled tabletop plinth."
+    },
+    "asymmetryNotes": "Board orientation is strictly locked across all 3 views: West Spawn Gate at x=0 (viewer's left in Front and Top), East Sanctuary Citadel Gate at x=860 (viewer's right in Front and Top; foreground in East-end Side Profile), North high ridge at y=0 (top of Top Plan; right of East-end Side Profile), South winding canyon at y=540 (bottom of Top Plan; left of East-end Side Profile)."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Stepped snow-capped ledges (#E8F1F8), towering Eastern Frost-Plated Sanctuary Citadel Gate battlements, jagged outer icicle crystal spires (#3B82F6/#38BDF8), and snow-dusted evergreen pine crowns (#1F4E5F).",
+    "bodyOrOutfit": "Playable 860x540 glacial plateau carved with Nhánh Bắc and Nhánh Nam frost-cobble roads (#64748B/#475569), central sunken Glacial Fissure ice chasm, Western Spawn Archway, stone fork marker at (180,260), and 6 octagonal iron-and-rune tower build pedestals.",
+    "baseOrFeet": "Chunky beveled tabletop diorama plinth with recessed Deep Glacial Slate (#1E2D42) bedrock base and stratified Glacier Cliff Slate (#263B57) walls capped by overhanging snow rims.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": false
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": false
+    },
+    "effect": {
+      "included": false
+    }
+  },
+  "colorPalette": [
+    {
+      "role": "rest_base",
+      "name": "Deep Glacial Slate",
+      "hex": "#1E2D42",
+      "surfaceType": "matte",
+      "usage": "Recessed diorama bedrock plinth footing, deep glacial fissure shadows, cliff undercuts"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Glacier Cliff Slate",
+      "hex": "#263B57",
+      "surfaceType": "matte",
+      "usage": "Stepped beveled cliff walls, shaded terrain flanks, citadel stone foundations"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Recessed Road Basalt",
+      "hex": "#475569",
+      "surfaceType": "matte",
+      "usage": "Road curbing edges, frost-cobble stone crevices, shadow path trims"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Packed Frost-Cobble",
+      "hex": "#64748B",
+      "surfaceType": "matte",
+      "usage": "Main enemy road flagstones along Nhánh Bắc and Nhánh Nam"
+    },
+    {
+      "role": "rest_highlight",
+      "name": "Crisp Snow-Shelf White",
+      "hex": "#E8F1F8",
+      "surfaceType": "matte",
+      "usage": "Thick overhanging snow caps, plateau terraces, pine snow drifts, citadel roofs"
+    },
+    {
+      "role": "primary",
+      "name": "Translucent Glacier Blue",
+      "hex": "#3B82F6",
+      "surfaceType": "matte",
+      "usage": "Faceted ice fortress blocks, glacial fissure ice teeth, outer border icicle spires"
+    },
+    {
+      "role": "secondary",
+      "name": "Frost-Pine Evergreen",
+      "hex": "#1F4E5F",
+      "surfaceType": "matte",
+      "usage": "Miniature snow-dusted evergreen pine tree clusters along North and South ridges"
+    },
+    {
+      "role": "metal",
+      "name": "Frosted Iron-Silver",
+      "hex": "#94A3B8",
+      "surfaceType": "metal",
+      "usage": "Octagonal build-slot socket frames, spawn gate iron brackets, fork sign clasps"
+    },
+    {
+      "role": "emissive_accent",
+      "name": "Arctic Cyan Crystal",
+      "hex": "#38BDF8",
+      "surfaceType": "emissive",
+      "usage": "Build-slot frost-rune rings, glacial chasm rift glow, spawn and citadel rune inlays"
+    },
+    {
+      "role": "emissive_core",
+      "name": "Pure Ice Flare",
+      "hex": "#DFF7FF",
+      "surfaceType": "emissive",
+      "usage": "Bright inner focal highlights of citadel keystone and crystal spire tips"
+    }
+  ],
+  "variants": [],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp stylized tabletop miniature diorama 2D orthographic turnaround, chunky voxel-ready cel-shaded bevels, zero perspective distortion, subtle technical alignment guides on pure #FFFFFF white background",
+    "sheetPlan": [
+      "map_04_3view.jpg (3-view Front Elevation / Top Plan / Side Profile stylized tabletop diorama)"
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "map_06",
+    "displayName": "Map 6: Đỉnh Phong Bão Tuyết (Blizzard Summit)",
+    "category": "prop_environment",
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "markdownPath": "map_06.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized tactile miniature tabletop frost-fortress diorama 2D orthographic sheet, cel-shaded voxel-ready bevels",
+    "silhouetteSummary": "Grand 860x540 (1.59:1) wind-swept glacier summit island split lengthwise by a raised central Glacier Ice-Wall Spine separating two long parallel snow terraces (Lane A and Lane B), culminating at a towering stepped Translucent Blue Ice-Crown Fortress Spire guarding the single merged East Base choke.",
+    "valueGradient": {
+      "lowerBase": "Dark Deep Glacial Slate (#1E2D42) steep summit bedrock plinth and deep cliff undercuts.",
+      "midBody": "Stratified Glacier Cliff Slate (#263B57), jagged summit boulders, dark Frost-Pine Evergreen (#1F4E5F) clusters, and crisp parallel Packed Frost-Cobble (#64748B over #475569 curbs) lanes.",
+      "upperFocal": "Crisp Snow-Shelf White (#E8F1F8) wind-swept terraces and keep ledges, stacked Translucent Glacier Blue (#3B82F6) ice-wall and Ice-Crown Keep blocks, and glowing Arctic Cyan (#38BDF8 / #DFF7FF) crystal spires and frost braziers."
+    },
+    "areasOfRest": [
+      "Clean snow-swept defensive terraces hosting Ô 1-3 (Lane A) and Ô 4-6 (Lane B)",
+      "Long straight uncluttered parallel frost-cobble road ribbons running 640 units from West to East",
+      "Broad beveled glacial blue-slate cliff faces along the lower summit plinth"
+    ],
+    "detailDensityZones": [
+      "Raised Central Glacier Ice-Wall Spine (x=70..590, y=240..300) built of stepped snow masonry and translucent blue-ice crystal blocks",
+      "Eastern Tiered Ice-Crown Fortress Spire at (860,270) inspired by a translucent blue crystal keep crowned with glowing cyan spires",
+      "Twin Western Blizzard Spawn Gates at (0,125) and (0,415) flanked by jagged glacier boulders and glowing frost braziers",
+      "Eastern merge choke junction at (640,270) and Ô 7 Chốt final bastion at (740,200)"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "3_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "top", "side"],
+    "views": {
+      "front": "Pure orthographic Front (Elevation) looking North from South rim (y=540) aligned 1:1 beneath Top Plan (West x=0 left, East x=860 right): steep chunked #1E2D42/#263B57 summit plinth with overhanging #E8F1F8 snow shelves, jagged glacier boulders, low #1F4E5F frost pines, and forged #94A3B8 frost braziers glowing #38BDF8 along the front rim; twin Western Blizzard Spawn Gates at left (x=0); raised central Glacier Ice-Wall Spine (#3B82F6 faceted crystal blocks with #E8F1F8 snow caps) running cleanly from x=70 to x=590; and the towering 3-tier Ice-Crown Fortress Spire dominating the right skyline at x=860 with stacked snow-trimmed battlements, translucent blue ice keep masonry, and glowing #38BDF8/#DFF7FF crystal crown.",
+      "top": "Pure orthographic Top (Plan) (Y+) showing exact 860x540 board (West x=0 left, East x=860 right, North y=0 top, South y=540 bottom): Lane A (0,125)->(640,125)->(640,270)->(860,270) and Lane B (0,415)->(640,415)->(640,270)->(860,270) carved in #64748B/#475569 frost-cobble running parallel across 65% of the board before merging at the brazier-flanked choke (640,270) into the Eastern Ice-Crown Fortress Spire (860,270); raised central Glacier Ice-Wall Spine (x=70..590, y=240..300) dividing Lane A and Lane B; all 7 octagonal build slots cleanly placed at Ô 1 A (200,200), Ô 2 A (400,200), Ô 3 A (560,200), Ô 4 B (200,340), Ô 5 B (400,340), Ô 6 B (560,340), Ô 7 Chốt (740,200); jagged glacier boulders, frost pines, and glowing frost braziers framing outer borders.",
+      "side": "Pure orthographic Side / End (Profile) looking West from East end (x=860) showing exact 540-unit depth (South rim y=540 on viewer's left, North rim y=0 on viewer's right): monumental head-on symmetrical silhouette of the 3-tier Ice-Crown Fortress Spire centered at y=270 with fortified gate arch, thick #E8F1F8 snow-draped ledges, faceted #3B82F6 blue-ice keep blocks, and glowing #38BDF8/#DFF7FF crystal spire crown; symmetrical Lane B (left) and Lane A (right) wind-swept snow terraces flanked by jagged glacier boulders, #1F4E5F frost pines, and glowing frost braziers resting on the steep #1E2D42/#263B57 tabletop plinth."
+    },
+    "asymmetryNotes": "Board orientation is strictly locked across all 3 views: Twin Western Blizzard Spawn Gates at x=0 (viewer's left in Front and Top), Eastern Ice-Crown Fortress Spire at x=860 (viewer's right in Front and Top; hero foreground in East-end Side Profile), Lane A North terrace at y=0..270 (top of Top Plan; right of East-end Side Profile), Lane B South terrace at y=270..540 (bottom of Top Plan; left of East-end Side Profile), with final choke slot Ô 7 Chốt on the North side of the merged exit at (740,200)."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Towering 3-tier Eastern Ice-Crown Fortress Spire (x=860, y=270) crowned with luminous cyan crystal spires, raised central Glacier Ice-Wall Spine, glowing frost braziers, and snow-draped pine crowns.",
+    "bodyOrOutfit": "Playable 860x540 twin-terrace snow plateau with parallel Lane A and Lane B frost-cobble roads (#64748B/#475569) merging at (640,270), twin Western Blizzard Spawn Gates, jagged glacier boulders, and 7 octagonal iron-and-rune tower pedestals.",
+    "baseOrFeet": "Steep chunky tabletop summit plinth in Deep Glacial Slate (#1E2D42) and stratified Glacier Cliff Slate (#263B57) capped by wind-carved overhanging snow rims (#E8F1F8).",
+    "handheldWeapon": {
+      "hasHandheldWeapon": false
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": false
+    },
+    "effect": {
+      "included": false
+    }
+  },
+  "colorPalette": [
+    {
+      "role": "rest_base",
+      "name": "Deep Glacial Slate",
+      "hex": "#1E2D42",
+      "surfaceType": "matte",
+      "usage": "Grounded summit plinth footing, steep cliff undercuts, deep boulder shadows"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Glacier Cliff Slate",
+      "hex": "#263B57",
+      "surfaceType": "matte",
+      "usage": "Stratified cliff walls, fortress masonry foundations, jagged summit boulders"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Recessed Road Basalt",
+      "hex": "#475569",
+      "surfaceType": "matte",
+      "usage": "Road curbing edges, merge-gate stone threshold, frost-cobble joints"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Packed Frost-Cobble",
+      "hex": "#64748B",
+      "surfaceType": "matte",
+      "usage": "Parallel Lane A, Lane B, and merged final choke road flagstones"
+    },
+    {
+      "role": "rest_highlight",
+      "name": "Crisp Snow-Shelf White",
+      "hex": "#E8F1F8",
+      "surfaceType": "matte",
+      "usage": "Wind-swept snow terraces, Ice-Crown Keep snow ledges, central spine snow caps"
+    },
+    {
+      "role": "primary",
+      "name": "Translucent Glacier Blue",
+      "hex": "#3B82F6",
+      "surfaceType": "matte",
+      "usage": "Tiered Ice-Crown Fortress Spire blocks and faceted central Glacier Ice-Wall Spine"
+    },
+    {
+      "role": "secondary",
+      "name": "Frost-Pine Evergreen",
+      "hex": "#1F4E5F",
+      "surfaceType": "matte",
+      "usage": "Wind-swept snow-dusted evergreen pine clusters flanking North and South rims"
+    },
+    {
+      "role": "metal",
+      "name": "Frosted Iron-Silver",
+      "hex": "#94A3B8",
+      "surfaceType": "metal",
+      "usage": "Frost brazier bowls, 7 octagonal build-slot socket frames, fortress gate trim"
+    },
+    {
+      "role": "emissive_accent",
+      "name": "Arctic Cyan Crystal",
+      "hex": "#38BDF8",
+      "surfaceType": "emissive",
+      "usage": "Ice-Crown Fortress crystal spires, frost brazier flames, spine accents, build-slot runes"
+    },
+    {
+      "role": "emissive_core",
+      "name": "Pure Ice Flare",
+      "hex": "#DFF7FF",
+      "surfaceType": "emissive",
+      "usage": "Brightest inner core of Ice-Crown crystal peaks and arcane frost braziers"
+    }
+  ],
+  "variants": [],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp stylized tabletop miniature frost-fortress diorama 2D orthographic turnaround, chunky voxel-ready cel-shaded bevels, zero perspective distortion, subtle technical alignment guides on pure #FFFFFF white background",
+    "sheetPlan": [
+      "map_06_3view.jpg (3-view Front Elevation / Top Plan / Side Profile stylized tabletop diorama)"
+    ]
+  }
+}

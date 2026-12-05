@@ -1,0 +1,139 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "enemy_grunt",
+    "displayName": "Bộ Binh — Voxel Cyclops Grunt",
+    "category": "creature",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "enemy_grunt.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Chunky 3D voxel block stylized dark-fantasy creature, flat-faceted crisp cubic voxels, clean dark cel-ink outlines, voxel-ready orthographic turnaround",
+    "silhouetteSummary": "Broad-shouldered chunky one-eyed olive-sage voxel cyclops-orc brute with a spiky dark-brown voxel mohawk crest, wide boxy chest with subtle mottled sage blocks, segmented brown leather loincloth and slate-steel belt buckle, bare 3-toed voxel feet, and an Iron-Bound Voxel War Club gripped in his right hand.",
+    "valueGradient": {
+      "lowerBase": "Dark brown leather ankle cuffs, shaded olive-moss lower shins, and dark walnut leather loincloth base grounding the blocky 3-toed feet.",
+      "midBody": "Medium olive-sage voxel torso, dark leather war-belt with cool slate-steel buckle, diagonal dark-leather chest strap, and brown leather wrist bracers.",
+      "upperFocal": "Brightest olive-sage brow ridge and wide shoulders, crisp white cyclops eye sclera with high-contrast dark pupil, ivory underbite tusks, spiky brown mohawk, and bright slate-iron spiked club head."
+    },
+    "areasOfRest": [
+      "Clean broad olive-sage flat-faceted pectoral blocks and upper back planes",
+      "Simple chunky olive-green forearm and thigh voxel columns",
+      "Uncluttered segmented brown leather loincloth panels below the belt"
+    ],
+    "detailDensityZones": [
+      "Centered cyclops eye socket, jutting two-tusk underbite jaw, and spiky brown voxel mohawk",
+      "Chunky slate-steel rectangular belt buckle and studded waist strap",
+      "Iron-Bound Voxel War Club head with riveted slate-iron bands held in right hand"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Neutral A-pose front elevation (Z+) facing viewer: chunky square voxel head set deeply into broad shoulders, spiky brown voxel mohawk centered on crown, small boxy ears on both sides, single centered cyclops eye (bright white sclera with centered dark charcoal pupil) under a heavy overhanging voxel brow, jutting underbite jaw with two small ivory tusks at the mouth corners. Broad blocky olive-sage chest with a diagonal dark-leather baldric strap running from character's left shoulder (viewer's right) down to character's right hip (viewer's left), plus subtle lighter olive voxel skin mottling on character's left shoulder. Dark walnut leather belt with prominent rectangular slate-steel buckle, segmented overlapping brown leather loincloth plates, brown leather wrist and ankle cuffs, bare 3-toed boxy feet. Character's RIGHT hand (viewer's LEFT) grips the Iron-Bound Voxel War Club angled cleanly downward-outward at 35 degrees away from the body with zero torso/leg occlusion; character's LEFT hand (viewer's RIGHT) is a relaxed chunky voxel fist angled slightly outward.",
+      "back": "Neutral A-pose back elevation (Z-): rear face of spiky brown voxel mohawk running down the back of the blocky skull, small square rear ears, broad muscular voxel upper back and shoulder blades with diagonal dark-leather strap crossing from character's left shoulder (viewer's left) down to character's right hip (viewer's right) with a small slate-steel strap clasp, horizontal dark-leather belt band, rear segmented brown leather loincloth plates, brown leather wrist/ankle cuffs, blocky heels. Character's RIGHT hand (viewer's RIGHT) holds the Iron-Bound Voxel War Club angled cleanly downward-outward.",
+      "left": "Character's LEFT side profile (X-) facing left: boxy skull silhouette with spiky brown voxel mohawk crest along the top, overhanging brow ridge above the single recessed eye socket, projecting underbite jaw with visible left ivory tusk, square left ear, mottled lighter sage voxel block cluster on the left deltoid, diagonal leather strap passing over the left trapezius, chunky left arm with brown leather wrist cuff and relaxed open-thumb blocky fist, side overlap of segmented brown loincloth, left ankle cuff, and boxy forward-pointing 3-toed left foot. Far-side club tip does not clutter torso.",
+      "right": "Character's RIGHT side profile (X+) facing right: boxy skull silhouette with spiky brown voxel mohawk crest, projecting brow and underbite jaw with visible right ivory tusk, square right ear, clean olive-sage right shoulder without light mottling patch, chunky right arm with brown leather wrist bracer gripping the Iron-Bound Voxel War Club cleanly downward-outward in full side profile, diagonal leather strap anchoring at right hip buckle, segmented brown leather loincloth side panels, right ankle cuff, and boxy right foot.",
+      "top": "Top-down orthographic plan view (Y+) looking straight down: distinct T/trapezoid top silhouette anchored by the dark-brown spiky voxel mohawk stripe centered on the pale olive-sage square head, broad bright olive-sage voxel shoulder pads (lighter mottled voxel tiles on character's left shoulder), diagonal dark-leather strap segment visible on left shoulder, chunky arms extending cleanly out into A-pose, character's RIGHT hand (top/viewer-right depending on forward-down orientation, consistently aligned with Front view's character right) extending the chunky iron-capped War Club head outward as a strong asymmetric weapon readout, bare 3-toed toes peeking slightly forward below the brow.",
+      "bottom": "Bottom-up orthographic plan view (Y-) looking straight up: two flat rectangular olive-sage 3-toed foot soles grounded cleanly apart, undersides of brown leather ankle cuffs and lower leg voxel columns, hollow-framed lower hem of the segmented brown leather loincloth, flat underside of chunky forearms and relaxed left fist, jutting underside of the blocky green underbite jaw, and the bottom profile of the Iron-Bound Voxel War Club gripped in character's right hand."
+    },
+    "asymmetryNotes": "Character's RIGHT side (viewer's LEFT in Front view, viewer's RIGHT in Back view): grips the Iron-Bound Voxel War Club angled downward-outward in A-pose; diagonal leather strap terminates at the right hip; clean unmottled sage deltoid. Character's LEFT side (viewer's RIGHT in Front view, viewer's LEFT in Back view): diagonal dark-leather baldric strap crosses over the left shoulder; subtle lighter pale-sage voxel skin mottling cluster on upper left shoulder; relaxed empty chunky voxel fist."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Blocky cubic olive-sage green voxel head integrated cleanly atop broad trapezius blocks; central spiky dark-brown voxel mohawk (3 voxel rows wide, jagged stepped blocks); small square boxy ears; heavy overhanging flat-faceted brow ridge casting crisp shadow over one large centered rectangular cyclops eye (bright white sclera `#F2F4F0` and dark charcoal-slate rectangular pupil `#1F272E`); protruding boxy underbite lower jaw featuring two crisp ivory-bone tusks (`#EDE7D5`).",
+    "bodyOrOutfit": "Wide, stocky voxel orc-cyclops upper torso with sculpted cubic pectorals and abs in olive-sage green (`#8FA86C` / `#6F874F`); diagonal dark-walnut leather baldric strap (`#4A2E1B`) from character's left shoulder to right hip with small slate-steel pin buckle; thick dark-leather waist belt (`#4A2E1B`) secured by a bold rectangular Synergy-TD slate-steel buckle (`#94A3B8` with `#E2E8F0` beveled top edge); overlapping trapezoidal/stepped brown leather loincloth plates (`#6B442A`); chunky olive-green arms wearing thick brown leather wrist bracers (`#6B442A`).",
+    "baseOrFeet": "Stocky boxy olive-sage lower legs wrapped with matching brown leather ankle cuffs (`#6B442A`), planted on wide flat-bottomed bare 3-toed voxel feet for stable silhouette grounding.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Iron-Bound Voxel War Club",
+      "heldHand": "right",
+      "poseStyle": "Gripped firmly in character's right hand (viewer's left in Front view) in neutral A-pose, shaft angled downward and outward (~35 degrees) so the club clears the thigh and knee completely without blocking torso or legs.",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Head-on vertical elevation (club upright, heavy head at top, pommel at bottom): boxy stepped dark-wood handle (`#5A3A28`) capped by a chunky slate-steel square pommel (`#94A3B8`) at the base, widening abruptly into a massive octagonal-voxel oak club head bound by two thick riveted slate-steel iron bands (`#94A3B8` with `#E2E8F0` bright chamfer edge) and chunky pyramidal iron studs protruding evenly from each face.",
+        "top": "Top-down end-on plan looking straight at the heavy club crown: square-stepped voxel iron cap (`#94A3B8` / `#E2E8F0`) centered over the wider dark-wood club body (`#5A3A28`), with four symmetrical blocky slate-iron perimeter studs projecting cleanly at 90-degree axes.",
+        "side": "Full 90-degree side profile (upright, matching Front elevation height): shows the ergonomic straight voxel wooden haft with wrapped dark leather grip band (`#4A2E1B`), thick rectangular iron pommel cap at bottom, tapered voxel collar transition, and heavy stepped wooden barrel encircled by twin slate-iron bands and protruding blocky iron studs."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": false
+    },
+    "effect": {
+      "included": false
+    }
+  },
+  "colorPalette": [
+    {
+      "role": "rest_base",
+      "name": "Dark Walnut Leather",
+      "hex": "#4A2E1B",
+      "surfaceType": "matte",
+      "usage": "Waist belt strap, diagonal chest/back baldric, club grip wrap, deep shadow leather seams"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Tanned Brute Leather",
+      "hex": "#6B442A",
+      "surfaceType": "matte",
+      "usage": "Segmented loincloth plates, wrist bracers, ankle cuffs, spiky mohawk mid-tones"
+    },
+    {
+      "role": "rest_shadow",
+      "name": "Charcoal Slate Ink",
+      "hex": "#1F272E",
+      "surfaceType": "matte",
+      "usage": "Centered cyclops pupil, dark recessed mouth interior, subtle crevice shadows (non-pure-black)"
+    },
+    {
+      "role": "primary",
+      "name": "Olive Sage Voxel Hide",
+      "hex": "#8FA86C",
+      "surfaceType": "matte",
+      "usage": "Primary skin highlights across brow, broad shoulders, chest, arms, and upper feet"
+    },
+    {
+      "role": "primary_shadow",
+      "name": "Moss Orc Shade",
+      "hex": "#6F874F",
+      "surfaceType": "matte",
+      "usage": "Shaded lower torso blocks, under-arm facets, lower legs, and skin block mottling"
+    },
+    {
+      "role": "accent_wood",
+      "name": "Mahogany Club Wood",
+      "hex": "#5A3A28",
+      "surfaceType": "matte",
+      "usage": "Spiky voxel mohawk crest and Iron-Bound Voxel War Club wooden haft and core"
+    },
+    {
+      "role": "metal",
+      "name": "Synergy Slate Steel",
+      "hex": "#94A3B8",
+      "surfaceType": "metal",
+      "usage": "Chunky square belt buckle, diagonal strap clasp, war club iron bands, studs, and pommel cap"
+    },
+    {
+      "role": "highlight_accent",
+      "name": "Ivory Tusk & Steel Glint",
+      "hex": "#E2E8F0",
+      "surfaceType": "metal",
+      "usage": "Top beveled steel glints on belt buckle and club bands; paired with ivory tusks (#EDE7D5) and white eye sclera (#F2F4F0)"
+    }
+  ],
+  "variants": [],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Chunky 3D voxel-block stylized orthographic technical turnaround sheet on pure solid #FFFFFF white background, crisp flat-faceted cubic planes, clean dark charcoal cel-shaded edges, zero perspective distortion, dashed horizontal alignment guides, consistent proportions across all views",
+    "sheetPlan": [
+      "enemy_grunt_weapon_3view.jpg (3-view Front/Top/Side standalone Iron-Bound Voxel War Club — generate FIRST)",
+      "enemy_grunt_6view.jpg (6-view Front/Back/Left/Right/Top/Bottom armed Voxel Cyclops Grunt in neutral A-pose holding Iron-Bound Voxel War Club in character's right hand)"
+    ]
+  }
+}

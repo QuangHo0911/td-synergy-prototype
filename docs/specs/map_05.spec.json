@@ -1,0 +1,141 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "map_05",
+    "displayName": "Map 5: Hai Cổng Tuyết Phủ (Twin Snowbound Gates)",
+    "category": "prop_environment",
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "markdownPath": "map_05.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized tactile miniature tabletop frost diorama 2D orthographic sheet, cel-shaded voxel-ready bevels",
+    "silhouetteSummary": "Mirror-balanced 860x540 (1.59:1) snow-capped glacier island plinth defined by Twin Snowbound Spawn Portals on the West edge crossing in a giant central X-intersection over a sunken Octagonal Glacial Crossroads Plaza, framed by stepped pine-topped border cliffs and a Frozen Turquoise Waterfall spilling off the front South rim.",
+    "valueGradient": {
+      "lowerBase": "Dark Deep Glacial Slate (#1E2D42) diorama bedrock footing and recessed cliff undercuts.",
+      "midBody": "Stepped Glacier Cliff Slate (#263B57), snow-dusted Frost-Pine Evergreen (#1F4E5F) groves, and crisp Packed Frost-Cobble (#64748B over #475569 curbs) diagonal roads.",
+      "upperFocal": "Crisp Snow-Shelf White (#E8F1F8) overhanging cliff caps, faceted Translucent Glacier Blue (#3B82F6) twin ice portals and waterfall cascade, and glowing Arctic Cyan (#38BDF8 / #DFF7FF) frost-rune slabs in the central plaza."
+    },
+    "areasOfRest": [
+      "Clean snow-dusted plateau wedges inside the four quadrants of the X-intersection",
+      "Uniform uncluttered frost-cobble road lanes forming the crisp diagonal X",
+      "Smooth beveled glacial slate cliff faces flanking the front waterfall"
+    ],
+    "detailDensityZones": [
+      "Sunken Octagonal Glacial X-Crossroads Plaza at (430,270) inlaid with glowing cyan frost-rune slabs and 8 ice bollards",
+      "Matching carved-ice Twin Snowbound Spawn Portals on West edge at (0,120) and (0,410)",
+      "Frozen Turquoise Waterfall cascading off the front South diorama rim (x=390..470, y=500..540)",
+      "Stepped snow-capped North and South border cliffs dotted with miniature snow-pines"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "3_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "top", "side"],
+    "views": {
+      "front": "Pure orthographic Front (Elevation) looking North from South rim (y=540) aligned 1:1 beneath Top Plan (West x=0 left, East x=860 right): chunky stepped #1E2D42/#263B57 glacial cliff plinth capped with overhanging #E8F1F8 snow shelves; directly centered on the front cliff face (x=390..470), a sculpted Frozen Turquoise Waterfall (#3B82F6 ice columns with #38BDF8 ridges and #E8F1F8 base mist) spills down to the plinth base; carved-ice Twin Snowbound Spawn Portals rise on the far left (x=0), faceted blue-ice bollards of the central X-plaza rise at x=430, miniature #1F4E5F snow-pines crown the stepped North border cliffs, and twin frosted sanctuary gate-pillars frame the right edge (x=860).",
+      "top": "Pure orthographic Top (Plan) (Y+) showing exact 860x540 board (West x=0 left, East x=860 right, North y=0 top, South y=540 bottom): Cổng Bắc path (0,120)->(240,120)->(430,270)->(640,410)->(860,410) and Cổng Nam path (0,410)->(240,410)->(430,270)->(640,130)->(860,130) carved in #64748B/#475569 frost-cobble crossing at the iconic sunken Octagonal Glacial X-Crossroads Plaza at (430,270) inlaid with glowing #38BDF8/#DFF7FF frost-rune slabs; matching carved-ice Twin Snowbound Spawn Portals at (0,120) and (0,410); all 7 octagonal build slots clearly placed at Ô 1 (180,210), Ô 2 (180,330), Ô 3 Tâm (430,165), Ô 4 Tâm (430,375), Ô 5 Tâm (540,270), Ô 6 (705,225), Ô 7 (705,320); stepped snow-capped North/South cliffs with snow-pines and frozen waterfall lip spilling off the South rim at (430,540).",
+      "side": "Pure orthographic Side / End (Profile) looking West from East end (x=860) showing exact 540-unit depth (South rim y=540 on viewer's left, North rim y=0 on viewer's right): balanced symmetrical head-on profile of both East sanctuary gate-arches at y=410 (left) and y=130 (right) with Twin Snowbound Spawn Portals aligned behind them; sculpted Frozen Turquoise Waterfall protruding cleanly down the far-left South cliff edge (y=540); stepped #E8F1F8 snow cliffs and #1F4E5F snow-pines rising symmetrically along South and North rims over the uniform #1E2D42/#263B57 diorama plinth."
+    },
+    "asymmetryNotes": "Board orientation is strictly locked across all 3 views: Twin Snowbound Spawn Portals on West edge x=0 (viewer's left in Front and Top), Twin East Sanctuary exits at x=860 (viewer's right in Front and Top; foreground in East-end Side Profile), North cliff rim at y=0 (top of Top Plan; right of East-end Side Profile), South cliff rim with Frozen Turquoise Waterfall at y=540 (bottom of Top Plan; front cliff of Front Elevation; left edge of East-end Side Profile)."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Twin carved-ice Snowbound Spawn Portals (x=0, y=120 & y=410), paired frosted sanctuary exit pillars (x=860), stepped snow-capped North/South cliffs (#E8F1F8), and miniature evergreen frost-pine crowns (#1F4E5F).",
+    "bodyOrOutfit": "Playable 860x540 glacier terrace with giant diagonal X-intersection frost-cobble roads (#64748B/#475569), central sunken Octagonal Glacial X-Crossroads Plaza at (430,270) with glowing frost-rune slabs and 8 ice bollards, and 7 octagonal tower build pedestals.",
+    "baseOrFeet": "Chunky beveled tabletop diorama plinth in Deep Glacial Slate (#1E2D42) and Glacier Cliff Slate (#263B57), featuring the Frozen Turquoise Waterfall (#3B82F6/#38BDF8) cascading down the front South cliff face.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": false
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": false
+    },
+    "effect": {
+      "included": false
+    }
+  },
+  "colorPalette": [
+    {
+      "role": "rest_base",
+      "name": "Deep Glacial Slate",
+      "hex": "#1E2D42",
+      "surfaceType": "matte",
+      "usage": "Recessed diorama bedrock plinth footing, cliff undercuts, sunken plaza shadows"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Glacier Cliff Slate",
+      "hex": "#263B57",
+      "surfaceType": "matte",
+      "usage": "Stepped beveled cliff walls, portal stone foundations, shaded terrain rims"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Recessed Road Basalt",
+      "hex": "#475569",
+      "surfaceType": "matte",
+      "usage": "Road curbing edges, recessed octagonal plaza joints, stone border trim"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Packed Frost-Cobble",
+      "hex": "#64748B",
+      "surfaceType": "matte",
+      "usage": "Diagonal X-intersection enemy road flagstones (Cổng Bắc and Cổng Nam)"
+    },
+    {
+      "role": "rest_highlight",
+      "name": "Crisp Snow-Shelf White",
+      "hex": "#E8F1F8",
+      "surfaceType": "matte",
+      "usage": "Stepped snow-capped cliffs, portal snow drifts, plateau wedges, waterfall mist"
+    },
+    {
+      "role": "primary",
+      "name": "Translucent Glacier Blue",
+      "hex": "#3B82F6",
+      "surfaceType": "matte",
+      "usage": "Carved-ice Twin Spawn Portals, central plaza corner bollards, frozen waterfall cascade"
+    },
+    {
+      "role": "secondary",
+      "name": "Frost-Pine Evergreen",
+      "hex": "#1F4E5F",
+      "surfaceType": "matte",
+      "usage": "Miniature snow-dusted pine tree groves along North and South border cliffs"
+    },
+    {
+      "role": "metal",
+      "name": "Frosted Iron-Silver",
+      "hex": "#94A3B8",
+      "surfaceType": "metal",
+      "usage": "7 octagonal build-slot socket rings, portal iron clasps, plaza rune borders"
+    },
+    {
+      "role": "emissive_accent",
+      "name": "Arctic Cyan Crystal",
+      "hex": "#38BDF8",
+      "surfaceType": "emissive",
+      "usage": "Octagonal X-plaza frost-rune slabs, waterfall ice glow ridges, build-slot runes"
+    },
+    {
+      "role": "emissive_core",
+      "name": "Pure Ice Flare",
+      "hex": "#DFF7FF",
+      "surfaceType": "emissive",
+      "usage": "Central X-plaza rune core and twin spawn portal crest highlights"
+    }
+  ],
+  "variants": [],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp stylized tabletop miniature diorama 2D orthographic turnaround, chunky voxel-ready cel-shaded bevels, zero perspective distortion, subtle technical alignment guides on pure #FFFFFF white background",
+    "sheetPlan": [
+      "map_05_3view.jpg (3-view Front Elevation / Top Plan / Side Profile stylized tabletop diorama)"
+    ]
+  }
+}

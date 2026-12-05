@@ -7,6 +7,14 @@ import type { HeroInstance } from '../core/types';
 import { ECONOMY_CONFIG } from '../data/economy.data';
 import { HEROES } from '../data/heroes.data';
 import { ALL_HERO_MODEL_ASSET_IDS, ALL_HERO_MODEL_BUNDLES, getHeroModelBundle } from '../data/heroModels.data';
+import {
+  ALL_ENEMY_MODEL_CONFIGS,
+  ALL_MAP_MODEL_CONFIGS,
+  ALL_WORLD_MODEL_ASSET_IDS,
+  getEnemyModelConfig,
+  getMapModelConfig,
+  getMapSlotSurfaceY,
+} from '../data/worldModels.data';
 import { MAP_1 } from '../data/maps/map1.data';
 import { ALL_MAPS, BOOST_ATTACK_SPEED, BOOST_DAMAGE, BOOST_RANGE, getMapByNumber } from '../data/maps/maps.data';
 import { calculateInterest, calculateSellValue } from './EconomySystem';
@@ -312,5 +320,38 @@ describe('10-Map Progression, Special Boost Slots & SaveSystem', () => {
         }
       }
     }
+  });
+
+  it('maps all 4 enemies and 10 diorama maps (14 GLB models) to valid binary glTF 2.0 files on disk', () => {
+    expect(ALL_ENEMY_MODEL_CONFIGS).toHaveLength(4);
+    expect(ALL_MAP_MODEL_CONFIGS).toHaveLength(10);
+    expect(new Set(ALL_WORLD_MODEL_ASSET_IDS).size).toBe(14);
+
+    const modelsDir = path.resolve(process.cwd(), 'public/assets/models');
+    for (const enemyId of ['grunt', 'swarm', 'armored', 'boss'] as const) {
+      const cfg = getEnemyModelConfig(enemyId);
+      const filePath = path.join(modelsDir, `${cfg.assetId}.glb`);
+      expect(fs.existsSync(filePath), `Missing enemy GLB: ${filePath}`).toBe(true);
+      const header = fs.readFileSync(filePath).subarray(0, 8);
+      expect(header.readUInt32LE(0)).toBe(0x46546c67);
+      expect(header.readUInt32LE(4)).toBe(2);
+    }
+
+    for (const map of ALL_MAPS) {
+      const cfg = getMapModelConfig(map.id);
+      expect(cfg).toBeDefined();
+      expect(cfg!.deckOffsetY).toBe(-1.2);
+      const filePath = path.join(modelsDir, `${cfg!.assetId}.glb`);
+      expect(fs.existsSync(filePath), `Missing map GLB: ${filePath}`).toBe(true);
+      const header = fs.readFileSync(filePath).subarray(0, 8);
+      expect(header.readUInt32LE(0)).toBe(0x46546c67);
+      expect(header.readUInt32LE(4)).toBe(2);
+    }
+
+    // Elevated special boost slots on Maps 8, 9, 10 sit above standard 0.20m pedestals
+    expect(getMapSlotSurfaceY(ALL_MAPS[0], 0, true)).toBe(0.2);
+    expect(getMapSlotSurfaceY(ALL_MAPS[7], 2, true)).toBe(0.6);
+    expect(getMapSlotSurfaceY(ALL_MAPS[8], 4, true)).toBe(0.8);
+    expect(getMapSlotSurfaceY(ALL_MAPS[9], 6, true)).toBe(0.6);
   });
 });

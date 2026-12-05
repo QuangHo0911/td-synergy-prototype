@@ -1,0 +1,44 @@
+{
+  "$contract": "orthographic-sheet-bundle-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "map_01",
+    "displayName": "Map 1: Thung Lũng Khởi Đầu (Starting Meadow Valley)",
+    "category": "prop_environment",
+    "outputDir": "/Users/apple/game-builder/assets/references/map_01",
+    "lastUpdated": "2026-12-05"
+  },
+  "sourceSpec": {
+    "markdownPath": "/Users/apple/game-builder/docs/specs/map_01.md",
+    "specManifestPath": "/Users/apple/game-builder/docs/specs/map_01.spec.json"
+  },
+  "weaponCoupling": {
+    "hasHandheldWeapon": false,
+    "heldHand": null,
+    "weaponFirstOrderFollowed": false
+  },
+  "sheets": [
+    {
+      "sheetId": "map_01_diorama",
+      "kind": "prop_environment",
+      "tierId": "base",
+      "viewTier": "3_view_orthographic",
+      "viewsVerified": [
+        "front",
+        "top",
+        "side"
+      ],
+      "imagePath": "/Users/apple/game-builder/assets/references/map_01/map_01_3view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS",
+      "auditNotes": "Spotless 3rd-angle orthographic sheet (TOP Plan, FRONT Elevation, SIDE/END Profile) on pure #FFFFFF: exact 3-tier S-curve sandy-cobble road, exact 6 glowing emerald octagonal pedestals in 2x3 rows, lower-left Giant Ceremonial Sword & oak barrel, turquoise brook + arched footbridge + pier, and Sanctuary Gatehouse."
+    }
+  ],
+  "visualAudit": {
+    "allSheetsInspected": true,
+    "pureWhiteBackgroundVerified": true,
+    "summary": "3-view orthographic diorama sheet visually verified via read_file on pure white background; 100% alignment with map_01 spec and gameplay coordinates."
+  }
+}

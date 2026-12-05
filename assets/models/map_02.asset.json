@@ -1,0 +1,111 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "map_02",
+    "displayName": "Map 2: Kh\u00fac Cua \u0110\u00e1 Cu\u1ed9i (Cobblestone Hairpin Bends)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "terrain",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/maps/map_02.blend",
+    "exportedGlbPath": "public/assets/models/map_02.glb",
+    "lastUpdated": "2026-12-05"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/map_02/map_02_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/map_02/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/map_02/ref_side.png",
+      "top": "assets/references/map_02/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 18.6,
+      "depth": 12.2,
+      "height": 4.6
+    },
+    "voxelGridSizeMeters": 0.2,
+    "voxelCount": 31155,
+    "triangleCount": 4744,
+    "triangleBudgetMax": 18000,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_map_02.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_Map02_Terrain",
+        "surfaceType": "matte",
+        "roughness": 0.78,
+        "metallic": 0.0,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Map02_Water",
+        "surfaceType": "gem",
+        "roughness": 0.22,
+        "metallic": 0.05,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Map02_Metal",
+        "surfaceType": "metal",
+        "roughness": 0.28,
+        "metallic": 0.85,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Map02_Emissive",
+        "surfaceType": "emissive",
+        "roughness": 0.25,
+        "metallic": 0.0,
+        "emissiveHex": "#4ADE80"
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

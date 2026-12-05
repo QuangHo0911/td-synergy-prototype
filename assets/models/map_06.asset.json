@@ -1,0 +1,111 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "map_06",
+    "displayName": "Map 6: Đỉnh Phong Bão Tuyết (Blizzard Summit)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "terrain",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/maps/map_06.blend",
+    "exportedGlbPath": "public/assets/models/map_06.glb",
+    "lastUpdated": "2026-12-05"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/map_06/map_06_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/map_06/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/map_06/ref_side.png",
+      "top": "assets/references/map_06/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 17.6,
+      "depth": 11.2,
+      "height": 5.4
+    },
+    "voxelGridSizeMeters": 0.2,
+    "voxelCount": 31881,
+    "triangleCount": 7802,
+    "triangleBudgetMax": 18000,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_map_06.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_Map06_Terrain",
+        "surfaceType": "matte",
+        "roughness": 0.84,
+        "metallic": 0.0,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Map06_IceCrystal",
+        "surfaceType": "gem",
+        "roughness": 0.28,
+        "metallic": 0.05,
+        "emissiveHex": "#3B82F6"
+      },
+      {
+        "name": "Mat_Map06_Metal",
+        "surfaceType": "metal",
+        "roughness": 0.3,
+        "metallic": 0.8,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Map06_Emissive",
+        "surfaceType": "emissive",
+        "roughness": 0.22,
+        "metallic": 0.0,
+        "emissiveHex": "#38BDF8"
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$contract": "orthographic-sheet-bundle-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "map_07",
+    "displayName": "Map 7: Lò Rèn Chật Hẹp (Cramped Magma Foundry)",
+    "category": "prop_environment",
+    "outputDir": "/Users/apple/game-builder/assets/references/map_07",
+    "lastUpdated": "2026-12-05"
+  },
+  "sourceSpec": {
+    "markdownPath": "/Users/apple/game-builder/docs/specs/map_07.md",
+    "specManifestPath": "/Users/apple/game-builder/docs/specs/map_07.spec.json"
+  },
+  "weaponCoupling": {
+    "hasHandheldWeapon": false,
+    "heldHand": null,
+    "weaponFirstOrderFollowed": false
+  },
+  "sheets": [
+    {
+      "sheetId": "map_07_diorama",
+      "kind": "prop_environment",
+      "tierId": "base",
+      "viewTier": "3_view_orthographic",
+      "viewsVerified": [
+        "front",
+        "top",
+        "side"
+      ],
+      "imagePath": "/Users/apple/game-builder/assets/references/map_07/map_07_3view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS_WITH_CAVEATS",
+      "auditNotes": "Crisp 3-view Magma Foundry diorama on pure #FFFFFF: exact Z-switchback minecart rail track, exact 5 standard forged-iron octagonal pedestals in TOP Plan (2 upper pocket, 3 lower pocket, zero boost slots), glowing outer lava rim, bolted iron spawn bulkhead, wooden ladders, and twin-chimney Blast-Furnace Base Archway. Minor caveat: FRONT Elevation shows 3 visible deck pedestals instead of all 5."
+    }
+  ],
+  "visualAudit": {
+    "allSheetsInspected": true,
+    "pureWhiteBackgroundVerified": true,
+    "summary": "3-view orthographic Magma Foundry diorama visually verified via read_file on pure white background; minor front-elevation pedestal visibility caveat noted."
+  }
+}

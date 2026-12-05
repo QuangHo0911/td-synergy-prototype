@@ -1,0 +1,143 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "map_08",
+    "displayName": "Map 8: Cầu Dung Nham Cổ (Ancient Magma Bridge — Biome 3)",
+    "category": "prop_environment",
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "markdownPath": "map_08.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized tabletop miniature voxel-ready Tower Defense diorama, crisp cel-shaded 2D orthographic sheet with blocky stepped basalt planes",
+    "silhouetteSummary": "860x540 (1.59:1) volcanic island diorama carved by a bubbling molten lava moat encircling an inner basalt plateau, bridged by a dark riveted-iron stone viaduct looping from mid-left Spawn to mid-right Base, with front-cliff magma falls and a blazing orange O3 (Lo Ren) Forge Boost dais crowning the center.",
+    "valueGradient": {
+      "lowerBase": "Dark Basalt Charcoal (#2E2628) outer cliff skirt and bridge piers cut by glowing vertical magma waterfalls pouring down the South cliff face.",
+      "midBody": "Matte Dark Iron-Red Stone (#472320) inner island plateau and clean Ash-Slate Road (#6B5850) viaduct bridge surface providing visual rest behind units.",
+      "upperFocal": "Elevated blazing Forge Boost Orange-Gold (#FB923C) and Ember Core (#FDE047) O3 (Lo Ren) anvil-rune pedestal at (515,205), plus glowing lava moat crests (#F97316) and riveted Forged-Iron (#78716C) viaduct arches."
+    },
+    "areasOfRest": [
+      "Clean matte Dark Iron-Red Stone (#472320) central plateau patches and North-West / South-West outer terraces",
+      "Smooth unobstructed Ash-Slate Road (#6B5850) viaduct bridge decking across the entire enemy loop"
+    ],
+    "detailDensityZones": [
+      "Elevated glowing orange-gold O3 (Lo Ren) +20% Attack Speed forge-rune dais at (515,205) with miniature ember vents",
+      "Dark iron-riveted stone viaduct bridge arches crossing the recessed bubbling molten lava moat",
+      "Front South cliff magma waterfalls spilling down notched Basalt Charcoal rock ledges",
+      "Mid-left viaduct Spawn Gate at (0,270) and mid-right fortified Furnace Base Shrine at (860,290)"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "3_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "top", "side"],
+    "views": {
+      "front": "Orthographic Front Elevation looking North from South edge (Y=540, spanning X=0..860 left-to-right): displays stepped Basalt Charcoal (#2E2628) cliffs split by two glowing orange-gold magma waterfalls (#F97316 / #FDE047) spilling down the front diorama skirt, dark riveted Forged-Iron (#78716C) stone viaduct bridge arches spanning the lava moat, miniature wooden inspection ladders (#9C6B3B) against cliff piers, the raised blazing orange-gold O3 (Lo Ren) Forge Boost dais (#FB923C / #FDE047) prominent at X=515, the mid-left Spawn Gate at X=0, and the armored Furnace Base Shrine at X=860.",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "Orthographic Side Profile looking West at the East end (X=860, spanning Y=0..540 North-to-South): reveals the 540-unit volcanic slab profile, arched iron-riveted viaduct pier carrying the final straightaway into the Furnace Base Shrine at Y=290, recessed lava basin cutout beneath the deck, the elevated glowing O3 (Lo Ren) forge dais silhouette aligned at Y=205, and the front-edge South magma waterfall descending down the cliff at Y=540.",
+      "top": "Orthographic Top Plan (Y+) of the exact 860x540 (1.59:1) board (X=0 West left to X=860 East right; Y=0 North top to Y=540 South bottom): charts the looping Ash-Slate Road (#6B5850) iron-riveted stone viaduct along (0,270)->(220,270)->(220,120)->(640,120)->(640,410)->(380,410)->(380,290)->(860,290) wrapping around the central bubbling molten lava moat (#F97316 / #FDE047), with 4 standard Forged-Iron octagonal build slots at O1 (145,195), O2 (315,200), O4 (515,350), O5 (745,215), and 1 unmistakable raised glowing orange-gold SPECIAL BOOST SLOT O3 (Lo Ren, +20% Attack Speed) at (515,205) featuring a fiery anvil-rune floor emblem and glowing ember vents.",
+      "bottom": null
+    },
+    "asymmetryNotes": "Board coordinate lock: West X=0 (left), East X=860 (right), North Y=0 (top in Top Plan / rear in Front Elevation), South Y=540 (bottom in Top Plan / front cliff face in Front Elevation)."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Playable basalt island & viaduct deck featuring the tight looping bridge path (0,270)->(220,270)->(220,120)->(640,120)->(640,410)->(380,410)->(380,290)->(860,290), 4 standard octagonal build slots at (145,195), (315,200), (515,350), (745,215), and the raised glowing fiery-orange O3 (Lo Ren) +20% Attack Speed anvil/forge-rune boost dais at (515,205).",
+    "bodyOrOutfit": "Riveted Forged-Iron (#78716C) stone viaduct bridge arches and railings over a recessed bubbling Molten Lava (#F97316) moat encircling the Dark Iron-Red Stone (#472320) central plateau, accented by miniature Warm Timber Oak (#9C6B3B) ladders.",
+    "baseOrFeet": "Stepped Basalt Charcoal (#2E2628) tabletop diorama cliff plinth with blocky chamfered tiers and twin notched front-cliff magma waterfalls cascading to the base rim.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": false,
+      "weaponName": null,
+      "heldHand": null,
+      "poseStyle": null,
+      "weaponSheetRequired": false,
+      "weaponViews": {
+        "front": null,
+        "top": null,
+        "side": null
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": false,
+      "name": null,
+      "views": { "front": null, "top": null, "side": null }
+    },
+    "effect": {
+      "included": false,
+      "name": null,
+      "views": { "front": null, "top": null, "side": null }
+    }
+  },
+  "colorPalette": [
+    {
+      "role": "rest_base",
+      "name": "Basalt Charcoal",
+      "hex": "#2E2628",
+      "surfaceType": "matte",
+      "usage": "Outer stepped diorama cliff skirt, bridge support piers, recessed moat rock walls"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Dark Iron-Red Stone",
+      "hex": "#472320",
+      "surfaceType": "matte",
+      "usage": "Inner central basalt island plateau and outer stepped cliff shelves"
+    },
+    {
+      "role": "rest_highlight",
+      "name": "Ash-Slate Road",
+      "hex": "#6B5850",
+      "surfaceType": "matte",
+      "usage": "Elevated viaduct bridge roadway surface and standard build-slot inner tiles"
+    },
+    {
+      "role": "metal",
+      "name": "Forged Iron",
+      "hex": "#78716C",
+      "surfaceType": "metal",
+      "usage": "Riveted bridge guardrails, viaduct arch trusses, standard build-slot rims, Base armor"
+    },
+    {
+      "role": "secondary",
+      "name": "Warm Timber Oak",
+      "hex": "#9C6B3B",
+      "surfaceType": "matte",
+      "usage": "Miniature wooden inspection ladders and cliffside service braces"
+    },
+    {
+      "role": "primary",
+      "name": "Forge Boost Orange-Gold",
+      "hex": "#FB923C",
+      "surfaceType": "emissive",
+      "usage": "O3 (Lo Ren) Special Boost +20% Attack Speed raised forge-rune pedestal rim and ember vents"
+    },
+    {
+      "role": "emissive_accent",
+      "name": "Molten Lava Glow",
+      "hex": "#F97316",
+      "surfaceType": "emissive",
+      "usage": "Bubbling central lava moat, South front-cliff magma waterfalls, spawn conduit glow"
+    },
+    {
+      "role": "emissive_core",
+      "name": "Ember Core",
+      "hex": "#FDE047",
+      "surfaceType": "emissive",
+      "usage": "O3 (Lo Ren) glowing rune-anvil center emblem, magma waterfall crests, Base furnace core"
+    }
+  ],
+  "variants": [],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, stylized tabletop miniature diorama cel-shading, voxel-ready blocky stepped basalt planes, zero perspective distortion, pure white #FFFFFF background, dashed orthographic alignment guides",
+    "sheetPlan": [
+      "map_08_3view.jpg (3-view Front Elevation / Top Plan / Side Profile stylized tabletop diorama)"
+    ]
+  }
+}

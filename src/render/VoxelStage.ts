@@ -12,9 +12,14 @@ import type {
 import { ENEMIES } from '../data/enemies.data';
 import { HERO_MAP } from '../data/heroes.data';
 import { getHeroModelBundle } from '../data/heroModels.data';
+import { getEnemyModelConfig, getMapSlotSurfaceY } from '../data/worldModels.data';
 import { computeEffectiveHeroStats } from '../systems/SynergySystem';
 import { ActionSequencer, BASIC_ATTACK_MOVE } from './ActionSequencer';
-import { HeroGltfController, VoxelAssetLibrary } from './VoxelAssetLibrary';
+import {
+  EnemyGltfController,
+  HeroGltfController,
+  VoxelAssetLibrary,
+} from './VoxelAssetLibrary';
 import { VoxelRig } from './VoxelRig';
 import { WebGL2Engine } from './WebGL2Engine';
 
@@ -64,9 +69,15 @@ interface ActiveEnemy {
   armorShredActive: boolean;
   dead: boolean;
   group: THREE.Group;
-  bodyMat: THREE.MeshStandardMaterial;
+  modelHolder: THREE.Group;
+  gltf: EnemyGltfController | null;
+  fallbackMeshGroup: THREE.Group | null;
+  bodyMat: THREE.MeshStandardMaterial | null;
   baseColor: number;
+  statusRing: THREE.Mesh;
+  hpBg: THREE.Mesh;
   hpFill: THREE.Mesh;
+  hitAnimCooldown: number;
 }
 
 interface ActiveProjectile {
@@ -131,6 +142,11 @@ export class VoxelStage {
   private readonly vfxGroup = new THREE.Group();
 
   private slotMeshes: THREE.Mesh[] = [];
+  private boostRingMeshes: THREE.Mesh[] = [];
+  private mapFallbackGroup: THREE.Group | null = null;
+  private mapGlbRoot: THREE.Object3D | null = null;
+  private mapLoadToken = 0;
+  private has3dMapLoaded = false;
   private rangeRingMesh: THREE.Mesh | null = null;
   private readonly assets = new VoxelAssetLibrary();
   private readonly heroVisuals = new Map<string, RenderedHero>();
@@ -149,6 +165,7 @@ export class VoxelStage {
   private readonly hpBgGeo = new THREE.PlaneGeometry(0.75, 0.1);
   private readonly hpFillGeo = new THREE.PlaneGeometry(0.75, 0.1);
   private readonly hpBgMat = new THREE.MeshBasicMaterial({ color: 0x0f172a, side: THREE.DoubleSide });
+  private readonly enemyStatusRingGeo = new THREE.RingGeometry(0.32, 0.44, 16);
 
   constructor(container: HTMLElement, gameState: GameState) {
     this.gameState = gameState;
@@ -205,6 +222,7 @@ export class VoxelStage {
       }),
     );
 
+    this.assets.preloadAllEnemies();
     this.preloadActiveRosterModels();
     this.syncHeroes();
     this.updateSlotPadVisuals();
@@ -237,17 +255,41 @@ export class VoxelStage {
     this.engine.scene.add(hemi, dir, rim);
   }
 
-  private rebuildMapGeometry(): void {
-    // Cleanly dispose old map geometry & materials
+  private clearMapVisuals(): void {
+    this.mapLoadToken += 1;
+    this.has3dMapLoaded = false;
+
+    // Detach shared GLB diorama clone WITHOUT disposing template GPU resources owned by VoxelAssetLibrary
+    if (this.mapGlbRoot) {
+      this.mapGroup.remove(this.mapGlbRoot);
+      this.mapGlbRoot = null;
+    }
+
+    if (this.mapFallbackGroup) {
+      this.mapGroup.remove(this.mapFallbackGroup);
+      WebGL2Engine.disposeObject3D(this.mapFallbackGroup);
+      this.mapFallbackGroup = null;
+    }
+
     while (this.mapGroup.children.length > 0) {
       const child = this.mapGroup.children[0];
       this.mapGroup.remove(child);
       WebGL2Engine.disposeObject3D(child);
     }
     this.slotMeshes = [];
+    this.boostRingMeshes = [];
+  }
+
+  private rebuildMapGeometry(): void {
+    this.clearMapVisuals();
 
     const map = this.gameState.map;
     this.engine.scene.background = new THREE.Color(map.palette.bg);
+
+    // Build instant procedural fallback terrain/roads/portals while the 3D Voxel Diorama GLB loads
+    const fallbackGroup = new THREE.Group();
+    this.mapFallbackGroup = fallbackGroup;
+    this.mapGroup.add(fallbackGroup);
 
     // 1. Biome Ground Terrain (InstancedMesh — single draw call)
     const cols = 18;
@@ -273,9 +315,9 @@ export class VoxelStage {
     }
     instanced.instanceMatrix.needsUpdate = true;
     if (instanced.instanceColor) instanced.instanceColor.needsUpdate = true;
-    this.mapGroup.add(instanced);
+    fallbackGroup.add(instanced);
 
-    // 2. Multi-Path Roads + Spawn Crystals + Base Gate
+    // 2. Multi-Path Roads + Spawn Crystals + Base Gate (fallback only)
     const roadMat = new THREE.MeshStandardMaterial({
       color: map.palette.road,
       roughness: 0.85,
@@ -296,7 +338,7 @@ export class VoxelStage {
         segMesh.position.set((a.x + b.x) * 0.5, 0.04, (a.z + b.z) * 0.5);
         segMesh.rotation.y = -Math.atan2(b.z - a.z, b.x - a.x);
         segMesh.receiveShadow = true;
-        this.mapGroup.add(segMesh);
+        fallbackGroup.add(segMesh);
       }
 
       const startPt = path[0];
@@ -315,7 +357,7 @@ export class VoxelStage {
         );
         portal.position.set(sp.x, 0.5, sp.z);
         portal.castShadow = true;
-        this.mapGroup.add(portal);
+        fallbackGroup.add(portal);
       }
 
       const endPt = path[path.length - 1];
@@ -334,11 +376,11 @@ export class VoxelStage {
         );
         citadel.position.set(bp.x, 0.675, bp.z);
         citadel.castShadow = true;
-        this.mapGroup.add(citadel);
+        fallbackGroup.add(citadel);
       }
     }
 
-    // 3. Build Slot Pads (with glowing Special Boost Slot frames!)
+    // 3. Interactive Build Slot Pads (raycast hit targets + selection/placement glow)
     const padGeo = new THREE.BoxGeometry(1.15, 0.16, 1.15);
     map.buildSlots.forEach((slot, slotIndex) => {
       const hasBoost = Boolean(slot.boost);
@@ -347,6 +389,8 @@ export class VoxelStage {
         emissive: hasBoost ? slot.boost!.color : 0x0f766e,
         emissiveIntensity: hasBoost ? 0.5 : 0.25,
         roughness: 0.6,
+        transparent: true,
+        opacity: 1,
       });
       const mesh = new THREE.Mesh(padGeo, padMat);
       const pos = this.mapToWorld(slot.x, slot.y);
@@ -369,8 +413,44 @@ export class VoxelStage {
         );
         ring.rotation.x = -Math.PI / 2;
         ring.position.set(pos.x, 0.18, pos.z);
+        ring.userData = { slotIndex };
+        this.boostRingMeshes.push(ring);
         this.mapGroup.add(ring);
       }
+    });
+
+    // 4. Load the Blender 3D Voxel Diorama GLB for this map and hot-swap cleanly
+    const loadToken = this.mapLoadToken;
+    const mapId = map.id;
+    void this.assets.instantiateMap(mapId).then((glbRoot) => {
+      if (!glbRoot || this.mapLoadToken !== loadToken || this.gameState.map.id !== mapId) {
+        return;
+      }
+
+      if (this.mapFallbackGroup) {
+        this.mapGroup.remove(this.mapFallbackGroup);
+        WebGL2Engine.disposeObject3D(this.mapFallbackGroup);
+        this.mapFallbackGroup = null;
+      }
+
+      this.mapGlbRoot = glbRoot;
+      this.mapGroup.add(glbRoot);
+      this.has3dMapLoaded = true;
+
+      // Align interactive slot hitboxes & boost rings flush with each sculpted voxel pedestal
+      this.slotMeshes.forEach((mesh, slotIndex) => {
+        const surfaceY = getMapSlotSurfaceY(this.gameState.map, slotIndex, true);
+        mesh.position.y = surfaceY - 0.06;
+      });
+      for (const ring of this.boostRingMeshes) {
+        const slotIndex = ring.userData.slotIndex as number;
+        const surfaceY = getMapSlotSurfaceY(this.gameState.map, slotIndex, true);
+        ring.position.y = surfaceY + 0.03;
+      }
+
+      this.updateSlotPadVisuals();
+      this.syncHeroes();
+      this.updateRangeRing();
     });
   }
 
@@ -389,20 +469,25 @@ export class VoxelStage {
       if (isSelectedBoard) {
         mat.color.setHex(0xfef08a);
         mat.emissive.setHex(0xfacc15);
-        mat.emissiveIntensity = 0.65;
+        mat.emissiveIntensity = 0.75;
+        mat.opacity = this.has3dMapLoaded ? 0.65 : 1;
       } else if (!occupied && selectingBench) {
         mat.color.setHex(slot.boost ? slot.boost.color : 0x10b981);
         mat.emissive.setHex(0x34d399);
-        mat.emissiveIntensity = 0.7;
+        mat.emissiveIntensity = 0.85;
+        mat.opacity = this.has3dMapLoaded ? 0.62 : 1;
       } else if (slot.boost) {
         mat.color.setHex(slot.boost.color);
         mat.emissive.setHex(slot.boost.color);
         mat.emissiveIntensity = 0.45;
+        mat.opacity = this.has3dMapLoaded ? 0.14 : 1;
       } else {
         mat.color.setHex(occupied ? 0x475569 : 0x334155);
         mat.emissive.setHex(0x0f766e);
         mat.emissiveIntensity = occupied ? 0.12 : 0.25;
+        mat.opacity = this.has3dMapLoaded ? 0.04 : 1;
       }
+      mat.depthWrite = mat.opacity >= 0.99;
     });
   }
 
@@ -431,8 +516,9 @@ export class VoxelStage {
     });
     const ring = new THREE.Mesh(ringGeo, ringMat);
     const pos = this.mapToWorld(slot.x, slot.y);
+    const slotY = getMapSlotSurfaceY(this.gameState.map, hero.slotIndex, this.has3dMapLoaded);
     ring.rotation.x = -Math.PI / 2;
-    ring.position.set(pos.x, 0.14, pos.z);
+    ring.position.set(pos.x, slotY + 0.03, pos.z);
     this.vfxGroup.add(ring);
     this.rangeRingMesh = ring;
   }
@@ -605,7 +691,8 @@ export class VoxelStage {
       }
 
       const pos = this.mapToWorld(slot.x, slot.y);
-      visual.anchor.position.set(pos.x, 0.16, pos.z);
+      const slotY = getMapSlotSurfaceY(this.gameState.map, slotIndex, this.has3dMapLoaded);
+      visual.anchor.position.set(pos.x, slotY, pos.z);
     });
 
     for (const [uid, visual] of this.heroVisuals.entries()) {
@@ -644,26 +731,28 @@ export class VoxelStage {
     this.spawnQueue.sort((a, b) => a.spawnAtMs - b.spawnAtMs);
   }
 
-  private disposeEnemyGroup(group: THREE.Group): void {
-    const geometries = new Set<THREE.BufferGeometry>();
-    const materials = new Set<THREE.Material>();
+  private disposeEnemy(enemy: ActiveEnemy): void {
+    this.combatGroup.remove(enemy.group);
 
-    group.traverse((node) => {
-      if (node instanceof THREE.Mesh) {
-        if (node.geometry !== this.hpBgGeo && node.geometry !== this.hpFillGeo) {
-          geometries.add(node.geometry);
-        }
-        const mats = Array.isArray(node.material) ? node.material : [node.material];
-        for (const mat of mats) {
-          if (mat !== this.hpBgMat) {
-            materials.add(mat);
-          }
-        }
-      }
-    });
+    // Stop AnimationMixer and detach shared GLB root WITHOUT disposing cached template GPU resources
+    if (enemy.gltf) {
+      enemy.modelHolder.remove(enemy.gltf.root);
+      enemy.gltf.dispose();
+      enemy.gltf = null;
+    }
 
-    for (const mat of materials) mat.dispose();
-    for (const geo of geometries) geo.dispose();
+    if (enemy.fallbackMeshGroup) {
+      enemy.modelHolder.remove(enemy.fallbackMeshGroup);
+      WebGL2Engine.disposeObject3D(enemy.fallbackMeshGroup);
+      enemy.fallbackMeshGroup = null;
+      enemy.bodyMat = null;
+    }
+
+    const statusMat = enemy.statusRing.material as THREE.Material;
+    statusMat.dispose();
+
+    const hpFillMat = enemy.hpFill.material as THREE.Material;
+    hpFillMat.dispose();
   }
 
   private disposeProjectileVisual(p: ActiveProjectile): void {
@@ -683,8 +772,7 @@ export class VoxelStage {
 
   private clearCombatEntities(): void {
     for (const e of this.enemies) {
-      this.combatGroup.remove(e.group);
-      this.disposeEnemyGroup(e.group);
+      this.disposeEnemy(e);
     }
     this.enemies = [];
 
@@ -704,55 +792,82 @@ export class VoxelStage {
 
   private spawnEnemy(typeId: EnemyTypeId, hpScale: number, pathIndex: number): void {
     const cfg = ENEMIES[typeId];
+    const modelCfg = getEnemyModelConfig(typeId);
     const paths = this.gameState.map.paths;
     const safePathIdx = pathIndex >= 0 && pathIndex < paths.length ? pathIndex : 0;
-    const start = paths[safePathIdx][0];
+    const waypoints = paths[safePathIdx];
+    const start = waypoints[0];
+    const nextPt = waypoints[1] ?? start;
     const maxHp = Math.round(cfg.maxHp * hpScale);
 
     const group = new THREE.Group();
-    const size = Math.max(0.32, cfg.radius * WORLD_SCALE * 1.9);
-    const bodyMat = new THREE.MeshStandardMaterial({
-      color: cfg.color,
-      roughness: 0.7,
-      metalness: typeId === 'armored' ? 0.45 : 0.1,
-    });
-    const bodyMesh = new THREE.Mesh(new THREE.BoxGeometry(size, size * 1.15, size), bodyMat);
-    bodyMesh.position.y = size * 0.58;
-    bodyMesh.castShadow = true;
-    group.add(bodyMesh);
+    const modelHolder = new THREE.Group();
+    const initDx = nextPt.x - start.x;
+    const initDy = nextPt.y - start.y;
+    if (Math.hypot(initDx, initDy) > 0.01) {
+      modelHolder.rotation.y = Math.atan2(initDx, initDy);
+    }
+    group.add(modelHolder);
 
-    if (typeId === 'boss') {
-      const crown = new THREE.Mesh(
-        new THREE.BoxGeometry(size * 0.7, 0.18, size * 0.7),
-        new THREE.MeshStandardMaterial({ color: 0xfacc15, emissive: 0xca8a04, emissiveIntensity: 0.5 }),
-      );
-      crown.position.y = size * 1.25;
-      group.add(crown);
-    } else if (typeId === 'armored') {
-      const shield = new THREE.Mesh(
-        new THREE.BoxGeometry(size * 0.3, size * 0.75, size * 0.8),
-        new THREE.MeshStandardMaterial({ color: 0xe2e8f0, metalness: 0.6, roughness: 0.35 }),
-      );
-      shield.position.set(size * 0.48, size * 0.55, 0);
-      group.add(shield);
+    const gltf = this.assets.instantiateEnemySync(typeId);
+    let fallbackMeshGroup: THREE.Group | null = null;
+    let bodyMat: THREE.MeshStandardMaterial | null = null;
+
+    if (gltf) {
+      modelHolder.add(gltf.root);
+    } else {
+      // Lightweight fallback box while GLB finishes downloading
+      fallbackMeshGroup = new THREE.Group();
+      const size = Math.max(0.32, cfg.radius * WORLD_SCALE * 1.9);
+      bodyMat = new THREE.MeshStandardMaterial({
+        color: cfg.color,
+        roughness: 0.7,
+        metalness: typeId === 'armored' ? 0.45 : 0.1,
+      });
+      const bodyMesh = new THREE.Mesh(new THREE.BoxGeometry(size, size * 1.15, size), bodyMat);
+      bodyMesh.position.y = size * 0.58;
+      bodyMesh.castShadow = true;
+      fallbackMeshGroup.add(bodyMesh);
+      modelHolder.add(fallbackMeshGroup);
     }
 
-    // Overhead HP bar facing camera
+    // Clean ground status ring (freeze / root / burn) — never mutates shared GLB materials
+    const statusRing = new THREE.Mesh(
+      this.enemyStatusRingGeo,
+      new THREE.MeshBasicMaterial({
+        color: 0x38bdf8,
+        side: THREE.DoubleSide,
+        transparent: true,
+        opacity: 0.85,
+      }),
+    );
+    statusRing.rotation.x = -Math.PI / 2;
+    statusRing.position.y = 0.05;
+    statusRing.scale.setScalar(typeId === 'boss' ? 1.85 : typeId === 'armored' ? 1.25 : 1.0);
+    statusRing.visible = false;
+    group.add(statusRing);
+
+    // Overhead HP bar facing camera (independent of modelHolder yaw)
+    const hpBarY = modelCfg.hpBarY;
     const hpBg = new THREE.Mesh(this.hpBgGeo, this.hpBgMat);
-    hpBg.position.set(0, size * 1.5 + 0.25, 0);
+    hpBg.position.set(0, hpBarY, 0);
     hpBg.rotation.x = -0.7;
 
     const hpFillMat = new THREE.MeshBasicMaterial({ color: 0x22c55e, side: THREE.DoubleSide });
     const hpFill = new THREE.Mesh(this.hpFillGeo, hpFillMat);
-    hpFill.position.set(0, size * 1.5 + 0.26, 0.01);
+    hpFill.position.set(0, hpBarY + 0.01, 0.01);
     hpFill.rotation.x = -0.7;
+    if (typeId === 'boss') {
+      hpBg.scale.set(1.5, 1.35, 1);
+      hpFill.scale.set(1.5, 1.35, 1);
+    }
     group.add(hpBg, hpFill);
 
     const wPos = this.mapToWorld(start.x, start.y);
-    group.position.set(wPos.x, 0.08, wPos.z);
+    group.position.set(wPos.x, 0.01, wPos.z);
     this.combatGroup.add(group);
 
-    this.enemies.push({
+    const enemy: ActiveEnemy = {
       id: this.enemyIdCounter++,
       typeId,
       pathIndex: safePathIdx,
@@ -778,10 +893,36 @@ export class VoxelStage {
       armorShredActive: false,
       dead: false,
       group,
+      modelHolder,
+      gltf,
+      fallbackMeshGroup,
       bodyMat,
       baseColor: cfg.color,
+      statusRing,
+      hpBg,
       hpFill,
-    });
+      hitAnimCooldown: 0,
+    };
+    this.enemies.push(enemy);
+
+    // Hot-swap fallback box with rigged GLB if initial download was still in flight
+    if (!gltf) {
+      void this.assets.instantiateEnemy(typeId).then((loadedCtrl) => {
+        if (!loadedCtrl) return;
+        if (enemy.dead || !this.enemies.includes(enemy)) {
+          loadedCtrl.dispose();
+          return;
+        }
+        if (enemy.fallbackMeshGroup) {
+          enemy.modelHolder.remove(enemy.fallbackMeshGroup);
+          WebGL2Engine.disposeObject3D(enemy.fallbackMeshGroup);
+          enemy.fallbackMeshGroup = null;
+          enemy.bodyMat = null;
+        }
+        enemy.gltf = loadedCtrl;
+        enemy.modelHolder.add(loadedCtrl.root);
+      });
+    }
   }
 
   private updateEnemies(dtSec: number): void {
@@ -804,12 +945,12 @@ export class VoxelStage {
     for (let i = this.enemies.length - 1; i >= 0; i -= 1) {
       const e = this.enemies[i];
       if (e.dead) {
-        this.combatGroup.remove(e.group);
-        this.disposeEnemyGroup(e.group);
+        this.disposeEnemy(e);
         this.enemies.splice(i, 1);
         continue;
       }
 
+      if (e.hitAnimCooldown > 0) e.hitAnimCooldown = Math.max(0, e.hitAnimCooldown - dtSec);
       if (e.slowTimer > 0) e.slowTimer = Math.max(0, e.slowTimer - dtSec);
       if (e.freezeTimer > 0) e.freezeTimer = Math.max(0, e.freezeTimer - dtSec);
       if (e.stunTimer > 0) e.stunTimer = Math.max(0, e.stunTimer - dtSec);
@@ -822,8 +963,7 @@ export class VoxelStage {
           e.burnTickAcc -= 0.5;
           this.applyDamage(e, 3, 'magic', 0, 'pyro');
           if (e.dead) {
-            this.combatGroup.remove(e.group);
-            this.disposeEnemyGroup(e.group);
+            this.disposeEnemy(e);
             this.enemies.splice(i, 1);
             continue;
           }
@@ -847,6 +987,14 @@ export class VoxelStage {
         const dist = Math.hypot(dx, dy);
         const step = speed * dtSec;
 
+        if (dist > 0.01) {
+          const desiredYaw = Math.atan2(dx, dy);
+          let deltaYaw = desiredYaw - e.modelHolder.rotation.y;
+          while (deltaYaw > Math.PI) deltaYaw -= Math.PI * 2;
+          while (deltaYaw < -Math.PI) deltaYaw += Math.PI * 2;
+          e.modelHolder.rotation.y += deltaYaw * Math.min(1, dtSec * 14);
+        }
+
         if (dist <= step) {
           e.x = targetPt.x;
           e.y = targetPt.y;
@@ -861,32 +1009,61 @@ export class VoxelStage {
 
       if (e.waypointIndex >= waypoints.length) {
         this.gameState.damageBase(e.baseDamage);
-        this.combatGroup.remove(e.group);
-        this.disposeEnemyGroup(e.group);
+        this.disposeEnemy(e);
         this.enemies.splice(i, 1);
         continue;
       }
 
       const wPos = this.mapToWorld(e.x, e.y);
-      e.group.position.set(wPos.x, 0.08, wPos.z);
+      e.group.position.set(wPos.x, 0.01, wPos.z);
 
-      // Visual status feedback
+      // Drive skeletal walk/hit AnimationMixer synced with speed & CC status
+      if (e.gltf) {
+        const moveRatio = e.baseSpeed > 0 ? speed / e.baseSpeed : 0;
+        e.gltf.update(dtSec, moveRatio);
+      }
+
+      // Visual status feedback via ground status ring (plus fallback bodyMat if not yet swapped)
+      const ringMat = e.statusRing.material as THREE.MeshBasicMaterial;
       if (e.freezeTimer > 0) {
-        e.bodyMat.emissive.setHex(0x38bdf8);
-        e.bodyMat.emissiveIntensity = 0.7;
+        e.statusRing.visible = true;
+        ringMat.color.setHex(0x38bdf8);
+        if (e.bodyMat) {
+          e.bodyMat.emissive.setHex(0x38bdf8);
+          e.bodyMat.emissiveIntensity = 0.7;
+        }
       } else if (e.rootTimer > 0) {
-        e.bodyMat.emissive.setHex(0x34d399);
-        e.bodyMat.emissiveIntensity = 0.65;
+        e.statusRing.visible = true;
+        ringMat.color.setHex(0x34d399);
+        if (e.bodyMat) {
+          e.bodyMat.emissive.setHex(0x34d399);
+          e.bodyMat.emissiveIntensity = 0.65;
+        }
       } else if (e.burnTimer > 0) {
-        e.bodyMat.emissive.setHex(0xf97316);
-        e.bodyMat.emissiveIntensity = 0.55;
+        e.statusRing.visible = true;
+        ringMat.color.setHex(0xf97316);
+        if (e.bodyMat) {
+          e.bodyMat.emissive.setHex(0xf97316);
+          e.bodyMat.emissiveIntensity = 0.55;
+        }
+      } else if (e.slowTimer > 0) {
+        e.statusRing.visible = true;
+        ringMat.color.setHex(0x7dd3fc);
+        if (e.bodyMat) {
+          e.bodyMat.emissive.setHex(0x000000);
+          e.bodyMat.emissiveIntensity = 0;
+        }
       } else {
-        e.bodyMat.emissive.setHex(0x000000);
-        e.bodyMat.emissiveIntensity = 0;
+        e.statusRing.visible = false;
+        if (e.bodyMat) {
+          e.bodyMat.emissive.setHex(0x000000);
+          e.bodyMat.emissiveIntensity = 0;
+        }
       }
 
       const ratio = Math.max(0.01, e.hp / e.maxHp);
-      e.hpFill.scale.x = ratio;
+      const hpWidthScale = e.typeId === 'boss' ? 1.5 : 1.0;
+      e.hpFill.scale.x = ratio * hpWidthScale;
       const hpMat = e.hpFill.material as THREE.MeshBasicMaterial;
       hpMat.color.setHex(ratio > 0.5 ? 0x22c55e : ratio > 0.25 ? 0xfacc15 : 0xef4444);
     }
@@ -1204,6 +1381,10 @@ export class VoxelStage {
     if (enemy.freezeTimer > 0) effectiveDamage *= 1.2;
 
     enemy.hp -= Math.max(1, Math.round(effectiveDamage));
+    if (enemy.hp > 0 && enemy.gltf && enemy.hitAnimCooldown <= 0) {
+      enemy.gltf.playHit();
+      enemy.hitAnimCooldown = 0.55;
+    }
     if (enemy.hp <= 0) {
       enemy.dead = true;
       const wasBurning = enemy.burnTimer > 0;
@@ -1352,10 +1533,10 @@ export class VoxelStage {
 
   private fitCameraToViewport(width: number, height: number): void {
     const aspect = Math.max(0.4, width / Math.max(1, height));
-    const targetAspect = 1.45;
-    const zoomOut = aspect < targetAspect ? Math.min(2.1, targetAspect / aspect) : 1;
-    this.camera.position.set(0, 18 * zoomOut, 15 * zoomOut);
-    this.camera.lookAt(0, 0, 0.3);
+    const targetAspect = 1.48;
+    const zoomOut = aspect < targetAspect ? Math.min(2.15, targetAspect / aspect) : 1;
+    this.camera.position.set(0, 19.2 * zoomOut, 16.0 * zoomOut);
+    this.camera.lookAt(0, 0.25, 0.2);
   }
 
   private readonly tick = (timeMs: number): void => {
@@ -1407,11 +1588,13 @@ export class VoxelStage {
     this.engine.canvas.removeEventListener('pointerdown', this.onPointerDown);
     this.clearCombatEntities();
     this.clearHeroVisuals();
+    this.clearMapVisuals();
     this.assets.dispose();
     this.projGeo.dispose();
     this.hpBgGeo.dispose();
     this.hpFillGeo.dispose();
     this.hpBgMat.dispose();
+    this.enemyStatusRingGeo.dispose();
     this.engine.dispose();
   }
 }

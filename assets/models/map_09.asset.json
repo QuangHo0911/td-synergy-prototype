@@ -1,0 +1,132 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "map_09",
+    "displayName": "Map 9: Nga Ba Dia Nguc (Hellmouth Funnel - Biome 3 Exam)",
+    "assetClass": "static_prop_or_terrain",
+    "gameRole": "terrain",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/maps/map_09.blend",
+    "exportedGlbPath": "public/assets/models/map_09.glb",
+    "lastUpdated": "2026-12-05"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "projectionType": "orthographic",
+    "requiredViewTier": "min_3_orthographic",
+    "sourceSheetPath": "assets/references/map_09/map_09_3view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/map_09/ref_front.png",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "assets/references/map_09/ref_side.png",
+      "top": "assets/references/map_09/ref_top.png",
+      "bottom": null
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 17.8,
+      "depth": 11.4,
+      "height": 4.4
+    },
+    "voxelGridSizeMeters": 0.2,
+    "voxelCount": 30264,
+    "triangleCount": 5222,
+    "triangleBudgetMax": 20000,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_map_09.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_Map09_MatteStone",
+        "surfaceType": "stone",
+        "roughness": 0.86,
+        "metallic": 0.0,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Map09_ForgedIron",
+        "surfaceType": "metal",
+        "roughness": 0.38,
+        "metallic": 0.78,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Map09_TimberOak",
+        "surfaceType": "wood",
+        "roughness": 0.78,
+        "metallic": 0.0,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Map09_ForgeBoost",
+        "surfaceType": "emissive",
+        "roughness": 0.3,
+        "metallic": 0.15,
+        "emissiveHex": "#FB923C"
+      },
+      {
+        "name": "Mat_Map09_RangeCyan",
+        "surfaceType": "emissive",
+        "roughness": 0.18,
+        "metallic": 0.1,
+        "emissiveHex": "#38BDF8"
+      },
+      {
+        "name": "Mat_Map09_LavaGlow",
+        "surfaceType": "emissive",
+        "roughness": 0.35,
+        "metallic": 0.0,
+        "emissiveHex": "#F97316"
+      },
+      {
+        "name": "Mat_Map09_EmberCore",
+        "surfaceType": "emissive",
+        "roughness": 0.2,
+        "metallic": 0.0,
+        "emissiveHex": "#FDE047"
+      }
+    ]
+  },
+  "baseSkeleton": null,
+  "riggingAndProps": null,
+  "animationAndMoves": null,
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "InstancedMesh",
+    "runtimeMoveSequencing": null,
+    "skinnedMeshCullingPolicy": null,
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

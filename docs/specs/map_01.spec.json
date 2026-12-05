@@ -1,0 +1,83 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "map_01",
+    "displayName": "Map 1: Thung Lũng Khởi Đầu (Starting Meadow Valley)",
+    "category": "prop_environment",
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "markdownPath": "map_01.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Clash-style miniature 3D tabletop diorama 2D orthographic sheet, cel-shaded with crisp dark meadow-slate ink outlines, voxel-ready chunky beveled geometry",
+    "silhouetteSummary": "Floating chamfered rectangular emerald grass island (860x540, ratio 1.59:1) with stepped grey limestone cliffs, turquoise shallow-water rim, 3-tier S-curve sandy-cobble path, 6 rune-lit octagonal stone Hero pedestals in two neat horizontal rows, Giant Ceremonial Sword embedded in the lower-left boulder cliff, arched stone footbridge over a bottom-center brook, and Sanctuary Gatehouse on the right edge.",
+    "valueGradient": {
+      "lowerBase": "Dark meadow-shadow cliff undercuts (#1E3A2F), stepped grey limestone island slab (#6E7B85), and clean turquoise shallow-water rim (#38BDF8) grounding the tabletop board.",
+      "midBody": "Vibrant low-noise lush emerald grass deck (#5DBB47) with subtle shaded meadow tufts (#244739) contrasting cleanly against the warm sandy-cobble S-curve road (#D6C29F) edged in cobble slate (#57534E).",
+      "upperFocal": "High-contrast perimeter landmarks — Giant Ceremonial Sword (#C9D6E2 blade, #F2C94C crossguard, #D9463E hilt) on the lower-left cliff, golden-crested Sanctuary Gatehouse on the right edge, and glowing emerald rune rings (#4ADE80) inside all 6 Hero pedestals."
+    },
+    "areasOfRest": [
+      "Broad uncluttered lush emerald meadow grass plateau between the three S-curve road tiers so Heroes and Enemies pop clearly",
+      "Clean matte warm sandy-cobble enemy road lanes free of visual clutter or harsh textures",
+      "Smooth turquoise shallow-water island perimeter bevel"
+    ],
+    "detailDensityZones": [
+      "Lower-left cliff cluster with Giant Ceremonial Sword embedded in boulder, banded oak barrel with tiny red pennants, and puffy pine cluster",
+      "Bottom-center turquoise brook passing under arched stone footbridge on Lane 3 beside a small wooden pier",
+      "Right-edge Sanctuary Gatehouse Base Shrine at (860,430) and left-edge Valley Trailhead Spawn Arch at (0,110)",
+      "Six circular/octagonal stone Hero build pedestals with recessed glowing emerald rune rings"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "3_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "top", "side"],
+    "views": {
+      "front": "Orthographic Front Elevation looking north across the full 860-unit southern edge: thick stepped grey limestone island base (~72 units tall) beveling into a flat turquoise shallow-water rim with sandy southwest shoal and bottom-center wooden pier. On viewer's left rises the tall tilted Giant Ceremonial Sword driven into its stone boulder beside an oak barrel and rounded miniature trees, with the Valley Trailhead Spawn Arch behind on the left rim. At bottom-center the turquoise brook cuts cleanly beneath the low arched cobblestone footbridge carrying Lane 3. Six stone Hero pedestals sit flush (~6 units high) across the flat grass deck, and on viewer's right rises the limestone Sanctuary Gatehouse (~95 units tall) topped with golden battlements and an emerald crystal.",
+      "top": "Orthographic Top Plan (Y+) showing the exact 860x540 (1.59:1) tabletop island centered inside its stepped limestone cliff and turquoise water edge. Exact 3-tier S-curve warm sandy-cobble path runs left-to-right: (0,110)->(690,110)->(690,270)->(170,270)->(170,430)->(860,430), starting at the left Spawn Trailhead Arch (0,110) and ending at the right Sanctuary Gatehouse (860,430). Exact 6 circular/octagonal stone Hero build pedestals with glowing emerald rune rings sit in two aligned horizontal rows: Row 1 at (240,190), (450,190), (615,190) and Row 2 at (250,350), (450,350), (660,350). Lower-left cliff (x:30..125, y:315..495) holds the Giant Sword boulder, barrel, and tree cluster; bottom-center (x:400, y:405..540) features the turquoise brook passing under the Lane 3 stone footbridge to the southern pier.",
+      "side": "Orthographic Side / End Profile looking west across the 540-unit island depth from the Base edge: displays the uniform stepped limestone cliff slab above the turquoise shallow-water base plate, the flat elevated combat deck, and clear front-to-back height hierarchy — arched Sanctuary Gatehouse centered at y=430 in the near foreground, flush stone Hero pedestals along the middle deck, rounded emerald tree clusters along the northern rim (y:12..65), slight stone footbridge arch crown along the southern lane, and the tall distant profile of the Giant Ceremonial Sword and golden crossguard anchored on the far southwestern cliff."
+    },
+    "asymmetryNotes": "Fixed tabletop orientation (never mirror): Viewer's LEFT (X=0) is the Spawn Valley Trailhead at (0,110) with the Giant Ceremonial Sword on the lower-left cliff (x:30..125, y:315..495); Viewer's RIGHT (X=860) is the Sanctuary Gatehouse Base Shrine at (860,430); bottom-center brook and stone footbridge cut across Lane 3 at (400,430)."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Flat playable 860x540 lush emerald grass tabletop deck (#5DBB47) inlaid with the crisp 3-tier S-curve sandy-cobble road (#D6C29F), 6 flush octagonal stone Hero pedestals with glowing emerald rune rings (#4ADE80), angled Giant Ceremonial Sword crown on the lower-left boulder, and Sanctuary Gatehouse crenellated roof on the right edge.",
+    "bodyOrOutfit": "Stepped meadow-edge masonry, recessed cobble road curbs (#57534E), compact arched stone footbridge spanning the turquoise brook, oak barrel with miniature red pennants, timber Valley Trailhead Spawn Arch, limestone Sanctuary Gatehouse walls, and puffy stylized emerald tree clusters framing only non-playable borders.",
+    "baseOrFeet": "Chunky voxel-friendly multi-tier stepped grey limestone island cliff base (#6E7B85) with deep meadow-shadow overhangs (#1E3A2F), resting cleanly atop a flat beveled turquoise shallow-water rim (#38BDF8) with warm sandy cove accents (#D6C29F) and a small timber pier.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": false
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": false
+    },
+    "effect": {
+      "included": false
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Deep Meadow Shadow", "hex": "#1E3A2F", "surfaceType": "matte", "usage": "Cel-shaded dark ink outlines, shaded cliff crevices, deep pine foliage base" },
+    { "role": "rest_mid", "name": "Shaded Meadow Turf", "hex": "#244739", "surfaceType": "matte", "usage": "Subtle meadow turf variation, shaded bush undersides, mossy trim" },
+    { "role": "rest_mid", "name": "Cobble Road Slate", "hex": "#57534E", "surfaceType": "matte", "usage": "Road kerb borders, pedestal stone bevels, footbridge stone joints" },
+    { "role": "rest_highlight", "name": "Warm Sandy Cobble", "hex": "#D6C29F", "surfaceType": "matte", "usage": "Primary 3-tier S-curve readable enemy road and southwest sandy beach rim" },
+    { "role": "primary", "name": "Lush Diorama Grass", "hex": "#5DBB47", "surfaceType": "matte", "usage": "Main flat playable meadow plateau (Area of Rest) and puffy rounded treetops" },
+    { "role": "secondary", "name": "Stepped Cliff Stone", "hex": "#6E7B85", "surfaceType": "matte", "usage": "Stepped limestone island rim, Giant Sword boulder, Sanctuary Gatehouse walls" },
+    { "role": "secondary", "name": "Shallow Turquoise Water", "hex": "#38BDF8", "surfaceType": "matte", "usage": "Tabletop island shallow-water bevel border and bottom-center brook" },
+    { "role": "secondary", "name": "Warm Oak Timber", "hex": "#8B5A2B", "surfaceType": "matte", "usage": "Banded oak barrel, miniature southern wooden pier, Spawn trailhead beams" },
+    { "role": "metal", "name": "Forged Sword Steel", "hex": "#C9D6E2", "surfaceType": "metal", "usage": "Giant Ceremonial Sword broad faceted blade and Gatehouse iron hardware" },
+    { "role": "metal", "name": "Ceremonial Hilt Gold", "hex": "#F2C94C", "surfaceType": "metal", "usage": "Giant Sword chunky crossguard and Sanctuary Gatehouse crest trim" },
+    { "role": "emissive_accent", "name": "Sanctuary Rune Emerald", "hex": "#4ADE80", "surfaceType": "emissive", "usage": "Glowing circular rune rings on all 6 Hero build pedestals and Base Shrine beacon" },
+    { "role": "secondary", "name": "Banner Crimson", "hex": "#D9463E", "surfaceType": "matte", "usage": "Giant Sword wrapped hilt/pommel and miniature barrel pennants" }
+  ],
+  "variants": [],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark meadow-slate ink outlines (#1E3A2F), flat 2D cel-shaded Clash-style miniature 3D tabletop diorama orthographic sheet, voxel-ready chunky beveled geometry, zero perspective distortion, dashed technical alignment guides separating Front Elevation, Top Plan, and Side Profile",
+    "sheetPlan": [
+      "map_01_3view.jpg (3-view Front Elevation / Top Plan / Side Profile stylized tabletop diorama)"
+    ]
+  }
+}

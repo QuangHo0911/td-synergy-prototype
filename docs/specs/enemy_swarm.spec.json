@@ -1,0 +1,115 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "enemy_swarm",
+    "displayName": "Bầy Đàn — Voxel Thorn Crawler / Imp Runner",
+    "category": "creature",
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "enemy_swarm.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Chunky 3D voxel block stylized dark-fantasy agile beast, flat-faceted cubic voxels fused with sharp angular dorsal spine facets, clean dark cel-ink outlines, voxel-ready orthographic turnaround",
+    "silhouetteSummary": "Compact, low-slung, hunched quadrupedal-to-semi-bipedal acid-emerald voxel thorn crawler with swept-back horned ears, oversized glowing yellow-mint predatory eyes, a razor-sharp row of pale mint-lime dorsal bone-crystal spines forming an unmistakable forward-pointing triangular speed arrow in Top-Down view, wide 3-clawed forepaws, and a short jagged upward-tilted voxel tail.",
+    "valueGradient": {
+      "lowerBase": "Dark forest-slate underbelly, lower jaw underside, shaded inner haunches, and grounded dark claw-padded paws.",
+      "midBody": "Vivid acid-emerald green voxel hide across back, hunched shoulders, flanks, muscular thighs, and swept-back ear bases.",
+      "upperFocal": "Brightest pale mint-lime dorsal crystal-bone spine ridge along neck and back, sharp ear tips, snappy ivory-mint fangs, and glowing yellow-mint slanted eyes."
+    },
+    "areasOfRest": [
+      "Smooth acid-emerald flat-faceted flank and hunched shoulder blocks",
+      "Clean dark forest-slate chest and underbelly plane",
+      "Simple chunky upper thigh and forearm voxel segments"
+    ],
+    "detailDensityZones": [
+      "Feral angular imp head with swept horned ears, glowing yellow-mint slanted eyes, and jagged two-fang underbite",
+      "Stepped row of sharp pale mint-lime dorsal spines running from crown down the arched spine to the jagged tail",
+      "Wide splayed 3-clawed voxel forepaws and spring-loaded digitigrade hind paws"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Neutral symmetric crouched-ready front elevation (Z+) facing viewer: compact wide-set low voxel creature silhouette; angular wedge-shaped acid-emerald head lowered slightly forward between hunched shoulders, two stubby swept-back horn-ears angled outward-upward with pale mint-lime tips, large glowing slanted yellow-mint predatory eyes framed by dark forest-slate brow recesses, wide grinning voxel jaw with four crisp tiny ivory-mint fangs. Dark forest-slate chest-belly armor blocks underneath bright acid-emerald shoulders, twin pale mint-lime dorsal crystal spines peeking prominently behind the crown. Wide-planted chunky forelegs ending in 3-clawed dark-slate paws with pale mint claw tips, compact haunched hind legs visible cleanly behind the forelegs without overlapping clutter.",
+      "back": "Neutral symmetric back elevation (Z-): hunched emerald voxel upper back bisected symmetrically by a crisp central ridge of 5 stepped pale mint-lime dorsal spines leading down to a short jagged upward-tilted spiked tail, rear edges of swept-back horned ears, muscular emerald haunches tapering into dark forest-slate digitigrade hind legs and heel spurs, with wide forepaws visible evenly at left and right flanks.",
+      "left": "Character's LEFT side profile (X-) facing left: unmistakable forward-leaning aerodynamic speed wedge silhouette — jutting low feral muzzle with glowing yellow-mint eye and swept-back horned ear pointing back-upward, arched muscular spine topped by a saw-tooth row of 5 sharp pale mint-lime dorsal spines angling backward (largest behind the neck, tapering toward the tail), short jagged spiked tail angled upward at 30 degrees, forward-reaching chunky clawed left foreleg planted firmly on ground line, coiled digitigrade left hind leg with dark forest-slate lower shin and pale claws ready to pounce.",
+      "right": "Character's RIGHT side profile (X+) facing right: exact mirror match to Left (X-) profile confirming bilateral symmetry — forward-jutting feral muzzle, glowing slanted eye, swept-back horned ear, 5-spike pale mint-lime dorsal ridge angling backward along the arched acid-emerald spine, short jagged upturned tail, grounded clawed right foreleg, and coiled digitigrade right hind leg.",
+      "top": "Top-down orthographic plan view (Y+) looking straight down: ultra-readable sharp triangular speed-arrow silhouette engineered for fast swarm wave recognition at small radius (radius 9) — pointed emerald snout at front, twin swept-back dark-green horned ears flaring outward like delta fins, bright high-contrast pale mint-lime central dorsal spine stripe bisecting the vivid acid-emerald hunched body from crown to jagged tail tip, with four wide-splayed chunky clawed paws stabilizing the four corners symmetrically.",
+      "bottom": "Bottom-up orthographic plan view (Y-) looking straight up: four symmetric dark forest-slate padded voxel paws with pale mint claw tips arranged cleanly at the corners, dark forest-slate recessed underside of the boxy jaw, ribbed dark-slate chest and narrow waist belly panel, shaded underside of the haunched thighs, and underside of the short jagged emerald tail."
+    },
+    "asymmetryNotes": "Strictly bilaterally symmetric creature (`symmetric`): character's LEFT (viewer's RIGHT in Front) and character's RIGHT (viewer's LEFT in Front) are exact mirror halves across the central dorsal spine axis, enabling instant high-speed swarm readability and crisp mirroring in 3D voxel modeling."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Low-slung wedge-shaped voxel feral imp/hound head in vivid acid-emerald (`#4ADE80`) with shaded moss-green cheek facets (`#229A52`), dark forest-slate brow ridge and jaw underside (`#1F3B2C`), twin stubby swept-back angular horn-ears tipped in pale mint-lime (`#BBF7D0`), oversized glowing slanted yellow-mint predatory eyes (`#D9F99D`), and a wide blocky snout displaying crisp small pale fangs.",
+    "bodyOrOutfit": "Compact, hunched, lean quadrupedal-imp voxel torso — no cloth or armor gear; vivid acid-emerald hide (`#4ADE80`) over a recessed dark forest-slate ribbed belly and chest plate (`#1F3B2C` / `#2E523F`), crowned by a continuous centered crest of 5 faceted pale mint-lime crystal-bone dorsal spines (`#BBF7D0`) that sweep backward for an aggressive fast-runner silhouette, ending in a short jagged upward-tilted voxel tail.",
+    "baseOrFeet": "Four wide-set sturdy voxel limbs (forward-planted muscular forelegs and coiled springy digitigrade hind legs) in dark forest-slate (`#1F3B2C` / `#2E523F`) terminating in splayed 3-clawed paws tipped with crisp pale mint-lime claws (`#BBF7D0`).",
+    "handheldWeapon": {
+      "hasHandheldWeapon": false
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": false
+    },
+    "effect": {
+      "included": false
+    }
+  },
+  "colorPalette": [
+    {
+      "role": "rest_base",
+      "name": "Deep Forest Slate",
+      "hex": "#1F3B2C",
+      "surfaceType": "matte",
+      "usage": "Underbelly, lower jaw underside, dark eye-socket recesses, lower shins, and padded paws"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Pine Shadow Scale",
+      "hex": "#2E523F",
+      "surfaceType": "matte",
+      "usage": "Swept-back horn-ear bases, lower leg transitions, under-tail facets, inner haunch shadows"
+    },
+    {
+      "role": "primary",
+      "name": "Acid Emerald Hide",
+      "hex": "#4ADE80",
+      "surfaceType": "matte",
+      "usage": "Primary voxel body hide across head, hunched shoulders, flanks, thighs, and tail"
+    },
+    {
+      "role": "primary_shadow",
+      "name": "Verdant Moss Facet",
+      "hex": "#229A52",
+      "surfaceType": "matte",
+      "usage": "Side-plane voxel shading on cheeks, flanks, forearms, and tail notches"
+    },
+    {
+      "role": "rest_highlight",
+      "name": "Pale Mint Thorn",
+      "hex": "#BBF7D0",
+      "surfaceType": "matte",
+      "usage": "Central row of 5 sharp dorsal bone-crystal spines, horn-ear tips, splayed claws, and tiny fangs"
+    },
+    {
+      "role": "emissive_accent",
+      "name": "Luminous Lime Eye",
+      "hex": "#D9F99D",
+      "surfaceType": "emissive",
+      "usage": "Oversized slanted predatory eyes and subtle bright inner glint along dorsal spine peaks"
+    }
+  ],
+  "variants": [],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Chunky 3D voxel-block stylized orthographic technical turnaround sheet on pure solid #FFFFFF white background, crisp flat-faceted cubic planes with sharp dorsal thorn facets, clean dark forest-charcoal cel-shaded outlines, zero perspective distortion, dashed horizontal alignment guides, exact bilateral symmetry",
+    "sheetPlan": [
+      "enemy_swarm_6view.jpg (6-view Front/Back/Left/Right/Top/Bottom Voxel Thorn Crawler / Imp Runner on pure #FFFFFF white background)"
+    ]
+  }
+}

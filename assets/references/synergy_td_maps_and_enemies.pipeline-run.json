@@ -1,0 +1,256 @@
+{
+  "$contract": "spec-to-art-pipeline-run-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "batchId": "synergy_td_maps_and_enemies",
+    "projectRoot": "/Users/apple/game-builder",
+    "lastUpdated": "2026-12-05"
+  },
+  "pipelineConfig": {
+    "executionMode": "parallel_batch",
+    "approvalMode": "human_gate",
+    "sharedArtStyle": "Stylized tabletop voxel diorama (10 maps, Ref 1) + chunky voxel / faceted low-poly fantasy creatures (4 enemies, Ref 2 & Ref 3), crisp cel-shaded orthographic sheets on pure #FFFFFF white background",
+    "maxConcurrentImagesPerWave": 5,
+    "stage1Skill": "object-visual-spec-writer",
+    "stage2Skill": "spec-to-orthographic-sheet"
+  },
+  "stage1SpecResults": [
+    {
+      "objectId": "enemy_grunt",
+      "category": "creature",
+      "viewTier": "6_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/enemy_grunt.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/enemy_grunt.spec.json",
+      "status": "PASS"
+    },
+    {
+      "objectId": "enemy_swarm",
+      "category": "creature",
+      "viewTier": "6_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/enemy_swarm.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/enemy_swarm.spec.json",
+      "status": "PASS"
+    },
+    {
+      "objectId": "enemy_armored",
+      "category": "creature",
+      "viewTier": "6_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/enemy_armored.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/enemy_armored.spec.json",
+      "status": "PASS"
+    },
+    {
+      "objectId": "enemy_boss",
+      "category": "creature",
+      "viewTier": "6_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/enemy_boss.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/enemy_boss.spec.json",
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_01",
+      "category": "prop_environment",
+      "viewTier": "3_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/map_01.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/map_01.spec.json",
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_02",
+      "category": "prop_environment",
+      "viewTier": "3_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/map_02.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/map_02.spec.json",
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_03",
+      "category": "prop_environment",
+      "viewTier": "3_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/map_03.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/map_03.spec.json",
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_04",
+      "category": "prop_environment",
+      "viewTier": "3_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/map_04.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/map_04.spec.json",
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_05",
+      "category": "prop_environment",
+      "viewTier": "3_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/map_05.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/map_05.spec.json",
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_06",
+      "category": "prop_environment",
+      "viewTier": "3_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/map_06.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/map_06.spec.json",
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_07",
+      "category": "prop_environment",
+      "viewTier": "3_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/map_07.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/map_07.spec.json",
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_08",
+      "category": "prop_environment",
+      "viewTier": "3_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/map_08.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/map_08.spec.json",
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_09",
+      "category": "prop_environment",
+      "viewTier": "3_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/map_09.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/map_09.spec.json",
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_10",
+      "category": "prop_environment",
+      "viewTier": "3_view_orthographic",
+      "markdownPath": "/Users/apple/game-builder/docs/specs/map_10.md",
+      "specManifestPath": "/Users/apple/game-builder/docs/specs/map_10.spec.json",
+      "status": "PASS"
+    }
+  ],
+  "humanGateApproval": {
+    "checkpointId": "HUM-02",
+    "approved": true,
+    "approvedBy": "user",
+    "notes": "User reviewed and approved all 14 Stage 1 visual specs (4 enemies + 10 maps) with 0 Hard Gate errors before launching Stage 2 Wave A (7 enemy/weapon sheets) and Wave B (10 map diorama sheets)."
+  },
+  "stage2ArtResults": [
+    {
+      "objectId": "enemy_grunt",
+      "viewTier": "6_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/enemy_grunt/sheets.manifest.json",
+      "sheetsGenerated": 2,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    },
+    {
+      "objectId": "enemy_swarm",
+      "viewTier": "6_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/enemy_swarm/sheets.manifest.json",
+      "sheetsGenerated": 1,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    },
+    {
+      "objectId": "enemy_armored",
+      "viewTier": "6_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/enemy_armored/sheets.manifest.json",
+      "sheetsGenerated": 2,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    },
+    {
+      "objectId": "enemy_boss",
+      "viewTier": "6_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/enemy_boss/sheets.manifest.json",
+      "sheetsGenerated": 2,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_01",
+      "viewTier": "3_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/map_01/sheets.manifest.json",
+      "sheetsGenerated": 1,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_02",
+      "viewTier": "3_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/map_02/sheets.manifest.json",
+      "sheetsGenerated": 1,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_03",
+      "viewTier": "3_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/map_03/sheets.manifest.json",
+      "sheetsGenerated": 1,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_04",
+      "viewTier": "3_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/map_04/sheets.manifest.json",
+      "sheetsGenerated": 1,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_05",
+      "viewTier": "3_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/map_05/sheets.manifest.json",
+      "sheetsGenerated": 1,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_06",
+      "viewTier": "3_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/map_06/sheets.manifest.json",
+      "sheetsGenerated": 1,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_07",
+      "viewTier": "3_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/map_07/sheets.manifest.json",
+      "sheetsGenerated": 1,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_08",
+      "viewTier": "3_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/map_08/sheets.manifest.json",
+      "sheetsGenerated": 1,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_09",
+      "viewTier": "3_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/map_09/sheets.manifest.json",
+      "sheetsGenerated": 1,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    },
+    {
+      "objectId": "map_10",
+      "viewTier": "3_view_orthographic",
+      "bundleManifestPath": "/Users/apple/game-builder/assets/references/map_10/sheets.manifest.json",
+      "sheetsGenerated": 1,
+      "quotaBlockedCount": 0,
+      "status": "PASS"
+    }
+  ],
+  "handoffReadiness": {
+    "readyFor3dVoxelPipeline": true,
+    "nextRecommendedSkill": "image-to-3d-voxel-blender",
+    "summary": "All 14 Synergy TD objects (4 enemy archetypes with Weapon-First 3-view + 6-view sheets, and 10 stylized diorama maps with 3-view orthographic sheets; 17 total sheets) passed Stage 1, Stage 2 (--check-files), and Orchestrator Hard Gates with 0 errors and 0 quota-blocked sheets, ready for 3D Voxel modeling in Blender."
+  }
+}

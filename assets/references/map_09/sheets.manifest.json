@@ -1,0 +1,44 @@
+{
+  "$contract": "orthographic-sheet-bundle-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "map_09",
+    "displayName": "Map 9: Ngã Ba Địa Ngục (Hellmouth Funnel)",
+    "category": "prop_environment",
+    "outputDir": "/Users/apple/game-builder/assets/references/map_09",
+    "lastUpdated": "2026-12-05"
+  },
+  "sourceSpec": {
+    "markdownPath": "/Users/apple/game-builder/docs/specs/map_09.md",
+    "specManifestPath": "/Users/apple/game-builder/docs/specs/map_09.spec.json"
+  },
+  "weaponCoupling": {
+    "hasHandheldWeapon": false,
+    "heldHand": null,
+    "weaponFirstOrderFollowed": false
+  },
+  "sheets": [
+    {
+      "sheetId": "map_09_diorama",
+      "kind": "prop_environment",
+      "tierId": "base",
+      "viewTier": "3_view_orthographic",
+      "viewsVerified": [
+        "front",
+        "top",
+        "side"
+      ],
+      "imagePath": "/Users/apple/game-builder/assets/references/map_09/map_09_3view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS",
+      "auditNotes": "Spotless 3-view Hellmouth Funnel diorama on pure #FFFFFF: twin symmetrical Horned Demon-Skull Lava-Vent Western Spawn Gateways, Y-funnel iron bridge flanked by magma trenches, exact 6 slots (4 standard iron pads + fiery-orange Forge Boost dais + taller glowing cyan-crystal Watchtower Boost dais), lava chutes, ladders, and Armored Eastern Base Citadel."
+    }
+  ],
+  "visualAudit": {
+    "allSheetsInspected": true,
+    "pureWhiteBackgroundVerified": true,
+    "summary": "3-view orthographic Hellmouth Funnel diorama visually verified via read_file on pure white background; 100% faithful to map_09 spec and dual boost pedestal contrast."
+  }
+}

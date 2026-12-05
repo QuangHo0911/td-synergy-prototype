@@ -1,8 +1,13 @@
 import * as THREE from 'three';
 import { GLTFLoader, type GLTF } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import * as SkeletonUtils from 'three/examples/jsm/utils/SkeletonUtils.js';
-import type { StarLevel } from '../core/types';
+import type { EnemyTypeId, StarLevel } from '../core/types';
 import { getHeroModelBundle } from '../data/heroModels.data';
+import {
+  ALL_ENEMY_MODEL_CONFIGS,
+  getEnemyModelConfig,
+  getMapModelConfig,
+} from '../data/worldModels.data';
 
 interface CachedGltfTemplate {
   url: string;
@@ -92,6 +97,88 @@ export class HeroGltfController {
 }
 
 /**
+ * Per-unit SkinnedMesh + AnimationMixer controller for Blender-exported 3D Voxel Enemies.
+ * - Plays looping `move_walk` (falling back to `move_idle`) scaled by movement speed
+ * - Briefly layers `move_hit` when struck without mutating shared GPU materials
+ * - Does NOT dispose shared template geometries/materials/textures on instance teardown
+ */
+export class EnemyGltfController {
+  public readonly root: THREE.Object3D;
+  public readonly mixer: THREE.AnimationMixer;
+  private readonly walkAction: THREE.AnimationAction | null;
+  private readonly hitAction: THREE.AnimationAction | null;
+  private readonly baseWalkScale: number;
+  private readonly onMixerFinished: (e: { action: THREE.AnimationAction }) => void;
+  private disposed = false;
+
+  constructor(clonedScene: THREE.Object3D, clips: THREE.AnimationClip[], baseWalkScale: number) {
+    this.root = clonedScene;
+    this.mixer = new THREE.AnimationMixer(clonedScene);
+    this.baseWalkScale = baseWalkScale;
+
+    const walkClip =
+      THREE.AnimationClip.findByName(clips, 'move_walk') ??
+      clips.find((c) => c.name.toLowerCase().includes('walk')) ??
+      THREE.AnimationClip.findByName(clips, 'move_idle') ??
+      clips[0] ??
+      null;
+    const hitClip =
+      THREE.AnimationClip.findByName(clips, 'move_hit') ??
+      clips.find((c) => c.name.toLowerCase().includes('hit')) ??
+      null;
+
+    this.walkAction = walkClip ? this.mixer.clipAction(walkClip) : null;
+    this.hitAction = hitClip ? this.mixer.clipAction(hitClip) : null;
+
+    if (this.walkAction) {
+      this.walkAction.setLoop(THREE.LoopRepeat, Infinity);
+      this.walkAction.setEffectiveTimeScale(baseWalkScale);
+      this.walkAction.play();
+    }
+    if (this.hitAction) {
+      this.hitAction.setLoop(THREE.LoopOnce, 1);
+      this.hitAction.clampWhenFinished = false;
+    }
+
+    this.onMixerFinished = (ev) => {
+      if (this.disposed) return;
+      if (this.hitAction && ev.action === this.hitAction && this.walkAction) {
+        this.walkAction.reset().setEffectiveWeight(1).play();
+        this.hitAction.crossFadeTo(this.walkAction, 0.08, false);
+      }
+    };
+    this.mixer.addEventListener('finished', this.onMixerFinished);
+  }
+
+  public playHit(): void {
+    if (this.disposed || !this.hitAction) return;
+    this.hitAction.reset();
+    this.hitAction.setEffectiveTimeScale(1.25);
+    this.hitAction.setEffectiveWeight(1);
+    this.hitAction.play();
+    if (this.walkAction) {
+      this.walkAction.crossFadeTo(this.hitAction, 0.05, false);
+    }
+  }
+
+  public update(dtSec: number, moveRatio: number): void {
+    if (this.disposed) return;
+    if (this.walkAction) {
+      this.walkAction.setEffectiveTimeScale(this.baseWalkScale * Math.max(0, moveRatio));
+    }
+    this.mixer.update(dtSec);
+  }
+
+  public dispose(): void {
+    if (this.disposed) return;
+    this.disposed = true;
+    this.mixer.removeEventListener('finished', this.onMixerFinished);
+    this.mixer.stopAllAction();
+    this.mixer.uncacheRoot(this.root);
+  }
+}
+
+/**
  * Shared GLTF 2.0 (.glb) Voxel Asset Library & VRAM Cache.
  * Enforces G2.1 & G7.1 from contracts/voxel-3d-model/CONTRACT.md:
  * - Forces NearestFilter (zero mipmap blur) on every loaded pixel-palette texture
@@ -160,6 +247,64 @@ export class VoxelAssetLibrary {
     void this.load(bundle.characterUrl);
     void this.load(bundle.projectileUrl);
     void this.load(bundle.fxUrl);
+  }
+
+  public preloadAllEnemies(): void {
+    if (this.disposed) return;
+    for (const cfg of ALL_ENEMY_MODEL_CONFIGS) {
+      void this.load(cfg.url);
+    }
+  }
+
+  private cloneEnemyFromTemplate(enemyId: EnemyTypeId, tpl: CachedGltfTemplate): EnemyGltfController {
+    const cfg = getEnemyModelConfig(enemyId);
+    const cloned = SkeletonUtils.clone(tpl.scene);
+    cloned.scale.setScalar(cfg.scale);
+    cloned.traverse((node) => {
+      if (node instanceof THREE.SkinnedMesh) {
+        node.frustumCulled = false;
+        node.castShadow = true;
+        node.receiveShadow = true;
+      } else if (node instanceof THREE.Mesh) {
+        node.castShadow = true;
+        node.receiveShadow = true;
+      }
+    });
+    return new EnemyGltfController(cloned, tpl.animations, cfg.walkAnimScale);
+  }
+
+  public instantiateEnemySync(enemyId: EnemyTypeId): EnemyGltfController | null {
+    const cfg = getEnemyModelConfig(enemyId);
+    const tpl = this.loaded.get(cfg.url);
+    if (!tpl) {
+      void this.load(cfg.url);
+      return null;
+    }
+    return this.cloneEnemyFromTemplate(enemyId, tpl);
+  }
+
+  public async instantiateEnemy(enemyId: EnemyTypeId): Promise<EnemyGltfController | null> {
+    const cfg = getEnemyModelConfig(enemyId);
+    const tpl = await this.load(cfg.url);
+    if (!tpl || this.disposed) return null;
+    return this.cloneEnemyFromTemplate(enemyId, tpl);
+  }
+
+  public async instantiateMap(mapId: string): Promise<THREE.Object3D | null> {
+    const cfg = getMapModelConfig(mapId);
+    if (!cfg) return null;
+    const tpl = await this.load(cfg.url);
+    if (!tpl || this.disposed) return null;
+
+    const clone = tpl.scene.clone(true);
+    clone.position.y = cfg.deckOffsetY;
+    clone.traverse((node) => {
+      if (node instanceof THREE.Mesh) {
+        node.castShadow = true;
+        node.receiveShadow = true;
+      }
+    });
+    return clone;
   }
 
   public async instantiateCharacter(heroId: string, star: StarLevel): Promise<HeroGltfController | null> {

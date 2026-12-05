@@ -1,0 +1,143 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "map_10",
+    "displayName": "Map 10: Thành Cổ Sấm Sét (Thunder Citadel — Biome 4 Grand Finale)",
+    "category": "prop_environment",
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "markdownPath": "map_10.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized tabletop miniature voxel-ready Tower Defense diorama, crisp cel-shaded 2D orthographic sheet with faceted purple-basalt citadel terraces",
+    "silhouetteSummary": "Grand symmetrical 860x540 (1.59:1) Royal Obsidian-Violet Thunder Citadel diorama with twin mirrored lavender-slate grand causeways merging at the Eastern Grand Gate Plaza crowned by an Arcane Golden Tesla Turbine under a translucent Electric Cyan-White energy dome, featuring 8 max tactical slots and the central glowing golden-violet O7 (Thanh Dien) +15% DMG Sanctum Dais.",
+    "valueGradient": {
+      "lowerBase": "Darkest Deep Indigo Stone (#241C3B) stepped castle foundation plinth with recessed Citadel Slate Iron (#4C4469) electric pipe conduits.",
+      "midBody": "Faceted Royal Obsidian-Violet (#342854) stepped terraces and smooth Weathered Lavender-Slate (#645A85) grand causeways acting as clean low-noise rest zones.",
+      "upperFocal": "Polished Brass-Gold (#D4A017) lightning rods, glowing Sanctum Sigil Gold (#FDE047) O7 (Thanh Dien) central boost dais, radiant Lightning-Gold (#FACC15) Tesla turbine fins, and the luminous Electric Cyan-White (#BAE6FD) crystalline energy dome crowning the Eastern Base."
+    },
+    "areasOfRest": [
+      "Clean matte Deep Indigo Stone (#241C3B) and Royal Obsidian-Violet (#342854) symmetrical inner bastion courtyards",
+      "Smooth unobstructed Weathered Lavender-Slate (#645A85) North and South grand causeway flagstones"
+    ],
+    "detailDensityZones": [
+      "Eastern Grand Gate Plaza at (860,270) crowned by the Arcane Golden Tesla Turbine Sanctuary Spire inside its translucent Electric Cyan-White (#BAE6FD) crystalline energy dome",
+      "Central glowing golden-violet O7 (Thanh Dien) +15% DMG Sanctum Dais at (565,270) radiating #FDE047 lightning sigils",
+      "Twin mirrored Western Storm Portals at (0,100) and (0,440) with brass conductor arches and miniature perimeter gold-capped lightning rods",
+      "Recessed Citadel Slate Iron (#4C4469) electric conduits and glowing #FACC15 power seams lining the stepped castle foundations"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "3_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "top", "side"],
+    "views": {
+      "front": "Orthographic Front Elevation looking North from South edge (Y=540, spanning X=0..860 left-to-right): displays chunky faceted Royal Obsidian-Violet (#342854) and Deep Indigo Stone (#241C3B) stepped cliff terraces laced with recessed Citadel Slate Iron (#4C4469) electric conduit pipes and glowing #FACC15 power seams, perimeter ramparts topped by miniature Polished Brass-Gold (#D4A017) lightning rods with #BAE6FD arc tips, the Western Storm Portal on the far left X=0, the ornate raised golden-violet O7 (Thanh Dien) Sanctum Dais (#FDE047) at X=565, and crowning the far right X=860 the towering Arcane Golden Tesla Turbine (#FACC15 / #D4A017) enclosed inside its tall rounded translucent Electric Cyan-White (#BAE6FD) crystalline energy dome.",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "Orthographic Side Profile looking West at the East end (X=860, spanning Y=0..540 North-to-South): presents a grand bilaterally symmetrical 540-unit citadel cross-section with stepped Deep Indigo (#241C3B) and Royal Obsidian-Violet (#342854) buttresses framing the central Grand Gate Arch at Y=270, recessed foundation electric conduits (#4C4469), twin flanking brass-capped lightning towers at Y=185 and Y=355, and directly crowning Y=270 the unmistakable Arcane Golden Tesla Turbine (#FACC15 / #D4A017) glowing brightly inside its tall translucent Electric Cyan-White (#BAE6FD) energy dome.",
+      "top": "Orthographic Top Plan (Y+) of the exact 860x540 (1.59:1) board (X=0 West left to X=860 East right; Y=0 North top to Y=540 South bottom): charts exact bilateral North-South symmetry across Y=270 with two Weathered Lavender-Slate (#645A85) grand causeways — Canh Trai North Wing (0,100)->(310,100)->(310,205)->(560,205)->(640,270)->(860,270) and Canh Phai South Wing (0,440)->(310,440)->(310,335)->(560,335)->(640,270)->(860,270) — uniting at the Grand Gate Plaza into the circular glowing Golden Tesla Turbine Dome at (860,270); all 8 max build slots align cleanly: standard brass-trimmed pads O1 Trai (185,175), O2 Trai (425,130), O3 Giua (430,270), O4 Phai (185,365), O5 Phai (425,410), O6 Cong (645,185), O8 Cong (645,355), plus the central ornate golden-violet SPECIAL BOOST O7 (Thanh Dien, +15% DMG) at (565,270) radiating #FDE047 lightning sigils, all framed by stepped purple-basalt cliffs and miniature gold-capped lightning rods.",
+      "bottom": null
+    },
+    "asymmetryNotes": "Bilaterally symmetric across Y=270 midline; coordinate lock: West X=0 (left), East X=860 (right), North Y=0 (top in Top Plan / rear in Front Elevation), South Y=540 (bottom in Top Plan / front cliff face in Front Elevation)."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Grand symmetrical citadel deck featuring mirrored North/South grand causeways converging at (640,270) to the Eastern Grand Gate Plaza (860,270) crowned by the Arcane Golden Tesla Turbine inside its translucent Electric Cyan-White (#BAE6FD) energy dome, 7 standard brass-trimmed octagonal build slots at (185,175), (425,130), (430,270), (185,365), (425,410), (645,185), (645,355), and the central golden-violet O7 (Thanh Dien) +15% DMG Sanctum Dais at (565,270) radiating #FDE047 lightning sigils.",
+    "bodyOrOutfit": "Stepped Royal Obsidian-Violet (#342854) fortress ramparts, Weathered Lavender-Slate (#645A85) grand causeways edged with Citadel Slate Iron (#4C4469) curbs and Lightning-Gold (#FACC15) power inlays, twin Western Storm Portals, and perimeter miniature Polished Brass-Gold (#D4A017) lightning rods.",
+    "baseOrFeet": "Faceted Deep Indigo Stone (#241C3B) stepped purple-basalt tabletop diorama cliff plinth fitted with recessed dark-iron electric pipe conduits along the lower foundations and a crisp flat base.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": false,
+      "weaponName": null,
+      "heldHand": null,
+      "poseStyle": null,
+      "weaponSheetRequired": false,
+      "weaponViews": {
+        "front": null,
+        "top": null,
+        "side": null
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": false,
+      "name": null,
+      "views": { "front": null, "top": null, "side": null }
+    },
+    "effect": {
+      "included": false,
+      "name": null,
+      "views": { "front": null, "top": null, "side": null }
+    }
+  },
+  "colorPalette": [
+    {
+      "role": "rest_base",
+      "name": "Deep Indigo Stone",
+      "hex": "#241C3B",
+      "surfaceType": "matte",
+      "usage": "Stepped fortress foundation plinth, shadow masonry, recessed citadel court tiles"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Royal Obsidian-Violet",
+      "hex": "#342854",
+      "surfaceType": "matte",
+      "usage": "Faceted purple-basalt stepped perimeter cliffs, bastion buttresses, upper rampart blocks"
+    },
+    {
+      "role": "rest_highlight",
+      "name": "Weathered Lavender-Slate",
+      "hex": "#645A85",
+      "surfaceType": "matte",
+      "usage": "Symmetrical North and South grand causeways, Grand Gate Plaza paving, standard slot centers"
+    },
+    {
+      "role": "primary",
+      "name": "Citadel Slate Iron",
+      "hex": "#4C4469",
+      "surfaceType": "metal",
+      "usage": "Foundation electric conduit pipes, causeway curbs, standard build-slot rims, gate portcullis frames"
+    },
+    {
+      "role": "metal",
+      "name": "Polished Brass-Gold",
+      "hex": "#D4A017",
+      "surfaceType": "metal",
+      "usage": "Miniature perimeter lightning-rod caps, Tesla turbine housing frame, O7 Sanctum rim, Grand Gate trim"
+    },
+    {
+      "role": "emissive_accent",
+      "name": "Lightning-Gold Coil",
+      "hex": "#FACC15",
+      "surfaceType": "emissive",
+      "usage": "Arcane Golden Tesla Turbine radial fins, causeway power inlays, Storm Portal conductor glow"
+    },
+    {
+      "role": "emissive_core",
+      "name": "Sanctum Sigil Gold",
+      "hex": "#FDE047",
+      "surfaceType": "emissive",
+      "usage": "O7 (Thanh Dien) Special Boost +15% DMG central lightning floor sigils and turbine hub highlight"
+    },
+    {
+      "role": "emissive_core",
+      "name": "Electric Cyan-White Arc",
+      "hex": "#BAE6FD",
+      "surfaceType": "emissive",
+      "usage": "Translucent crystalline energy dome halo over the Grand Gate Sanctuary Spire and crackling lightning-rod tips"
+    }
+  ],
+  "variants": [],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, stylized tabletop miniature diorama cel-shading, voxel-ready faceted purple-basalt planes, zero perspective distortion, pure white #FFFFFF background, dashed orthographic alignment guides",
+    "sheetPlan": [
+      "map_10_3view.jpg (3-view Front Elevation / Top Plan / Side Profile stylized tabletop diorama)"
+    ]
+  }
+}
