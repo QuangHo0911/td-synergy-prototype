@@ -954,11 +954,24 @@ body {
 }
 
 .shop-controls {
-  display: grid;
-  grid-template-columns: auto auto minmax(0, 1fr);
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 6px;
   min-width: 0;
+}
+
+.shop-gold-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 44px;
+  padding: 6px 10px;
+  background: rgba(251, 191, 36, 0.12);
+  border: 1px solid rgba(251, 191, 36, 0.4);
+  font-size: 13px;
+  font-weight: 800;
 }
 
 .shop-odds {
@@ -971,6 +984,7 @@ body {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  margin-left: auto;
 }
 
 .shop-grid {
@@ -1138,7 +1152,18 @@ body {
   .shop-controls {
     display: flex;
     flex-direction: column;
+    align-items: stretch;
     justify-content: space-between;
+  }
+
+  .shop-gold-pill {
+    min-height: 30px;
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+
+  .shop-odds {
+    margin-left: 0;
   }
 
   .shop-grid {

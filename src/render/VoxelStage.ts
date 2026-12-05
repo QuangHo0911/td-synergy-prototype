@@ -1782,7 +1782,8 @@ export class VoxelStage {
         if (this.snapshot.selected?.uid !== payload.heroUid) {
           this.gameState.selectHero(payload.heroUid);
         }
-        this.gameState.placeSelectedHeroOnSlot(hit.slotIndex);
+        const selectAfterPlace = window.innerWidth >= 1024;
+        this.gameState.placeSelectedHeroOnSlot(hit.slotIndex, selectAfterPlace);
       }
     }
     this.clearDragPreview();
@@ -1807,7 +1808,8 @@ export class VoxelStage {
 
     const occupied = this.snapshot.board[slotIndex];
     if (this.snapshot.selected?.kind === 'bench' && !occupied) {
-      this.gameState.placeSelectedHeroOnSlot(slotIndex);
+      const selectAfterPlace = window.innerWidth >= 1024;
+      this.gameState.placeSelectedHeroOnSlot(slotIndex, selectAfterPlace);
     } else if (occupied) {
       this.gameState.selectHero(occupied.uid);
     } else {

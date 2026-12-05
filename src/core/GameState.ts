@@ -247,7 +247,7 @@ export class GameState {
    * Places the currently selected Bench hero onto an empty board slot.
    * Per locked design rules: once placed on the board, a hero CANNOT be moved.
    */
-  public placeSelectedHeroOnSlot(slotIndex: number): boolean {
+  public placeSelectedHeroOnSlot(slotIndex: number, selectAfterPlace = true): boolean {
     if (this.phase === 'VICTORY' || this.phase === 'DEFEAT') return false;
     if (!this.selected || this.selected.kind !== 'bench') return false;
     if (slotIndex < 0 || slotIndex >= this.board.length) return false;
@@ -277,7 +277,7 @@ export class GameState {
       });
     }
 
-    this.selected = { kind: 'board', uid: hero.uid };
+    this.selected = selectAfterPlace ? { kind: 'board', uid: hero.uid } : null;
     this.emitState();
     return true;
   }
