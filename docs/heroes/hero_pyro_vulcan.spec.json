@@ -1,0 +1,131 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "hero_pyro_vulcan",
+    "displayName": "Vulcan — Magma Siege Artillery Master",
+    "category": "character",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "hero_pyro_vulcan.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Neo-Eastern fantasy cel-shaded 2D orthographic sheet, voxel-ready",
+    "silhouetteSummary": "Broad-shouldered, volcanic-fortress 3g master smith (~20% wider silhouette than Ignis) instantly readable in Top-Down (Y+) through massive beveled cast-iron forge pauldrons with glowing magma top vents, a vertical cylindrical magma pressure drum strapped across his back, a bronze-horned half-helm, and the huge octagonal Magma Siege Cannon held cleanly along his right side.",
+    "valueGradient": {
+      "lowerBase": "Darkest steel-toed volcanic basalt boots, coarse black canvas trousers, and a long dark scorched-leather forge apron grounding his heavy stance (Value 12-24%).",
+      "midBody": "Heavy cast-iron furnace-door chestplate with 3 glowing horizontal magma slits beneath a sleeveless rust-crimson heat-resistant leather jinbaori (Value 32-52%).",
+      "upperFocal": "Brightest burnished forged-bronze bull horns, molten magma pauldron vents, glowing vertical backpack furnace window, and white-hot octagonal cannon bore (Value 72-96%)."
+    },
+    "areasOfRest": [
+      "Large flat dark scorched-leather forge apron covering the front thighs",
+      "Dark volcanic basalt trousers and heavy steel-toed boots",
+      "Broad flat cast-iron grey outer faces of both boxy forge pauldrons"
+    ],
+    "detailDensityZones": [
+      "Bronze-horned smith half-helm, square-trimmed beard, and right bronze ear hoop",
+      "3-slit glowing furnace chestplate and top-vented forge pauldrons",
+      "Vertical rear magma pressure tank and braided right-hip hose",
+      "Octagonal Magma Siege Cannon with sculpted iron dragon-jaw muzzle"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Full broad-shouldered A-pose front elevation (Z+): cast-iron smith half-helm with curved bronze bull horns glowing orange at the roots, square-trimmed beard, bronze hoop earring on character's right ear (viewer's left), massive boxy bronze-trimmed cast-iron pauldrons with glowing top vents, heavy furnace-door chestplate with 3 glowing horizontal magma grates, sleeveless rust-crimson leather jinbaori coat, exposed muscular tanned biceps into thick cast-iron heat gauntlets, heavy bronze-buckled leather belt with 2 hip plates over a knee-length dark scorched-leather apron, coarse black trousers and bronze-trimmed steel-toed boots; character's right gauntlet (viewer's left) grips the octagonal Magma Siege Cannon cleanly angled downward-outward beside his right hip and leg without blocking his furnace chestplate or leather apron, while his left gauntlet (viewer's right) hangs open in A-pose.",
+      "back": "Full broad-shouldered A-pose back elevation (Z-): thick spiky ash-grey hair mane with dark red streaks, rear of bronze-trimmed half-helm and massive pauldrons, vertical cylindrical cast-iron magma pressure drum banded in bronze with a glowing vertical magma grate window and a braided metal hose curving down toward character's right hip (viewer's right), rear of rust-crimson jinbaori and dark trousers, Magma Siege Cannon held cleanly along character's right side (viewer's right).",
+      "left": "Character's left profile (X-): massive boxy cast-iron pauldron with glowing top vent, vertical rear magma pressure tank projecting cleanly off the back, muscular left arm in heavy iron gauntlet open in A-pose, dark leather apron side edge, steel-toed heavy boot.",
+      "right": "Character's right profile (X+): right-ear bronze hoop, rear magma pressure drum and metal-mesh hose curving down to right hip, massive octagonal Magma Siege Cannon gripped cleanly by character's right gauntlet angled downward-outward showing sculpted dragon-jaw muzzle, bronze barrel bands, magma fissures, upper side-handle, and rear exhaust valves.",
+      "side": null,
+      "top": "Top-down plan view (Y+): horned cast-iron half-helm with forward-curving bronze bull horns, broad boxy cast-iron pauldrons with glowing magma top vents, cylindrical magma drum centered on his back, and the heavy octagonal Magma Siege Cannon extending cleanly clear outside his right hand.",
+      "bottom": "Bottom-up plan view (Y-): heavy wide steel-toed boot soles, dark trouser cuffs, lower hem of the scorched-leather apron, underside of the rear magma pressure cylinder, and underside of the octagonal Magma Siege Cannon beside character's right side."
+    },
+    "asymmetryNotes": "Character's RIGHT side (viewer's LEFT in Front view): single bronze hoop earring on right ear, short metal-mesh magma conduit hose linking rear tank down to right hip (1-star), and massive octagonal Magma Siege Cannon gripped in right gauntlet cleanly beside right thigh/hip without blocking torso. Character's LEFT side (viewer's RIGHT in Front view): bare left ear, muscular left arm and heavy heat gauntlet open in A-pose (used to brace the cannon's forward side-handle during firing animations)."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Short spiky lion-mane ash-grey hair streaked with dark crimson at the nape, thick brows, neatly squared full beard, weathered square-jawed deep forged-tan face (#A66E50) with glowing deep-orange eyes, single bronze hoop earring in character's right ear, topped with a bronze-trimmed cast-iron smith half-helm (#454246) mounting short forward-curved forged-bronze bull horns (#B87A3D) with glowing magma fissures at their bases.",
+    "bodyOrOutfit": "Heavy cast-iron furnace-door chestplate (#454246) featuring 3 glowing horizontal molten-magma vents (#FF6E14), sleeveless rust-crimson heat-resistant leather jinbaori (#A83424) with bronze stitching, massive beveled boxy cast-iron pauldrons trimmed in bronze with top magma exhaust vents, vertical cylindrical cast-iron rear magma pressure tank with bronze straps, glowing vertical magma grate, and braided hose to right hip, exposed muscular biceps with heavy dark cast-iron bronze-cuffed gauntlets, wide leather belt with massive square bronze buckle, 2 small hip plates, and a long flat dark scorched-leather forge apron (#4D3228/#1F1D1E).",
+    "baseOrFeet": "Heavy straight-leg volcanic basalt canvas trousers (#1F1D1E) tucked into chunky black steel-toed combat boots reinforced with forged bronze trim (#B87A3D).",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Magma Siege Cannon",
+      "heldHand": "right",
+      "poseStyle": "Gripped firmly by the main rear carry handle in character's heavy right gauntlet (viewer's left in Front view), held cleanly angled downward-outward beside his right hip and leg in A-pose so the massive octagonal barrel stays completely clear of his 3-slit furnace chestplate and leather apron; character's left gauntlet hangs open in A-pose (braces the cannon's upper auxiliary handle during combat animations).",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Head-on elevation straight down the octagonal Magma Siege Cannon bore: thick beveled cast-iron octagon (#454246/#1F1D1E) flared into an angular iron dragon-jaw muzzle framing a blinding white-hot to molten-orange interior (#FFEE88 -> #FF6E14), flanked by riveted bronze barrel bands (#B87A3D) and twin short rear steam-exhaust pipes protruding symmetrically on left and right.",
+        "top": "Top-down orthographic plan (muzzle pointing right) showcasing the massive 8-sided cast-iron barrel fissured with glowing magma cracks, two heavy riveted bronze binding bands, an offset auxiliary brace handle along the top spine, flared dragon-jaw muzzle, and twin symmetrical rear exhaust valves.",
+        "side": "Full siege profile (muzzle pointing right) showing the cannon's massive 2/3-body length, angular flared dragon-jaw muzzle, two broad riveted bronze barrel bands, glowing magma cracks along the dark cast-iron flank, top auxiliary support handle, rear side exhaust pipe, and heavy underside trigger grip at the breech."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": true,
+      "name": "Molten Magma Rock Shell (prop_vulcan_magma_shell)",
+      "views": {
+        "front": "Faceted polyhedral volcanic basalt boulder (#1F1D1E) split into 6-8 angular rock plates revealing an incandescent network of white-hot and molten-orange magma fissures (#FFEE88/#FF6E14).",
+        "top": "Heavy faceted magma boulder leading a thick churning trail of molten orange fire, dense grey-black volcanic smoke clouds, and 3-4 blocky tumbling lava droplets.",
+        "side": "Heavy blunt boulder profile aligned with top view, dragging dense fiery smoke and squared molten droplets to telegraph massive slow-moving artillery devastation."
+      }
+    },
+    "effect": {
+      "included": true,
+      "name": "Wide Caldera Blast Crater (vfx_vulcan_caldera_blast)",
+      "views": {
+        "front": "Low, wide volcanic mushroom eruption anchored by jagged black basalt shards and heavy dark-grey smoke, bursting upward into a rounded orange-gold lava dome flinging 6-8 burning angular boulders along parabolic arcs.",
+        "top": "Largest splash footprint in game (splashRadius 80): multi-pointed star-shaped magma ground crater glowing white-hot at the core into crimson-orange fissures, ringed by blasted angular dark basalt chunks and rolling dark volcanic smoke.",
+        "side": "Matching broad volcanic mushroom eruption profile with heavy grounded rock-and-smoke ring and high-arcing burning stone debris."
+      }
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Volcanic Basalt", "hex": "#1F1D1E", "surfaceType": "matte", "usage": "Canvas trousers, heavy boots, dark apron base, volcanic shell rock" },
+    { "role": "rest_mid", "name": "Cast Iron Grey", "hex": "#454246", "surfaceType": "metal", "usage": "Octagonal cannon body, massive forge pauldrons, furnace chestplate, half-helm" },
+    { "role": "rest_highlight", "name": "Scorched Leather", "hex": "#4D3228", "surfaceType": "matte", "usage": "Heat-resistant forge apron, heavy waist belt, gauntlet lining" },
+    { "role": "primary", "name": "Rust Crimson", "hex": "#A83424", "surfaceType": "matte", "usage": "Sleeveless leather jinbaori coat, outer blast flames" },
+    { "role": "metal", "name": "Forged Bronze", "hex": "#B87A3D", "surfaceType": "metal", "usage": "Bull horns, riveted cannon bands, belt buckle, pauldron and boot trim" },
+    { "role": "skin", "name": "Deep Forged Tan", "hex": "#A66E50", "surfaceType": "matte", "usage": "Weathered face, muscular exposed biceps" },
+    { "role": "emissive_accent", "name": "Molten Magma", "hex": "#FF6E14", "surfaceType": "emissive", "usage": "Chest furnace slits, pauldron vents, rear tank window, cannon and shell fissures" },
+    { "role": "emissive_core", "name": "White-Hot Core", "hex": "#FFEE88", "surfaceType": "emissive", "usage": "Cannon bore core, magma shell core, caldera crater center" }
+  ],
+  "variants": [
+    {
+      "tierId": "1star",
+      "title": "Base Magma Artillery",
+      "visualEscalationSummary": "Massive 3g smith baseline with bronze-horned half-helm, single-tier boxy forge pauldrons, single vertical rear magma drum, scorched-leather apron, and 1-star weapon: Magma Siege Cannon (2 bronze bands, dragon-jaw muzzle, twin rear exhausts)."
+    },
+    {
+      "tierId": "2star",
+      "title": "Siege Forge War-Artillery",
+      "visualEscalationSummary": "Widens silhouette ~18% with a reinforced horned siege helmet adding tempered gunmetal cheek guards (#35333A) and a burnished bronze forehead crest (#C9893C), massive 2-tier layered pauldrons topped with twin glowing exhaust chimneys (#FF841F), twin-chamber parallel rear magma pressure tanks with braided bronze pipes to both hips, bronze-trimmed battle coat and leather apron, spiked-knuckle iron gauntlets, forged knee plates, and 2-star weapon: Heavy Siege Magma Cannon (longer thicker octagonal barrel with 3 riveted bronze bands, upper heat shield above grip, dual twin-exhaust pressure valves, sharper sculpted iron-bronze dragon muzzle)."
+    },
+    {
+      "tierId": "3star",
+      "title": "Volcanic War-Sovereign",
+      "visualEscalationSummary": "Cataclysmic apex tier clad in abyssal obsidian armor (#161417) laced head-to-toe with luminous incandescent magma armor fissures (#FF7A1A -> #FFF6B8) and white-hot gilded sovereign-gold edges (#E5AE3C), magma-cracked bronze bull horns blazing with living fire vents, towering gilded 2-tier pauldrons radiating golden-orange heat halos, a massive triple-core back furnace reactor, gilded-trimmed apron with glowing edge seams, and 3-star weapon: Cataclysmic Magma Core Siege Cannon (obsidian octagonal barrel laced with molten veins, 3 white-hot-edged sovereign gold bands, gilded heat shield, twin glowing exhaust banks, and miniature solar-magma reactor core blazing inside its obsidian-gold dragon muzzle)."
+    }
+  ],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, flat 2D cel-shading, zero perspective distortion, pure white #FFFFFF background, dashed technical alignment guides",
+    "sheetPlan": [
+      "weapon_3view.jpg (1-star 3-view Front/Top/Side standalone Magma Siege Cannon — generate FIRST)",
+      "character_6view.jpg (1-star 6-view Front/Left/Back/Right/Top/Bottom armed Vulcan holding Magma Siege Cannon in right gauntlet)",
+      "weapon_2star_3view.jpg (2-star 3-view Front/Top/Side standalone Heavy Siege Magma Cannon — generate FIRST)",
+      "character_2star_6view.jpg (2-star 6-view Front/Left/Back/Right/Top/Bottom armed 2-star Vulcan holding 2-star cannon in right gauntlet)",
+      "weapon_3star_3view.jpg (3-star 3-view Front/Top/Side standalone Cataclysmic Magma Core Siege Cannon — generate FIRST)",
+      "character_3star_6view.jpg (3-star 6-view Front/Left/Back/Right/Top/Bottom armed 3-star Vulcan holding 3-star cannon in right gauntlet)",
+      "projectile_3view.jpg (existing 1-star 3-view Molten Magma Rock Shell)",
+      "effect_3view.jpg (existing 1-star 3-view Wide Caldera Blast Crater)",
+      "projectile_2star_3view.jpg (existing 2-star 3-view Iron-Caged Molten Mortar Shell)",
+      "effect_2star_3view.jpg (existing 2-star 3-view Dual-Ring Caldera Eruption)",
+      "projectile_3star_3view.jpg (existing 3-star 3-view Apex Cataclysmic Magma Core Meteor)",
+      "effect_3star_3view.jpg (existing 3-star 3-view Grand Volcanic Super-Caldera Cataclysm)"
+    ]
+  }
+}

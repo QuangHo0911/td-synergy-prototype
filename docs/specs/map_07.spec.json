@@ -1,0 +1,136 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "map_07",
+    "displayName": "Map 7: Lò Rèn Chật Hẹp (Cramped Magma Foundry — Biome 3)",
+    "category": "prop_environment",
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "markdownPath": "map_07.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized tabletop miniature voxel-ready Tower Defense diorama, crisp cel-shaded 2D orthographic sheet with blocky stepped basalt planes",
+    "silhouetteSummary": "Compact 860x540 (1.59:1) stepped charcoal-basalt foundry slab enclosed by steep industrial quarry walls, bisected by a tight diagonal Z-switchback mine track from an upper-left spawn bulkhead to a heavy iron-ribbed blast-furnace Base archway at lower-right, with 5 tight central build slots and glowing outer lava trenches.",
+    "valueGradient": {
+      "lowerBase": "Darkest Basalt Charcoal (#2E2628) stepped cliff skirt and vertical rock strata grounding the diorama slab.",
+      "midBody": "Matte Dark Iron-Red Stone (#472320) foundry deck and clean Ash-Slate Road (#6B5850) Z-switchback path acting as calm visual rest zones.",
+      "upperFocal": "Crisp Forged-Iron (#78716C) octagonal build-slot rings, glowing Molten Lava (#F97316) perimeter drainage trenches, and Ember Core (#FDE047) firebox highlights on the Eastern Blast-Furnace Base Archway."
+    },
+    "areasOfRest": [
+      "Flat matte Dark Iron-Red Stone (#472320) outer quarry terraces in the South-West and North-East corners",
+      "Smooth unobstructed Ash-Slate Road (#6B5850) surface along the Z-switchback enemy track"
+    ],
+    "detailDensityZones": [
+      "Upper-left bolted iron mine-portal spawn bulkhead at (0,145)",
+      "Central diagonal Z-switchback corridor with iron minecart rails, stone smelter grates, and 5 tight octagonal build slots",
+      "Lower-right heavy iron-ribbed Blast-Furnace Base Archway at (860,390) with glowing ember hearth",
+      "Outer rim glowing lava drainage trenches and miniature wooden inspection ladders along stepped basalt cliffs"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "3_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "top", "side"],
+    "views": {
+      "front": "Orthographic Front Elevation looking North from South edge (Y=540, spanning X=0..860 left-to-right): displays chunky stepped Basalt Charcoal (#2E2628) and Dark Iron-Red Stone (#472320) cliff base, glowing orange-gold lava drainage sluices (#F97316 / #FDE047) along the outer rim, miniature Warm Timber Oak (#9C6B3B) inspection ladders propped against rock tiers, upper-left mine portal frame at X=0 on the far left, 5 low-profile octagonal iron build pedestals across the central deck, and the heavy iron-ribbed Blast-Furnace Base Archway at X=860 on the far right.",
+      "back": null,
+      "left": null,
+      "right": null,
+      "side": "Orthographic Side Profile looking West at the East end (X=860, spanning Y=0..540 North-to-South): shows the 540-unit stepped basalt slab depth, the prominent iron-ribbed Blast-Furnace Base Archway centered at Y=390 with glowing ember firebox grate (#F97316 / #FDE047) and short stone flue chimneys, recessed outer lava drainage spout, stepped northern quarry wall profile toward Y=145, and wooden inspection ladder mounted on the cliff steps.",
+      "top": "Orthographic Top Plan (Y+) of the exact 860x540 (1.59:1) board (X=0 West left to X=860 East right; Y=0 North top to Y=540 South bottom): maps the single Z-switchback Ash-Slate Road (#6B5850) lined with iron minecart rails and smelter grates along (0,145) -> (560,145) -> (300,390) -> (860,390), flanked by 5 standard octagonal Forged-Iron (#78716C) build slots with zero boost slots at O1 (245,220), O2 (430,220), O3 (385,315), O4 (545,315), and O5 (700,315), framed by steep stepped charcoal-basalt quarry walls and glowing outer lava drainage trenches (#F97316 / #FDE047).",
+      "bottom": null
+    },
+    "asymmetryNotes": "Board coordinate lock: West X=0 (left), East X=860 (right), North Y=0 (top in Top Plan / rear in Front Elevation), South Y=540 (bottom in Top Plan / front cliff face in Front Elevation)."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Playable upper foundry deck featuring the single Z-switchback track (0,145)->(560,145)->(300,390)->(860,390), 5 standard octagonal Forged-Iron build slots at (245,220), (430,220), (385,315), (545,315), and (700,315), upper-left iron mine spawn gate, and lower-right iron-ribbed Blast-Furnace Base Archway.",
+    "bodyOrOutfit": "Mid-tier stepped Dark Iron-Red Stone (#472320) quarry terraces, Ash-Slate Road (#6B5850) paved with recessed iron minecart rails and slotted smelter grates, Warm Timber Oak (#9C6B3B) inspection ladders, and recessed outer Molten Lava (#F97316) drainage trenches.",
+    "baseOrFeet": "Thick rectangular stepped Basalt Charcoal (#2E2628) tabletop diorama plinth with blocky chamfered volcanic cliff faces, riveted iron wall rings, and clean flat bottom rim.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": false,
+      "weaponName": null,
+      "heldHand": null,
+      "poseStyle": null,
+      "weaponSheetRequired": false,
+      "weaponViews": {
+        "front": null,
+        "top": null,
+        "side": null
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": false,
+      "name": null,
+      "views": { "front": null, "top": null, "side": null }
+    },
+    "effect": {
+      "included": false,
+      "name": null,
+      "views": { "front": null, "top": null, "side": null }
+    }
+  },
+  "colorPalette": [
+    {
+      "role": "rest_base",
+      "name": "Basalt Charcoal",
+      "hex": "#2E2628",
+      "surfaceType": "matte",
+      "usage": "Outer stepped cliff plinth, steep mine quarry walls, recessed rock shadows"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Dark Iron-Red Stone",
+      "hex": "#472320",
+      "surfaceType": "matte",
+      "usage": "Main foundry plateau ground slabs and lower masonry ledges"
+    },
+    {
+      "role": "rest_highlight",
+      "name": "Ash-Slate Road",
+      "hex": "#6B5850",
+      "surfaceType": "matte",
+      "usage": "Clean Z-switchback enemy road surface and octagonal build-slot inner pads"
+    },
+    {
+      "role": "metal",
+      "name": "Forged Iron",
+      "hex": "#78716C",
+      "surfaceType": "metal",
+      "usage": "Minecart rails, smelter grates, 5 standard build-slot rims, Base blast-furnace archway ribs"
+    },
+    {
+      "role": "secondary",
+      "name": "Warm Timber Oak",
+      "hex": "#9C6B3B",
+      "surfaceType": "matte",
+      "usage": "Miniature wooden inspection ladders, mine portal bracing timbers, rail sleepers"
+    },
+    {
+      "role": "emissive_accent",
+      "name": "Molten Lava Glow",
+      "hex": "#F97316",
+      "surfaceType": "emissive",
+      "usage": "Outer rim lava drainage trenches, smelter grate under-glow, spawn portal warning slits"
+    },
+    {
+      "role": "emissive_core",
+      "name": "Ember Core",
+      "hex": "#FDE047",
+      "surfaceType": "emissive",
+      "usage": "Molten trench hot streaks and Base blast-furnace central firebox core"
+    }
+  ],
+  "variants": [],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, stylized tabletop miniature diorama cel-shading, voxel-ready blocky stepped basalt planes, zero perspective distortion, pure white #FFFFFF background, dashed orthographic alignment guides",
+    "sheetPlan": [
+      "map_07_3view.jpg (3-view Front Elevation / Top Plan / Side Profile stylized tabletop diorama)"
+    ]
+  }
+}

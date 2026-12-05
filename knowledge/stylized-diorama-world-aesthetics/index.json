@@ -1,0 +1,1648 @@
+[
+  {
+    "id": "chunky-silhouette-biomes-and-landmark-composition",
+    "path": "chunky-silhouette-biomes-and-landmark-composition.md",
+    "sha256": "4a6061b26948df012d4f6e799ccbdf2fd8b637ba3184a5db325e8011c65819e2",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "3d-game-graphics",
+    "trust_tier": "draft",
+    "when": [
+      "Designing multi-biome island dioramas, focal landmarks, terrain elevation steps, and instanced foliage clusters",
+      "Balancing dynamic accent lighting without collapsing framerate across dense stylized props"
+    ],
+    "description": "Spatial landmark hierarchy, warm-vs-cool light massing across connected biomes, exaggerated silhouettes for overhead readability, and InstancedMesh draw-call batching for dense stylized trees and rocks.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "stylized-silhouette-value-hierarchy-and-instancing"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "lighting-readability-and-color-temperature-zoning"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "excessive-dynamic-lights-failure"
+      },
+      {
+        "link_type": "about",
+        "target_id": "chunky-multi-biome-composition"
+      },
+      {
+        "link_type": "about",
+        "target_id": "stylized-diorama-lighting-ao"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "baked-and-screenspace-ao-layering",
+    "path": "claims/baked-and-screenspace-ao-layering.md",
+    "sha256": "b125a2e47712dd6885857e3ad86d01150139dc1ba0f87289a3f9e48665c485b1",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "raw-githubusercontent-com-google-filament-main-docs-filament"
+      },
+      {
+        "link_type": "about",
+        "target_id": "stylized-diorama-lighting-ao"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "diorama-lighting-ao-and-color-grading"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "excessive-dynamic-lights-failure",
+    "path": "claims/excessive-dynamic-lights-failure.md",
+    "sha256": "00bd21882ab0821c04866c82243c886cbc003e41f2e86c04b30dbd07b3ca355f",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "book-leveldesignbook-com-process-env-art-lighting"
+      },
+      {
+        "link_type": "about",
+        "target_id": "stylized-diorama-lighting-ao"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "chunky-silhouette-biomes-and-landmark-composition"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "far-plane-zfighting-and-postprocess-aa-failure",
+    "path": "claims/far-plane-zfighting-and-postprocess-aa-failure.md",
+    "sha256": "04d426a423c31e49e2cfc924aecc42a0580019de83f2bcb23c7d78af0507cc14",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "discoverthreejs-com-tips-and-tricks"
+      },
+      {
+        "link_type": "about",
+        "target_id": "telephoto-tilt-shift-framing"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "isometric-camera-tilt-shift-and-mobile-60fps-budget"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "lighting-readability-and-color-temperature-zoning",
+    "path": "claims/lighting-readability-and-color-temperature-zoning.md",
+    "sha256": "5fab1ed2ec374418b29b039024c941f3ca45c6aed40aafb0969e42e3106326fc",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "book-leveldesignbook-com-process-env-art-lighting"
+      },
+      {
+        "link_type": "about",
+        "target_id": "chunky-multi-biome-composition"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "chunky-silhouette-biomes-and-landmark-composition"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "realtime-gtao-vs-baked-ao-contradiction",
+    "path": "claims/realtime-gtao-vs-baked-ao-contradiction.md",
+    "sha256": "061a31c2ccdc6117cc4614eb53a3fc86e9fc4dec7e76592e6f78575c579587e5",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-gtaopass-html"
+      },
+      {
+        "link_type": "contradicts",
+        "target_id": "threejs-ao-and-selective-emissive-bloom"
+      },
+      {
+        "link_type": "about",
+        "target_id": "stylized-diorama-lighting-ao"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "diorama-lighting-ao-and-color-grading"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "shadow-acne-and-radius-banding-failure",
+    "path": "claims/shadow-acne-and-radius-banding-failure.md",
+    "sha256": "0caf97731822deb652200457e66b1fdd9bd81ceaa101685fde5df38fb18e1f1e",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-lightshadow-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "discoverthreejs-com-tips-and-tricks"
+      },
+      {
+        "link_type": "about",
+        "target_id": "stylized-diorama-lighting-ao"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "diorama-lighting-ao-and-color-grading"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "stylized-silhouette-value-hierarchy-and-instancing",
+    "path": "claims/stylized-silhouette-value-hierarchy-and-instancing.md",
+    "sha256": "912cbc382fd6b62c633cfc74a45951f7c1b2c01eae5e185d39e1e2e80c382c23",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "book-leveldesignbook-com-process-blockout-composition"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-instancedmesh-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "webgl2fundamentals-org-webgl-lessons-webgl-instanced-drawing"
+      },
+      {
+        "link_type": "about",
+        "target_id": "chunky-multi-biome-composition"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "chunky-silhouette-biomes-and-landmark-composition"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "synergy-td-current-renderer-gap-audit",
+    "path": "claims/synergy-td-current-renderer-gap-audit.md",
+    "sha256": "933efe2eba8e38ef05884da2856e0a3d2e835834c1790eadcd8c78446659fae7",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-diorama-aesthetics-261205-sources-local-2"
+      },
+      {
+        "link_type": "about",
+        "target_id": "stylized-diorama-lighting-ao"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "synergy-td-threejs-187-postprocessing-baseline",
+    "path": "claims/synergy-td-threejs-187-postprocessing-baseline.md",
+    "sha256": "78ea4755c8aca66e38b18ea32f52884746979c58ec22f7686919df8460d9d957",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-diorama-aesthetics-261205-sources-local"
+      },
+      {
+        "link_type": "about",
+        "target_id": "selective-emissive-bloom"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-diorama-aesthetics-261205-sources-local-3"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-agx-tonemapping-and-srgb-color",
+    "path": "claims/threejs-agx-tonemapping-and-srgb-color.md",
+    "sha256": "627e8821a0be66ae1c8919fe5dd97be340d84e640d7d6973f9879ed0daa931cb",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-webglrenderer-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-khronos-org-news-press-khronos-pbr-neutral-tone-mapper"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-outputpass-html"
+      },
+      {
+        "link_type": "about",
+        "target_id": "selective-emissive-bloom"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "diorama-lighting-ao-and-color-grading"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "threejs-ao-and-selective-emissive-bloom",
+    "path": "claims/threejs-ao-and-selective-emissive-bloom.md",
+    "sha256": "db8a2c832e808fa71fec1d3105c5db30904f672bd9ee047eef3e71083ce50bc0",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "learnopengl-com-advanced-lighting-ssao"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "learnopengl-com-advanced-lighting-bloom"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-unrealbloompass-html"
+      },
+      {
+        "link_type": "about",
+        "target_id": "selective-emissive-bloom"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "diorama-lighting-ao-and-color-grading"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      },
+      {
+        "link_type": "contradicts",
+        "source_id": "realtime-gtao-vs-baked-ao-contradiction"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "threejs-hemisphere-and-soft-shadow-rig",
+    "path": "claims/threejs-hemisphere-and-soft-shadow-rig.md",
+    "sha256": "53c9591462fa01ac3a053d7d7ee2986550baa065d8412dd2f72d0ae25f6135cc",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "discoverthreejs-com-book-first-steps-ambient-lighting"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-pmremgenerator-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "raw-githubusercontent-com-google-filament-main-docs-filament"
+      },
+      {
+        "link_type": "about",
+        "target_id": "stylized-diorama-lighting-ao"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "diorama-lighting-ao-and-color-grading"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "tilt-shift-dof-and-postprocess-pass-overhead",
+    "path": "claims/tilt-shift-dof-and-postprocess-pass-overhead.md",
+    "sha256": "6879699cbf6e6cb3ce3da793af4e3dc10ed95b4cc9f47c633ccf20cc34cdb93f",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "threejs-org-docs-pages-bokehpass-html"
+      },
+      {
+        "link_type": "about",
+        "target_id": "telephoto-tilt-shift-framing"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "isometric-camera-tilt-shift-and-mobile-60fps-budget"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "water-depth-sorting-and-transparency-failure",
+    "path": "claims/water-depth-sorting-and-transparency-failure.md",
+    "sha256": "6a2eb503e29aff69c8eed79a5072d9be39335019bbfb8759150a74ba4027d9ac",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "catlikecoding-com-unity-tutorials-flow-looking-through-water"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "discoverthreejs-com-tips-and-tricks"
+      },
+      {
+        "link_type": "about",
+        "target_id": "depth-faded-stylized-water"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "stylized-water-shoreline-and-waterfall-shaders"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "webgl2-depth-faded-water-and-shore-foam",
+    "path": "claims/webgl2-depth-faded-water-and-shore-foam.md",
+    "sha256": "2ddf4323e780aab8f2a30c63c4b3d2ab6e365a975e347bef1792503053b811e4",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "roystan-net-articles-toon-water-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "catlikecoding-com-unity-tutorials-flow-looking-through-water"
+      },
+      {
+        "link_type": "about",
+        "target_id": "depth-faded-stylized-water"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "stylized-water-shoreline-and-waterfall-shaders"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "webgl2-draw-call-batching-and-mobile-bandwidth",
+    "path": "claims/webgl2-draw-call-batching-and-mobile-bandwidth.md",
+    "sha256": "e4c6f0055bb3907d297a74f84a956b61d02069d4c04021072a7974885e1a99be",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-api-webgl-api-webgl"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "discoverthreejs-com-tips-and-tricks"
+      },
+      {
+        "link_type": "about",
+        "target_id": "telephoto-tilt-shift-framing"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "isometric-camera-tilt-shift-and-mobile-60fps-budget"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "diorama-lighting-ao-and-color-grading",
+    "path": "diorama-lighting-ao-and-color-grading.md",
+    "sha256": "d11930e52cfcc18df7a3fddd41709a8834aed1d3d42bc6502308e1dd0fe0265e",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "3d-game-graphics",
+    "trust_tier": "draft",
+    "when": [
+      "Configuring Three.js WebGL2 lighting, shadow maps, tone mapping, AO, and bloom for a stylized miniature island or arena look",
+      "Diagnosing muddy ACES greens/cyans, shadow acne/banding, or excessive screen-space AO GPU cost"
+    ],
+    "description": "Warm-sun and cool-sky Hemisphere/PMREM lighting rigs, soft shadow frustum tuning, tiered baked vs GTAO contact occlusion, AgX/Neutral tone mapping, and selective HDR bloom for stylized miniature 3D dioramas.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "threejs-agx-tonemapping-and-srgb-color"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-hemisphere-and-soft-shadow-rig"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-ao-and-selective-emissive-bloom"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "baked-and-screenspace-ao-layering"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "realtime-gtao-vs-baked-ao-contradiction"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "shadow-acne-and-radius-banding-failure"
+      },
+      {
+        "link_type": "about",
+        "target_id": "stylized-diorama-lighting-ao"
+      },
+      {
+        "link_type": "about",
+        "target_id": "selective-emissive-bloom"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      }
+    ],
+    "source_count": 5,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "chunky-multi-biome-composition",
+    "path": "entities/chunky-multi-biome-composition.md",
+    "sha256": "843f8d95ddc3fd1026dda1ae4f39de5f8d285549cae6841293abf8e5ab555951",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "visual-pillar",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "chunky-silhouette-biomes-and-landmark-composition"
+      },
+      {
+        "link_type": "about",
+        "source_id": "isometric-camera-tilt-shift-and-mobile-60fps-budget"
+      },
+      {
+        "link_type": "about",
+        "source_id": "lighting-readability-and-color-temperature-zoning"
+      },
+      {
+        "link_type": "about",
+        "source_id": "stylized-silhouette-value-hierarchy-and-instancing"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 5
+  },
+  {
+    "id": "depth-faded-stylized-water",
+    "path": "entities/depth-faded-stylized-water.md",
+    "sha256": "6bcfc1e6e430836a5899a1f1e34263b74d1f63d19a1a9e732fef98cebf8ebc6a",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "visual-pillar",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "stylized-water-shoreline-and-waterfall-shaders"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      },
+      {
+        "link_type": "about",
+        "source_id": "water-depth-sorting-and-transparency-failure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "webgl2-depth-faded-water-and-shore-foam"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 4
+  },
+  {
+    "id": "selective-emissive-bloom",
+    "path": "entities/selective-emissive-bloom.md",
+    "sha256": "49f3e0f9693177e31b8baeb2c89072af889730388774871023620fcc33836373",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "visual-pillar",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "diorama-lighting-ao-and-color-grading"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-threejs-187-postprocessing-baseline"
+      },
+      {
+        "link_type": "about",
+        "source_id": "threejs-agx-tonemapping-and-srgb-color"
+      },
+      {
+        "link_type": "about",
+        "source_id": "threejs-ao-and-selective-emissive-bloom"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 5
+  },
+  {
+    "id": "stylized-diorama-lighting-ao",
+    "path": "entities/stylized-diorama-lighting-ao.md",
+    "sha256": "ad36988b794de94529e2d1925c96f17119eff5429e61bed26cc07516564767e4",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "visual-pillar",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "baked-and-screenspace-ao-layering"
+      },
+      {
+        "link_type": "about",
+        "source_id": "chunky-silhouette-biomes-and-landmark-composition"
+      },
+      {
+        "link_type": "about",
+        "source_id": "diorama-lighting-ao-and-color-grading"
+      },
+      {
+        "link_type": "about",
+        "source_id": "excessive-dynamic-lights-failure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "realtime-gtao-vs-baked-ao-contradiction"
+      },
+      {
+        "link_type": "about",
+        "source_id": "shadow-acne-and-radius-banding-failure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-current-renderer-gap-audit"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      },
+      {
+        "link_type": "about",
+        "source_id": "threejs-hemisphere-and-soft-shadow-rig"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 9
+  },
+  {
+    "id": "telephoto-tilt-shift-framing",
+    "path": "entities/telephoto-tilt-shift-framing.md",
+    "sha256": "4b319f47fcb0934886475e22e1a8b9cc7b72e901166af7a6c0804351d58110d0",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "visual-pillar",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "far-plane-zfighting-and-postprocess-aa-failure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "isometric-camera-tilt-shift-and-mobile-60fps-budget"
+      },
+      {
+        "link_type": "about",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      },
+      {
+        "link_type": "about",
+        "source_id": "tilt-shift-dof-and-postprocess-pass-overhead"
+      },
+      {
+        "link_type": "about",
+        "source_id": "webgl2-draw-call-batching-and-mobile-bandwidth"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 5
+  },
+  {
+    "id": "isometric-camera-tilt-shift-and-mobile-60fps-budget",
+    "path": "isometric-camera-tilt-shift-and-mobile-60fps-budget.md",
+    "sha256": "eb5cde410f140643fcc1c8d5d6c3b6e6ba0d63daa6a6d3099acc42bc9f9ec0ad",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "3d-game-graphics",
+    "trust_tier": "draft",
+    "when": [
+      "Configuring miniature isometric camera projection, tilt-shift DoF passes, or mobile/desktop 60 FPS performance tiers in WebGL2",
+      "Preventing far-plane z-fighting, mobile thermal throttling from uncapped DPR, or costly FXAA/SMAA fallback drops"
+    ],
+    "description": "Miniature telephoto camera framing, BokehPass tilt-shift trade-offs, hardware MSAA vs post-process AA, WebGL2 draw-call batching, DPR capping, and tiled-GPU bandwidth guardrails.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "tilt-shift-dof-and-postprocess-pass-overhead"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "webgl2-draw-call-batching-and-mobile-bandwidth"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "far-plane-zfighting-and-postprocess-aa-failure"
+      },
+      {
+        "link_type": "about",
+        "target_id": "telephoto-tilt-shift-framing"
+      },
+      {
+        "link_type": "about",
+        "target_id": "chunky-multi-biome-composition"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "book-leveldesignbook-com-process-blockout-composition",
+    "path": "sources/book-leveldesignbook-com-process-blockout-composition.md",
+    "sha256": "117d922b7b3da2718ca38981b7864312434b35ea6ec812ad484c73861fa9937e",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "stylized-silhouette-value-hierarchy-and-instancing"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "book-leveldesignbook-com-process-env-art-lighting",
+    "path": "sources/book-leveldesignbook-com-process-env-art-lighting.md",
+    "sha256": "aee17792105f6863bec1e15e6a105ce8fcf74f951dc8ab9d24ff4ac54c2831a7",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "excessive-dynamic-lights-failure"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "lighting-readability-and-color-temperature-zoning"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "catlikecoding-com-unity-tutorials-flow-looking-through-water",
+    "path": "sources/catlikecoding-com-unity-tutorials-flow-looking-through-water.md",
+    "sha256": "8c8d166ed350e6d911194a3878b6a72265783f9b0033fa729805d6de8ba4d5d4",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "water-depth-sorting-and-transparency-failure"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "webgl2-depth-faded-water-and-shore-foam"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-api-webgl-api-webgl",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-api-webgl-api-webgl.md",
+    "sha256": "6ed1dc10a1c7b8719993508c6062e1a1830135c917266664b39b387bfa94c88f",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "webgl2-draw-call-batching-and-mobile-bandwidth"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "discoverthreejs-com-book-first-steps-ambient-lighting",
+    "path": "sources/discoverthreejs-com-book-first-steps-ambient-lighting.md",
+    "sha256": "8b208aff9c29f117399bed0c1114cf448d6f41265f4591284cea0d1d3acb1a86",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-hemisphere-and-soft-shadow-rig"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "discoverthreejs-com-tips-and-tricks",
+    "path": "sources/discoverthreejs-com-tips-and-tricks.md",
+    "sha256": "2f73acf14d2b388f67e555fdb2b4d1bd71cec32515762768e4fb43bdf1f286fe",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "far-plane-zfighting-and-postprocess-aa-failure"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "shadow-acne-and-radius-banding-failure"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "water-depth-sorting-and-transparency-failure"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "webgl2-draw-call-batching-and-mobile-bandwidth"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "learnopengl-com-advanced-lighting-bloom",
+    "path": "sources/learnopengl-com-advanced-lighting-bloom.md",
+    "sha256": "81c938b6eabf9ce1266dfcb1e1a4337429f0bd71b4d92a6f804fe809b9468494",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-ao-and-selective-emissive-bloom"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "learnopengl-com-advanced-lighting-ssao",
+    "path": "sources/learnopengl-com-advanced-lighting-ssao.md",
+    "sha256": "825956c24c15dddd73ed1783fcdaac3c624a684ac0f27a5f1fc8f72b0c1858bb",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-ao-and-selective-emissive-bloom"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "local-evidence-diorama-aesthetics-261205-sources-local-2",
+    "path": "sources/local-evidence-diorama-aesthetics-261205-sources-local-2.md",
+    "sha256": "4f624559e507f7e3b933df8b83c26923accda114f0fd547f593b4707077f7c95",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "synergy-td-current-renderer-gap-audit"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "local-evidence-diorama-aesthetics-261205-sources-local-3",
+    "path": "sources/local-evidence-diorama-aesthetics-261205-sources-local-3.md",
+    "sha256": "5fba5eee93df3e6db510f93dddfcdaf31db20b0ec3b9e48d1ad63c2b498828b3",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "synergy-td-threejs-187-postprocessing-baseline"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "local-evidence-diorama-aesthetics-261205-sources-local",
+    "path": "sources/local-evidence-diorama-aesthetics-261205-sources-local.md",
+    "sha256": "be0b284829ceb695312dcac4ac6ba133f39d7f8c31d80c2dd2716e48cf52e072",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "synergy-td-threejs-187-postprocessing-baseline"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "raw-githubusercontent-com-google-filament-main-docs-filament",
+    "path": "sources/raw-githubusercontent-com-google-filament-main-docs-filament.md",
+    "sha256": "56dba943cb37cc78383ed2f1bc7810a5268edcbb7c5f4a6861c364c17dc9fd07",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "baked-and-screenspace-ao-layering"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-hemisphere-and-soft-shadow-rig"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "roystan-net-articles-toon-water-html",
+    "path": "sources/roystan-net-articles-toon-water-html.md",
+    "sha256": "de5098965a5dfef3545c7b1a4769df19c9cc81f3f121eb2a9f8a5984b965796e",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "webgl2-depth-faded-water-and-shore-foam"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-bokehpass-html",
+    "path": "sources/threejs-org-docs-pages-bokehpass-html.md",
+    "sha256": "8a90cd60e5c4ce6db9a3a2ead11738956d005969a825d068dc4dbcf78aaaeaa4",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "tilt-shift-dof-and-postprocess-pass-overhead"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-gtaopass-html",
+    "path": "sources/threejs-org-docs-pages-gtaopass-html.md",
+    "sha256": "f3ddc955e56a3da3eca218ed27f95367428997a77a0cf70cb7d9a1bacfe18bcb",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "realtime-gtao-vs-baked-ao-contradiction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-instancedmesh-html",
+    "path": "sources/threejs-org-docs-pages-instancedmesh-html.md",
+    "sha256": "fc3dbd3508e3012218d3e92c35157f89adb90712b2e5f2da61e67464cf44ae8f",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "stylized-silhouette-value-hierarchy-and-instancing"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-lightshadow-html",
+    "path": "sources/threejs-org-docs-pages-lightshadow-html.md",
+    "sha256": "8b440b4d6f63e0ec35ea3e65f088815fefc4c144dcad4d1555dc88463d01a099",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "shadow-acne-and-radius-banding-failure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-outputpass-html",
+    "path": "sources/threejs-org-docs-pages-outputpass-html.md",
+    "sha256": "e44df72d44240cb99d72a444fa8639e1b022b30b55985ba23c34c77c35e1b4bd",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-agx-tonemapping-and-srgb-color"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-pmremgenerator-html",
+    "path": "sources/threejs-org-docs-pages-pmremgenerator-html.md",
+    "sha256": "0ad07d75fd770c80fc51c70d7101238cfab19e80163c10f2227604890011989a",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-hemisphere-and-soft-shadow-rig"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-unrealbloompass-html",
+    "path": "sources/threejs-org-docs-pages-unrealbloompass-html.md",
+    "sha256": "0ae4f956d79167c69aa8e65c1271fa04287dffbb2e543aa90dc9569f404ab827",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-ao-and-selective-emissive-bloom"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "threejs-org-docs-pages-webglrenderer-html",
+    "path": "sources/threejs-org-docs-pages-webglrenderer-html.md",
+    "sha256": "46de903441e1d1dd07836c4aa6b012b11fc1ab37a491944a9caccacee9670cf7",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-agx-tonemapping-and-srgb-color"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "webgl2fundamentals-org-webgl-lessons-webgl-instanced-drawing",
+    "path": "sources/webgl2fundamentals-org-webgl-lessons-webgl-instanced-drawing.md",
+    "sha256": "83fcf1063a40a98335775ca886a7ae6b5970b708902b9ad5765f5abbb419246a",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "stylized-silhouette-value-hierarchy-and-instancing"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-khronos-org-news-press-khronos-pbr-neutral-tone-mapper",
+    "path": "sources/www-khronos-org-news-press-khronos-pbr-neutral-tone-mapper.md",
+    "sha256": "aaa51c8698760f829fd2b05c5e4355bd11b79a1bb72449d187ec3a8c12ee1cca",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "threejs-agx-tonemapping-and-srgb-color"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "stylized-water-shoreline-and-waterfall-shaders",
+    "path": "stylized-water-shoreline-and-waterfall-shaders.md",
+    "sha256": "15d1485b613ed4efe586eea5331d75feb4ee5fca8c4da1f8a0824d7989b82241",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "3d-game-graphics",
+    "trust_tier": "draft",
+    "when": [
+      "Building stylized ocean, river, shoreline foam, or waterfall/lava cascade ShaderMaterials around 3D diorama islands",
+      "Fixing opaque-queue seabed hiding or transparent overdraw bottlenecks on stylized water planes"
+    ],
+    "description": "Depth-buffer shallow-to-deep color gradients, exponential underwater sand absorption, shoreline intersection foam masks, and transparent-queue sorting rules for stylized miniature island water.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "webgl2-depth-faded-water-and-shore-foam"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "water-depth-sorting-and-transparency-failure"
+      },
+      {
+        "link_type": "about",
+        "target_id": "depth-faded-stylized-water"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "synergy-td-diorama-lookdev-architecture"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "synergy-td-diorama-lookdev-architecture",
+    "path": "synergy-td-diorama-lookdev-architecture.md",
+    "sha256": "2351c5a44558fcf460e89b1851344d32d13df60a7847e49e369173803fa6cc15",
+    "ontology_sha256": "4be2c7a936bfc34cd5d99191ecb74ea283dd8b11638347ebafba8dade6559f90",
+    "object_type": "decision-record",
+    "superseded_by": null,
+    "domain": "3d-game-graphics",
+    "trust_tier": "draft",
+    "when": [
+      "Implementing the stylized miniature diorama visual upgrade in Synergy TD src/render/WebGL2Engine.ts, src/render/VoxelStage.ts, src/render/VoxelAssetLibrary.ts, and World Map selector",
+      "Verifying Three.js ^0.187.0 capabilities and renderer upgrade deltas before editing Synergy TD graphics code"
+    ],
+    "description": "Owner-approved architectural decisions applying Clash-style stylized clay/low-poly diorama terrain, shoreline water shaders, tiered AO/bloom, and chunky beveled hero silhouettes to Synergy TD's 4-Biome 10-Map battle stages and multi-biome World Map selector.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "synergy-td-threejs-187-postprocessing-baseline"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "synergy-td-current-renderer-gap-audit"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-agx-tonemapping-and-srgb-color"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-hemisphere-and-soft-shadow-rig"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "threejs-ao-and-selective-emissive-bloom"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "baked-and-screenspace-ao-layering"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "webgl2-depth-faded-water-and-shore-foam"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "stylized-silhouette-value-hierarchy-and-instancing"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "webgl2-draw-call-batching-and-mobile-bandwidth"
+      },
+      {
+        "link_type": "about",
+        "target_id": "stylized-diorama-lighting-ao"
+      },
+      {
+        "link_type": "about",
+        "target_id": "selective-emissive-bloom"
+      },
+      {
+        "link_type": "about",
+        "target_id": "depth-faded-stylized-water"
+      },
+      {
+        "link_type": "about",
+        "target_id": "chunky-multi-biome-composition"
+      },
+      {
+        "link_type": "about",
+        "target_id": "telephoto-tilt-shift-framing"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "diorama-lighting-ao-and-color-grading"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "stylized-water-shoreline-and-waterfall-shaders"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "chunky-silhouette-biomes-and-landmark-composition"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "isometric-camera-tilt-shift-and-mobile-60fps-budget"
+      }
+    ],
+    "links_in": [],
+    "source_count": 10,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  }
+]

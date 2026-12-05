@@ -1,0 +1,216 @@
+{
+  "$contract": "image-to-3d-voxel-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "assetId": "enemy_swarm",
+    "displayName": "Bầy Đàn — Voxel Thorn Crawler / Imp Runner",
+    "assetClass": "rigged_character",
+    "gameRole": "enemy",
+    "authoringTool": "Blender 5.3.0",
+    "sourceBlendPath": "assets/blender/enemies/enemy_swarm.blend",
+    "exportedGlbPath": "public/assets/models/enemy_swarm.glb",
+    "lastUpdated": "2026-12-05"
+  },
+  "referenceInput": {
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "full_360",
+    "projectionType": "orthographic",
+    "requiredViewTier": "full_6_orthographic",
+    "sourceSheetPath": "assets/references/enemy_swarm/character_6view.jpg",
+    "viewsProvided": {
+      "front": "assets/references/enemy_swarm/ref_front.png",
+      "back": "assets/references/enemy_swarm/ref_back.png",
+      "left": "assets/references/enemy_swarm/ref_left.png",
+      "right": "assets/references/enemy_swarm/ref_right.png",
+      "side": null,
+      "top": "assets/references/enemy_swarm/ref_top.png",
+      "bottom": "assets/references/enemy_swarm/ref_bottom.png"
+    },
+    "blenderImageEmptiesEmbedded": true
+  },
+  "meshAndTopology": {
+    "shadingMode": "Shade Flat",
+    "coordinateSystem": "glTF2_RightHanded_YUp_Meters",
+    "blenderForwardAxis": "-Y",
+    "originAtGroundCenter": true,
+    "dimensionsMeters": {
+      "width": 0.725,
+      "depth": 1.25,
+      "height": 0.9
+    },
+    "voxelGridSizeMeters": 0.025,
+    "voxelCount": 7286,
+    "triangleCount": 2134,
+    "triangleBudgetMax": 3000,
+    "transformsAppliedBeforeRigging": true,
+    "negativeScaleFreeAndNormalsOutward": true,
+    "uniformRootScale": true
+  },
+  "texture": {
+    "paletteMode": "pixel_palette_atlas",
+    "texturePath": "assets/textures/pal_enemy_swarm.png",
+    "blenderInterpolation": "Closest",
+    "gltfMagFilter": "NEAREST",
+    "threeJsMagFilter": "NearestFilter",
+    "colorSpace": "sRGB",
+    "packedInBlend": true,
+    "uvCleanNoBleed": true
+  },
+  "material": {
+    "shaderModel": "Principled BSDF",
+    "gltfMaterialModel": "pbrMetallicRoughness",
+    "cyclesOnlyNodesForbidden": true,
+    "noDeprecatedUseNodesInScripts": true,
+    "materials": [
+      {
+        "name": "Mat_Enemy_Swarm_Voxel",
+        "surfaceType": "matte",
+        "roughness": 0.78,
+        "metallic": 0.05,
+        "emissiveHex": null
+      },
+      {
+        "name": "Mat_Enemy_Swarm_Emissive",
+        "surfaceType": "emissive",
+        "roughness": 0.28,
+        "metallic": 0.04,
+        "emissiveHex": "#E4FF84"
+      }
+    ]
+  },
+  "baseSkeleton": {
+    "armatureName": "Armature_Enemy_Swarm",
+    "requiredJoints": [
+      "root",
+      "pelvis",
+      "torso",
+      "head",
+      "leftArm",
+      "rightArm",
+      "leftLeg",
+      "rightLeg"
+    ],
+    "hierarchyEdges": [
+      "root->pelvis",
+      "pelvis->torso",
+      "pelvis->leftLeg",
+      "pelvis->rightLeg",
+      "torso->head",
+      "torso->leftArm",
+      "torso->rightArm"
+    ],
+    "armatureTransformsApplied": true,
+    "skinnedMeshIdentityTransformAtArmatureOrigin": true
+  },
+  "riggingAndProps": {
+    "bindingMethod": "With Empty Groups",
+    "automaticWeightsForbidden": true,
+    "rigidWeightExactOne": true,
+    "limbAssignments": [
+      { "partName": "pelvis", "boneName": "pelvis", "weight": 1.0 },
+      { "partName": "torso", "boneName": "torso", "weight": 1.0 },
+      { "partName": "head", "boneName": "head", "weight": 1.0 },
+      { "partName": "leftArm", "boneName": "leftArm", "weight": 1.0 },
+      { "partName": "rightArm", "boneName": "rightArm", "weight": 1.0 },
+      { "partName": "leftLeg", "boneName": "leftLeg", "weight": 1.0 },
+      { "partName": "rightLeg", "boneName": "rightLeg", "weight": 1.0 }
+    ],
+    "modularProps": []
+  },
+  "animationAndMoves": {
+    "discreteActions": [
+      {
+        "name": "action_idle",
+        "phase": "idle",
+        "frameStart": 1,
+        "frameEnd": 24,
+        "loop": true,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_walk",
+        "phase": "move",
+        "frameStart": 1,
+        "frameEnd": 16,
+        "loop": true,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_windup",
+        "phase": "windup",
+        "frameStart": 1,
+        "frameEnd": 6,
+        "loop": false,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_strike",
+        "phase": "strike",
+        "frameStart": 1,
+        "frameEnd": 6,
+        "loop": false,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_recoil",
+        "phase": "recoil",
+        "frameStart": 1,
+        "frameEnd": 6,
+        "loop": false,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_recover",
+        "phase": "recover",
+        "frameStart": 1,
+        "frameEnd": 8,
+        "loop": false,
+        "slotTargetIdType": "OBJECT"
+      },
+      {
+        "name": "action_hit",
+        "phase": "hit",
+        "frameStart": 1,
+        "frameEnd": 8,
+        "loop": false,
+        "slotTargetIdType": "OBJECT"
+      }
+    ],
+    "nlaMoves": [
+      {
+        "trackName": "move_idle",
+        "strips": ["action_idle"]
+      },
+      {
+        "trackName": "move_walk",
+        "strips": ["action_walk"]
+      },
+      {
+        "trackName": "move_basic_attack",
+        "strips": ["action_windup", "action_strike", "action_recoil", "action_recover"]
+      },
+      {
+        "trackName": "move_hit",
+        "strips": ["action_hit"]
+      }
+    ],
+    "keyframeScopeTrsOrMorphOnly": true
+  },
+  "exportAndRuntimeContract": {
+    "format": "glb",
+    "gltfVersion": "2.0",
+    "renderStrategy": "SkinnedMesh",
+    "runtimeMoveSequencing": {
+      "owner": "Three.js AnimationMixer",
+      "oneMixerPerUnit": true,
+      "transitionMethod": "crossFadeTo"
+    },
+    "skinnedMeshCullingPolicy": "padded_bounding_sphere",
+    "vramDisposalChecklist": {
+      "disposeGeometry": true,
+      "disposeMaterial": true,
+      "disposeTextureAndImageBitmap": true,
+      "noInPlaceTextureOrMorphMutationAfterRender": true
+    }
+  }
+}

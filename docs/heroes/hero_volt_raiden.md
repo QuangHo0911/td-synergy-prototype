@@ -40,9 +40,15 @@
 
 - **Tên & Kiểu dáng:** **Súng Tỉa Điện Từ Lôi Quang (Volt Rail-Rifle)** — khẩu trường thương/súng tỉa siêu dài (dài gần bằng chiều cao nhân vật, nổi bật nhất nhóm Xạ Thủ).
 - **Cấu trúc chi tiết:**
-  - *Nòng ray kép (Twin Rails):* Hai thanh ray kim loại song song bằng đồng đen vát cạnh sắc, chạy dọc ở khe giữa là **lõi hồ quang năng lượng sét vàng trắng phát sáng liên tục**; dọc thân nòng có 3 khớp dẫn điện màu vàng kim.
-  - *Thân súng & Ống ngắm:* Báng súng thanh mảnh màu tím than ốp đồng, phía trên gắn **ống ngắm tinh thể vuông phát sáng vàng chanh** đồng bộ với kính ngắm mắt phải.
-- **Gắn kết & Tư thế:** Gắn cứng vào khớp `weapon`; khi `windup` Raiden đưa súng lên ngang vai tụ điện dọc hai thanh ray, pha `strike` bắn thẳng một phát súng cực sắc ít giật.
+  - *Nòng ray kép (Twin Rails):* Hai thanh ray kim loại song song bằng đồng đen (`#4A434D`) vát cạnh sắc, chạy dọc ở khe giữa là **lõi hồ quang năng lượng sét vàng trắng phát sáng liên tục (`#FFE135` / `#FFFCE0`)**; dọc thân nòng có **3 khớp dẫn điện màu vàng kim (`#EAB308`)**.
+  - *Thân súng & Ống ngắm:* Báng súng thanh mảnh màu tím than (`#2F2947`) ốp đồng, phía trên gắn **ống ngắm tinh thể vuông phát sáng vàng chanh (`#FFE135`)** đồng bộ với kính ngắm mắt phải.
+- **Thiết kế 3 góc chiếu vũ khí (`weapon_3view.jpg` — Weapon-First trên nền `#FFFFFF`):**
+  - **Front / Elevation:** Góc nhìn chính diện đầu nòng thể hiện hai thanh ray đồng đen vát sắc song song kẹp khe hồ quang trắng-vàng rực sáng ở chính giữa, 3 vòng kẹp dẫn điện vàng kim nhìn đồng tâm, thân súng tím than thanh mảnh bên dưới và cụm ống ngắm tinh thể vuông phát sáng vàng chanh nhô gọn phía trên.
+  - **Top / Plan:** Mặt bằng nhìn từ trên xuống hướng mũi súng sang phải — báng tím than thon gọn, ống ngắm tinh thể vuông nằm ngay tâm trục thân súng, hai thanh ray đồng đen chạy thẳng tắp song song nối bởi 3 cầu kẹp dẫn điện vàng kim cách đều, lộ rõ dải lõi hồ quang vàng trắng chạy dọc suốt rãnh giữa.
+  - **Side / Profile:** Mặt nghiêng toàn chiều dài hướng mũi sang phải — báng súng tím than góc cạnh ốp đệm đồng, tay nắm súng và vành cò gọn gàng, thân súng mảnh mang ống ngắm tinh thể vuông trên sống lưng, vươn dài ra hai thanh ray trên-dưới bằng đồng đen kẹp dải năng lượng sét vàng-trắng liên tục xuyên qua 3 khớp dẫn điện vàng kim.
+- **Armed Character Pose (`heldHand: "right"`):**
+  - **Quy ước Trái/Phải & Tư thế A-Pose (`poseStyle`):** **Tay phải nhân vật (cánh tay bọc giáp cơ khí dẫn điện — nằm bên trái ảnh Front)** nắm chắc tay cầm súng tỉa, giữ khẩu **Súng Tỉa Điện Từ Lôi Quang** hướng thẳng đứng hoặc chếch nhẹ ra ngoài song song cạnh chân phải sao cho toàn bộ chiều dài nòng ray không chắn ngang ngực, khăn choàng trắng ngà, tà áo haori bất đối xứng hay 3 hộp tụ điện bên hông trái; **tay trái nhân vật (bên phải ảnh Front)** buông mở tự nhiên theo tư thế A-pose. Đồng bộ đầy đủ ở cả 6 góc (`Front`, `Back`, `Left`, `Right`, `Top`, `Bottom`).
+  - **Gắn kết & Tư thế chiến đấu:** Gắn cứng vào khớp `weapon` tay phải; khi `windup` Raiden đưa súng lên ngang vai tụ điện dọc hai thanh ray, pha `strike` bắn thẳng một phát súng cực sắc ít giật.
 
 ---
 
@@ -83,9 +89,9 @@
 
 ## 7. Checklist Input Tạo hình (Turnaround Prompt Notes)
 
-- **Sheet 1 — Character (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose cao ráo sắc gọn, thể hiện rõ vòng 3 hạt trống lôi sau vai, khăn choàng trắng ngà và cánh tay phải giáp đồng đen.
-- **Sheet 2 — Weapon & Projectile (`3-View Orthographic Sheet`):** Súng Tỉa Điện Từ Lôi Quang (2 thanh ray song song) và Tia Đạn Xung Sét có vòng xung kích.
-- **Sheet 3 — Impact Effect (`3-View Orthographic Sheet`):** Điểm Nổ Điện Từ Chí Mạng hình sao 4 cánh sắc nét kèm tia sét gãy khúc.
+- **Weapon-First Rule (1★ / 2★ / 3★):** Luôn sinh sheet vũ khí 3 góc (`weapon_3view.jpg`, `weapon_2star_3view.jpg`, `weapon_3star_3view.jpg`) **TRƯỚC**, sau đó truyền làm tham chiếu bắt buộc để sinh sheet nhân vật 6 góc (`character_6view.jpg`, `character_2star_6view.jpg`, `character_3star_6view.jpg`) cầm chính xác khẩu súng tỉa ở tay phải.
+- **Character Sheets (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose cao ráo sắc gọn, tay phải bọc giáp cơ khí (bên trái ảnh Front) cầm súng tỉa gọn bên hông phải không che thân, tay trái (bên phải ảnh Front) thả mở tự nhiên; thể hiện rõ vòng trống lôi sau vai, khăn choàng trắng ngà, lọn mái sáng lệch trái và visor mắt phải ở đủ 6 góc.
+- **Weapon, Projectile & Impact Effect Sheets (`3-View Orthographic Sheet`):** Đủ 3 góc `Front / Elevation`, `Top / Plan`, `Side / Profile` trên nền trắng `#FFFFFF` cho vũ khí (`weapon_*_3view.jpg`), đạn (`projectile_*_3view.jpg`) và hiệu ứng (`effect_*_3view.jpg`).
 
 ---
 
@@ -110,7 +116,12 @@
 
 ### 8.3. Vũ khí
 - **Tên:** **Súng Tỉa Điện Từ Lôi Ưng (Volt Rail-Rifle Mk.II)**
-- **Nâng cấp cấu trúc:** Kéo dài hai thanh ray song song đồng đen với vây tản nhiệt vát sắc và **4 khớp vòng dẫn điện vàng kim**, bổ sung chụp che nắng mạ vàng cho ống ngắm tinh thể và tăng cường độ sáng lõi hồ quang vàng-trắng dọc khe nòng.
+- **Nâng cấp cấu trúc:** Kéo dài hai thanh ray song song đồng đen (`#4A434D`) với **vây tản nhiệt vát sắc** và **4 khớp vòng dẫn điện vàng kim (`#FACC15`) kết hợp lõi đồng đỏ (`#D97706`)**, bổ sung **chụp che nắng mạ vàng** cho ống ngắm tinh thể vuông và tăng cường độ sáng lõi hồ quang vàng-trắng (`#FFE135` / `#FFFCE0`) viền tím điện nhẹ (`#8B5CF6`) dọc khe nòng.
+- **Thiết kế 3 góc chiếu vũ khí 2★ (`weapon_2star_3view.jpg` — Weapon-First):**
+  - **Front / Elevation:** Đầu nòng Mk.II góc cạnh hơn với các vây tản nhiệt nghiêng đối xứng hai bên cặp ray đồng đen, 4 vòng kẹp vàng sáng, cụm ống ngắm tinh thể có chụp che nắng mạ vàng phía trên và lõi hồ quang trắng-vàng ánh viền tím rực mạnh ở chính giữa.
+  - **Top / Plan:** Mặt bằng siêu dài hướng mũi sang phải — báng súng tím chàm (`#3B315E`) sắc cạnh, ống ngắm có chụp che nắng vàng, 4 cầu kẹp dẫn điện vàng sáng xen kẽ các khe vây tản nhiệt nghiêng dọc hai mép ray và rãnh năng lượng sáng chói thẳng tắp ở giữa.
+  - **Side / Profile:** Mặt nghiêng hướng sang phải nổi bật chiều dài nâng cấp, cụm tụ điện bổ sung dưới thân súng, 4 khớp vòng đồng-vàng cách đều trên nòng ray kép có vây tản nhiệt góc cạnh, chụp che nắng vát chéo trên ống ngắm và tia hồ quang vàng-trắng đậm sắc hơn.
+- **Armed Character Pose 2★ (`heldHand: "right"`):** Giữ nguyên A-pose thoáng thân — tay phải bọc giáp cơ khí 3 cuộn đồng (bên trái ảnh Front) cầm gọn **Súng Tỉa Điện Từ Lôi Ưng (Mk.II)** chếch nhẹ dọc bên phải thân, không che phủ haori 2 tầng, giáp vai trái hay giá tụ điện hông trái; tay trái buông mở tự nhiên.
 
 ### 8.4. Projectile 2★
 - **Tên:** **Tia Đạn Xung Sét Lôi Ưng (`prop_raiden_rail_slug_2star`)**
@@ -156,7 +167,12 @@
 
 ### 9.3. Vũ khí
 - **Tên:** **Lôi Đế Tuyệt Sát Pháo (Apex Sovereign Rail-Lance)**
-- **Nâng cấp cấu trúc:** Phiên bản tối thượng mạ vàng sáng với hai thanh ray mở rộng tích hợp cánh gia tốc từ trường lơ lửng, lõi plasma trắng-vàng rực cháy kèm hồ quang sét tím-vàng phóng qua lại giữa hai ray và ống ngắm hologram hình thoi phát sáng.
+- **Nâng cấp cấu trúc:** Phiên bản tối thượng mạ vàng sáng (`#FDE047`) trên khung đồng đen (`#4A434D`) với hai thanh ray mở rộng tích hợp **cánh gia tốc từ trường lơ lửng**, lõi plasma trắng-vàng rực cháy (`#FFFFFF` / `#FFF8B8`) kèm **hồ quang sét tím-vàng (`#A855F7` / `#FFE135`)** phóng qua lại giữa hai ray và **ống ngắm hologram hình thoi phát sáng** lơ lửng trên sống súng.
+- **Thiết kế 3 góc chiếu vũ khí 3★ (`weapon_3star_3view.jpg` — Weapon-First):**
+  - **Front / Elevation:** Mặt cắt đầu nòng uy lực gồm hai thanh ray mạ vàng sáng mở rộng, cặp cánh gia tốc từ trường góc cạnh lơ lửng đối xứng hai bên ngoài nòng, ống ngắm hologram hình thoi trắng-vàng lơ lửng ngay trục trên và tâm plasma trắng tinh khiết giật tia sét tím-vàng.
+  - **Top / Plan:** Mặt bằng pháo trường thương hướng mũi sang phải — báng giáp mạ vàng sắc cạnh, ống ngắm hologram hình thoi sáng ở lưng súng, 4 vòng gia tốc vàng rực nối hai ray chính, hai cánh gia tốc từ trường tách lơ lửng cân xứng hai bên giữa nòng và dòng plasma trắng-vàng xen hồ quang tím dày đặc dọc khe trung tâm.
+  - **Side / Profile:** Mặt nghiêng hướng sang phải thể hiện dáng trường pháo Lôi Đế hùng vĩ với báng chạm khắc mạ vàng, lõi tụ điện phát sáng tím-vàng ở khóa nòng, ống ngắm hologram hình thoi nổi không chạm thân, hai thanh ray dài mở rộng kèm cánh gia tốc lơ lửng và dải plasma trắng chói phóng hồ quang tím-vàng giật ziczac giữa hai thanh ray.
+- **Armed Character Pose 3★ (`heldHand: "right"`):** Tay phải giáp cơ khí quá tải (bên trái ảnh Front) cầm gọn **Lôi Đế Tuyệt Sát Pháo** dựng chếch nhẹ ngoài cạnh chân phải trong dáng A-pose chuẩn, giữ lộ trọn bộ haori mạch sét phát quang, 5 trống Lôi Đế sau vai và cánh tay trái buông mở tự nhiên ở đủ 6 góc.
 
 ### 9.4. Projectile 3★ (Nâng cấp đột phá)
 - **Tên:** **Thương Quang Lôi Đế (`prop_raiden_sovereign_lance_3star` — Apex Hyper-Rail Sovereign Lance)**

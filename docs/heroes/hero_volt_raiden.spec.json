@@ -1,0 +1,131 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "hero_volt_raiden",
+    "displayName": "Raiden — Volt Rail-Sniper Marksman (Xạ Thủ Lôi Quang)",
+    "category": "character",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "hero_volt_raiden.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Neo-Eastern fantasy cel-shaded 2D orthographic sheet, voxel-ready",
+    "silhouetteSummary": "Tall, sleek, sharply asymmetric dark sniper crowned by a high spiked ponytail, a crisp ivory neck scarf, a floating 3-drum tomoe Thunder Arc behind the upper shoulders, a conductive armored right arm, and the longest twin-rail Volt Rail-Rifle in the game held cleanly at the right side.",
+    "valueGradient": {
+      "lowerBase": "Insulated storm-midnight high boots and sleek dark purple-black tapered hakama trousers grounded at the base (Value 12-22%).",
+      "midBody": "Asymmetric deep indigo-plum split haori coat trimmed with sharp lightning-gold zigzag lines and gunmetal right bionic arm (Value 30-50%).",
+      "upperFocal": "Ivory cloud-grey neck scarf, pale blonde-white side bang, glowing yellow right-eye optical visor, floating 3-drum thunder arc, and incandescent arc core running along the twin rail-rifle barrels (Value 78-98%)."
+    },
+    "areasOfRest": [
+      "Flat dark storm-midnight tapered hakama trousers",
+      "Smooth deep indigo-plum back panel of the asymmetric haori",
+      "Clean ivory cloud-grey wrap of the neck scarf"
+    ],
+    "detailDensityZones": [
+      "Right-eye gunmetal tactical visor with glowing diamond lens, pale left bang, and high ponytail",
+      "Floating 3-drum tomoe thunder arc behind the upper shoulders",
+      "Conductive gunmetal armored right arm with twin gold copper coils and glowing forearm conduit",
+      "Belt with 3 bronze capacitor boxes on the left hip",
+      "Ultra-long twin-rail Volt Rail-Rifle held in the right hand"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Full A-pose front elevation: tall sleek stance, dark purple-black hair with high ponytail peeking behind and pale ivory-gold bang draped over character's left brow, gunmetal diamond-lens yellow visor over character's right eye (viewer's left), amber left eye, lightning earring on left ear, 3 floating thunder drums behind shoulders, ivory neck scarf, asymmetric indigo-plum haori covering left shoulder and sweeping past left thigh while leaving right arm open, gunmetal armored conductive right arm with twin gold coils, 3 bronze capacitor boxes on character's left hip (viewer's right), dark tapered hakama and high boots; Volt Rail-Rifle gripped cleanly in character's right hand (viewer's left) angled vertically/outward beside the right leg without blocking torso.",
+      "back": "Full A-pose back elevation: high spiked dark ponytail, 3 floating tomoe thunder drums arcing across upper back, trailing ivory scarf tail with gold lightning seal over character's left shoulder (viewer's left), asymmetric indigo-plum haori back with gold zigzag hem, left-hip capacitor boxes, dark hakama and boots, and Volt Rail-Rifle held cleanly in character's right hand (viewer's right).",
+      "left": "Character's left profile: asymmetric indigo-plum haori sleeve with gold lightning cuff trim, pale front bang and left lightning earring, ivory scarf tail draping down left back, 3 bronze capacitor boxes on left hip, open black-gloved left hand, and far-side rifle tip peeking cleanly past right leg.",
+      "right": "Character's right profile: right-eye gunmetal tactical visor with yellow diamond lens, fully exposed gunmetal bionic right arm with twin gold bicep coils and glowing forearm seam, Volt Rail-Rifle held cleanly in profile in character's right hand, high ponytail sweeping back, and 3 floating drums stacked behind upper shoulder.",
+      "top": "Top-down plan view (Y+): high dark ponytail, pale front-left bang, bright ivory neck scarf ring, 3 floating thunder drums spaced evenly behind shoulders, asymmetric left haori drape vs armored right shoulder, and long twin-rail Volt Rail-Rifle extending cleanly outward on character's right side.",
+      "bottom": "Bottom-up plan view (Y-): flat insulated dark combat boot soles, dark hakama trouser undersides, diagonal haori lower hem on character's left, left-hip capacitor box undersides, and lower profile of Volt Rail-Rifle gripped by character's right hand."
+    },
+    "asymmetryNotes": "Character's RIGHT side (viewer's LEFT in Front view): gunmetal optical visor over right eye, open haori shoulder exposing the gunmetal conductive bionic right arm with 2 gold coils, and Volt Rail-Rifle gripped cleanly in right hand. Character's LEFT side (viewer's RIGHT in Front view): pale ivory-gold hair lock over left brow, gold lightning earring on left ear, trailing ivory scarf tail behind left shoulder, full indigo-plum haori sleeve and thigh tail, 3 bronze capacitor boxes on left hip, and open black-gloved left hand."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Dark storm-midnight (#1A1726) hair tied into a sharp high ponytail, asymmetric diagonal bangs featuring a bright ivory-gold (#EDEBE6) lock falling over the left side of the face; gunmetal-bronze (#4A434D) tactical optical visor over character's right eye with a glowing high-volt yellow (#FFE135) diamond lens; cool neutral fair skin (#E2CFC4), sharp amber-yellow left eye, small gold lightning earring on left ear; 3 floating gunmetal-and-gold tomoe thunder drums arcing behind upper shoulders.",
+    "bodyOrOutfit": "Crisp ivory cloud-grey (#EDEBE6) wrapped neck scarf with a short left-back tail bearing a gold lightning talisman seal; asymmetric deep indigo-plum (#2F2947) sniper haori fully draped over character's left shoulder/arm/thigh and folded open on the right, edged with crisp lightning-gold (#EAB308) zigzag trim; fitted storm-midnight high-collar inner tunic; gunmetal-bronze conductive armored right arm with 2 gold copper bicep coils and a glowing yellow forearm conduit; black glove on left hand; black belt with 3 bronze square capacitor pods on character's left hip.",
+    "baseOrFeet": "Sleek dark storm-midnight (#1A1726) tapered hakama trousers tucked into tall insulated black combat boots with dark bronze clasps.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Volt Rail-Rifle (Súng Tỉa Điện Từ Lôi Quang)",
+      "heldHand": "right",
+      "poseStyle": "A-pose armed stance without torso occlusion: Volt Rail-Rifle gripped cleanly in character's armored conductive right hand (viewer's left in Front view), held vertically or angled cleanly downward-outward beside the right leg so the long twin-rail barrel never crosses or obscures the torso, ivory scarf, asymmetric haori, or left-hip capacitors; character's left hand stays open and relaxed.",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Head-on muzzle elevation showing sleek vertically/parallel aligned beveled gunmetal-bronze (#4A434D) twin rails framing a blazing white-yellow (#FFFCE0/#FFE135) central arc slot, concentric lightning-gold (#EAB308) conductive clamp rings, slim indigo-plum (#2F2947) receiver below, and a glowing square yellow crystal optic box centered on top.",
+        "top": "Top-down ultra-long plan pointing right showing slim indigo-plum stock, centered square crystal optic mount, twin parallel beveled gunmetal rails bridged by 3 evenly spaced lightning-gold conductive clamps, and a continuous bright white-yellow arc line visible down the open central barrel gap.",
+        "side": "Full-length horizontal side profile pointing right showing angular bronze-trimmed indigo stock, ergonomic pistol grip and trigger guard, slim receiver topped by the rectangular glowing yellow crystal scope, and ultra-long twin upper/lower gunmetal rails bound by 3 gold conductive collars with a continuous blazing lightning arc core between the rails."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": true,
+      "name": "Tia Đạn Xung Sét Xuyên Giáp (prop_raiden_rail_slug)",
+      "views": {
+        "front": "Razor-sharp diamond-lozenge metallic slug cross-section with blinding white core (#FFFCE0) and lightning-gold edge (#EAB308), encircled by a crisp thin purple-gold electromagnetic shock ring.",
+        "top": "Elongated aerodynamic rail slug pointing right trailing a dead-straight blazing white-gold lightning beam piercing through 2 concentric expanding electromagnetic shock rings.",
+        "side": "Razor-straight horizontal hypersonic slug profile aligned with top view, slicing cleanly through 2 vertical shockwave rings with trailing electric sparks."
+      }
+    },
+    "effect": {
+      "included": true,
+      "name": "Điểm Nổ Điện Từ Chí Mạng (vfx_raiden_pinpoint_strike)",
+      "views": {
+        "front": "Razor-sharp 4-point white-gold critical starburst flare (#FFFCE0/#FFE135) concentrated on the pinpoint impact site, framed by a thin dissipating purple-gold EMP ring and 3-4 short jagged lightning bolts.",
+        "top": "Tight pinpoint 4-point cross-star flash radiating 3-4 short crisp lightning forks inside a thin sharp circular shock ring.",
+        "side": "Clean piercing cross-shaped light flash slicing straight through the target plane with crisp electric yellow sparks."
+      }
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Storm Midnight", "hex": "#1A1726", "surfaceType": "matte", "usage": "Tapered hakama trousers, insulated combat boots, inner tunic, dark hair" },
+    { "role": "rest_mid", "name": "Deep Indigo Plum", "hex": "#2F2947", "surfaceType": "matte", "usage": "Asymmetric split sniper haori and rail-rifle stock" },
+    { "role": "rest_highlight", "name": "Ivory Cloud Grey", "hex": "#EDEBE6", "surfaceType": "matte", "usage": "Wrapped neck scarf, talisman seal tail, pale left front hair lock" },
+    { "role": "metal", "name": "Gunmetal Bronze", "hex": "#4A434D", "surfaceType": "metal", "usage": "Twin rail-rifle barrels, bionic conductive right arm, tactical visor, thunder drums" },
+    { "role": "primary", "name": "Lightning Gold", "hex": "#EAB308", "surfaceType": "metal", "usage": "Haori lightning zigzag trim, arm & rifle conductive coils, drum rims, earring" },
+    { "role": "skin", "name": "Cool Neutral Fair", "hex": "#E2CFC4", "surfaceType": "matte", "usage": "Face and neck" },
+    { "role": "emissive_accent", "name": "High-Volt Yellow", "hex": "#FFE135", "surfaceType": "emissive", "usage": "Right-eye visor lens, rail-rifle core arc, forearm energy channel, impact lightning" },
+    { "role": "emissive_core", "name": "Arc Flash White", "hex": "#FFFCE0", "surfaceType": "emissive", "usage": "Rail slug core, blazing rail-rifle plasma center, 4-point critical star center" }
+  ],
+  "variants": [
+    {
+      "tierId": "1star",
+      "title": "Xạ Thủ Lôi Quang (Base Volt Sniper)",
+      "visualEscalationSummary": "Baseline asymmetric indigo-plum haori, 3-drum thunder arc, 2-coil gunmetal right arm, single-eye visor, armed with 1★ Volt Rail-Rifle (twin rails, 3 gold clamps, crystal scope)."
+    },
+    {
+      "tierId": "2star",
+      "title": "Lôi Ưng Tinh Nhuệ (Elite Thunder Hawk)",
+      "visualEscalationSummary": "Upgrades to longer ponytail with twin gold hair clasps, gold-trimmed Optical Visor Mk.II with swept ear-fin, 4-drum thunder arc, 2-layer indigo haori (#3B315E) with angular gold-trimmed left pauldron, armored 3-coil copper/gold right bionic arm, armored hip capacitor rack, metallic shin guards, armed with 2★ Volt Rail-Rifle Mk.II (longer vented twin rails, 4 gold-copper rings, gilded hooded crystal scope, brighter yellow-violet arc)."
+    },
+    {
+      "tierId": "3star",
+      "title": "Lôi Đế Tuyệt Sát (Apex Sovereign Executioner)",
+      "visualEscalationSummary": "Ascends to blazing gold Visor-HUD (#FDE047/#FFFFFF), 5-drum Sovereign Thunder Arc linked by continuous white-gold & hyper-volt violet (#A855F7) arcs, gilded Sovereign Haori with luminous incandescent rune circuits (#FFF8B8) along hem/sleeves/scarf, crackling shoulder energy wisps, overcharged glowing 3-coil gauntlet, lit shin-guard seams, armed with 3★ Apex Sovereign Rail-Lance (gilded expanded rails, detached floating magnetic accelerator wings, hovering diamond hologram sight, blazing white-gold & violet cross-arc plasma core)."
+    }
+  ],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, flat 2D cel-shading, zero perspective distortion, dashed technical alignment guides on pure white #FFFFFF background",
+    "sheetPlan": [
+      "weapon_3view.jpg (1★ 3-view Front/Top/Side standalone Volt Rail-Rifle — generate FIRST)",
+      "character_6view.jpg (1★ 6-view Front/Left/Back/Right/Top/Bottom armed Raiden holding weapon_3view in right hand)",
+      "weapon_2star_3view.jpg (2★ 3-view Front/Top/Side standalone Volt Rail-Rifle Mk.II — generate FIRST)",
+      "character_2star_6view.jpg (2★ 6-view Front/Left/Back/Right/Top/Bottom armed Raiden 2★ holding weapon_2star_3view in right hand)",
+      "weapon_3star_3view.jpg (3★ 3-view Front/Top/Side standalone Apex Sovereign Rail-Lance — generate FIRST)",
+      "character_3star_6view.jpg (3★ 6-view Front/Left/Back/Right/Top/Bottom armed Raiden 3★ holding weapon_3star_3view in right hand)",
+      "projectile_3view.jpg (existing 1★ 3-view Tia Đạn Xung Sét Xuyên Giáp)",
+      "projectile_2star_3view.jpg (existing 2★ 3-view Tia Đạn Xung Sét Lôi Ưng)",
+      "projectile_3star_3view.jpg (existing 3★ 3-view Thương Quang Lôi Đế)",
+      "effect_3view.jpg (existing 1★ 3-view Điểm Nổ Điện Từ Chí Mạng)",
+      "effect_2star_3view.jpg (existing 2★ 3-view Điểm Nổ Điện Từ Lôi Ưng)",
+      "effect_3star_3view.jpg (existing 3★ 3-view Tinh Bạo Lôi Đế Tuyệt Sát)"
+    ]
+  }
+}

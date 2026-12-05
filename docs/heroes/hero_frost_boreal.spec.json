@@ -1,0 +1,128 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "hero_frost_boreal",
+    "displayName": "Boreal — Northern Glacier Warden",
+    "category": "character",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "hero_frost_boreal.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Neo-Eastern fantasy cel-shaded 2D orthographic sheet, voxel-ready",
+    "silhouetteSummary": "Broad, sturdy northern bastion knight (2g) instantly readable from top-down via an open-face steel helm with twin short 2-branch cyan ice-crystal reindeer antlers, a thick wolf-fur off-white shoulder mantle, a tall hexagonal Glacier Tower Shield on his left arm, and an octagonal Frost Mace in his right hand.",
+    "valueGradient": {
+      "lowerBase": "Dark ironclad navy greaves, segmented dark-indigo tassets, and dark under-trousers grounded firmly at the base (Value 15-25%).",
+      "midBody": "Cold steel-blue geometric plate cuirass with cold-silver trim, glowing cyan hexagonal chest shield emblem, and thick dark leather belt (Value 36-55%).",
+      "upperFocal": "Bright wolf-fur off-white shoulder mantle, glowing permafrost-cyan ice-crystal reindeer antlers on the open-face helm, and luminous crystal cores on both tower shield and frost mace (Value 78-96%)."
+    },
+    "areasOfRest": [
+      "Dark ironclad navy segmented hip tassets and flat armored greave planes",
+      "Broad cold steel-blue outer steel frame of the hexagonal Glacier Tower Shield"
+    ],
+    "detailDensityZones": [
+      "Open-face northern helm with glowing cyan reindeer ice antlers and short silver beard",
+      "Thick wolf-fur shoulder mantle and glowing hexagonal ice-core chest emblem",
+      "Dual-weapon setup: Glacier Tower Shield on left arm and spiked octagonal Frost Mace in right hand"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Full A-pose broad-shouldered front elevation: open-face northern steel helm with twin cyan 2-branch reindeer ice antlers, short silver beard, thick wolf-fur off-white mantle over layered steel pauldrons, cold steel-blue cuirass with glowing cyan hexagonal chest emblem, dark ironclad navy tassets and frost-rimmed greaves; Frost Mace gripped cleanly in character's right hand (viewer's left) angled downward-outward, and Glacier Tower Shield strapped cleanly to character's left forearm (viewer's right) angled outward without blocking the torso.",
+      "back": "Full A-pose back elevation: back of steel helm and glowing cyan ice antlers, wolf-fur off-white mantle draping cleanly to mid-back without touching ground, layered steel pauldron backs, dark tassets, rear of Glacier Tower Shield with iron arm-straps on character's left (viewer's left), and Frost Mace in character's right hand (viewer's right).",
+      "left": "Character's left profile: layered steel-blue left pauldron, wolf-fur mantle edge, left cyan reindeer antler, outer hexagonal face of Glacier Tower Shield held cleanly parallel beside the left arm showing its faceted cyan crystal core, and frost-rimmed iron greave.",
+      "right": "Character's right profile: layered steel-blue right pauldron, wolf-fur collar drape, right cyan reindeer antler, character's right gauntlet gripping the Frost Mace angled cleanly downward-outward in profile showing its spiked octagonal head and dark leather-wrapped shaft.",
+      "top": "Top-down plan view (Y+): open-face steel helm crown framed by twin symmetrical cyan reindeer ice antlers, broad bright wolf-fur mantle spanning both wide steel pauldrons, Frost Mace head extending cleanly on character's right, and upper beveled rim of the hexagonal Glacier Tower Shield extending cleanly on character's left.",
+      "bottom": "Bottom-up plan view (Y-): flat dark ironclad armored boot soles, undersides of dark segmented hip tassets, Frost Mace pommel and underside on character's right, and lower beveled edge and rear handle underside of the Glacier Tower Shield on character's left."
+    },
+    "asymmetryNotes": "Dual-weapon asymmetric warden. Character's RIGHT side (viewer's LEFT in Front): right heavy steel gauntlet gripping the Frost Mace angled downward-outward clear of the leg. Character's LEFT side (viewer's RIGHT in Front): left forearm carrying the tall hexagonal Glacier Tower Shield angled cleanly outboard to the left so the chest emblem and torso stay 100% visible."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Short swept silver-white hair and neat trimmed silver-grey beard under a steel-blue open-face northern helm with silver trim and compact nasal guard, crowned with twin short 2-branch translucent permafrost-cyan ice-crystal reindeer antlers; calm resolute weathered-pale face with steady ice-blue eyes.",
+    "bodyOrOutfit": "Broad wolf-fur off-white shoulder mantle ending at mid-back over multi-layered angular steel-blue pauldrons with frosted edges, geometric cold steel-blue heavy warden cuirass embossed with a glowing cyan hexagonal shield core at center chest, thick dark leather belt with hexagonal steel buckle, and heavy steel-blue articulated gauntlets.",
+    "baseOrFeet": "Heavy trapezoidal ironclad navy hip tassets layered over dark indigo under-trousers and heavy dark iron greaves rimmed with thin frost crystals around the ankles.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Glacier Tower Shield & Frost Mace",
+      "heldHand": "two_handed",
+      "poseStyle": "Dual-weapon A-pose: character's right hand (viewer's left in Front) grips the Frost Mace angled cleanly downward-outward beside the right hip, while character's left forearm (viewer's right in Front) carries the tall hexagonal Glacier Tower Shield angled cleanly outboard to the left side without blocking the chest emblem, fur mantle, or torso.",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Side-by-side dual-weapon elevation: left displays the tall broad hexagonal Glacier Tower Shield face-on with beveled cold steel-blue and silver outer frame enclosing a massive faceted glowing permafrost-cyan ice crystal core with cold fissures; right displays the upright Frost Mace with an octagonal dark-iron head studded with 8 sharp glowing cyan-white ice spikes, silver collar, and dark leather-wrapped short steel handle.",
+        "top": "Top-down plan showing the gently curved beveled thickness of the Glacier Tower Shield upper rim with rear iron grip bar behind it, beside the radial 4-axis octagonal ice-spike star cross-section of the Frost Mace crown.",
+        "side": "Side profile displaying the beveled cross-section of the Glacier Tower Shield (protruding faceted crystal front face, heavy steel forearm strap and grip handle on the rear) alongside the Frost Mace side elevation showing handle proportion, silver neck mount, pommel cap, and ice-spike projection."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": true,
+      "name": "Glacial Ground Wave (prop_boreal_glacial_wave)",
+      "views": {
+        "front": "Wide low ground-hugging ice surge featuring 5 sharp angled pyramidal ice spikes arranged in a symmetrical arc (tallest center spike tapering outward) joined by a fractured frosty white-cyan ice crest.",
+        "top": "120-degree curved crescent arc of 5 faceted glacial-cobalt and cyan ice spikes surging forward over a bright fractured ice-crust base.",
+        "side": "Forward-leaning 60-degree angled ice spikes skimming flat along the ground plane with trailing broken frost shards."
+      }
+    },
+    "effect": {
+      "included": true,
+      "name": "Permafrost Snare Aura (vfx_boreal_permafrost_snare)",
+      "views": {
+        "front": "Low crisp ground frost disk ringed by 6 inward-pointing angular ice-crystal clusters rising to ankle height with subtle rising cold mist.",
+        "top": "Sharp glowing hexagonal permafrost rune ring (splashRadius 60) etched in frost-white and cyan with 6 perimeter ice-spike clusters pointing inward toward center.",
+        "side": "Thin frozen ground crust supporting low perimeter crystal snare spikes and light rising cryo vapor."
+      }
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Ironclad Navy", "hex": "#1B2330", "surfaceType": "metal", "usage": "Hip tassets, greaves, under-trousers, mace grip wrap" },
+    { "role": "rest_mid", "name": "Northern Steel Blue", "hex": "#435973", "surfaceType": "metal", "usage": "Chest plate, pauldrons, open-face helm, tower shield steel frame" },
+    { "role": "rest_highlight", "name": "Wolf Fur Off-White", "hex": "#E6EEF5", "surfaceType": "matte", "usage": "Northern wolf-fur shoulder mantle, silver hair, beard" },
+    { "role": "primary", "name": "Glacial Cobalt", "hex": "#3588C4", "surfaceType": "matte", "usage": "Tower shield faceted crystal block, ice spike bevels" },
+    { "role": "metal", "name": "Cold Silver Trim", "hex": "#C6D5E3", "surfaceType": "metal", "usage": "Armor trims, helm trim, shield bevel trim, mace collar" },
+    { "role": "skin", "name": "Weathered Pale", "hex": "#D9C0B6", "surfaceType": "matte", "usage": "Face" },
+    { "role": "emissive_accent", "name": "Permafrost Cyan", "hex": "#52DCFF", "surfaceType": "emissive", "usage": "Reindeer ice antlers, chest shield core, tower shield core, glacial wave" },
+    { "role": "emissive_core", "name": "Frost White Core", "hex": "#E8FCFF", "surfaceType": "emissive", "usage": "Ice spike tips, permafrost rune aura lines, crystal highlights" }
+  ],
+  "variants": [
+    {
+      "tierId": "1star",
+      "title": "Base Glacial Warden",
+      "visualEscalationSummary": "Baseline open-face helm with 2-branch cyan ice antlers, wolf-fur shoulder mantle, steel-blue warden plate with hexagonal chest core, wielding Glacier Tower Shield (left arm) & Frost Mace (right hand)."
+    },
+    {
+      "tierId": "2star",
+      "title": "Bastion Frost Knight (Băng Thành Hiệp Sĩ)",
+      "visualEscalationSummary": "Upgrades to Crowned Northern Great-Helm with burnished silver crown (#D8E6F2) and 3-4 branch ice antlers, wider Arctic Wolf-White fur mantle (#F0F6FC) pinned by twin silver wolf-head clasps, jagged ice-crested Heavy Bastion Pauldrons, larger hexagonal chest emblem, multi-layered abyssal-navy tassets (#151D29), knee-spiked greaves, and upgraded Bastion Glacier Shield (left arm, fortress-gate embossed frame with top/bottom ice fangs) & Rime-Breaker Mace (right hand, longer silver-pommeled shaft and deeper faceted ice spikes)."
+    },
+    {
+      "tierId": "3star",
+      "title": "Sovereign Arctic Guardian (Bắc Cực Thánh Vệ)",
+      "visualEscalationSummary": "Apex Sovereign Frost Helm with platinum-silver (#E8F1FA) and pale frost-gold (#E6D7A8) trim, colossal aurora-mint/cyan crystal antlers (#4AE8FF/#78FFD6), 5-7 floating ice-rune halo fragments behind helm, glowing permafrost-cyan rune veins across cuirass, oversized bastion pauldrons, gauntlets, tassets, and greaves, shimmering shoulder mist, and Sovereign Arctic Aegis (left arm, platinum-gold rune-veined colossal hexagonal shield with 4 floating edge ice blades) & Permafrost Monarch Mace (right hand, platinum-gold caged glowing ice-spire head with orbiting frost shards)."
+    }
+  ],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, flat 2D cel-shading, zero perspective distortion, dashed technical alignment guides",
+    "sheetPlan": [
+      "weapon_3view.jpg (1-star 3-view Front/Top/Side standalone Glacier Tower Shield & Frost Mace — generate FIRST)",
+      "character_6view.jpg (1-star 6-view Front/Left/Back/Right/Top/Bottom armed Boreal holding Glacier Tower Shield on left arm & Frost Mace in right hand)",
+      "weapon_2star_3view.jpg (2-star 3-view Front/Top/Side standalone Bastion Glacier Shield & Rime-Breaker Mace — generate FIRST)",
+      "character_2star_6view.jpg (2-star 6-view Front/Left/Back/Right/Top/Bottom armed 2-star Boreal holding Bastion Glacier Shield & Rime-Breaker Mace)",
+      "weapon_3star_3view.jpg (3-star 3-view Front/Top/Side standalone Sovereign Arctic Aegis & Permafrost Monarch Mace — generate FIRST)",
+      "character_3star_6view.jpg (3-star 6-view Front/Left/Back/Right/Top/Bottom armed 3-star Boreal holding Sovereign Arctic Aegis & Permafrost Monarch Mace)",
+      "projectile_3view.jpg (1-star 3-view Front/Top/Side Glacial Ground Wave)",
+      "projectile_2star_3view.jpg (2-star 3-view Front/Top/Side Two-Tier Glacial Ridge Wave)",
+      "projectile_3star_3view.jpg (3-star 3-view Front/Top/Side Sovereign Rampart Ice Wave)",
+      "effect_3view.jpg (1-star 3-view Front/Top/Side Permafrost Snare Aura)",
+      "effect_2star_3view.jpg (2-star 3-view Front/Top/Side Double-Ring Permafrost Cage)",
+      "effect_3star_3view.jpg (3-star 3-view Front/Top/Side Eternal Fortress Ice Prison)"
+    ]
+  }
+}

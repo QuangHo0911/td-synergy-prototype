@@ -1,0 +1,50 @@
+# ontology.proposal.yaml: copy approved additions into knowledge/stylized-3d-pixel-art-rendering/ontology.yaml only after owner approval
+pack:
+  root: knowledge/stylized-3d-pixel-art-rendering
+  topic: "Stylized 3D Pixel Art Rendering, Lighting, Water & Foliage Aesthetics in Three.js WebGL2"
+  question: "Which Three.js WebGL2 rendering passes, texel-snapping techniques, stylized lighting/color-grading pipelines, water reflection/caustic shaders, and instanced foliage/terrain patterns produce a crisp, atmospheric 3D Pixel Art look (like the reference swampland scene) at 60 FPS?"
+  target_library: "Three.js ^0.187.0 (WebGL2, EffectComposer, RenderPixelatedPass, Reflector, InstancedMesh)"
+  documents:
+    - id: pixelated-render-pipeline-and-edge-outlines
+      object_type: guide
+      focus: "Low-resolution NearestFilter WebGLRenderTarget, Three.js RenderPixelatedPass, normal-edge crease highlights and depth-edge silhouette outlines, and orthographic/texel-snapped camera stabilization to prevent pixel shimmering"
+    - id: stylized-lighting-shadows-and-color-grading
+      object_type: guide
+      focus: "Cohesive muted warm/cool palettes, directional sun + tinted hemisphere/ambient fill, shadow-map texel snapping (stopping shadow swimming), stepped/quantized lighting, atmospheric distance fog, and tone-mapping/LUT color grading"
+    - id: stylized-water-reflections-and-caustics
+      object_type: guide
+      focus: "Stylized 3D pixel-art water combining planar reflections (Three.js Reflector / mirrored camera), procedural Voronoi cellular caustics, depth-based shoreline darkening/foam, and pixelated ripple animation"
+    - id: instanced-foliage-and-terrain-micro-detail
+      object_type: guide
+      focus: "Dense instanced grass/reeds/ferns (InstancedMesh) with terrain-blended base-to-tip gradients, vertex-shader wind sway, consistent world-to-screen texel density across props/terrain, and draw-call/overdraw budgets"
+    - id: synergy-td-3d-pixel-art-lookdev-architecture
+      object_type: decision-record
+      focus: "Concrete look-dev and rendering pipeline decisions applying verified 3D Pixel Art techniques to Synergy TD (src/render/WebGL2Engine.ts, src/render/VoxelStage.ts, src/render/VoxelAssetLibrary.ts) with 60 FPS desktop/mobile performance guardrails"
+
+object_types:
+  render-technique:
+    folder: entities
+    properties:
+      - { name: stage, type: enum, values: [post-processing, lighting-color, water-shader, foliage-terrain] }
+
+link_types:
+  - { link_type: about, from: [sourced-document, claim], to: [entity, render-technique], cardinality: many-to-many }
+
+entities:
+  - { id: render-pixelated-pass, object_type: render-technique, stage: post-processing }
+  - { id: texel-snapped-camera, object_type: render-technique, stage: post-processing }
+  - { id: stylized-lighting-and-lut, object_type: render-technique, stage: lighting-color }
+  - { id: planar-reflection-caustic-water, object_type: render-technique, stage: water-shader }
+  - { id: instanced-stylized-foliage, object_type: render-technique, stage: foliage-terrain }
+
+applicability:
+  version_applicability: applicable
+  version_reason: "Directly targets Three.js ^0.187.0 (installed in package.json) WebGL2 APIs including RenderPixelatedPass, EffectComposer, Reflector, InstancedMesh, and shadow maps."
+  execution_applicability: applicable
+  execution_reason: "Includes first-party local verification scripts (K run exec) inspecting Three.js 0.187.x post-processing/water shader exports and Synergy TD's current src/render/WebGL2Engine.ts and VoxelStage.ts setup alongside independent published graphics sources."
+
+rationale:
+  - render-technique entity type: The 5 core techniques that create the reference screenshot's aesthetic (pixelated pass + edge detection, texel-snapped camera, stylized lighting/LUT, planar-reflection caustic water, and instanced wind-swayed foliage) are each shared across 2+ documents; canonical entity ids let agents query claims across guides and the Synergy TD decision-record via `about`.
+  - stage enum (post-processing | lighting-color | water-shader | foliage-terrain): lets agents filter techniques by render pipeline stage without free-text drift.
+  - 5 focused documents: decomposes the screenshot's visual quality into 4 orthogonal engineering guides (pixelation/outlines, lighting/color grading, water, foliage/terrain) plus 1 project-specific decision-record for Synergy TD so each module stays concise and independently reviewable.
+  - costs: adds 1 entity folder rule (`entities/`), 1 enum property (`stage`) required on every `render-technique` object, and `about` links from documents/claims.

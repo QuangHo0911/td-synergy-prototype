@@ -1,0 +1,38 @@
+# ontology.proposal.yaml: copy to knowledge/game-flow-simulation-eval/ontology.yaml only after owner approval
+pack:
+  root: knowledge/game-flow-simulation-eval
+  topic: "Game Flow & Engagement Evaluation via Automated Simulation Testing"
+  question: "How should automated playtesting simulations, quantitative telemetry metrics, and human playtesting instruments be combined to evaluate whether a game (and specifically Synergy TD) is engaging and keeps players in Flow?"
+  documents:
+    - { id: automated-playtesting-and-persona-agents, object_type: concept, focus: "Procedural personas, skill-tier/archetype AI agents, Monte Carlo / MCTS / heuristic automated playtesting, and simulation validity boundaries" }
+    - { id: quantitative-flow-and-engagement-metrics, object_type: guide, focus: "Quantitative Flow & engagement proxy metrics: skill-differential curves, tension/drama & close-call profiles, strategy diversity / dominant-strategy detection, pacing, and statistical confidence" }
+    - { id: simulation-vs-human-flow-validation, object_type: comparison, focus: "Comparing automated simulation telemetry against validated human PX/Flow instruments (FSS, GEQ, PENS/SDT, behavioral telemetry) to close proxy blind spots" }
+    - { id: synergy-td-simulation-eval-harness, object_type: decision-record, focus: "Applying the evaluation rubric to Synergy TD's headless CombatSimulator & flow_benchmark.ts with executable baseline capture and pass/fail Flow gates" }
+
+object_types:
+  evaluation-method:
+    folder: entities
+    properties:
+      - { name: family, type: enum, values: [simulation-agent, telemetry-metric, px-instrument] }
+
+link_types:
+  - { link_type: about, from: [sourced-document, claim], to: evaluation-method, cardinality: many-to-many }
+
+entities:
+  - { id: procedural-persona-agents, object_type: evaluation-method, family: simulation-agent }
+  - { id: monte-carlo-balance-simulation, object_type: evaluation-method, family: simulation-agent }
+  - { id: flow-proxy-telemetry, object_type: evaluation-method, family: telemetry-metric }
+  - { id: human-px-flow-instruments, object_type: evaluation-method, family: px-instrument }
+
+applicability:
+  version_applicability: not_applicable
+  version_reason: "Evaluation methodology and simulation-testing framework pack; not bound to a single versioned third-party library."
+  execution_applicability: applicable
+  execution_reason: "Includes executable first-party benchmark captures from Synergy TD's headless CombatSimulator (scripts/flow_benchmark.ts) alongside independent published academic and industry sources."
+
+rationale:
+  - separate-from-tower-defense-flow-design: knowledge/tower-defense-flow-design already covers Flow psychology and TD design theory; this pack focuses strictly on HOW TO TEST and MEASURE Flow/engagement via simulation + playtesting evaluation.
+  - evaluation-method entity type: Procedural personas, Monte Carlo simulation, Flow-proxy telemetry, and Human PX/Flow instruments are shared across all 4 documents; each needs a canonical entity id linked via `about`.
+  - family enum: cleanly separates simulation-agent vs telemetry-metric vs px-instrument so agents can filter methods by layer without free-text drift.
+  - 4 focused documents: separates agent architecture, quantitative proxy metrics, simulation-vs-human comparison (with `compares` links), and Synergy TD's concrete evaluation harness + decision record.
+  - costs: adds 1 entity folder rule (`entities/`), 1 enum property (`family`) required on every `evaluation-method` object, and `about` links from documents/claims.

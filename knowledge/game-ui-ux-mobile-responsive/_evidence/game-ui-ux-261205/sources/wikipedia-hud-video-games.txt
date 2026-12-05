@@ -1,0 +1,464 @@
+Source-URL: https://en.wikipedia.org/wiki/HUD_(video_games)
+Fetched: 2026-12-05T07:01:17+00:00
+
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Common elements
+2
+Types and presentation of HUD elements
+Toggle Types and presentation of HUD elements subsection
+2.1
+Displaying the HUD on a second screen
+3
+Potential screen damage
+4
+See also
+5
+References
+Toggle the table of contents
+HUD (video games)
+23 languages
+العربية
+Azərbaycanca
+Čeština
+Español
+فارسی
+Français
+Bahasa Indonesia
+Italiano
+日本語
+ქართული
+한국어
+Nederlands
+Norsk bokmål
+Polski
+Português
+Română
+Русский
+Svenska
+Türkçe
+Українська
+اردو
+粵語
+中文
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+User interface element common in video games
+The Nuclear Dawn HUD (largely in yellow) displays the character's health, weapon ammunition, and compass heading, while also including a map of the area in the top-right corner, and a circular marker pointing to the player's destination.
+In video games, the HUD (heads-up display) is the method by which information is visually displayed to the player as part of a game's user interface. It takes its name from the head-up displays used in modern aircraft.[1]: 193
+The HUD is frequently used to simultaneously display several pieces of information including the player character's health points,[2] items, and an indication of game progression (such as score or level). A HUD may also include elements to aid a player's navigation in the virtual space, such as a mini-map.
+Common elements
+[edit]
+While the information that is displayed on the HUD depends greatly on the game, there are many features that players recognize across many games. Most of them are static onscreen so that they stay visible during gameplay. Common features include:
+Health/lives – this might include the player's character and possibly other important characters, such as allies or bosses. Real-time strategy games usually show the health of every unit visible on screen. Also, in many (but not all) first- and third-person shooters, when the player is damaged, the screen (or part of it) flashes briefly (usually in red color, representing blood) and shows arrows or other similar images that point to the direction the threat came from, thus informing the player from which direction the enemies are attacking. In many fighting games, there are often two health bars on the top of the screen which often depletes to the middle (sometimes the opposite direction) with every punch or kick the player/enemy inflicts to their opponent.[3][4]
+Time – this may be a timer counting down the time limit or the time left until a specific event. It may also be a timer counting up to records such as lap times in racing games, or the length of time a player can last in games based on survival. Many HUDs also use time displays to show the in-game time, such as the current time of day or year within the game. Some games may also display the real time.[3]
+Weapons/ammunition – most action games (first- and third-person shooters in particular) show what weapon is being used, and also how much ammunition is in it. It can show other available weapons, and objects like health packs, radios, etc.[3][4]
+Capabilities – gameplay options that are often accessible by the player during gameplay, such as available weapons, items, or spells. This can include when the ability will become usable again, such as ammunition, magic points, or some other type of "charge up" timer. Icons and/or text may appear in the HUD to indicate other actions that are only available at certain times or in certain places, to show they are available to perform and which button performs it; for example the text "A – open door" may be displayed, but only when the character is near a door.[4]
+Menus – menus to exit, change options, delete files, change settings, etc.
+Game progression – the player's current score, money, lap, or level (as in stage or as in experience points). This might also include the character's current task or quest.[3]
+Mini-map – a small map of the area that can act like a radar, showing the terrain, allies and/or enemies, locations like safe houses and shops, streets, etc.[3][4]
+Speedometer/tachometer – used in most games which feature user operated vehicles. It is usually shown only when driving one of these.[1]: 201
+Context-sensitive information – shown only as it becomes important, such as tutorial messages, special one-off abilities, and speech subtitles.[1]: 200, 201
+Reticle/cursor/cross-hair – an indication of where the character is aiming or where the mouse pointer is. Pressing a key while pointing at an object or character with the cursor can issue actions like shooting, talking, picking up objects, manipulating switches, using computers, etc.[4]
+Stealth Meter – displays the awareness level of enemies to the player's presence (used mainly in stealth games and some first-person shooters).[4]
+Compass/quest arrow - sometimes found in RPGs, first-person shooters and driving games, they help guide the player toward the objective. An example is in the first-person shooter BioShock, which displays an arrow pointing the direction of the next objective on the top of the player's HUD. Sometimes the compass itself might not be a real compass, rather one that points toward the next location or goal. Another notable example is in the open-world driving game Crazy Taxi.[3][4]
+There are also trends common among genres and platforms. Many online games show player names and a chat text box for talking to the other players.[4] RTS games tend to have complex user interfaces, with context-sensitive panels and a full-overview mini-map with fog of war.[5]
+Types and presentation of HUD elements
+[edit]
+The SuperTuxKart HUD displays speed as both a number and a filled speedometer bar.
+Most types of information can be represented in a variety of ways. A character's health, for instance, may be shown numerically, such as a percentage ranging from 0 to 100, where 100 indicates full health and 0 signifies death. A common alternative is the health bar, which visually depletes as the character takes damage. This method is frequently used in fighting games like Tekken or Street Fighter.[1]: 193–195  Another traditional representation is the use of hearts, as seen in The Legend of Zelda, where each injury causes the player to lose a heart.[6] In some titles, such as Gears of War, health is not constantly visible but instead appears contextually. When the player is injured, a red cog icon emerges on the screen; the more prominent the icon, the greater the damage sustained.[7]
+HUDs in games are most commonly static and non-diegetic, meaning the interface is always visible and does not exist within the game world itself. An alternative approach is the dynamic HUD, which only displays relevant information depending on the gameplay context.[2] This reduces on-screen clutter and distractions, which can in turn enhance narrative and spatial immersion. One example is Red Dead Redemption 2, where, while exploring on horseback, the HUD may only show the mini-map and the horse's stamina meter when galloping. When the player enters combat, the game will display information related to ammunition along with the meters for player health, player stamina, "Dead Eye" ability, horse stamina and horse health.[8]
+A diegetic HUD integrates information directly into the game world, helping maintain the player's suspension of disbelief.[9] For example, in Dead Space, the protagonist's health is displayed along the spine of his suit, making it constantly visible to the player due to the third-person perspective.[10] Some games also use visual cues such as wounds, limping, heavy breathing, or bloodstains to indicate injury, a notable example being Resident Evil 2.[2]
+Certain games offer customizable HUDs, allowing players to tailor the interface to their preferences. World of Warcraft is notable for supporting extensive modification through Lua scripting.[11] Similarly, Horizon Zero Dawn enables players to set the display of each element to always appear, show only when relevant, or never display.[12]
+In rare cases, games omit the HUD entirely, relying on environmental and auditory cues to convey information. Ico, for instance, features no HUD, complementing its calmer style by avoiding many traditional game-like elements.[13]
+Displaying the HUD on a second screen
+[edit]
+Games on the Nintendo DS such as Diamond Trust of London typically display gameplay on one screen and information on the other.
+Some console video games are able to display an HUD on video game controllers that contain a smaller second screen that accompanies the gameplay on the main display. The Dreamcast, released in 1998, uses a VMU on many games as a HUD.[14] A notable example is Resident Evil 2,[15] Resident Evil 3: Nemesis and Resident Evil – Code: Veronica all using the VMU to show a mini version of the HUD, which displays the protagonists health and ammo. This feature returned with the introduction of the Nintendo Wii U, which uses the Wii U GamePad for some games as a HUD including Mario Kart 8 and Super Smash Bros. for Wii U.[16][17]
+Multi-screen gaming systems, particularly the Nintendo DS and Nintendo 3DS handheld systems, can also assign HUD information to one screen while showing gameplay in another.[18]
+Some video games utilize companion apps to display HUD information on a smartphone or tablet. Notable examples include Red Dead Redemption 2 and The Legend of Zelda: Tears of the Kingdom/Breath of the Wild.[19][20]
+Potential screen damage
+[edit]
+Prolonged display (that stays on the screen in a fixed position, remaining static) of HUD elements on certain CRT-based screens may cause permanent damage in the form of burning into the inner coating of the television sets. It is a risk for players who play games with HUD elements for extended periods of time. Plasma TV screens are also at risk, although the effects are usually not as permanent.[2]
+See also
+[edit]
+Menu (computing)
+Second screen
+References
+[edit]
+1 2 3 4 Rogers, Scott (2025). Level up! the guide to great video game design (3rd ed.). Hoboken, New Jersey: John Wiley & Sons, Inc. ISBN 978-1-394-29876-1.
+1 2 3 4 Wilson, Greg (2006-02-03). "Off With Their HUDs!: Rethinking the Heads-Up Display in Console Game Design". Gamasutra. Retrieved 2018-03-24.
+1 2 3 4 5 6 "Game HUD Essentials: Designs for 2024 | Page Flows". 2024-09-05. Retrieved 2025-05-04.
+1 2 3 4 5 6 7 8 Carpenter, Lincoln (2023-09-06). "26 common and extremely specific HUD elements, ranked from worst to best". PC Gamer. Retrieved 2025-06-11.
+↑ Caroux, Loïc; Isbister, Katherine (2016-03-01). "Influence of head-up displays' characteristics on user experience in video games". International Journal of Human-Computer Studies. 87: 65–79. doi:10.1016/j.ijhcs.2015.11.001. ISSN 1071-5819.
+↑ Dee, Jake (2022-08-15). "10 Most Creative Health Bars In Video Games". ScreenRant. Retrieved 2025-06-14.
+↑ D'Amato, Lee (2024-07-21). "Gears Of War: E-Day Needs One Mechanic Gears 5 Abandoned". ScreenRant. Retrieved 2025-06-14.
+↑ Grantham, Joe (2025-01-30). "6 Best Open-World Games With Minimal UI". Game Rant. Retrieved 2025-06-11.
+↑ Tach, Dave (2013-03-31). "Deliberately diegetic: Dead Space's lead interface designer chronicles the UI's evolution at GDC". Polygon. Retrieved 2025-06-11.
+↑ Zotomayor, Carlos (2022-08-03). "Dead Space's HUD Still Hasn't Been Beaten Until This Day". Game Rant. Retrieved 2025-06-11.
+↑ "World of Warcraft: one simple line of code can cost you dearly". www.gdatasoftware.com. 2016-10-28. Retrieved 2025-06-14.
+↑ "Horizon Zero Dawn's Custom HUD Options Revealed, Photo Mode Shown Off". GameSpot. Retrieved 2024-01-09.
+↑ Siracusa, John (2010-11-02). "Masterpiece: Ico". Ars Technica. Retrieved 2024-01-09.
+↑ Faulkner, Cameron (2022-09-21). "Sega Dreamcast's iconic memory card is making a (fundraised) comeback". The Verge. Retrieved 2025-06-13.
+↑ Zwiezen, Zack (2019-11-17). "The Dreamcast's VMU Was The Coolest Memory Card". Kotaku. Retrieved 2025-06-13.
+↑ Whitehead, Thomas (2014-05-15). "Review: Mario Kart 8 (Wii U)". Nintendo Life. Retrieved 2025-06-11.
+↑ McFerran, Damien (2014-10-23). "You Can Use The Wii U GamePad For Voice Chat, Stage Building And More In Super Smash Bros". Nintendo Life. Retrieved 2025-06-11.
+↑ McInnis, Shaun (2011-04-14). "The Legend of Zelda: Ocarina of Time 3D Updated Preview". GameSpot. Retrieved 2025-06-11.
+↑ Phillips, Tom (2018-10-24). "Red Dead Redemption 2 app lets you put the game HUD on your phone rather than your telly". Eurogamer.net. Retrieved 2025-06-11.
+↑ Broadwell, Josh (2025-06-06). "How To Use Zelda Notes App For Tears Of The Kingdom And Breath Of The Wild". GameSpot. Retrieved 2025-06-11.
+v
+t
+e
+Graphical control elements
+Command
+input
+Adjustment handle
+Button
+Context menu
+Drop-down list
+Hamburger button
+Menu
+Pie menu
+Data
+input-output
+Checkbox
+Color picker
+Combo box
+Cycle button
+Date picker
+Grid view
+List box
+List builder
+Radio button
+Scrollbar
+Search box
+Slider
+Spinner
+Text box
+Toggle switch
+Informational
+Balloon help
+Head-up display in computing
+HUD in video games
+Icon
+Infobar
+Label
+Loading screen
+Progress indicator
+Progress bar
+Splash screen
+Throbber
+Sidebar
+Status bar
+Toast
+Tooltip
+Containers
+Accordion
+Tree view
+Client-side decoration
+Disclosure widget
+Frame / Fieldset
+Menu bar
+Panel
+Popover
+Ribbon
+Tab
+Toolbar
+Window
+Window decoration
+Workspace
+Navigational
+Address bar
+Bookmarks bar
+Breadcrumb navigation
+Hyperlink
+Navigation bar
+Virtual desktop
+Special
+windows
+Alert dialog box
+Dialog box
+File dialog
+Inspector window
+Modal window
+Palette window
+Related
+concepts
+File viewer
+List of graphical user interface elements
+Layout manager
+Look and feel
+Mouseover
+Scrolling
+Widget toolkit
+WIMP
+Zoomable user interface
+v
+t
+e
+Game design elements
+Subjects relating to game design, video game design, game studies, gameplay and game mechanics
+Concepts
+Balance
+Game theory
+Interactivity
+Lusory attitude
+Magic circle
+Meaningful play
+Replay value
+Rules
+Action point
+Continue
+Difficulty level
+Experience point
+Game over
+Health
+Life
+Kingmaker scenario
+Magic
+Permadeath
+Point of no return
+Probability of kill
+Score
+Six degrees of freedom
+Technology tree
+Unwinnable
+Modes
+Attract mode
+Bonus stage
+CPU vs. CPU
+Capture the flag
+Advance and secure
+Co-op
+board
+video
+Deathmatch
+Gun Game
+Last man standing
+Debug
+Demo
+King of the hill
+Multiplayer
+Hotseat
+New Game Plus
+Nonlinear gameplay
+PvE
+PvP
+Single-player
+Sudden death
+Survival
+Time trial
+Time attack
+Timekeeping
+Real-time
+Turn-based
+Systems
+Achievement
+Character class
+Healer
+Tank
+Character creation
+Cover system
+Dialogue tree
+Dynamic difficulty
+Hitscan
+Instance dungeon
+Monster infighting
+Minigame
+Puzzle
+Quick time event
+Random dungeon
+Random encounter
+Respecing
+Saved game
+Quicksaving
+Spawning
+Spawn point
+Stats
+Tank controls
+Virtual economy
+Gold sink
+Warp
+Fast travel
+Activities
+Actions per minute
+Combo
+Double jump
+Finishing move
+Frag
+Grinding
+Looting
+Macromanagement
+Micromanagement
+Quest
+Raid
+Special attack
+Tap
+Time sink
+Twitch gameplay
+Wall jump
+Behavior
+Button mashing
+Camping
+Challenge run
+Cheating
+Wallhacking
+Circle strafing
+Griefer
+Kill stealing
+Kiting
+Crowd control
+Maphack
+Min-maxing
+Online creation
+Powergaming
+Rocket jumping
+Rush
+Sequence breaking
+Spam
+Speedrunning
+Power spike
+Spray and pray
+Strafing
+bunny hop
+jump
+run
+Team killing
+Tool-assisted speedrun
+Trickjump
+Turtling
+Twinking
+Items
+1-up
+Power-up
+Effects
+Buff
+Cooldown
+Critical hit
+Damage over time
+Damage per second
+Splash damage
+Status effect
+Feedback
+Adaptive music
+Cutscene
+Fog of war
+Ghost
+Gib
+HUD
+Mini-map
+Automap
+Overworld
+Yellow paint
+Characters
+Avatar
+Bot
+Clan
+Non-player character
+Artificial Intelligence
+Boss
+Mob
+Paper doll
+Party
+Player character
+Environment
+Collision detection
+Destructible environment
+Invisible wall
+Level
+Line of sight
+Open world
+Persistent world
+Retrieved from "https://en.wikipedia.org/w/index.php?title=HUD_(video_games)&oldid=1388203391"
+Categories:
+Graphical user interface elements
+Video game terminology
+Hidden categories:
+Articles with short description
+Short description matches Wikidata
+This page was last edited on 27 November 2026, at 01:30 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+HUD (video games)
+23 languages
+Add topic

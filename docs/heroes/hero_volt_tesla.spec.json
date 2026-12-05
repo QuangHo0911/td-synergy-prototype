@@ -1,0 +1,130 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "hero_volt_tesla",
+    "displayName": "Tesla — Arc-Coil Artillery Inventor (Nhà Phát Minh Pháo Xung Điện)",
+    "category": "character",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "hero_volt_tesla.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Neo-Eastern magitech fantasy cel-shaded 2D orthographic sheet, voxel-ready",
+    "silhouetteSummary": "Sturdy mid-build magitech inventor instantly recognizable from top-down by static-spiked wild hair, large brass twin-lens glowing goggles flanked by twin temple lightning-rod antennae, a twin copper-coil Tesla backpack snapping yellow arcs between twin metal spheres behind the shoulders, an off-white engineer lab coat, and a 3-coil brass Arc-Coil Pulse Cannon with 3 emitter claws.",
+    "valueGradient": {
+      "lowerBase": "Thick black insulated rubber mid-calf boots with muted gold soles and dark charcoal straight engineer trousers grounded at the base (Value 14-26%).",
+      "midBody": "Rubberized slate-violet leather vest, chest harness, shoulder rubber pads, and thick insulated gauntlets (Value 38-58%).",
+      "upperFocal": "Clean lab-coat off-white upper shoulders and collar, glowing high-volt amber goggle lenses, twin copper-brass Tesla backpack spheres arcing with yellow-white lightning, and glowing cannon coils/muzzle (Value 76-96%)."
+    },
+    "areasOfRest": [
+      "Flat dark insulated-charcoal straight engineer trousers",
+      "Clean off-white lab-coat tunic panels across upper back and front tails",
+      "Simple matte sleeves framing the bulky insulated gauntlets"
+    ],
+    "detailDensityZones": [
+      "Twin-lens brass goggles with glowing amber glass and 2 temple copper antennae over spiked hair",
+      "Back-mounted Dual Tesla Coil Pack with twin brass coils and arcing metal spheres",
+      "Leather chest vest harness with 2 glowing mini capacitor tubes and brass clasps",
+      "3-coil copper-brass Arc-Coil Pulse Cannon with 3 angular emitter claws held in right hand"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Full A-pose front elevation: sturdy stance, static-spiked grey-brown hair with silver streaks, big brass round goggles with glowing high-volt amber lenses, 2 copper temple lightning antennae, enthusiastic confident grin, short dark neck scarf, slightly asymmetric mid-thigh off-white engineer lab coat over slate-violet vest with chest strap holding 2 glowing yellow capacitor tubes, slate-violet rubber shoulder pads with dark gold trim, thick insulated gauntlets, dark charcoal trousers, heavy rubber boots with gold-trimmed soles; twin brass Tesla coil spheres peeking above both shoulders arcing with bright lightning; Arc-Coil Pulse Cannon gripped cleanly in character's right hand (viewer's left) angled downward-outward beside right hip/thigh without blocking torso.",
+      "back": "Full A-pose back elevation: prominent back-mounted Dual Tesla Coil Pack (dark steel housing with 2 vertical copper-brass coil towers topped by twin spheres snapping a bright yellow-white lightning arc between them), clean off-white lab coat back panel, spiked hair and goggle strap with twin copper antennae, dark trousers and boots, open left gauntlet on viewer's left, and Arc-Coil Pulse Cannon held cleanly at character's right side (viewer's right).",
+      "left": "Character's left profile: side view of goggles and left temple copper antenna, slate-violet rubber shoulder pad, side depth of the back-mounted Dual Tesla Coil Pack protruding cleanly behind the upper back, off-white lab coat hem, open thick insulated left gauntlet, and far-side cannon muzzle peeking clear behind right leg.",
+      "right": "Character's right profile: right temple antenna and goggle rim, rubber shoulder pad, Dual Tesla Coil Pack depth on the back, Arc-Coil Pulse Cannon held cleanly in profile in character's right hand angled downward-outward showing its 3 thick brass barrel coils, 3 front claws, and short rear rubber power cable connecting neatly to the right hip.",
+      "top": "Top-down plan view (Y+): spiky hair crown, brass goggles with twin outward temple antennae, bright off-white lab coat shoulders capped with slate-violet rubber pads, twin brass Tesla spheres behind shoulders bridged by a crisp glowing yellow arc, and Arc-Coil Pulse Cannon extending cleanly outward on character's right side.",
+      "bottom": "Bottom-up plan view (Y-): thick flat insulated boot soles with muted gold rim, dark trouser undersides, slightly asymmetric off-white lab coat lower hem, underside of Dual Tesla Pack behind torso, and cannon underside held cleanly on character's right."
+    },
+    "asymmetryNotes": "Character's RIGHT side (viewer's LEFT in Front view): grips the Arc-Coil Pulse Cannon cleanly angled downward-outward beside the right leg with a short rubber power cable linking the cannon tail to the right hip; slightly asymmetric front lab-coat lapel cut (and in 2★/3★ an auxiliary micro-lens attaches to the right goggle rim). Character's LEFT side (viewer's RIGHT in Front view): open thick insulated rubber gauntlet hanging naturally in A-pose. Back Dual Tesla Coil Pack (or 3★ Triple-Spire Reactor) is bilaterally symmetrical behind the shoulders."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Wild static-spiked grey-brown hair with sharp bright silver streaks; large round copper-brass (#C88A36) twin-lens goggles with glowing high-volt amber (#FFD926) glass strapped around the head, fitted with 2 upright slim copper lightning-rod antennae at both temples; warm neutral skin (#DFB9A2) with an enthusiastic inventive grin; short dark slate-violet scarf tucked into collar.",
+    "bodyOrOutfit": "Slightly asymmetric mid-thigh lab-coat off-white (#E8E6E1) engineer coat with crisp folded collar and rubberized slate-violet (#39324D) gold-trimmed shoulder pads; dark slate-violet leather vest inside with chest harness holding 2 glowing yellow mini capacitor tubes and brass clasps; thick elbow-length rubberized slate-violet insulated gauntlets with yellow cuff rings; back-mounted Dual Tesla Coil Pack (dark steel housing with 2 parallel copper-brass coil spires topped by twin metal spheres snapping golden-white lightning arcs).",
+    "baseOrFeet": "Straight-leg dark insulated-charcoal (#201E29) engineer trousers tucked into sturdy mid-calf charcoal insulated rubber boots with thick muted-gold-rimmed soles.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Arc-Coil Pulse Cannon (Pháo Cuộn Xung Điện)",
+      "heldHand": "right",
+      "poseStyle": "A-pose armed stance without torso occlusion: Arc-Coil Pulse Cannon gripped by its rear insulated pistol grip cleanly in character's right hand (viewer's left in Front view), angled downward-outward beside the right hip/thigh (with its compact under-barrel foregrip unobstructed for two-handed combat firing animations) so the off-white lab coat, leather vest, and chest capacitor tubes remain 100% visible; character's left gauntlet hangs open and relaxed in A-pose.",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Head-on circular muzzle elevation showing 3 sharp angular copper-brass (#C88A36) emitter claws spaced symmetrically at 120 degrees around a dark charcoal (#201E29) bore crackling with a plasma white-yellow (#FFFCE6/#FFD926) spark core, concentric raised rims of the 3 brass barrel coils with yellow-violet (#FFD926/#7E57C2) gaps, and the vertical insulated main grip aligned below.",
+        "top": "Top-down plan pointing right showing brass-capped rear housing with short rubber cable socket, cylindrical charcoal-steel barrel wrapped by 3 evenly spaced thick raised copper-brass accelerator coils exposing glowing yellow-violet energy gaps, and 3 angled brass emitter claws projecting forward around a small glowing arc.",
+        "side": "Side profile pointing right showing compact heavy pulse-cannon proportions: horizontal dark cylindrical barrel ringed by 3 thick raised copper-brass coils over glowing amber-violet vents, 3 forward-pointing brass claws framing the muzzle spark, insulated main pistol grip with trigger guard at rear, compact under-barrel foregrip below mid-barrel, and short gold-ringed rubber power cable stub at the tail."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": true,
+      "name": "Cầu Sét Cao Áp (prop_tesla_plasma_orb)",
+      "views": {
+        "front": "Bright round high-voltage plasma sphere with blinding white-yellow core (#FFFCE6/#FFD926), encased by 2 intersecting angular magnetic field rings in electric violet (#7E57C2) and gold with 3 short surface lightning arcs.",
+        "top": "Dense luminous plasma orb pointing right trailing a braided twin-strand zigzag yellow-and-violet lightning tail.",
+        "side": "Round energetic plasma sphere profile aligned with top view, intersected by angled purple-gold field rings and pulling a crackling twin-arc tail."
+      }
+    },
+    "effect": {
+      "included": true,
+      "name": "Vùng Sốc Điện Từ Xung Kích (vfx_tesla_emp_burst)",
+      "views": {
+        "front": "Low translucent hemispherical electromagnetic shock dome rimmed in amber-yellow and electric violet with a short vertical central lightning bolt bursting upward from ground center.",
+        "top": "Wide circular ground EMP burst (splashRadius 64) featuring 2 crisp concentric rings (electric violet outer, high-volt amber inner) bridged by 6 radial jagged lightning spokes, with 3 outward jagged chain-lightning prongs shooting past the outer rim.",
+        "side": "Low domed EMP shockwave profile matching front view with short central vertical spark spire and ground-hugging chain-lightning tendrils."
+      }
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Insulated Charcoal", "hex": "#201E29", "surfaceType": "matte", "usage": "Engineer trousers, insulated rubber boots, cannon core barrel, backpack housing" },
+    { "role": "rest_mid", "name": "Rubberized Slate-Violet", "hex": "#39324D", "surfaceType": "matte", "usage": "Rubber shoulder pads, thick insulated gauntlets, leather vest" },
+    { "role": "rest_highlight", "name": "Lab Coat Off-White", "hex": "#E8E6E1", "surfaceType": "matte", "usage": "Mid-thigh engineer lab coat upper body and tails" },
+    { "role": "metal", "name": "Copper Coil Brass", "hex": "#C88A36", "surfaceType": "metal", "usage": "Back Tesla coils, 3 cannon accelerator rings, emitter claws, goggle frames, antennae" },
+    { "role": "primary", "name": "Electric Violet", "hex": "#7E57C2", "surfaceType": "emissive", "usage": "Projectile magnetic rings, EMP outer ring, cannon coil glow accent" },
+    { "role": "skin", "name": "Warm Neutral", "hex": "#DFB9A2", "surfaceType": "matte", "usage": "Face and neck" },
+    { "role": "emissive_accent", "name": "High-Volt Amber", "hex": "#FFD926", "surfaceType": "emissive", "usage": "Glowing goggle lenses, backpack sphere arc, chest capacitors, cannon gaps, EMP bolts" },
+    { "role": "emissive_core", "name": "Plasma White-Yellow", "hex": "#FFFCE6", "surfaceType": "emissive", "usage": "Plasma orb core, central arc hotspots, muzzle spark" }
+  ],
+  "variants": [
+    {
+      "tierId": "1star",
+      "title": "Nhà Phát Minh Pháo Xung (Base Arc-Coil Inventor)",
+      "visualEscalationSummary": "Baseline off-white lab coat, twin round goggles + short copper antennae, 2 chest capacitor tubes, Dual Tesla Coil Pack, armed with 1★ Arc-Coil Pulse Cannon (3 brass coils & 3 emitter claws)."
+    },
+    {
+      "tierId": "2star",
+      "title": "Kỹ Sư Cao Áp (High-Voltage Engineer)",
+      "visualEscalationSummary": "Upgrades to sharper armored trench-labcoat (#ECEAE4), sculpted multi-tier Faraday brass/slate shoulder guards (#3E3559/#D49538), multi-lens brass goggles with taller coiled antennae, 4 glowing chest capacitor tubes, brass-coiled plated gauntlets, brass shin-clamped boots, Heavy-Duty Dual Tesla Pack with tiered copper heatsink fins and double-arc spheres, armed with 2★ High-Voltage Arc-Coil Cannon (longer heavier barrel, 4 paired brass accelerator coils with glowing yellow-violet #8E5CE6 vents, 4 symmetrical emitter claws)."
+    },
+    {
+      "tierId": "3star",
+      "title": "Đại Sư Cuộn Cảm (Sovereign Coil Grandmaster)",
+      "visualEscalationSummary": "Ascends to overcharged blazing goggles (#FFF6A8) with a glowing amber electric halo arcing directly between oversized gilded temple antennae; high-collar Luminous Sovereign Trench-Coat trimmed in polished sovereign gold-brass (#F0B941) etched with glowing gold (#FFE84D) & plasma-violet (#A46CFF) Faraday rune circuits across collar, lapels, pauldrons, gauntlets, hem, and boot armor; 4 overcharged plasma chest cores; colossal Triple-Spire Sovereign Tesla Reactor backpack forming a radiant tech-halo behind the shoulders; armed with 3★ Sovereign Resonance Arc Cannon (gilded dark-steel body, open glowing white-gold plasma core channel, 4 floating resonant energy rings, 4 gilded claws snapping violet-gold arcs)."
+    }
+  ],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, flat 2D cel-shading, zero perspective distortion, dashed technical alignment guides on pure white #FFFFFF background",
+    "sheetPlan": [
+      "weapon_3view.jpg (1★ 3-view Front/Top/Side standalone Arc-Coil Pulse Cannon — generate FIRST)",
+      "character_6view.jpg (1★ 6-view Front/Left/Back/Right/Top/Bottom armed Tesla holding weapon_3view in right hand)",
+      "weapon_2star_3view.jpg (2★ 3-view Front/Top/Side standalone High-Voltage Arc-Coil Cannon — generate FIRST)",
+      "character_2star_6view.jpg (2★ 6-view Front/Left/Back/Right/Top/Bottom armed Tesla 2★ holding weapon_2star_3view in right hand)",
+      "weapon_3star_3view.jpg (3★ 3-view Front/Top/Side standalone Sovereign Resonance Arc Cannon — generate FIRST)",
+      "character_3star_6view.jpg (3★ 6-view Front/Left/Back/Right/Top/Bottom armed Tesla 3★ holding weapon_3star_3view in right hand)",
+      "projectile_3view.jpg (existing 1★ 3-view Cầu Sét Cao Áp)",
+      "projectile_2star_3view.jpg (existing 2★ 3-view Cầu Sét Siêu Tụ 2★)",
+      "projectile_3star_3view.jpg (existing 3★ 3-view Lõi Kỳ Dị Siêu Điện Áp)",
+      "effect_3view.jpg (existing 1★ 3-view Vùng Sốc Điện Từ Xung Kích)",
+      "effect_2star_3view.jpg (existing 2★ 3-view Lưới Xung Điện Từ Cao Áp 2★)",
+      "effect_3star_3view.jpg (existing 3★ 3-view Đại Chấn Động Điện Từ Megavolt)"
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+Source-URL: https://arxiv.org/abs/2407.11396
+Fetched: 2026-12-05T04:23:40+00:00
+
+Skip to main content
+Search
+Submit
+Donate
+Log in
+Search arXiv
+Press Enter to search · Advanced search
+Computer Science > Human-Computer Interaction
+arXiv:2407.11396 (cs)
+[Submitted on 16 Jul 2024]
+Title:It might be balanced, but is it actually good? An Empirical Evaluation of Game Level Balancing
+Authors:Florian Rupp, Alessandro Puddu, Christian Becker-Asano, Kai Eckert
+View a PDF of the paper titled It might be balanced, but is it actually good? An Empirical Evaluation of Game Level Balancing, by Florian Rupp and 3 other authors
+View PDF
+HTML (experimental)
+Abstract:Achieving optimal balance in games is essential to their success, yet reliant on extensive manual work and playtesting. To facilitate this process, the Procedural Content Generation via Reinforcement Learning (PCGRL) framework has recently been effectively used to improve the balance of existing game levels. This approach, however, only assesses balance heuristically, neglecting actual human perception. For this reason, this work presents a survey to empirically evaluate the created content paired with human playtesting. Participants in four different scenarios are asked about their perception of changes made to the level both before and after balancing, and vice versa. Based on descriptive and statistical analysis, our findings indicate that the PCGRL-based balancing positively influences players' perceived balance for most scenarios, albeit with differences in aspects of the balancing between scenarios.
+Comments:
+4 pages, 2 figures, 1 table. Accepted at the IEEE Conference on Games (IEEE CoG) 2024
+Subjects:
+Human-Computer Interaction (cs.HC)
+Cite as:
+arXiv:2407.11396 [cs.HC]
+(or
+arXiv:2407.11396v1 [cs.HC] for this version)
+https://doi.org/10.48550/arXiv.2407.11396
+Focus to learn more
+arXiv-issued DOI via DataCite
+Related DOI:
+https://doi.org/10.1109/CoG60054.2024.10645642
+Focus to learn more
+DOI(s) linking to related resources
+Submission history
+From: Florian Rupp [view email]
+[v1]
+Tue, 16 Jul 2024 05:28:56 UTC (528 KB)
+Full-text links:
+Access Paper:
+View a PDF of the paper titled It might be balanced, but is it actually good? An Empirical Evaluation of Game Level Balancing, by Florian Rupp and 3 other authors
+View PDF
+HTML (experimental)
+TeX Source
+view license
+Additional Features
+Audio Summary
+Current browse context:
+cs.HC
+< prev
+|
+next >
+new
+|
+recent
+| 2024-07
+Change to browse by:
+cs
+References & Citations
+SciX
+Google Scholar
+Semantic Scholar
+export BibTeX citation
+Loading...
+BibTeX formatted citation
+×
+loading...
+Data provided by:
+Bookmark
+Bibliographic Tools
+Bibliographic and Citation Tools
+Bibliographic Explorer Toggle
+Bibliographic Explorer (What is the Explorer?)
+Connected Papers Toggle
+Connected Papers (What is Connected Papers?)
+Litmaps Toggle
+Litmaps (What is Litmaps?)
+scite.ai Toggle
+scite Smart Citations (What are Smart Citations?)
+Code, Data, Media
+Code, Data and Media Associated with this Article
+alphaXiv Toggle
+alphaXiv (What is alphaXiv?)
+Links to Code Toggle
+CatalyzeX Code Finder for Papers (What is CatalyzeX?)
+DagsHub Toggle
+DagsHub (What is DagsHub?)
+GotitPub Toggle
+Gotit.pub (What is GotitPub?)
+Huggingface Toggle
+Hugging Face (What is Huggingface?)
+ScienceCast Toggle
+ScienceCast (What is ScienceCast?)
+Demos
+Demos
+Replicate Toggle
+Replicate (What is Replicate?)
+Spaces Toggle
+Hugging Face Spaces (What is Spaces?)
+Spaces Toggle
+TXYZ.AI (What is TXYZ.AI?)
+Related Papers
+Recommenders and Search Tools
+Link to Influence Flower
+Influence Flower (What are Influence Flowers?)
+Core recommender toggle
+CORE Recommender (What is CORE?)
+Author
+Venue
+Institution
+Topic
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
+Which authors of this paper are endorsers? |
+Disable MathJax (What is MathJax?)
+We gratefully acknowledge support from our major funders,
+member institutions, ,
+and all contributors.
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)

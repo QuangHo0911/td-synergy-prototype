@@ -1,0 +1,70 @@
+Source-URL: https://playerexperienceinventory.org/
+Fetched: 2026-12-05T04:23:43+00:00
+
+Home
+Theoretical
+model
+User
+Guide
+Variants
+Mini PXI English (11 items)
+Full PXI English (33 items)
+Full PXI German (33 items)
+Full PXI Dutch (33 items)
+Full PXI Italian (33 items)
+Benchmark Data
+About
+Researchers
+Publications & Press
+Log In
+Sign Up
+PXI Bench
+A tool to provide actionable insight into
+player experience,
+specifically designed by and for games user researchers.
+PXI Bench for Game Developers
+Informed game design
+Assess how your game performs and take design decisions accordingly
+Reduced effort
+Make design decisions based on a quick yet comprehensive analysis
+Benchmark your game
+Compare how your new game performs to prior versions or other games
+PXI Bench for Researchers
+Understanding Players
+Measure the player experience as a multi-dimensional construct and dissect how players
+experience the game: at the functional level (immediate experiences as a direct result
+of game design choices) and the psychosocial level (second-order emotional experiences).
+Read more on
+the theoretical model
+Use a validated, open-access instrument
+Use an instrument that is developed by an international consortium, in collaboration
+with 64 games user experts and thoroughly validated with 529 players, supporting the
+theorized structure of the scale and providing evidence for both discriminant and
+convergent validity
+Delivering Actionable Insights
+Examine relationships between the different PXI constructs (audiovisual appeal,
+ease-of-control, challenge, progress feedback, goals and rules, immersion, mastery,
+curiosity, meaning, autonomy) using multivariate statistical analysis to model your
+data.
+Fast links
+Home
+Theoretical model
+User Guide
+Explore Dataset
+Authors
+Publications
+Contact Info
+Campus Group T, Andreas Vesaliusstraat 13, 3000 Leuven, Belgium
+Get directions
++32 (0) 495 244 304
+info [at] playerexperienceinventory.org
+Copyright ©
+All rights reserved | This template is made with
+by Colorlib
+Privacy Policy |
+Terms of Use |
+Cookie Policy
+We use cookies and other tracking technologies to improve your browsing experience on our website, to analyze
+our website traffic, and to understand where our visitors are coming from. By browsing our website, you
+consent to our use of cookies and other tracking technologies. Learn more
+I agree

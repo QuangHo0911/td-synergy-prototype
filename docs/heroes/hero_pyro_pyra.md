@@ -38,11 +38,17 @@
 
 ## 3. Vũ khí
 
-- **Tên & Kiểu dáng:** **Pháp Trượng Nhật Luân (Solar Censer Staff)** — trường trượng cao ngang đỉnh đầu nhân vật, dáng thanh thoát cân đối.
+- **Tên & Kiểu dáng:** **Pháp Trượng Nhật Luân (`Solar Censer Staff`)** — trường trượng cao ngang đỉnh đầu nhân vật, dáng thanh thoát cân đối.
 - **Cấu trúc chi tiết:**
-  - *Thân trượng:* Gỗ mun đen đánh bóng dáng trụ lục giác (dễ chuyển khối voxel), bọc các khoen đồng tối màu theo từng đoạn; phần tay cầm quấn vải đỏ sẫm.
-  - *Đỉnh trượng (Focal Head):* Một **vòng lồng lư hương bằng đồng đen chạm rãnh mở** gồm 2 vành giao nhau hình chữ thập nhẹ, treo 2 dải lụa bùa chú màu kem-đỏ ngắn ngay dưới cổ trượng; chính giữa vòng lồng là một **quả cầu lửa sống màu vàng kem-cam** lơ lửng không chạm khung.
-- **Gắn kết & Tư thế:** Gắn cứng vào khớp `weapon` (tay phải cầm thẳng đứng khi `idle`, nhấc cao tụ lửa ở `windup` và chỉ thẳng đỉnh trượng về phía quái ở `strike`).
+  - *Thân trượng:* Gỗ mun đen đánh bóng (`#2A1C1E`) dáng trụ lục giác (dễ chuyển khối voxel), bọc các khoen đồng tối màu (`#9E472A`) theo từng đoạn; phần tay cầm quấn vải đỏ sẫm (`#592024`).
+  - *Đỉnh trượng (Focal Head):* Một **vòng lồng lư hương bằng đồng đen chạm rãnh mở (`#9E472A` viền `#E0B45C`)** gồm 2 vành giao nhau hình chữ thập nhẹ, treo 2 dải lụa bùa chú màu kem-đỏ ngắn (`#F2EAE0` / `#D43D2A`) ngay dưới cổ trượng; chính giữa vòng lồng là một **quả cầu lửa sống màu vàng kem-cam (`#FFF4B3` → `#FF8C1A`)** lơ lửng không chạm khung.
+- **Thiết kế 3 góc chiếu vũ khí 1★ (`weapon_3view.jpg` — `Front / Top / Side`, sinh TRƯỚC nhân vật):**
+  - **Front / Elevation:** Toàn thân pháp trượng dựng thẳng đứng cân đối: đỉnh lồng lư hương đồng cháy 2 vành giao nhau để lộ trọn vẹn quả cầu lửa vàng kem-cam lơ lửng ở chính giữa, 2 dải lụa bùa chú kem-đỏ buông đối xứng ngay dưới cổ trượng, thân gỗ mun lục giác có các đốt khoen đồng đều nhịp và tay cầm quấn vải đỏ sẫm.
+  - **Top / Plan:** Góc chiếu thẳng từ đỉnh lồng lư hương xuống cho thấy hình chữ thập vuông góc của 2 vành đồng chạm rãnh ôm quanh quả cầu lửa tròn rực sáng ở tâm, cùng 2 dải lụa bùa chú xòe gọn hai bên trục.
+  - **Side / Profile:** Góc nghiêng 90° cho thấy rõ mặt cắt của vành đồng thứ hai ôm cầu lửa, độ dày trụ lục giác thân trượng, các khớp khoen đồng nhô nhẹ và chiều rủ thẳng của dải lụa bùa chú dọc cổ trượng.
+- **Tư thế cầm vũ khí trên Turnaround 6 góc (`heldHand: "right"`, `poseStyle`):**
+  - *Quy ước Trái/Phải (chống lật gương):* **Tay phải nhân vật (bên TRÁI ảnh Front)** nắm phần tay cầm quấn vải đỏ sẫm của **Pháp Trượng Nhật Luân**, dựng thẳng đứng (hoặc hơi nghiêng ngoài ~6°) song song bên ngoài cánh tay phải và ống tay áo furisode trong dáng A-pose (hoàn toàn không che chắn cổ áo trắng kem, đai obi hay vạt váy). **Tay trái nhân vật (bên PHẢI ảnh Front)** duỗi thả tự nhiên gọn gàng phía trên 2 dải bùa chú hông trái.
+  - *Tư thế chiến đấu:* Gắn cứng vào khớp `weapon` tay phải (cầm thẳng đứng khi `idle`, nhấc cao tụ lửa ở `windup` và chỉ thẳng đỉnh trượng về phía quái ở `strike`).
 
 ---
 
@@ -82,11 +88,14 @@
 
 ---
 
-## 7. Checklist Input Tạo hình (Turnaround Prompt Notes)
+## 7. Checklist Input Tạo hình (Turnaround Prompt Notes — Weapon-First)
 
-- **Sheet 1 — Character (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose gọn gàng, tay áo rộng giữ khối sạch không nếp nhăn vụn, vòng tàn lửa sau gáy hiện rõ ở cả `FRONT`, `BACK`, `TOP`.
-- **Sheet 2 — Weapon & Projectile (`3-View Orthographic Sheet`):** Pháp Trượng Nhật Luân và Cầu Lửa Thiên Thạch.
-- **Sheet 3 — Impact Effect (`3-View Orthographic Sheet`):** Bùng Nổ Hoa Sen Lửa 6 cánh.
+- **Quy ước Bất đối xứng (Asymmetry Lock):**
+  - *Bên PHẢI nhân vật (bên TRÁI ảnh `FRONT`):* **Tay phải cầm Pháp Trượng Nhật Luân** dựng thẳng gọn bên ngoài ống tay áo phải (đỉnh trượng chứa cầu lửa cao ngang đỉnh đầu, tách biệt rõ khỏi vòng hào quang sau gáy và thân áo).
+  - *Bên TRÁI nhân vật (bên PHẢI ảnh `FRONT`):* 2 dải bùa chú giấy kem viền đỏ (1★) / 3 dải bùa chú xếp lớp (2★–3★) treo ở hông trái, tay trái duỗi mở tự nhiên không cầm vũ khí.
+- **Sheet Vũ khí 3 góc (`3-View Orthographic`, sinh TRƯỚC từng bậc sao):** `weapon_3view.jpg` (1★), `weapon_2star_3view.jpg` (2★), `weapon_3star_3view.jpg` (3★) — đủ 3 góc `Front (Elevation)`, `Top (Plan)`, `Side (Profile)` cho Pháp Trượng Nhật Luân từng bậc sao.
+- **Sheet Nhân vật 6 góc có vũ khí (`6-View Orthographic Turnaround`):** `character_6view.jpg` (1★), `character_2star_6view.jpg` (2★), `character_3star_6view.jpg` (3★) — đủ 6 góc `Front (Z+)`, `Left (X-)`, `Back (Z-)`, `Right (X+)`, `Top (Y+)`, `Bottom (Y-)`; dáng A-pose gọn gàng, tay phải cầm đúng mẫu Pháp Trượng của từng bậc sao không che thân áo, vòng tàn lửa / hào quang mặt trời sau gáy hiện rõ ở cả `Front`, `Back`, `Top`.
+- **Sheet Projectile & Effect 3 góc (đã có):** `projectile_3view.jpg` / `projectile_2star_3view.jpg` / `projectile_3star_3view.jpg` (Cầu Lửa Thiên Thạch / Nhật Luân / Nhật Thực) và `effect_3view.jpg` / `effect_2star_3view.jpg` / `effect_3star_3view.jpg` (Bùng Nổ Hoa Sen Lửa).
 
 ---
 
@@ -108,9 +117,14 @@
 - **Đai lưng Obi & Bùa chú:** Đai obi bản rộng màu đen than được gia cố thêm **khóa giáp kim loại đồng vàng tạo hình cánh sen sắc bén** ở chính giữa bụng; phía sau nơ obi thả thêm **dải thắt lưng xếp tầng đỏ son viền vàng** dài và uyển chuyển hơn. Bên hông treo 3 dải bùa chú giấy kem viền đỏ-vàng xếp lớp.
 - **Chân váy & Giày:** Chân váy xẻ tà nhiều lớp sẫm màu hơn (đỏ rượu than `#1F1215` kết hợp lớp lót đỏ mận), thêm **đường thêu hoa văn hoa sen vàng đồng chạy dọc gấu váy**. Nâng cấp giày pháp sư thành **bốt gót thấp cổ lửng màu đen than có nẹp giáp mũi và viền cổ chân bằng đồng ánh kim**.
 
-### 8.3. Vũ khí (Pháp Trượng Nhật Luân Tinh Nhuệ)
-- **Thân trượng:** Trụ lục giác gỗ mun tối màu bọc thêm các đốt nẹp đồng chạm rãnh sắc nét hơn, phần chuôi trượng gắn mũi nhọn đồng đen.
-- **Đỉnh trượng:** Lồng lư hương mở rộng thành cấu trúc **hai vành đồng vàng đan cánh sen** chắc chắn hơn, treo 2 dải lụa bùa chú đỏ-kem dài có tua vàng; lõi cầu lửa ở tâm lớn và rực sáng hơn 1★.
+### 8.3. Vũ khí (Pháp Trượng Nhật Luân Tinh Nhuệ — `Elite Solar Censer Staff`)
+- **Thân trượng:** Trụ lục giác gỗ mun tối màu (`#1F1215`) bọc thêm các đốt nẹp đồng chạm rãnh sắc nét hơn (`#7A3A24` viền `#F0C66A`), phần chuôi trượng gắn mũi nhọn đồng đen.
+- **Đỉnh trượng:** Lồng lư hương mở rộng thành cấu trúc **hai vành đồng vàng đan cánh sen (`#F0C66A` / `#7A3A24`)** chắc chắn hơn, treo 2 dải lụa bùa chú đỏ-kem dài có tua vàng; lõi cầu lửa ở tâm (`#FFF4B3` → `#FFA62B`) lớn và rực sáng hơn 1★.
+- **Thiết kế 3 góc chiếu vũ khí 2★ (`weapon_2star_3view.jpg` — `Front / Top / Side`, sinh TRƯỚC `character_2star_6view.jpg`):**
+  - **Front / Elevation:** Đỉnh trượng nổi bật với hai vành đồng vàng uốn dáng cánh hoa sen kép ôm trọn cầu lửa lớn sáng gắt hơn 1★, cặp dải lụa đỏ-kem tua vàng buông gọn dưới cổ trượng, thân gỗ mun lục giác nạm các đốt nẹp đồng chạm rãnh và đầu chuôi nhọn đồng đen ở đáy.
+  - **Top / Plan:** Cho thấy hoa văn cánh sen đồng vàng đan chéo 4 hướng bao quanh lõi cầu lửa tròn rực sáng và độ rộng đối xứng của cổ trượng bọc vàng.
+  - **Side / Profile:** Thể hiện rõ chiều sâu giao cắt giữa hai vành cánh sen, mặt cắt các đốt nẹp đồng chạm nổi dọc thân trượng lục giác, phần tay cầm bọc vải đỏ sẫm và mũi nhọn đồng ở đáy trượng.
+- **Tư thế cầm vũ khí 2★ (`heldHand: "right"`, `poseStyle`):** **Tay phải nhân vật (bên TRÁI ảnh Front)** dựng thẳng **Pháp Trượng Nhật Luân Tinh Nhuệ** gọn gàng bên ngoài vai và ống tay áo furisode phải trong dáng A-pose (hoàn toàn không che khăn choàng vai bán giáp hay khóa giáp cánh sen trên đai obi); tay trái mở tự nhiên bên hông trái.
 
 ### 8.4. Projectile 2★ (`prop_pyra_fire_orb_2star`)
 - **Tên:** **Cầu Lửa Nhật Luân Gia Cường (Reinforced Double-Ringed Molten Solar Orb)**
@@ -153,9 +167,14 @@
 - **Dải Lụa Ánh Sáng Lửa Thiên Tiên:** Một **dải lụa bán trong suốt bằng ánh sáng lửa vàng-cam tinh khiết (translucent floating ribbon of firelight)** uốn lượn lơ lửng phía sau hai vai, vắt cong qua hai cánh tay như dải tiên y bằng hỏa quang.
 - **Thân váy, Đai Obi & Giày Hỏa Đế:** Giữ thân váy dài xẻ tà nhiều lớp màu đỏ rượu đen huyền (`#170C10`) làm vùng nghỉ mắt sang trọng, phần obi đen than gắn **khóa giáp mặt trời mạ vàng phát sáng ở tâm** kèm dải thắt lưng lụa đỏ-vàng dài và bùa chú viền kim quang. Giày pháp sư gót thấp bọc giáp mũi và cổ chân mạ vàng đồng có khe sáng hỏa linh mảnh.
 
-### 9.3. Vũ khí (Pháp Trượng Nhật Luân Hỏa Đế)
-- **Thân trượng:** Trượng dài đen huyền bọc hoa văn vàng ròng, chạy dọc thân trượng là các đường mạch phù chú phát sáng vàng cam.
-- **Đỉnh trượng:** Thiên cầu nhật luân **3 vòng vàng đồng lồng vào nhau** gắn tia nhật hoa sắc nhọn, giữ chính giữa một **lõi mặt trời siêu sáng trắng-vàng** phát hào quang mạnh, bên dưới treo dải lụa hỏa quang bán trong suốt.
+### 9.3. Vũ khí (Pháp Trượng Nhật Luân Hỏa Đế — `Imperial Solar Censer Staff`)
+- **Thân trượng:** Trượng dài đen huyền (`#170C10`) bọc hoa văn vàng ròng (`#F7D272`), chạy dọc thân trượng là các đường mạch phù chú phát sáng vàng cam (`#FF6B1A` / `#FFB833`).
+- **Đỉnh trượng:** Thiên cầu nhật luân **3 vòng vàng đồng lồng vào nhau (`#F7D272`)** gắn tia nhật hoa sắc nhọn, giữ chính giữa một **lõi mặt trời siêu sáng trắng-vàng (`#FFFCE0`)** phát hào quang mạnh, bên dưới treo dải lụa hỏa quang bán trong suốt (`#FFB833`).
+- **Thiết kế 3 góc chiếu vũ khí 3★ (`weapon_3star_3view.jpg` — `Front / Top / Side`, sinh TRƯỚC `character_3star_6view.jpg`):**
+  - **Front / Elevation:** Đỉnh trượng rực rỡ với bộ **thiên cầu nhật luân 3 vòng vàng ròng đồng tâm** đính các gai tia nhật hoa sắc nhọn ôm trọn lõi mặt trời trắng vàng chói lòa, cổ trượng chạm lọng vàng treo dải lụa hỏa quang bán trong suốt và thân trượng đen huyền khắc mạch phù chú sáng chạy xuống chuôi mũi nhọn vàng-đen.
+  - **Top / Plan:** Lộ rõ cấu trúc 3 vòng thiên cầu astrolabe đan chéo không gian 3 trục quanh lõi mặt trời trung tâm cùng các gai tia nhật hoa tỏa đều 360°.
+  - **Side / Profile:** Góc nghiêng hiện rõ tầng độ sâu của 3 vòng thiên cầu vàng ròng, độ cong mềm của dải lụa hỏa quang rủ dưới cổ trượng, hoa văn chạm lọng vàng và rãnh mạch phù chú phát sáng dọc thân trượng lục giác.
+- **Tư thế cầm vũ khí 3★ (`heldHand: "right"`, `poseStyle`):** **Tay phải nhân vật (bên TRÁI ảnh Front)** dựng thẳng **Pháp Trượng Nhật Luân Hỏa Đế** sạch sẽ bên ngoài cánh tay phải trong dáng A-pose (giữ đỉnh thiên cầu 3 vòng tách rời hẳn khỏi hào quang mặt trời sau đầu và dải lụa ánh sáng lửa sau vai để không che giáp ngực chạm lọng); tay trái buông thanh thoát bên hông trái.
 
 ### 9.4. Projectile 3★ (`prop_pyra_solar_eclipse_nova_3star`)
 - **Tên:** **Thiên Cầu Nhật Thực Siêu Tân Tinh (Apex Solar Eclipse Nova Orb)**

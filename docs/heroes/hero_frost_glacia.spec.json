@@ -1,0 +1,128 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "hero_frost_glacia",
+    "displayName": "Glacia — Grand Frost Archmage",
+    "category": "character",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "hero_frost_glacia.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Neo-Eastern fantasy cel-shaded 2D orthographic sheet, voxel-ready",
+    "silhouetteSummary": "Tall, regal frost archmage (3g) instantly readable from top-down via a tall 5-point sharp ice-crystal crown, raised faceted crystal-wing collar lined with snow fur, translucent ice-silk floating sash looped over both elbows, and a tall Eternal Snowflake Scepter held upright in her right hand.",
+    "valueGradient": {
+      "lowerBase": "Abyssal indigo ankle-length lower robe hem and dark silver-trimmed flat shoes grounded at the base (Value 14-26%).",
+      "midBody": "Ice-queen azure to royal twilight-blue grand frost robe with wide snowflake-patterned sleeves and slim silver waist belt (Value 42-62%).",
+      "upperFocal": "Radiant 5-point crystalline crown, silver-to-snow-white hair, frost-pearl fur collar with raised crystal wings, translucent floating sash, and glowing hexagonal snowflake scepter head (Value 82-99%)."
+    },
+    "areasOfRest": [
+      "Smooth dark abyssal-indigo lower robe skirt providing regal breadth",
+      "Clean ice-queen azure upper bodice planes framing the silver snowflake chest brooch"
+    ],
+    "detailDensityZones": [
+      "Tall 5-point ice-crystal crown and translucent cyan ice-drop earrings",
+      "Raised crystal-wing collar, frost-pearl fur trim, and hexagonal silver chest brooch",
+      "Wide sleeve snowflake cuffs and the Eternal Snowflake Scepter held upright in her right hand"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Full regal A-pose front elevation: tall 5-point cyan ice-crystal crown, silver-white hair framing pale-winter face, raised crystal-wing collar with white snow-fur trim, silver hexagonal snowflake brooch at chest, gradient azure-to-abyssal-indigo grand robe, wide snowflake-hemmed sleeves, floating ice-silk sash draped around both elbows, and Eternal Snowflake Scepter held vertically upright in character's right hand (viewer's left) cleanly outboard of the robe.",
+      "back": "Full A-pose back elevation: waist-length straight silver-to-white hair, rear faceted structure of raised crystal-wing collar, floating ice-silk sash arching cleanly behind upper back and elbows, smooth dark abyssal-indigo lower robe back, and upright Eternal Snowflake Scepter on character's right (viewer's right).",
+      "left": "Character's left profile: cyan ice-drop left earring, raised crystal collar edge, wide draped azure sleeve, floating sash loop passing gracefully over left elbow, poised open left hand, and distant scepter top peeking cleanly past the silhouette.",
+      "right": "Character's right profile: character's right hand gripping the vertical Eternal Snowflake Scepter in foreground showing its full twisted silver-and-ice shaft and hexagonal snowflake crown with floating glowing octahedron core, framed against the wide right sleeve and sash loop.",
+      "top": "Top-down plan view (Y+): radiant 5-point crystalline crown center, wide raised crystal-wing and white-fur collar ring, flowing translucent sash widening both arms, and the hexagonal snowflake scepter head standing clearly outboard on character's right.",
+      "bottom": "Bottom-up plan view (Y-): wide abyssal-indigo robe hem ring, flat dark blue-indigo shoe soles peeking at front slit, undersides of wide flowing sleeves, and pointed silver scepter butt-cap on character's right."
+    },
+    "asymmetryNotes": "Regal symmetrical robe paired with asymmetric armed right-hand scepter placement. Character's RIGHT side (viewer's LEFT in Front): right hand grips the Eternal Snowflake Scepter vertically upright cleanly outside the right hip and hem without crossing the torso. Character's LEFT side (viewer's RIGHT in Front): graceful open left hand poised in A-pose with the floating ice-silk sash looping cleanly around the left elbow."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Long smooth waist-length silver-blue hair fading to snow-white tips with two cheek-framing front locks, topped by a tall symmetrical 5-point faceted crystalline-cyan ice crown on a slim sterling-silver band; serene noble pale-winter face with softly glowing ice-white eyes and long translucent cyan ice-drop earrings.",
+    "bodyOrOutfit": "Raised faceted crystal-wing collar lined inside with lush frost-pearl snow fur, silver hexagonal snowflake chest brooch with glowing core, two-layer northern grand robe transitioning from ice-queen azure upper bodice and wide silver-snowflake-trimmed sleeves down to royal twilight-blue and abyssal indigo, slim silver waist belt with short hanging ice-jewel pendant, and translucent frost-pearl floating sash draped across back and elbows.",
+    "baseOrFeet": "Ankle-length abyssal-indigo grand robe with subtle front slit revealing dark midnight-blue flat shoes edged with slim sterling-silver trim.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Eternal Snowflake Scepter",
+      "heldHand": "right",
+      "poseStyle": "Held vertically upright in character's right hand (viewer's left in Front) planted cleanly outboard beside the right foot in regal A-pose so the snowflake crown rises slightly above head height and the shaft never crosses or obscures the torso, chest brooch, or wide sleeves.",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Full-length upright elevation showcasing the large symmetrical 6-point silver-and-crystal hexagonal snowflake crown framing a floating, glowing crystalline-cyan octahedron core, atop an angular twisted sterling-silver shaft inlaid with ice-blue crystal segments, abyssal-indigo cloth grip wrap, and pointed silver tail ferrule.",
+        "top": "Top-down plan looking straight down the scepter axis showing the crisp beveled edge thickness of the 6-point silver-crystal snowflake frame and the glowing pure-glacier-white/cyan octahedron centered inside.",
+        "side": "90-degree side profile showing the slender refined edge-on silhouette of the hexagonal snowflake ring with the floating glowing octahedron suspended cleanly in the open central cavity, plus the angular spiral profile of the silver-and-ice shaft."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": true,
+      "name": "Blizzard Octahedron Orb (prop_glacia_blizzard_orb)",
+      "views": {
+        "front": "Large sharply faceted glacial crystal octahedron (pure-glacier-white core, crystalline-cyan edges) encircled by an orbital ring of 3 small triangular ice shards.",
+        "top": "Rotating crystal octahedron and 3 orbiting shards moving right, trailing a gently twisting white-azure icy wind ribbon dotted with tiny square frost crystals.",
+        "side": "Side profile showing octahedron crystal facets, tilted orbital shard plane, and trailing spiral snow-wind tail."
+      }
+    },
+    "effect": {
+      "included": true,
+      "name": "Hexagonal Blizzard Nova (vfx_glacia_blizzard_nova)",
+      "views": {
+        "front": "Wide low-slung funnel cyclone of 2 counter-swirling white-cyan frost wind ribbons rising from a crisp frozen ground snowflake seal, surrounded by 6-8 floating diamond ice crystals.",
+        "top": "Large sharp hexagonal white-cyan snowflake frost seal etched flat on the ground (splashRadius 68) ringed cleanly by translucent azure blizzard mist and spiraling snow ribbons.",
+        "side": "Crisp frozen ground boundary beneath a broad swirling twin-ribbon snow funnel and suspended diamond crystal shards."
+      }
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Abyssal Indigo", "hex": "#1B223D", "surfaceType": "matte", "usage": "Lower robe hem, flat shoes, scepter cloth grip" },
+    { "role": "rest_mid", "name": "Royal Twilight Blue", "hex": "#2F436E", "surfaceType": "matte", "usage": "Mid-to-lower robe gradient transition, inner sleeve lining" },
+    { "role": "rest_highlight", "name": "Frost Pearl White", "hex": "#F0F6FC", "surfaceType": "matte", "usage": "Snow-fur collar lining, hair tips, floating ice-silk sash" },
+    { "role": "primary", "name": "Ice Queen Azure", "hex": "#4EA8DE", "surfaceType": "matte", "usage": "Upper robe bodice, wide sleeves, blizzard mist" },
+    { "role": "metal", "name": "Sterling Silver", "hex": "#D4E0EC", "surfaceType": "metal", "usage": "Crown band, scepter shaft and snowflake frame, chest brooch, waist belt" },
+    { "role": "skin", "name": "Pale Winter", "hex": "#EFE3E2", "surfaceType": "matte", "usage": "Face, neck, hands" },
+    { "role": "emissive_accent", "name": "Crystalline Cyan", "hex": "#64E9FF", "surfaceType": "emissive", "usage": "Crown spires, scepter floating octahedron core, blizzard orb" },
+    { "role": "emissive_core", "name": "Pure Glacier Glow", "hex": "#EDFDFF", "surfaceType": "emissive", "usage": "Scepter crystal center, blizzard snowflake seal core" }
+  ],
+  "variants": [
+    {
+      "tierId": "1star",
+      "title": "Base Grand Frost Archmage",
+      "visualEscalationSummary": "Baseline 5-point ice crown, single-layer crystal-wing fur collar, gradient azure-to-indigo robe, floating ice-silk sash, wielding Eternal Snowflake Scepter upright in right hand."
+    },
+    {
+      "tierId": "2star",
+      "title": "Imperial Frost Queen (Băng Hậu Tinh Nhuệ)",
+      "visualEscalationSummary": "Upgrades to Imperial 7-Point Platinum-Silver Crown (#E6F0FA), double-layered faceted crystal collar with thicker snow fur, sharp snowflake crystal pauldrons, sculpted silver-armored waist corset sash, multi-tiered sleeves with geometric silver ice-lace, crystal-weighted ice-silk ribbon (#B5EEFF/#3AD8F5), deeper midnight-indigo lower hem (#141A33), and Imperial Frost Scepter (double-twisted platinum shaft over ice core, bladed ice-wing handguard, two-tier hexagonal snowflake crown with tilted silver gyro ring around glowing octahedron)."
+    },
+    {
+      "tierId": "3star",
+      "title": "Absolute-Zero Empress (Tuyệt Đối Băng Đế)",
+      "visualEscalationSummary": "Apex platinum-and-pale-celestial-gold (#F5E6B3) 7-point crown backed by a floating luminous Hexagonal Imperial Snowflake Halo (#FAFEFF/#7BF6FF), multi-layered translucent glowing crystal shoulder wings (#C8D8FF), glowing frost-rune seams and snowflake constellations directly on corset, wide sleeves, and deep polar-night hem (#10162E), radiant aurora-light ribbons dissolving into stardust, wielding Absolute-Zero Sovereign Scepter (platinum-gold shaft coiled with aurora energy, multi-tiered radiant royal snowflake halo crown housing a blinding faceted star-crystal and twin intersecting floating aurora rings)."
+    }
+  ],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, flat 2D cel-shading, zero perspective distortion, dashed technical alignment guides",
+    "sheetPlan": [
+      "weapon_3view.jpg (1-star 3-view Front/Top/Side standalone Eternal Snowflake Scepter — generate FIRST)",
+      "character_6view.jpg (1-star 6-view Front/Left/Back/Right/Top/Bottom armed Glacia holding Eternal Snowflake Scepter upright in right hand)",
+      "weapon_2star_3view.jpg (2-star 3-view Front/Top/Side standalone Imperial Frost Scepter — generate FIRST)",
+      "character_2star_6view.jpg (2-star 6-view Front/Left/Back/Right/Top/Bottom armed 2-star Glacia holding Imperial Frost Scepter upright in right hand)",
+      "weapon_3star_3view.jpg (3-star 3-view Front/Top/Side standalone Absolute-Zero Sovereign Scepter — generate FIRST)",
+      "character_3star_6view.jpg (3-star 6-view Front/Left/Back/Right/Top/Bottom armed 3-star Glacia holding Absolute-Zero Sovereign Scepter upright in right hand)",
+      "projectile_3view.jpg (1-star 3-view Front/Top/Side Blizzard Octahedron Orb)",
+      "projectile_2star_3view.jpg (2-star 3-view Front/Top/Side Gyro-Ring Reinforced Blizzard Orb)",
+      "projectile_3star_3view.jpg (3-star 3-view Front/Top/Side Apex Eternal Blizzard Star-Prism)",
+      "effect_3view.jpg (1-star 3-view Front/Top/Side Hexagonal Blizzard Nova)",
+      "effect_2star_3view.jpg (2-star 3-view Front/Top/Side Imperial Multi-Tier Blizzard Nova)",
+      "effect_3star_3view.jpg (3-star 3-view Front/Top/Side Absolute-Zero Cathedral Blizzard)"
+    ]
+  }
+}

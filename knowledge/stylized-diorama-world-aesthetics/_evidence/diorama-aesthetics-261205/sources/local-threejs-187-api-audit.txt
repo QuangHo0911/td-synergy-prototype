@@ -1,0 +1,41 @@
+Command: node -e '
+import('"'"'three'"'"').then(async (THREE) => {
+  const ec = await import('"'"'three/examples/jsm/postprocessing/EffectComposer.js'"'"');
+  const rp = await import('"'"'three/examples/jsm/postprocessing/RenderPass.js'"'"');
+  const ub = await import('"'"'three/examples/jsm/postprocessing/UnrealBloomPass.js'"'"');
+  const gtao = await import('"'"'three/examples/jsm/postprocessing/GTAOPass.js'"'"');
+  const bokeh = await import('"'"'three/examples/jsm/postprocessing/BokehPass.js'"'"');
+  const out = await import('"'"'three/examples/jsm/postprocessing/OutputPass.js'"'"');
+  const env = await import('"'"'three/examples/jsm/environments/RoomEnvironment.js'"'"');
+  const utils = await import('"'"'three/examples/jsm/utils/BufferGeometryUtils.js'"'"');
+  console.log('"'"'Three.js revision:'"'"', THREE.REVISION);
+  console.log('"'"'ToneMapping constants:'"'"', { AgX: THREE.AgXToneMapping, ACESFilmic: THREE.ACESFilmicToneMapping, Neutral: THREE.NeutralToneMapping });
+  console.log('"'"'ShadowMap constants:'"'"', { PCF: THREE.PCFShadowMap, PCFSoft: THREE.PCFSoftShadowMap, VSM: THREE.VSMShadowMap });
+  console.log('"'"'Postprocessing & Environment exports verified:'"'"', {
+    EffectComposer: typeof ec.EffectComposer,
+    RenderPass: typeof rp.RenderPass,
+    UnrealBloomPass: typeof ub.UnrealBloomPass,
+    GTAOPass: typeof gtao.GTAOPass,
+    BokehPass: typeof bokeh.BokehPass,
+    OutputPass: typeof out.OutputPass,
+    RoomEnvironment: typeof env.RoomEnvironment,
+    mergeGeometries: typeof utils.mergeGeometries
+  });
+});
+'
+Exit: 0
+Ran: 2026-12-05T07:02:52+00:00
+
+Three.js revision: 187
+ToneMapping constants: { AgX: 6, ACESFilmic: 4, Neutral: 7 }
+ShadowMap constants: { PCF: 1, PCFSoft: 2, VSM: 3 }
+Postprocessing & Environment exports verified: {
+  EffectComposer: 'function',
+  RenderPass: 'function',
+  UnrealBloomPass: 'function',
+  GTAOPass: 'function',
+  BokehPass: 'function',
+  OutputPass: 'function',
+  RoomEnvironment: 'function',
+  mergeGeometries: 'function'
+}

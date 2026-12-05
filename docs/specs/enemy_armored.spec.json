@@ -1,0 +1,153 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "enemy_armored",
+    "displayName": "Giáp Nặng — Faceted Bone-Steel Juggernaut",
+    "category": "creature",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "enemy_armored.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Faceted low-poly blocky stylized dark-fantasy armored skeleton warlord, crisp flat geometric planes, voxel-ready orthographic turnaround with bold silhouette spikes",
+    "silhouetteSummary": "Broad-shouldered heavily armored bone-and-slate-steel skeleton juggernaut crowned with curved dark-iron bull horns and an ivory faceted skull helm, colossal spiked bone-and-steel shoulder pauldrons, articulated bone ribcage cuirass over charred dark-brown under-torso, skull-emblem belt buckle above a tattered burnt-orange battle-kilt, heavy spiked slate-steel gauntlets and greaves, and a Faceted Slate-Steel Battle Axe gripped in his right hand.",
+    "valueGradient": {
+      "lowerBase": "Dark charcoal-iron armored sabaton boots, heavy dark slate-steel spiked shin greaves, and dark charred thigh wraps anchoring the silhouette.",
+      "midBody": "Charred dark-brown torso core, burnt-orange tattered battle-kilt, layered slate-steel and bone hip tassets, heavy spiked steel gauntlets, and brown leather back harness.",
+      "upperFocal": "Bright ivory-parchment faceted skull helm with crisp snow-white crown highlights, massive spiked bone-and-slate-steel shoulder pauldrons, exposed ivory ribcage sternum, curved dark-iron bull horns, and bright beveled crescent blade of the Battle Axe."
+    },
+    "areasOfRest": [
+      "Solid flat-faceted dark charcoal-iron boot planes and broad slate-steel forearm/shin armor cuffs",
+      "Charred dark-brown under-torso core behind the bone ribcage and rear shoulder backplate",
+      "Smooth mid-section of the burnt-orange cloth battle-kilt above its jagged tattered lower hem"
+    ],
+    "detailDensityZones": [
+      "Horned ivory faceted skull helm with deep recessed eye sockets and nasal cavity",
+      "Colossal spiked bone-and-slate-steel shoulder pauldrons and articulated ivory ribcage cuirass",
+      "Hexagonal slate-steel skull belt buckle, spiked gauntlets, and Faceted Slate-Steel Battle Axe in right hand"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Neutral A-pose front elevation (Z+) facing viewer: imposing broad-shouldered faceted armored skeleton warlord; ivory faceted skull helm (`#E8DFC8` with `#F8FAFC` top ridge) with deep dark-charcoal hollow eye sockets and nasal cavity (`#1E252D`), flanked by thick curved dark-iron bull horns (`#3A4652`) sweeping outward then sharply upward; colossal layered bone-and-slate-steel shoulder pauldrons (`#D8CFB8` plates over `#64748B` steel rims) studded with 3 large conical top-outer spikes and smaller faceted studs; articulated ivory bone ribcage cuirass strapped over a charred dark-brown torso (`#3B2D26`); thick brown leather war-belt centered by a hexagonal slate-steel plate (`#475569`) bearing a faceted ivory skull buckle; flanking layered bone-and-steel hip tassets framing a tattered burnt-orange battle-kilt (`#C86420`) with twin ivory bone beads at top center and an asymmetric jagged hem hanging slightly lower on character's left side (viewer's right); massive spiked slate-steel gauntlets (`#475569`) with 3 outer spikes on each forearm; faceted angular slate-steel knee guards and shin greaves over wide flat-soled dark charcoal-iron boots (`#262F3A`). Character's RIGHT hand (viewer's LEFT) grips the Faceted Slate-Steel Battle Axe angled cleanly downward-outward at 35 degrees away from the body so the blade and haft never block torso or legs; character's LEFT hand (viewer's RIGHT) is a heavy clenched dark-leather gauntlet fist angled naturally outward.",
+      "back": "Neutral A-pose back elevation (Z-): rear crown of ivory faceted skull helm and upward-curving dark-iron bull horns, massive rear plates of the spiked bone-and-slate-steel shoulder pauldrons, broad charred dark-brown armored upper back crossed by a diagonal studded brown leather harness strap (`#5C3C2A`) running from character's left shoulder (viewer's left) down to character's right hip (viewer's right) with a rectangular steel buckle at mid-back, rear ivory skull emblem centered on the brown leather waist belt above layered rear bone-steel tassets and tattered burnt-orange back kilt flap (longer jagged tail on character's left), spiked steel gauntlets, dark armored calves, and heavy boot heels. Character's RIGHT hand (viewer's RIGHT) grips the Faceted Slate-Steel Battle Axe cleanly downward-outward.",
+      "left": "Character's LEFT side profile (X-) facing left: curved dark-iron left bull horn sweeping forward-upward from the ivory faceted skull helm, massive left bone-and-steel shoulder pauldron bristling with radial spikes, diagonal leather harness strap anchoring cleanly behind the left shoulder, heavy left arm encased in a 3-spiked slate-steel forearm gauntlet with clenched dark-leather fist, layered hip tassets and longer jagged left edge of the burnt-orange battle-kilt, angular spiked slate-steel knee guard, heavy shin greave, and grounded dark charcoal-iron left boot. Far-side battle axe stays completely clear of the torso silhouette.",
+      "right": "Character's RIGHT side profile (X+) facing right: curved dark-iron right bull horn and ivory skull profile, colossal spiked right bone-and-steel shoulder pauldron, heavy right arm with 3-spiked slate-steel gauntlet gripping the Faceted Slate-Steel Battle Axe downward-outward in full crisp side profile (crescent steel blade facing outward-forward cleanly away from legs), diagonal back harness fastening into the right hip belt ring, layered right hip tassets and shorter jagged right edge of the burnt-orange kilt, spiked right knee guard, shin greave, and grounded dark charcoal-iron right boot.",
+      "top": "Top-down orthographic plan view (Y+) looking straight down: unmistakable heavy fortress silhouette for slow armored enemy recognition (55% physical armor, radius 15) — bright ivory faceted skull dome (`#F8FAFC` / `#E8DFC8`) bracketed by twin wide-sweeping dark-iron bull horns, ultra-wide fortress-like spiked bone-and-slate-steel shoulder pauldrons dominating the top-down footprint, diagonal leather strap peek on back-left shoulder, spiked forearm gauntlets angled cleanly outward in A-pose, and the broad faceted crescent blade of the Battle Axe extending prominently from character's right hand, with wide dark boot toes projecting slightly forward.",
+      "bottom": "Bottom-up orthographic plan view (Y-) looking straight up: two heavy wide rectangular dark charcoal-iron armored boot soles grounded solidly apart, hollow faceted undersides of the slate-steel shin greaves and hip tassets, tattered lower hem edges of the burnt-orange front/back battle-kilt (asymmetrically longer on character's left), dark underside of the skull chin and protruding bone ribcage lower rim, undersides of both spiked steel gauntlets, and the bottom profile of the Battle Axe haft and crescent blade gripped in character's right hand."
+    },
+    "asymmetryNotes": "Character's RIGHT side (viewer's LEFT in Front view, viewer's RIGHT in Back view): grips the Faceted Slate-Steel Battle Axe angled downward-outward in A-pose; back leather harness terminates at the right hip belt ring; tattered burnt-orange kilt hem is slightly shorter on the right edge. Character's LEFT side (viewer's RIGHT in Front view, viewer's LEFT in Back view): diagonal brown leather back harness starts over the upper left shoulder; tattered burnt-orange battle-kilt drops into a longer jagged strip on the left side; empty clenched dark-leather gauntlet fist."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Faceted ivory-parchment skull helm (`#E8DFC8` with bright `#F8FAFC` top-plane highlights and `#C7BCA3` lower jaw facets) featuring deep angular dark-charcoal hollow eye sockets and triangular nasal cavity (`#1E252D`), crowned with massive symmetric dark-iron bull horns (`#3A4652` with charred-brown `#3B2D26` segmented base collars) curving wide outward then sharply upward.",
+    "bodyOrOutfit": "Broad juggernaut torso armored in an articulated ivory bone ribcage cuirass (`#E8DFC8` / `#D8CFB8` central sternum and curved rib bars) lashed over a charred dark-brown leather/iron under-torso (`#3B2D26`), topped by colossal spiked bone-plate and slate-steel shoulder pauldrons (`#D8CFB8` + `#64748B` rims + faceted spikes) and crossed on the back by a diagonal brown leather harness (`#5C3C2A`); thick brown leather war-belt with oversized front and rear faceted skull buckles mounted on hexagonal slate-steel plates (`#475569`), surrounded by layered bone-and-steel hip tassets and a tattered burnt-orange battle-kilt (`#C86420` with twin ivory beads and asymmetric jagged bottom slits); heavy 3-spiked slate-steel forearm gauntlets (`#475569` / `#64748B`) over dark leather hands.",
+    "baseOrFeet": "Thick muscular dark-wrapped thighs protected by jagged angular slate-steel knee guards and wide flared slate-steel shin greaves (`#475569`), grounded in chunky flat-soled dark charcoal-iron armored sabaton boots (`#262F3A`).",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Faceted Slate-Steel Battle Axe",
+      "heldHand": "right",
+      "poseStyle": "Gripped firmly in character's right gauntlet (viewer's left in Front view) in neutral A-pose, long wood shaft angled downward-outward (~35 degrees) with the single-edged crescent steel blade facing outward so it never overlaps torso or legs.",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Head-on edge elevation (axe upright, blade facing straight toward viewer): slim razor-beveled bright steel cutting edge (`#F8FAFC`) widening smoothly into the thick faceted slate-steel axe cheek (`#64748B` / `#475569`) and blocky steel socket collar, mounted on a sturdy straight dark-brown wood shaft (`#5C3C2A`) with leather grip wrap bands and a flanged steel pommel spike at the base.",
+        "top": "Top-down plan looking straight down at the axe crown: crisp diamond-wedge profile of the faceted steel top finial spike and blocky socket collar (`#475569`), tapering sharply forward into the beveled bright steel cutting edge (`#F8FAFC` / `#64748B`) and rear counterweight hammer lug.",
+        "side": "Full 90-degree flat blade profile (upright, matching Front elevation height): showcases the iconic tall single-edged faceted crescent steel blade (`#64748B` body, `#F8FAFC` wide beveled cutting edge, two small jagged notches/spurs on the upper bevel), thick bolted dark slate-steel socket collar (`#475569`) with a blocky top finial spike, long straight dark-brown wood haft (`#5C3C2A`) wrapped with diagonal leather grip straps near the lower third, and a flared steel pommel cap with a single bottom side spur."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": false
+    },
+    "effect": {
+      "included": false
+    }
+  },
+  "colorPalette": [
+    {
+      "role": "rest_base",
+      "name": "Charcoal Forged Iron",
+      "hex": "#262F3A",
+      "surfaceType": "metal",
+      "usage": "Heavy armored boots, deep iron armor recesses, dark metallic structural under-plates"
+    },
+    {
+      "role": "rest_shadow",
+      "name": "Hollow Socket Charcoal",
+      "hex": "#1E252D",
+      "surfaceType": "matte",
+      "usage": "Deep skull eye sockets, nasal cavity, dark armor crevices (non-pure-black)"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Charred War Leather",
+      "hex": "#3B2D26",
+      "surfaceType": "matte",
+      "usage": "Under-torso core behind ribcage, horn base bands, inner gauntlet palms, thigh wraps"
+    },
+    {
+      "role": "rest_leather",
+      "name": "Saddle Harness Brown",
+      "hex": "#5C3C2A",
+      "surfaceType": "matte",
+      "usage": "War-belt strap, diagonal back harness, Battle Axe wooden shaft and grip bindings"
+    },
+    {
+      "role": "primary",
+      "name": "Synergy Slate Steel",
+      "hex": "#64748B",
+      "surfaceType": "metal",
+      "usage": "Pauldron armor rims, Battle Axe main crescent blade planes, medium steel armor highlights"
+    },
+    {
+      "role": "metal_dark",
+      "name": "Tempered Gunmetal Plate",
+      "hex": "#475569",
+      "surfaceType": "metal",
+      "usage": "Spiked forearm gauntlets, knee guards, shin greaves, hexagonal skull buckle base, axe socket"
+    },
+    {
+      "role": "horn_iron",
+      "name": "Dark Bull-Horn Iron",
+      "hex": "#3A4652",
+      "surfaceType": "matte",
+      "usage": "Curved upward bull horns flanking the skull helm and shadowed spike bases"
+    },
+    {
+      "role": "bone_focal",
+      "name": "Weathered Ivory Bone",
+      "hex": "#E8DFC8",
+      "surfaceType": "matte",
+      "usage": "Faceted skull helm, articulated ribcage cuirass, skull belt buckles, pauldron bone plates (#D8CFB8 mid)"
+    },
+    {
+      "role": "highlight_accent",
+      "name": "Chalk Bone & Steel Edge",
+      "hex": "#F8FAFC",
+      "surfaceType": "metal",
+      "usage": "Top skull crown facets, pauldron spike tips, razor-beveled Battle Axe cutting edge"
+    },
+    {
+      "role": "accent_cloth",
+      "name": "Tattered Burnt Orange",
+      "hex": "#C86420",
+      "surfaceType": "matte",
+      "usage": "Front and back tattered battle-kilt banner breaking up the cool bone-steel palette"
+    }
+  ],
+  "variants": [],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Faceted low-poly blocky dark-fantasy orthographic technical turnaround sheet on pure solid #FFFFFF white background, crisp flat geometric shading planes, sharp angular bone and steel edges, zero perspective distortion, dashed horizontal alignment guides, consistent heavy armored proportions across all views",
+    "sheetPlan": [
+      "enemy_armored_weapon_3view.jpg (3-view Front/Top/Side standalone Faceted Slate-Steel Battle Axe — generate FIRST)",
+      "enemy_armored_6view.jpg (6-view Front/Back/Left/Right/Top/Bottom armed Faceted Bone-Steel Juggernaut in neutral A-pose holding Faceted Slate-Steel Battle Axe in character's right hand)"
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "$contract": "orthographic-sheet-bundle-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "hero_frost_freya",
+    "displayName": "Freya (1★ / 2★ / 3★) — Armed Frost Hunter Sheet Bundle",
+    "category": "character",
+    "outputDir": "/Users/apple/game-builder/assets/references/hero_frost_freya",
+    "lastUpdated": "2026-12-05"
+  },
+  "sourceSpec": {
+    "markdownPath": "/Users/apple/game-builder/docs/heroes/hero_frost_freya.md",
+    "specManifestPath": "/Users/apple/game-builder/docs/heroes/hero_frost_freya.spec.json"
+  },
+  "weaponCoupling": {
+    "hasHandheldWeapon": true,
+    "heldHand": "right",
+    "weaponFirstOrderFollowed": true
+  },
+  "sheets": [
+    {
+      "sheetId": "freya_weapon_1star",
+      "kind": "weapon",
+      "tierId": "1star",
+      "viewTier": "3_view_orthographic",
+      "viewsVerified": ["front", "top", "side"],
+      "imagePath": "/Users/apple/game-builder/assets/references/hero_frost_freya/weapon_3view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS",
+      "auditNotes": "Clean 16:9 pure white (#FFFFFF) 3-view Twin-Limb Frost Crossbow with FRONT (Elevation), TOP (Plan), and SIDE / END (Profile) aligned by dashed light-grey guides."
+    },
+    {
+      "sheetId": "freya_character_1star",
+      "kind": "character",
+      "tierId": "1star",
+      "viewTier": "6_view_orthographic",
+      "viewsVerified": ["front", "back", "left", "right", "top", "bottom"],
+      "imagePath": "/Users/apple/game-builder/assets/references/hero_frost_freya/character_6view.jpg",
+      "weaponEmbedded": true,
+      "referencedWeaponSheetId": "freya_weapon_1star",
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS",
+      "auditNotes": "All 6 orthographic views (FRONT Z+, LEFT X-, BACK Z-, RIGHT X+, TOP Y+, BOTTOM Y-) verified on pure white background; Freya grips the exact 1★ Twin-Limb Frost Crossbow in her right hand without obstructing torso or legs."
+    },
+    {
+      "sheetId": "freya_projectile_1star",
+      "kind": "projectile",
+      "tierId": "1star",
+      "viewTier": "3_view_orthographic",
+      "viewsVerified": ["front", "top", "side"],
+      "imagePath": "/Users/apple/game-builder/assets/references/hero_frost_freya/projectile_3view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS",
+      "auditNotes": "Clean 16:9 white 3-view Piercing Icicle Bolt with diamond cross-section, swept silver fins, and icy tail wake."
+    },
+    {
+      "sheetId": "freya_effect_1star",
+      "kind": "fx",
+      "tierId": "1star",
+      "viewTier": "3_view_orthographic",
+      "viewsVerified": ["front", "top", "side"],
+      "imagePath": "/Users/apple/game-builder/assets/references/hero_frost_freya/effect_3view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS",
+      "auditNotes": "Clean 16:9 white 3-view Shatter Pierce Flash with 4-point cyan-white flare, faceted ice shards, and ground frost mist ring."
+    },
+    {
+      "sheetId": "freya_weapon_2star",
+      "kind": "weapon",
+      "tierId": "2star",
+      "viewTier": "3_view_orthographic",
+      "viewsVerified": ["front", "top", "side"],
+      "imagePath": "/Users/apple/game-builder/assets/references/hero_frost_freya/weapon_2star_3view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS",
+      "auditNotes": "Clean 16:9 pure white 3-view Elite Twin-Arc Frost Crossbow evolving from 1★ with twin-arc silver/crystal limbs, glowing cyan bolt rail, and engraved silver stock trim."
+    },
+    {
+      "sheetId": "freya_character_2star",
+      "kind": "character",
+      "tierId": "2star",
+      "viewTier": "6_view_orthographic",
+      "viewsVerified": ["front", "back", "left", "right", "top", "bottom"],
+      "imagePath": "/Users/apple/game-builder/assets/references/hero_frost_freya/character_2star_6view.jpg",
+      "weaponEmbedded": true,
+      "referencedWeaponSheetId": "freya_weapon_2star",
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS_WITH_CAVEATS",
+      "auditNotes": "All 6 orthographic views verified on pure white background with consistent 2★ crystal shoulder shards, armored greaves, and exact 2★ crossbow in right hand; minor caveat: in LEFT (X-) the held crossbow renders in front of the left arm."
+    },
+    {
+      "sheetId": "freya_projectile_2star",
+      "kind": "projectile",
+      "tierId": "2star",
+      "viewTier": "3_view_orthographic",
+      "viewsVerified": ["front", "top", "side"],
+      "imagePath": "/Users/apple/game-builder/assets/references/hero_frost_freya/projectile_2star_3view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS",
+      "auditNotes": "Clean 16:9 white 3-view Elite Piercing Frost Javelin (2★) with barbed crystal shaft, swept armored silver fins, and aligned guides."
+    },
+    {
+      "sheetId": "freya_effect_2star",
+      "kind": "fx",
+      "tierId": "2star",
+      "viewTier": "3_view_orthographic",
+      "viewsVerified": ["front", "top", "side"],
+      "imagePath": "/Users/apple/game-builder/assets/references/hero_frost_freya/effect_2star_3view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS",
+      "auditNotes": "Clean 16:9 white 3-view Elite Shatter Pierce Cone (2★) with multi-ray starburst, denser faceted shard burst, and double ground frost mist ring."
+    },
+    {
+      "sheetId": "freya_weapon_3star",
+      "kind": "weapon",
+      "tierId": "3star",
+      "viewTier": "3_view_orthographic",
+      "viewsVerified": ["front", "top", "side"],
+      "imagePath": "/Users/apple/game-builder/assets/references/hero_frost_freya/weapon_3star_3view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS_WITH_CAVEATS",
+      "auditNotes": "Clean 16:9 white 3-view Apex Aurora Frost Great-Crossbow with quad crystal wing limbs, floating hexagonal rune muzzle ring, and snowflake-carved platinum/pale-gold stock; minor caveat: header repeats '(3-VIEW ORTHOGRAPHIC SHEET)' on two lines."
+    },
+    {
+      "sheetId": "freya_character_3star",
+      "kind": "character",
+      "tierId": "3star",
+      "viewTier": "6_view_orthographic",
+      "viewsVerified": ["front", "back", "left", "right", "top", "bottom"],
+      "imagePath": "/Users/apple/game-builder/assets/references/hero_frost_freya/character_3star_6view.jpg",
+      "weaponEmbedded": true,
+      "referencedWeaponSheetId": "freya_weapon_3star",
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS_WITH_CAVEATS",
+      "auditNotes": "All 6 orthographic views verified on pure white background with floating shoulder ice prisms, aurora ribbons, glowing armor seams, and exact 3★ Great-Crossbow in right hand; minor caveat: weapon appears on near side in LEFT (X-) and is omitted in BOTTOM (Y-)."
+    },
+    {
+      "sheetId": "freya_projectile_3star",
+      "kind": "projectile",
+      "tierId": "3star",
+      "viewTier": "3_view_orthographic",
+      "viewsVerified": ["front", "top", "side"],
+      "imagePath": "/Users/apple/game-builder/assets/references/hero_frost_freya/projectile_3star_3view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS",
+      "auditNotes": "Clean 16:9 white 3-view Apex Aurora Piercing Lance (3★) with hexagonal aurora rune collar, crystal-feathered fins, and luminous mint-cyan wake."
+    },
+    {
+      "sheetId": "freya_effect_3star",
+      "kind": "fx",
+      "tierId": "3star",
+      "viewTier": "3_view_orthographic",
+      "viewsVerified": ["front", "top", "side"],
+      "imagePath": "/Users/apple/game-builder/assets/references/hero_frost_freya/effect_3star_3view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS",
+      "auditNotes": "Clean 16:9 white 3-view Grand Cryo-Piercing Starburst Nova (3★) with glowing hexagonal rune ring, vertical aurora flash plane, and dense crystal burst."
+    }
+  ],
+  "visualAudit": {
+    "allSheetsInspected": true,
+    "pureWhiteBackgroundVerified": true,
+    "summary": "All 12 orthographic sheets for Freya across 1★, 2★, and 3★ (3 standalone 3-view weapons, 3 armed 6-view characters, 3 projectiles, 3 impact FX) visually verified via read_file on pure white (#FFFFFF) backgrounds with crisp cel-shading and coherent tier evolution."
+  }
+}

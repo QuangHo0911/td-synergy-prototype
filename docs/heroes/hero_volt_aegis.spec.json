@@ -1,0 +1,131 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "hero_volt_aegis",
+    "displayName": "Aegis — Thunder God Warden (Chiến Thần Lôi Hộ Vệ)",
+    "category": "character",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "hero_volt_aegis.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Neo-Eastern fantasy cel-shaded 2D orthographic sheet, voxel-ready",
+    "silhouetteSummary": "Broad-shouldered Eastern Thunder God warden crowned by billowing storm-cloud platinum hair, a sovereign gold-bronze horned lightning crown, a floating 6-drum Thunder Drum Halo linked by glowing golden arcs behind the shoulders, a thick ivory shimenawa waist rope with white shide paper talismans, and dual heavy weapons (Storm War-Hammer in right hand, Thunderplate Shield on left forearm).",
+    "valueGradient": {
+      "lowerBase": "Heavy obsidian-storm armored greaves and layered dark purple-black kusazuri hip plates grounded at the base (Value 12-24%).",
+      "midBody": "Obsidian-storm chest plate trimmed in sovereign gold-bronze and deep royal-thunder purple tattered back cape (Value 34-54%).",
+      "upperFocal": "Bright ivory shimenawa waist rope, billowing cloud-platinum hair, gold-bronze horned lightning crown, 6-drum Thunder Halo with electric arcs, and glowing lightning cores on the shield and war-hammer (Value 78-99%)."
+    },
+    "areasOfRest": [
+      "Broad deep royal-thunder purple cape drape across the back framing the bright 6-drum halo",
+      "Dark obsidian-storm heavy leg greaves and layered kusazuri tassets",
+      "Clean flat obsidian-storm metal border planes on the shield face"
+    ],
+    "detailDensityZones": [
+      "Horned lightning crown, glowing lemon-yellow eyes, and spiky storm-cloud platinum hair",
+      "Floating 6-drum Thunder Drum Halo connected by golden lightning arcs behind the shoulders",
+      "2-tier angular gold-trimmed shoulder pauldrons and central glowing chest lightning fissure",
+      "Thick white braided shimenawa rope with twin zigzag shide talismans at the waist",
+      "Dual weapons: Storm War-Hammer (right hand) and Thunderplate Shield (left forearm)"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Full A-pose front elevation: broad heroic stance, cloud-platinum storm hair, gold-bronze horned lightning crown, glowing yellow eyes, floating 6-drum Thunder Halo arcing behind shoulders, 2-tier gold-trimmed pauldrons, obsidian chest plate with vertical glowing lightning crack, thick ivory shimenawa waist rope with 2 shide talismans, dark kusazuri tassets and heavy greaves; Storm War-Hammer gripped cleanly in character's right hand (viewer's left) angled downward-outward, Thunderplate Shield mounted on character's left forearm/hand (viewer's right) angled outward beside hip without blocking torso.",
+      "back": "Full A-pose back elevation: prominent 6-drum Thunder Halo linked by golden arcs centered behind shoulders, back of platinum storm hair and crown band, deep royal-thunder purple knee-length tattered cape with lightning-jagged gold-trimmed hem, dark greaves, Thunderplate Shield visible cleanly on character's left (viewer's left) and Storm War-Hammer gripped in character's right hand (viewer's right).",
+      "left": "Character's left profile: layered 2-tier pauldron, side profile of Thunderplate Shield mounted cleanly on character's left forearm showing its gold rim and central glowing lightning cleft, billowing hair and 6-drum halo rings stacked behind shoulder, purple cape edge, and far-side war-hammer handle/head peeking cleanly behind right leg.",
+      "right": "Character's right profile: 2-tier pauldron, Storm War-Hammer held cleanly in profile in character's right hand angled downward-outward showing its heavy octagonal head and purple-wrapped shaft, horned crown and platinum hair silhouette, floating drums behind shoulder, and dark armored leg profile.",
+      "top": "Top-down plan view (Y+): bright storm-cloud platinum hair crown, gold-bronze horned crown prongs, broad 2-tier pauldrons with top lightning seams, full semicircular arc of 6 black-and-gold thunder drums linked by glowing yellow arcs behind shoulders, Storm War-Hammer extending cleanly from character's right hand and Thunderplate Shield edge extending cleanly from character's left arm.",
+      "bottom": "Bottom-up plan view (Y-): thick flat obsidian-storm greave boot soles, underside of layered kusazuri hip armor and jagged purple cape hem, lower shimenawa knot, underside of war-hammer held on character's right and shield bottom edge on character's left."
+    },
+    "asymmetryNotes": "Character's RIGHT side (viewer's LEFT in Front view): grips the Storm War-Hammer cleanly angled downward-outward clear of the right leg. Character's LEFT side (viewer's RIGHT in Front view): bears the chamfered octagonal Thunderplate Shield strapped to the left forearm/hand angled slightly outward clear of the left hip. Body armor, horned crown, symmetrical earrings, and 6-drum halo (3 left + 3 right) are bilaterally symmetrical."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Long cloud-platinum white (#F2F2F7) hair swept upward in sharp storm-cloud locks; sovereign gold-bronze (#D9A738) war-crown shaped as twin angled lightning horns; warm heroic bronze skin (#BD8563) with stern expression and glowing pupil-less divine-volt yellow (#FFE029) eyes; small symmetrical gold hoop earrings; floating 6-drum Thunder Drum Halo behind the shoulders connected by golden lightning arcs.",
+    "bodyOrOutfit": "Heavy obsidian-storm (#181524) thunder-god plate armor with sharp gold-bronze (#D9A738) edging and a glowing central chest lightning fissure; broad 2-tier angular pauldrons with top lightning channels; deep royal-thunder purple (#332552) knee-length back cape with lightning-jagged gold-trimmed hem; thick braided ivory shimenawa rope (#F2F2F7) knotted at the waist with two zigzag white shide paper talismans.",
+    "baseOrFeet": "Multi-plate dark obsidian-storm (#181524) kusazuri hip tassets over dark under-trousers, grounded into massive heavy obsidian-storm armored war-greaves with thick steady soles.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Thunderplate Shield & Storm War-Hammer (Đại Khiên Lôi Đỉnh & Chiến Búa Lôi Thần)",
+      "heldHand": "two_handed",
+      "poseStyle": "A-pose dual-armed stance without torso occlusion: Storm War-Hammer gripped cleanly in character's right hand (viewer's left in Front view) angled downward-outward clear of the right leg; Thunderplate Shield strapped to character's left forearm/hand (viewer's right in Front view) rotated slightly outward clear of the left hip so the chest plate, shimenawa waist rope, and kusazuri remain 100% unobstructed.",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Dual weapons aligned upright side-by-side on pure white: on the left, Storm War-Hammer showing its heavy faceted octagonal obsidian-storm (#181524) head framed in gold-bronze (#D9A738) with glowing lightning grooves (#FFE029) and crackling white-gold arcs (#FFFEE8), purple-wrapped steel shaft (#332552), and gold pommel; on the right, Thunderplate Shield facing straight forward as a large chamfered 8-sided obsidian-storm plate with thick gold-bronze frame and blazing central vertical zigzag lightning fissure (#FFE029/#FFFEE8).",
+        "top": "Top-down plan aligned above front view: hammer crown showing symmetrical faceted octagonal steel strike faces, gold corner bands, and glowing top lightning groove; shield top thickness edge showing flat-chamfered front armor face, thick gold rim bevel, and dark rear forearm straps and vertical grip bar.",
+        "side": "Side profile aligned beside front view: hammer profile showing balanced twin heavy octagonal strike faces, gold neck collar, wrapped cylindrical shaft, and pommel counterweight; shield profile showing shallow convex armored silhouette, thick gold edge bevels, recessed glowing central cleft, and ergonomic rear forearm cradle with vertical grip."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": true,
+      "name": "Sóng Chấn Lôi Càn Quét (prop_aegis_thunder_wave)",
+      "views": {
+        "front": "Low knee-height razor-edged electric shock-wall skimming the ground with blazing white-gold leading crest (#FFFEE8/#FFE029) and crackling electric-indigo (#6B46C1) arcs snapping across the top ridge.",
+        "top": "Wide 150-degree thick crescent lightning shockwave with a bright white-yellow leading edge woven by 3-4 jagged divine-volt yellow and electric-indigo lightning bolts sweeping along the arc.",
+        "side": "Streamlined forward-swept ground-skimming lightning wave profile with sharp luminous crest and trailing electric arcs."
+      }
+    },
+    "effect": {
+      "included": true,
+      "name": "Thiên Lôi Giáng Trụ & Lưới Trói Điện (vfx_aegis_thunder_slam)",
+      "views": {
+        "front": "Vertical blazing white-core, gold-rimmed, indigo-edged heavenly thunderbolt pillar slamming straight down at center, surrounded by 4 perimeter lightning stakes firing an electric root lattice and horizontal ground shockwave.",
+        "top": "Large circular AoE crack network glowing bright gold radiating from the impact center, ringed by 4 energy lightning stakes linked by a perimeter purple-yellow electric cage web.",
+        "side": "Tall central thunderbolt column striking the ground with radial ground-skimming shock ring and side silhouette of perimeter root stakes linked by jagged lightning chains."
+      }
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Obsidian Storm", "hex": "#181524", "surfaceType": "metal", "usage": "Kusazuri hip plates, heavy greaves, shield and war-hammer body, thunder drum faces" },
+    { "role": "rest_mid", "name": "Royal Thunder Purple", "hex": "#332552", "surfaceType": "matte", "usage": "Tattered back war-cape and hammer shaft cloth wrap" },
+    { "role": "rest_highlight", "name": "Cloud Platinum White", "hex": "#F2F2F7", "surfaceType": "matte", "usage": "Billowing storm-cloud hair, braided shimenawa waist rope, zigzag shide paper talismans" },
+    { "role": "metal", "name": "Sovereign Gold-Bronze", "hex": "#D9A738", "surfaceType": "metal", "usage": "Horned lightning crown, armor & pauldron trims, shield frame, hammer bevels, drum rims" },
+    { "role": "secondary", "name": "Electric Indigo", "hex": "#6B46C1", "surfaceType": "emissive", "usage": "Outer purple lightning rims and electric root lattice VFX" },
+    { "role": "skin", "name": "Warm Heroic Bronze", "hex": "#BD8563", "surfaceType": "matte", "usage": "Face and neck" },
+    { "role": "emissive_accent", "name": "Divine Volt Yellow", "hex": "#FFE029", "surfaceType": "emissive", "usage": "Glowing eyes, 6-drum halo lightning arcs, shield & hammer fissures, thunder wave" },
+    { "role": "emissive_core", "name": "Lightning Bolt White", "hex": "#FFFEE8", "surfaceType": "emissive", "usage": "Thunder pillar core, wave leading crest, blazing weapon arc cores" }
+  ],
+  "variants": [
+    {
+      "tierId": "1star",
+      "title": "Chiến Thần Lôi (Base Thunder Warden)",
+      "visualEscalationSummary": "Baseline obsidian-storm & gold-bronze armor, twin-horn crown, 2-tier pauldrons, 2-shide shimenawa rope, 6-drum Thunder Halo, armed with 1★ Thunderplate Shield & Storm War-Hammer."
+    },
+    {
+      "tierId": "2star",
+      "title": "Lôi Tướng Thần Uy (Storm Warlord)",
+      "visualEscalationSummary": "Upgrades to multi-branch Warlord Imperial Gold (#E8BA44) crown, lion/thunder-beast embossed chest plate, 3-tier horned pauldrons, armored gauntlets, dragon-scale greaves, 4-shide gold-tipped shimenawa rope, uniform engraved 6-drum halo, armed with 2★ Warlord Spiked Thunderplate Shield (4 corner lightning spikes & branched glowing cleft) & Imperial Storm War-Hammer (double-gold embossed seal head & thicker yellow-violet arcs)."
+    },
+    {
+      "tierId": "3star",
+      "title": "Thiên Lôi Chiến Thần (Celestial Thunder God)",
+      "visualEscalationSummary": "Ascends with luminous celestial lightning filigree (#FFE84D/#FFFCE0) glowing directly across chest lion armor, 3-tier pauldrons, gauntlets, kusazuri, greaves, and jagged cape hem; radiant golden wisps from shimenawa; halo aura around hair and Ascended 6-Drum Halo ringed by outer Imperial Astral Violet (#A855F7) rune arcs; armed with 3★ Celestial Aegis (blinding white-gold split core, rune-engraved gold rim, floating violet-gold arcs) & Sovereign Mjolnir (multi-tiered radiant rune head & swirling celestial aura)."
+    }
+  ],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, flat 2D cel-shading, zero perspective distortion, dashed technical alignment guides on pure white #FFFFFF background",
+    "sheetPlan": [
+      "weapon_3view.jpg (1★ 3-view Front/Top/Side standalone Thunderplate Shield & Storm War-Hammer — generate FIRST)",
+      "character_6view.jpg (1★ 6-view Front/Left/Back/Right/Top/Bottom armed Aegis holding weapon_3view in both hands)",
+      "weapon_2star_3view.jpg (2★ 3-view Front/Top/Side standalone Warlord Spiked Thunderplate Shield & Imperial Storm War-Hammer — generate FIRST)",
+      "character_2star_6view.jpg (2★ 6-view Front/Left/Back/Right/Top/Bottom armed Aegis 2★ holding weapon_2star_3view in both hands)",
+      "weapon_3star_3view.jpg (3★ 3-view Front/Top/Side standalone Celestial Aegis & Sovereign Mjolnir — generate FIRST)",
+      "character_3star_6view.jpg (3★ 6-view Front/Left/Back/Right/Top/Bottom armed Aegis 3★ holding weapon_3star_3view in both hands)",
+      "projectile_3view.jpg (existing 1★ 3-view Sóng Chấn Lôi Càn Quét)",
+      "projectile_2star_3view.jpg (existing 2★ 3-view Sóng Chấn Lôi Song Tầng)",
+      "projectile_3star_3view.jpg (existing 3★ 3-view Thiên Lôi Bá Vương Trảm Ba)",
+      "effect_3view.jpg (existing 1★ 3-view Thiên Lôi Giáng Trụ & Lưới Trói Điện)",
+      "effect_2star_3view.jpg (existing 2★ 3-view Thiên Lôi Giáng Trụ 6 Cọc Trói)",
+      "effect_3star_3view.jpg (existing 3★ 3-view Cửu Thiên Lôi Phạt Đại Trận)"
+    ]
+  }
+}

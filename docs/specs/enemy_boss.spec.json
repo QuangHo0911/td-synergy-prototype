@@ -1,0 +1,139 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "enemy_boss",
+    "displayName": "Boss Khổng Lồ — Crimson Dreadlord Titan",
+    "category": "creature",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "enemy_boss.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Towering faceted voxel-ready dark-fantasy apex boss titan, fusing hulking chunky voxel silhouette mass with spiked bone-and-volcanic-plate warlord armor, crisp flat geometric shading planes and glowing magma fissures, orthographic technical turnaround",
+    "silhouetteSummary": "Colossal 2x-scale hulking obsidian-crimson dreadlord titan crowned by massive twin swept-up obsidian and gold-banded demon horns (left horn battle-chipped), colossal spiked bone-and-crimson shoulder pauldrons with twin towering dorsal exhaust/trophy spikes on upper back, horned skull chestplate glowing with magma-scarlet torso rune fissures and molten eyes, gilded-gold war-belt above a crimson tattered war-banner tabard, asymmetric gold trophy chain draped on left pauldron, heavy spiked volcanic-iron boots, and a colossal double-notched Crimson Dreadlord Greataxe gripped in his right hand.",
+    "valueGradient": {
+      "lowerBase": "Deep obsidian-crimson volcanic iron spiked boots, dark gunmetal-obsidian shin greaves, and heavy shaded war-banner lower hem anchoring the 2x-scale boss footprint.",
+      "midBody": "Battle-forged crimson armor plates, horned bone-and-iron skull chestplate, dark volcanic iron gauntlets, and gilded-gold war-belt with crimson tattered war-banner tabard.",
+      "upperFocal": "Brightest molten-gold demon horn bands and gilded crown trim, gleaming weathered bone pauldron plates and dorsal trophy spikes, glowing magma-scarlet eyes and chest rune fissures, and the blazing double-notched rune-edged Greataxe head."
+    },
+    "areasOfRest": [
+      "Large flat-faceted obsidian-crimson plates on massive armored boots, shin greaves, and lower backplate",
+      "Broad crimson armor planes across upper arms, thigh guards, and upper section of the front/back war-banner",
+      "Clean obsidian horn shafts between gilded war-gold bands"
+    ],
+    "detailDensityZones": [
+      "Horned obsidian dread helm with glowing molten eyes, jaw fangs, and massive gold-banded demon horns (chipped left horn)",
+      "Colossal spiked bone-and-crimson pauldrons, twin dorsal exhaust/trophy spikes, horned skull chestplate with magma-scarlet runes, and left-pauldron gold trophy chain",
+      "Gilded-gold war-belt buckle and colossal double-notched Crimson Dreadlord Greataxe held in right hand"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Neutral A-pose front elevation (Z+) facing viewer at towering apex boss scale (radius 22, 2x Grunt footprint): massive broad-shouldered hulking silhouette; faceted obsidian-iron dread-skull helm (`#2B1C22`) with blazing molten-scarlet/orange eyes (`#DC2626` / `#F97316`) and ivory jaw fangs, crowned by huge twin swept-up obsidian demon horns encircled with bright gilded-gold bands (`#FEF08A` / `#D4AF37`), featuring a distinct battle-scarred diagonal chip notch on the outer curve of character's LEFT horn (viewer's RIGHT). Colossal tiered shoulder pauldrons fusing crimson iron plate (`#8C1D24`) and jagged bone-plate crests (`#E5D9C3`) studded with thick outward spikes, with twin tall jagged volcanic dorsal trophy spikes rising visibly behind the shoulders and a chunky forged-gold trophy chain draped asymmetrically off character's LEFT pauldron (viewer's RIGHT). Broad horned skull chestplate (`#E5D9C3` + `#8C1D24`) framing glowing magma-scarlet rune fissures (`#DC2626` / `#F97316`) pulsing across the sternum and ribs. Heavy gilded-gold war-belt (`#D4AF37` / `#FEF08A`) with a horned central buckle above crimson-bordered armored tassets and a long tattered crimson war-banner tabard (`#8C1D24` with `#FEF08A` gold border sigil, jagged lower hem longer on character's left). Hulking spiked obsidian-crimson gauntlets, massive knee-spiked volcanic-iron greaves, and heavy spiked iron boots (`#2B1C22`). Character's RIGHT hand (viewer's LEFT) grips the colossal double-notched Crimson Dreadlord Greataxe angled cleanly downward-outward at 35 degrees with zero torso/leg overlap; character's LEFT hand (viewer's RIGHT) is a massive clenched spiked gauntlet fist angled outward.",
+      "back": "Neutral A-pose back elevation (Z-): rear crown of obsidian dread-helm and towering gold-banded demon horns (battle-chipped notch visible on character's left horn — viewer's left), colossal rear spiked bone-and-crimson shoulder pauldrons with the forged-gold trophy chain looping around character's LEFT pauldron (viewer's left), twin towering volcanic-obsidian dorsal exhaust/trophy spikes jutting cleanly upward-backward from an armored magma-vented spine pack (glowing `#DC2626` / `#F97316` core vents between dark obsidian ribs), wide crimson-and-obsidian waist armor and gilded rear belt clasp, tattered crimson back war-banner capelet (longer torn tail on character's left), heavy spiked gauntlets, thick armored calves, and massive volcanic-iron boot heels. Character's RIGHT hand (viewer's RIGHT) grips the colossal Greataxe angled cleanly downward-outward.",
+      "left": "Character's LEFT side profile (X-) facing left: unmistakable apex boss side depth — forward-jutting faceted dread-skull helm with glowing molten eye, huge upward-swept gold-banded left demon horn displaying its jagged battle-scarred outer notch, colossal spiked bone-and-crimson left shoulder pauldron draped with the asymmetric forged-gold trophy chain, tall rear volcanic dorsal exhaust/trophy spike angled backward-upward from the upper back with glowing crimson vent slats, hulking left arm clad in spiked obsidian-crimson gauntlet with clenched empty fist, gilded belt rim and longer torn left edge of the crimson war-banner tabard, massive knee-spiked iron greave, and wide spiked volcanic-iron left boot.",
+      "right": "Character's RIGHT side profile (X+) facing right: intact unchipped gold-banded right demon horn sweeping powerfully upward-forward from the dread-skull helm, colossal spiked bone-and-crimson right shoulder pauldron (clean of trophy chain), tall right volcanic dorsal exhaust/trophy spike angling backward-upward from the spine vent pack, hulking spiked right gauntlet gripping the colossal double-notched Crimson Dreadlord Greataxe cleanly downward-outward in full crisp side profile (massive notched crimson-and-gold rune blade angled forward-outward completely clear of legs), gilded war-belt, shorter torn right edge of the crimson war-banner tabard, spiked right knee greave, and heavy volcanic-iron right boot.",
+      "top": "Top-down orthographic plan view (Y+) looking straight down: unmistakable boss-tier sovereign footprint (radius 22, 2x scale) engineered for instant priority targeting in Synergy TD — bright gilded-gold ringed twin demon horns framing the obsidian dread-helm, colossal bone-and-crimson spiked shoulder pauldrons forming a massive armored bar, twin magma-glowing dorsal trophy spikes jutting behind the shoulders, draped gold trophy chain visible on character's left pauldron, glowing crimson core peak at front chest rim, and the enormous double-notched gilded-and-crimson Greataxe head extending powerfully out from character's right hand.",
+      "bottom": "Bottom-up orthographic plan view (Y-) looking straight up: two colossal wide flat-soled volcanic-obsidian iron armored boots studded with toe spikes planted squarely apart, thick hollow-faceted undersides of the obsidian-crimson shin greaves and hip tassets, asymmetric jagged bottom hem of the front and back crimson war-banner tabards (longer on character's left), dark underside of the jaw and horned skull chestplate rim, undersides of both spiked gauntlets and hanging gold chain loop on character's left, and the underside profile of the colossal Greataxe gripped in character's right hand."
+    },
+    "asymmetryNotes": "Character's RIGHT side (viewer's LEFT in Front view, viewer's RIGHT in Back view): grips the colossal double-notched Crimson Dreadlord Greataxe angled downward-outward in A-pose; intact smooth gold-banded right demon horn; right pauldron free of hanging chains; crimson war-banner tabard hem is shorter on the right side. Character's LEFT side (viewer's RIGHT in Front view, viewer's LEFT in Back view): battle-scarred chip notch cut into the outer curve of the left demon horn; heavy forged-gold trophy chain draped asymmetrically off the left shoulder pauldron; longer jagged torn lower strip on the left side of the crimson war-banner tabard; empty clenched spiked gauntlet fist."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Faceted volcanic-obsidian dread-skull war helm (`#2B1C22`) with sharp angular brow plates, blazing molten magma-scarlet and orange eyes (`#DC2626` / `#F97316`), exposed ivory bone lower jaw fangs (`#E5D9C3`), crowned by two colossal swept-up curved obsidian demon horns banded with bright gilded war-gold rings (`#FEF08A` / `#D4AF37`); character's left horn carries a crisp battle-scarred chip notch.",
+    "bodyOrOutfit": "Massive 2x-scale hulking voxel-faceted warlord torso clad in deep obsidian-crimson volcanic iron (`#2B1C22` / `#472A32`) and battle-forged crimson plates (`#8C1D24`); front chest dominated by a horned ivory-bone skull chestplate (`#E5D9C3`) cracked open with glowing magma-scarlet torso rune fissures (`#DC2626` / `#F97316`); upper shoulders crowned by colossal tiered bone-and-crimson spiked pauldrons (forged-gold trophy chain hanging off character's left pauldron) and twin towering dorsal exhaust/trophy spikes rising from a magma-vented armored spine core on the upper back; thick gilded-gold war-belt (`#D4AF37` / `#FEF08A`) anchoring crimson-trimmed hip tassets and a tattered crimson war-banner tabard embroidered with a pale gold emblem border; hulking spiked obsidian-crimson gauntlets.",
+    "baseOrFeet": "Thick pillar-like volcanic-iron legs encased in massive spiked obsidian-crimson knee guards and heavy beveled shin greaves (`#2B1C22` / `#472A32`), grounded on colossal wide spiked iron dread-boots engineered to read as an immovable freeze-immune Titan.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Crimson Dreadlord Greataxe",
+      "heldHand": "right",
+      "poseStyle": "Gripped firmly in character's massive right spiked gauntlet (viewer's left in Front view) in neutral A-pose, long iron-ribbed war shaft angled downward-outward (~35 degrees) with the colossal double-notched axe head completely clear of torso and legs.",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Head-on edge elevation (greataxe upright, colossal double-notched head at top): razor-sharp molten-gold/crimson glowing double-beveled cutting edges (`#FEF08A` / `#DC2626`) flanking a thick armored obsidian-iron central spine (`#2B1C22`) with a horned bone-and-gold skull centerpiece mount, supported by a heavy fluted obsidian-iron war shaft (`#472A32`) banded with gilded grip rings and a spiked anvil pommel.",
+        "top": "Top-down plan looking straight down at the greataxe finial crown: bold faceted cross-silhouette showing the tall gilded-obsidian top crown spike, wide twin double-notched blade wings flaring symmetrically left-right with blazing molten-orange/gold cutting bevels, and thick bolted crimson-iron cheek plates.",
+        "side": "Full 90-degree flat blade profile (upright, matching Front elevation height): showcases the colossal asymmetric-leaning double-notched Greataxe head — broad swept crimson-and-obsidian main execution blade with two deep jagged war notches, glowing magma-scarlet rune channels (`#DC2626` / `#F97316`) feeding a blazing pale-gold beveled edge (`#FEF08A`), smaller jagged twin-notched rear counter-blade, central gilded horned-skull collar hub (`#D4AF37` + `#E5D9C3`), tall crowned top spike, heavy reinforced obsidian-iron shaft wrapped in crimson grip leather, and a spiked gilded-iron pommel."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": false
+    },
+    "effect": {
+      "included": false
+    }
+  },
+  "colorPalette": [
+    {
+      "role": "rest_base",
+      "name": "Volcanic Obsidian Iron",
+      "hex": "#2B1C22",
+      "surfaceType": "metal",
+      "usage": "Dread-skull helm, massive spiked boots, shin greaves, demon horns, greataxe shaft and armor base"
+    },
+    {
+      "role": "rest_mid",
+      "name": "Smoldered Iron Plate",
+      "hex": "#472A32",
+      "surfaceType": "metal",
+      "usage": "Mid-tone beveled armor facets across gauntlets, back spine vents, thigh guards, and tassets"
+    },
+    {
+      "role": "primary",
+      "name": "Dreadlord Crimson Plate",
+      "hex": "#8C1D24",
+      "surfaceType": "metal",
+      "usage": "Colossal shoulder pauldron plates, chestplate trim, tattered war-banner tabard, greataxe blade body"
+    },
+    {
+      "role": "bone_focal",
+      "name": "Titan Trophy Bone",
+      "hex": "#E5D9C3",
+      "surfaceType": "matte",
+      "usage": "Horned skull chestplate, pauldron bone crests, jaw fangs, dorsal trophy spike tips, axe hub skull"
+    },
+    {
+      "role": "metal_gold",
+      "name": "Gilded War Gold",
+      "hex": "#D4AF37",
+      "surfaceType": "metal",
+      "usage": "Heavy war-belt frame, asymmetric left-pauldron trophy chain, demon horn collar bases, axe trim"
+    },
+    {
+      "role": "highlight_gold",
+      "name": "Sovereign Solar Gold",
+      "hex": "#FEF08A",
+      "surfaceType": "metal",
+      "usage": "Bright horn band highlights, war-banner sigil border, gilded buckle gleam, blazing greataxe bevel"
+    },
+    {
+      "role": "emissive_accent",
+      "name": "Magma Scarlet Rune",
+      "hex": "#DC2626",
+      "surfaceType": "emissive",
+      "usage": "Glowing torso chest rune fissures, back exhaust vent cores, greataxe rune channels, outer eye glow"
+    },
+    {
+      "role": "emissive_core",
+      "name": "Molten Ember Core",
+      "hex": "#F97316",
+      "surfaceType": "emissive",
+      "usage": "Hot molten eye pupils, inner magma crack hotspots on chestplate and dorsal exhaust vents"
+    }
+  ],
+  "variants": [],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Towering faceted voxel-ready dark-fantasy boss orthographic technical turnaround sheet on pure solid #FFFFFF white background, crisp flat geometric volcanic-iron and bone planes, glowing magma-scarlet rune accents, zero perspective distortion, dashed horizontal alignment guides, monumental 2x boss silhouette",
+    "sheetPlan": [
+      "enemy_boss_weapon_3view.jpg (3-view Front/Top/Side standalone Crimson Dreadlord Greataxe — generate FIRST)",
+      "enemy_boss_6view.jpg (6-view Front/Back/Left/Right/Top/Bottom armed Crimson Dreadlord Titan in neutral A-pose holding Crimson Dreadlord Greataxe in character's right hand)"
+    ]
+  }
+}

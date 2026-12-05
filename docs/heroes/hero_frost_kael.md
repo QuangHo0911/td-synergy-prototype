@@ -38,12 +38,18 @@
 
 ## 3. Vũ khí
 
-- **Tên & Kiểu dáng:** **Súng Cối Mảnh Băng (Frost-Shard Mortar)** — ống cối cầm tay ngắn, miệng nòng to bản dạng lăng trụ lục giác, ôm ngang hông bằng hai tay (nhỏ gọn hơn đại bác của Vulcan đúng chênh lệch `1g` vs `3g`).
+- **Tên & Kiểu dáng:** **Súng Cối Mảnh Băng (Frost-Shard Mortar)** — ống cối cầm tay ngắn gọn, miệng nòng to bản dạng lăng trụ lục giác (nhỏ gọn hơn đại bác của Vulcan đúng chênh lệch `1g` vs `3g`), có tay cầm xách chiến thuật bên hông/trên thân để cầm gọn bằng tay phải trong tư thế đứng và ôm ngang hông bằng hai tay khi khai hỏa.
 - **Cấu trúc chi tiết:**
-  - *Thân ống cối:* Lăng trụ lục giác bằng thép xanh xám lì, buộc 2 đai bạc có đinh tán, bên hông gắn tay cầm phụ và một đồng hồ áp suất tròn phát sáng xanh lam.
-  - *Miệng nòng:* Đóng lớp **vành băng gồ ghề có 6 cạnh pha lê nhô ngắn**, lòng nòng phả ánh sáng cyan lạnh.
-  - *Đuôi cối:* Nắp khóa tròn bọc cao su xám đen để tì chắc khi bắn.
-- **Gắn kết & Tư thế:** Gắn vào khớp `weapon`; khi bắn (`windup` → `strike`) Kael hơi nghiêng người chếch nòng cối lên `35°` bắn đạn vòng cung nhẹ.
+  - *Thân ống cối:* Lăng trụ lục giác bằng thép xanh xám lì (`#4E6073`), buộc 2 đai bạc có đinh tán (`#BFD0DE`), gắn tay cầm xách/giữ bọc cao su tối (`#1E2835`) và một đồng hồ áp suất tròn phát sáng xanh lam (`#4AD8FF`) bên hông.
+  - *Miệng nòng:* Đóng lớp **vành băng gồ ghề có 6 cạnh pha lê nhô ngắn (`#4AD8FF` / `#E6FAFF`)**, lòng nòng phả ánh sáng cyan lạnh.
+  - *Đuôi cối:* Nắp khóa tròn bọc cao su xám đen (`#1E2835`) có van xả lạnh để tì chắc khi bắn.
+- **Thiết kế 3 góc chiếu vũ khí (`weapon_3view.jpg` — 3-View Orthographic Weapon Breakdown):**
+  - **Front / Elevation:** Nhìn thẳng vào miệng nòng hình **lăng trụ lục giác dày chắc** bọc vòng băng 6 chóp pha lê nhọn tỏa sáng cyan quanh lòng nòng tối-phát sáng, 2 đai thép bạc lộ đinh tán, đồng hồ áp suất tròn bên hông và tay cầm xách thép tối phía trên-hông.
+  - **Top / Plan:** Nhìn từ trên xuống (miệng nòng hướng sang phải) thể hiện thân ống cối lục giác gọn chắc, 2 vòng đai bạc đinh tán, tay cầm công thái học trên thân, đồng hồ áp suất ló bên cạnh, đuôi nắp cao su tròn phía trái và vành 6 gai băng nhô ngắn quanh miệng nòng phía phải.
+  - **Side / Profile:** Góc nghiêng ngang (miệng nòng hướng sang phải) thể hiện tỷ lệ ống cối ngắn-bản rộng chuẩn `1g`, đồng hồ áp suất tròn phát sáng cyan gắn mặt hông, tay cầm xách phía trên/dưới bọc cao su tối, nắp khóa đuôi tròn và mặt cắt 6 gai băng nơi miệng nòng.
+- **Gắn kết & Tư thế cầm vũ khí (`Armed Character Pose`):**
+  - **`heldHand`:** `"right"` (tay phải nhân vật — bên trái người xem trong ảnh `Front`).
+  - **`poseStyle`:** Trong bảng 6 góc A-pose (`character_6view.jpg`), tay phải nhân vật nắm chắc tay cầm chiến thuật của **Súng Cối Mảnh Băng** giữ gọn thấp bên hông phải, mũi nòng chếch xuống-ra ngoài song song đùi phải để hoàn toàn không che chắn áo khoác phao, dây đai chéo ngực gắn 2 viên đạn cầu băng mini và quần chống tuyết; tay trái nhân vật (bên phải ảnh `Front`) thả lỏng mở tự nhiên trong A-pose; khi vào pha chiến đấu (`windup` → `strike`), Kael ôm ngang hông bằng hai tay hơi nghiêng người chếch nòng cối lên `35°` bắn đạn vòng cung nhẹ.
 
 ---
 
@@ -85,9 +91,17 @@
 
 ## 7. Checklist Input Tạo hình (Turnaround Prompt Notes)
 
-- **Sheet 1 — Character (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose gọn chắc, thể hiện rõ mũ kính goggles, cầu vai trắng tuyết và ba lô bình khí lạnh sau lưng.
-- **Sheet 2 — Weapon & Projectile (`3-View Orthographic Sheet`):** Súng Cối Mảnh Băng lục giác và Đạn Cối Cầu Băng Gai.
-- **Sheet 3 — Impact Effect (`3-View Orthographic Sheet`):** Vụ Nổ Mảnh Băng Tỏa Tròn bắn các mảnh tam giác góc cạnh.
+- **Quy tắc Weapon-First & Phân biệt Trái/Phải:** Luôn sinh bộ sheet vũ khí 3 góc (`weapon_3view.jpg`, `weapon_2star_3view.jpg`, `weapon_3star_3view.jpg`) **TRƯỚC**, sau đó đặt chính xác khẩu Súng Cối vào **tay phải nhân vật (bên trái người xem trong ảnh `Front`)** ở các sheet 6 góc (`character_6view.jpg`, `character_2star_6view.jpg`, `character_3star_6view.jpg`). Phía **phải của nhân vật** (trái ảnh `Front`): đuôi đai chéo xuống hông phải, tay phải nắm tay cầm xách giữ Súng Cối gọn thấp bên hông phải không che thân áo. Phía **trái của nhân vật** (phải ảnh `Front`): đầu dây đai da vắt từ vai trái, tay trái đeo găng bảo hộ thả mở tự nhiên.
+- **Mô tả 6 góc Character (`6-View Orthographic Turnaround`):**
+  - **Front (`Z+`):** Dáng A-pose gọn chắc năng động; mũ công binh chụp tai lông + cặp kính goggles tròng lục giác cyan trên trán, khăn ống trắng xám, áo khoác phao cầu vai trắng tuyết-thân xanh băng, dây đai chéo từ vai trái xuống hông phải cài 2 viên đạn cầu băng mini, quần chống tuyết tối màu và Súng Cối cầm gọn ở tay phải (bên trái ảnh) tách khỏi thân.
+  - **Back (`Z-`):** Lưng mũ công binh, cầu vai trắng tuyết, **ba lô hộp kim loại chữ nhật đứng chứa bình khí lạnh hình trụ có 2 khe sáng cyan** chính giữa lưng, lưng quần/bốt và Súng Cối cầm ở tay phải (bên phải ảnh).
+  - **Left (`X-`):** Nghiêng hông trái nhân vật: chụp tai lông bên trái, mặt hông ba lô bình khí lạnh sau lưng, dây đai da trên vai trái, tay trái thả lỏng gọn gàng.
+  - **Right (`X+`):** Nghiêng hông phải nhân vật: tay phải nắm Súng Cối Mảnh Băng thấy rõ dáng nghiêng lăng trụ lục giác, đồng hồ áp suất và miệng nòng đóng 6 gai băng ở tiền cảnh, ba lô bình khí lạnh phía sau lưng.
+  - **Top (`Y+`):** Góc Top-Down đọc tức thì mũ công binh tròn + kính goggles 2 tròng cyan, mảng cầu vai trắng tuyết dáng boxy, nắp trên ba lô bình khí lạnh sau lưng và ống Súng Cối lục giác nhô gọn bên phải.
+  - **Bottom (`Y-`):** Góc đáy thấy rõ hai đế bốt đi tuyết răng cưa dày tối màu phẳng, gầm quần chống tuyết, đáy ba lô khí lạnh phía sau và cạnh dưới ống Súng Cối bên tay phải.
+- **Sheet Plan đầy đủ (1★ / 2★ / 3★):**
+  - `weapon_3view.jpg` → `character_6view.jpg` (1★) · `weapon_2star_3view.jpg` → `character_2star_6view.jpg` (2★) · `weapon_3star_3view.jpg` → `character_3star_6view.jpg` (3★).
+  - Companion Sheets: `projectile_3view.jpg`, `projectile_2star_3view.jpg`, `projectile_3star_3view.jpg`, `effect_3view.jpg`, `effect_2star_3view.jpg`, `effect_3star_3view.jpg`.
 
 ---
 
@@ -108,7 +122,12 @@
 - **Quần & Bốt bọc giáp:** Quần chống tuyết xanh than đậm (`#1E2835`) gắn thêm **giáp bảo vệ đầu gối hình lục giác bằng thép lạnh viền bạc**, bo gọn vào đôi **bốt tuyết cổ cao bọc mũi thép (steel-capped arctic boots)** đế răng cưa dày dặn.
 
 ### 8.3. Vũ khí (2★)
-- **Tên & Nâng cấp:** **Súng Cối Băng Pháo Gia Cố (Reinforced Frost-Shard Mortar)** — thân ống lục giác dày bản hơn, thêm bộ nẹp khung thép bạc chạy dọc 3 cạnh, đồng hồ áp suất kép bên hông phát sáng cyan và vành miệng nòng đóng **8 gai pha lê băng sắc lớn hơn** với rãnh tản nhiệt lạnh hắt ánh sáng trắng xanh.
+- **Tên & Nâng cấp:** **Súng Cối Băng Pháo Gia Cố (Reinforced Frost-Shard Mortar)** — thân ống lục giác dày bản hơn bằng thép tôi lạnh (`#3A4C5E`), thêm bộ nẹp khung thép bạc (`#BFD0DE` / `#D8E6F2`) chạy dọc 3 cạnh, đồng hồ áp suất kép bên hông phát sáng cyan (`#6BE4FF`) và vành miệng nòng đóng **8 gai pha lê băng sắc lớn hơn** với rãnh tản nhiệt lạnh hắt ánh sáng trắng xanh (`#E6FAFF`).
+- **Thiết kế 3 góc chiếu vũ khí 2★ (`weapon_2star_3view.jpg` — 3-View Orthographic Weapon Breakdown):**
+  - **Front / Elevation:** Miệng nòng lục giác gia cố dày hơn 1★ với **8 gai pha lê băng lớn vát sắc nhọn** tỏa đều quanh miệng nòng phát sáng, 3 sống nẹp khung thép bạc nổi rõ quanh ống, đồng hồ áp suất kép lộ bên hông và tay cầm xách bọc giáp phía trên.
+  - **Top / Plan:** Miệng nòng hướng sang phải thấy thân ống dày bản với thanh nẹp thép bạc chạy dọc sống trên, 2 khe tản nhiệt lạnh phát sáng cyan gần đầu nòng, tay cầm xách chiến thuật gia cố và nắp khóa đuôi bọc thép đinh tán.
+  - **Side / Profile:** Góc nghiêng ngang nổi bật cụm đồng hồ áp suất kép sáng cyan gắn bên hông, các rãnh tản nhiệt hắt sáng băng, tay cầm trên & tay giữ dưới bọc giáp, nẹp khung bạc dọc ống và vành 8 gai pha lê vươn mạnh ở đầu nòng.
+- **Tư thế cầm vũ khí 2★ (`Armed Character Pose`):** `heldHand: "right"` — trong `character_2star_6view.jpg`, Kael giữ A-pose vững chắc với tay phải (bên trái ảnh `Front`) nắm tay cầm xách của **Súng Cối Băng Pháo Gia Cố** buông thấp gọn bên hông phải, tách hẳn khỏi cầu vai giáp thép trắng, bộ đai kép 3 bom băng trước ngực và ba lô bình khí lạnh đôi sau lưng.
 
 ### 8.4. Projectile 2★ (`prop_kael_hailstone_bomb_2star`)
 - **Tên:** **Đạn Cối Chùm Băng Lồng Thép 8 Gai (Reinforced Iron-Caged 8-Spike Hailstone Cluster Bomb)**
@@ -147,7 +166,12 @@
 - **Quần, Giáp Ống Chân & Bốt Bạch Kim:** Quần chống tuyết xanh than tối (`#1E2835`) được trang bị **giáp đầu gối nối liền giáp ống chân (armored shin guards) có đường rãnh mạch băng phát sáng dọc trục**, kết hợp **bốt tuyết bọc giáp mũi thép viền bạch kim – vàng nhạt** đế dày vững chãi.
 
 ### 9.3. Vũ khí (3★)
-- **Tên & Nâng cấp:** **Đại Pháo Cối Băng Hà Quá Tải (Overcharged Glacial Nova Mortar)** — thân ống cối lục giác cỡ đại bọc giáp bạch kim & nẹp vàng nhạt, chạy dọc **mạch dẫn năng lượng băng phát quang**, tích hợp **vòng con quay tinh thể nổi quanh miệng nòng** cùng 8 lưỡi băng pha lê tỏa hào quang trắng xanh.
+- **Tên & Nâng cấp:** **Đại Pháo Cối Băng Hà Quá Tải (Overcharged Glacial Nova Mortar)** — thân ống cối lục giác cỡ đại bọc giáp bạch kim (`#E4EFF7`) & nẹp vàng nhạt (`#E8D092`), chạy dọc **mạch dẫn năng lượng băng phát quang (`#7AEBFF`)**, tích hợp **vòng con quay tinh thể nổi quanh miệng nòng** cùng 8 lưỡi băng pha lê tỏa hào quang trắng xanh (`#F0FCFF`).
+- **Thiết kế 3 góc chiếu vũ khí 3★ (`weapon_3star_3view.jpg` — 3-View Orthographic Weapon Breakdown):**
+  - **Front / Elevation:** Miệng đại pháo cối lục giác uy lực bọc giáp bạch kim-vàng nhạt, nổi bật **vòng con quay tinh thể băng-bạch kim lơ lửng đồng tâm quanh miệng nòng** kết hợp 8 lưỡi pha lê dao cạo phát sáng rực rỡ và lòng nòng siêu nạp trắng lóa.
+  - **Top / Plan:** Miệng nòng hướng sang phải phô diễn thân pháo lục giác bọc giáp bạch kim có chỉ vàng nhạt và **mạch năng lượng lục giác cyan sáng rực chạy dọc thân**, tay cầm xách công thái học gia cố, đuôi nạp áp suất phát sáng và vòng con quay + 8 lưỡi băng quanh miệng nòng.
+  - **Side / Profile:** Góc nghiêng ngang thể hiện rõ chiều sâu **vòng con quay tinh thể nổi không tiếp xúc quanh đầu nòng**, 8 lưỡi băng vươn dài, cụm đồng hồ áp suất năng lượng phát sáng cyan bên hông, hệ thống mạch sáng chạy suốt thân ống và tay cầm chiến thuật bọc bạch kim.
+- **Tư thế cầm vũ khí 3★ (`Armed Character Pose`):** `heldHand: "right"` — trong `character_3star_6view.jpg`, Kael đứng A-pose uy dũng với tay phải (bên trái ảnh `Front`) nắm tay cầm chiến thuật giữ **Đại Pháo Cối Băng Hà Quá Tải** gọn thấp bên hông phải, chếch nhẹ xuống-ra ngoài để không che chắn mạch dẫn năng lượng trên parka, 3 lõi bom băng phát sáng trước ngực, kính visor phát quang và lò phản ứng 3 lõi sau lưng.
 
 ### 9.4. Projectile 3★ (`prop_kael_hailstone_bomb_3star`)
 - **Tên:** **Đầu Đạn Cối Siêu Tân Tinh Băng Hà (Apex Cryo-Cluster Nova Shell)**

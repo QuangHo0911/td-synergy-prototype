@@ -1,0 +1,83 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "map_03",
+    "displayName": "Map 3: Cầu Đá Pháo Đài (Fortress Stone Bridge)",
+    "category": "prop_environment",
+    "symmetryMode": "symmetric",
+    "rotationVisibility": "partial_or_fixed",
+    "markdownPath": "map_03.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Clash-style miniature 3D tabletop fortress diorama 2D orthographic sheet, cel-shaded with crisp dark meadow-slate ink outlines, voxel-ready chunky beveled limestone masonry and vibrant conical castle turrets",
+    "silhouetteSummary": "Floating chamfered emerald-and-limestone fortress island (860x540, ratio 1.59:1) featuring a figure-8 cobblestone loop crossing a raised central Arched Stone Viaduct / Bridge TWICE over a sunken turquoise waterfall ravine, flanked by 6 rune-lit Hero pedestals (including twin central bridge kill-zone slots), dark conifer pine groves, and crowned on the upper-right / Base edge by an iconic Twin-Turret Medieval Fortress Castle with vibrant blue and red conical roofs, golden battlements, fluttering pennants, and cascading moat waterfall.",
+    "valueGradient": {
+      "lowerBase": "Deep ravine cliff shadows (#1E3A2F), stepped grey limestone island walls (#6E7B85), and sunken turquoise waterfall basin & perimeter shallow-water rim (#38BDF8).",
+      "midBody": "Clean flat lush emerald meadow terraces (#5DBB47) with dark pine-moss accents (#244739), contrasting cleanly against the warm sandy-cobble figure-8 road (#D6C29F) and vaulted bridge masonry edged in cobble slate (#57534E).",
+      "upperFocal": "Towering Twin-Turret Medieval Fortress Castle crowning the upper-right edge with vibrant royal-blue (#3B82F6) and crimson-red (#DC2626) conical roofs, golden battlements (#E6B84C), cascading turquoise moat waterfall, raised central bridge arch, and glowing emerald rune rings (#4ADE80) inside all 6 Hero pedestals."
+    },
+    "areasOfRest": [
+      "Clean flat lush emerald meadow terraces on both west and east banks of the ravine",
+      "Uncluttered readable warm sandy-cobble figure-8 enemy road and stone bridge deck",
+      "Smooth turquoise shallow-water island perimeter border"
+    ],
+    "detailDensityZones": [
+      "Raised central Arched Stone Viaduct / Bridge at (430,270) spanning the sunken turquoise waterfall ravine where enemies cross twice",
+      "Upper-right / Base-edge Twin-Turret Medieval Fortress Castle with royal-blue and crimson-red conical roofs, pennant bunting, golden battlements, and cascading moat waterfall",
+      "Upper-left Siege Trailhead Spawn Arch at (0,150) and fortified Base Bailey Gate at (860,420)",
+      "Six circular/octagonal stone Hero build pedestals including central bridge kill-zone slots O3 (515,205) and O4 (515,340)"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "3_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "top", "side"],
+    "views": {
+      "front": "Orthographic Front Elevation looking north across the full 860-unit southern edge: thick stepped grey limestone cliff slab (~78 units tall) notched at center (x~430..465) by the sunken turquoise waterfall ravine cascading down into the turquoise water rim, spanned overhead by the raised Arched Stone Viaduct / Central Bridge (+18 units arch crown with stone parapets). On viewer's left sit triangular dark conifer pine clusters and the stone Siege Spawn Arch behind at (0,150). Six flush stone Hero pedestals (~6 units high) sit across the flat meadow banks. Towering on viewer's right rises the Twin-Turret Medieval Fortress Castle (~145 units tall) showing its vibrant royal-blue left conical turret, crimson-red right conical turret, strung bunting pennants, golden crenellated battlements, central arched moat waterfall cascade, and fortified Base Bailey Gate at (860,420).",
+      "top": "Orthographic Top Plan (Y+) showing the exact 860x540 (1.59:1) fortress tabletop island inside its stepped limestone cliffs and turquoise water bevel. Traces the exact figure-8 cobblestone road crossing the central stone viaduct intersection (430,270) TWICE: (0,150)->(430,150)->(430,400)->(180,400)->(180,270)->(690,270)->(690,140)->(690,420)->(860,420), from upper-left Spawn Arch (0,150) to bottom-right Base Bailey Gate (860,420). The sunken turquoise waterfall ravine cuts beneath the raised central stone bridge from north-central spring to southern waterfall cliff. Places all 6 circular/octagonal stone Hero pedestals with glowing emerald rune rings at exact gameplay coordinates: O1 (260,205), O2 (355,335), O3 (515,205) central bridge kill-zone north, O4 (515,340) central bridge kill-zone south, O5 (615,195), and O6 (765,345). Upper-right crag (x:735..860, y:30..295) displays the Twin-Turret Medieval Fortress Castle (blue and red circular conical turret roofs, golden courtyard parapet, cascading blue moat sluice) linked to the Base gatehouse, with stylized conifer pine clusters framing outer cliffs.",
+      "side": "Orthographic Side / End Profile looking west across the 540-unit island depth from the Fortress Base edge: displays the stepped limestone island slab above the turquoise shallow-water rim and dramatic front-to-back height hierarchy — towering Twin-Turret Medieval Fortress Castle on the northern-right crag (y:30..295) with royal-blue and crimson-red conical roofs, pennants, golden battlements, and cascading moat waterfall; fortified Base Bailey Gate with emerald sanctuary crystal on the southern-right edge (y=420); raised vaulted arch silhouette of the Central Stone Viaduct spanning the sunken ravine at mid-depth (y=270); flush Hero pedestals across the flat grass deck; and layered conifer pines along the borders."
+    },
+    "asymmetryNotes": "Fixed tabletop orientation (never mirror): Viewer's LEFT (X=0) is the Siege Spawn Arch at (0,150) leading into the western figure-8 loop; CENTER (430,270) is the raised Arched Stone Viaduct spanning the sunken turquoise waterfall ravine flanked on its east side by kill-zone pedestals O3 (515,205) and O4 (515,340); Viewer's RIGHT (X=860) hosts the Twin-Turret Medieval Fortress Castle (upper-right crag x:735..860, y:30..295, blue turret left / red turret right) and Base Bailey Gate at (860,420)."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Flat playable 860x540 lush emerald meadow deck (#5DBB47) divided by a sunken central turquoise waterfall ravine and linked by the raised Arched Stone Viaduct / Central Bridge carrying the figure-8 sandy-cobble road (#D6C29F), 6 flush octagonal stone Hero pedestals with glowing emerald rune rings (#4ADE80), and crowned on the upper-right by the blue-and-red conical turret roofs of the Medieval Fortress Castle.",
+    "bodyOrOutfit": "Vaulted limestone bridge arches and low cobble road parapets (#6E7B85 / #57534E), Twin-Turret Medieval Fortress Castle walls with golden crenellated battlements (#E6B84C), fluttering pennants, cascading arched moat waterfall sluice (#38BDF8), fortified Base Bailey Gate, Siege Trailhead Spawn Arch, and crisp layered evergreen conifer clusters.",
+    "baseOrFeet": "Deep stepped sculpted grey limestone island cliff rim (#6E7B85) with dark forest-shadow overhangs (#1E3A2F), notched at center-south for the ravine waterfall outflow and along the east crag for the castle moat cascade, resting inside a flat beveled turquoise shallow-water frame (#38BDF8).",
+    "handheldWeapon": {
+      "hasHandheldWeapon": false
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": false
+    },
+    "effect": {
+      "included": false
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Deep Meadow Shadow", "hex": "#1E3A2F", "surfaceType": "matte", "usage": "Cel-shaded dark ink outlines, deep ravine overhangs, evergreen pine shadows" },
+    { "role": "rest_mid", "name": "Shaded Meadow Turf", "hex": "#244739", "surfaceType": "matte", "usage": "Layered conifer mid-tones, mossy ravine edges, subtle grass shading" },
+    { "role": "rest_mid", "name": "Cobble Road Slate", "hex": "#57534E", "surfaceType": "matte", "usage": "Central bridge parapets, road kerbs, pedestal bevels, portcullis stone frame" },
+    { "role": "rest_highlight", "name": "Warm Sandy Cobble", "hex": "#D6C29F", "surfaceType": "matte", "usage": "Primary readable figure-8 enemy road and central stone bridge roadway" },
+    { "role": "primary", "name": "Lush Diorama Grass", "hex": "#5DBB47", "surfaceType": "matte", "usage": "Broad flat tabletop meadow banks (Area of Rest) and bright conifer tips" },
+    { "role": "secondary", "name": "Stepped Cliff Stone", "hex": "#6E7B85", "surfaceType": "matte", "usage": "Stepped limestone cliffs, vaulted central bridge masonry, fortress castle walls" },
+    { "role": "secondary", "name": "Ravine Turquoise Water", "hex": "#38BDF8", "surfaceType": "matte", "usage": "Sunken central waterfall ravine, castle cascading moat waterfall, shallow water rim" },
+    { "role": "secondary", "name": "Warm Oak Timber", "hex": "#8B5A2B", "surfaceType": "matte", "usage": "Siege Spawn Arch timbers, fortress gate doors, ravine bridge trim" },
+    { "role": "secondary", "name": "Fortress Royal Blue", "hex": "#3B82F6", "surfaceType": "matte", "usage": "Left castle turret conical roof, fluttering blue pennant, bunting flags" },
+    { "role": "secondary", "name": "Fortress Crimson Red", "hex": "#DC2626", "surfaceType": "matte", "usage": "Right castle turret conical roof, fluttering red pennant, bunting flags" },
+    { "role": "metal", "name": "Citadel Gold Trim", "hex": "#E6B84C", "surfaceType": "metal", "usage": "Castle golden crenellated battlements, turret spires, Base gate crest" },
+    { "role": "emissive_accent", "name": "Pedestal Rune Emerald", "hex": "#4ADE80", "surfaceType": "emissive", "usage": "Glowing circular rune rings on all 6 Hero pedestals and Base Fortress beacon" }
+  ],
+  "variants": [],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark meadow-slate ink outlines (#1E3A2F), flat 2D cel-shaded Clash-style miniature 3D tabletop fortress diorama orthographic sheet, voxel-ready chunky beveled limestone masonry and vibrant conical castle turrets, zero perspective distortion, dashed technical alignment guides separating Front Elevation, Top Plan, and Side Profile",
+    "sheetPlan": [
+      "map_03_3view.jpg (3-view Front Elevation / Top Plan / Side Profile stylized tabletop diorama)"
+    ]
+  }
+}

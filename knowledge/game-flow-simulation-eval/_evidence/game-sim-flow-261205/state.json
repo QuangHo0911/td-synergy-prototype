@@ -1,0 +1,30 @@
+{
+  "run_id": "game-sim-flow-261205",
+  "round": 0,
+  "status": "RUNNING",
+  "budget_used": 13,
+  "budget_total": 400,
+  "remaining_budget_calls": 387,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [
+    "procedural-personas-simulate-player-archetypes",
+    "automated-playtesting-detects-balance-and-exploits",
+    "flow-evaluation-requires-skill-challenge-and-tension-metrics",
+    "simulation-proxies-cannot-replace-human-px-validation",
+    "human-flow-scales-measure-subjective-immersion",
+    "synergy-td-simulator-skill-tier-baseline"
+  ],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": 0.3157894736842105,
+  "researcher_runtime": "antigravity-gemini",
+  "version_applicability": "not_applicable",
+  "version_reason": "Evaluation methodology and simulation-testing framework pack; not bound to a single versioned third-party library.",
+  "resolutions": [
+    {
+      "atom": "a18",
+      "reason": "Both stand under triangulation: ad-hoc post-play ratings and informal interviews suffer recall and self-selection bias so behavioral telemetry anchors what players do, while psychometrically validated multi-item scales (such as full PXI) administered right after play sessions are required to confirm subjective Flow and explain why."
+    }
+  ],
+  "consecutive_low_delta_rounds": 0
+}

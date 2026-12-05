@@ -1,0 +1,130 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "hero_pyro_ember",
+    "displayName": "Ember — Pyro Frontline Warden",
+    "category": "character",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "hero_pyro_ember.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Neo-Eastern fantasy cel-shaded 2D orthographic sheet, voxel-ready",
+    "silhouetteSummary": "Compact, low-center-of-gravity 1g frontline vanguard defined in Top-Down (Y+) by a bright hemp-cream forehead headband with flame emblem, an asymmetric short red-orange left-shoulder capelet, a rounded angular iron right pauldron, and dual melee weapons (hexagonal serrated Blaze Buckler on left forearm + broad-bladed Ember Cleaver in right hand).",
+    "valueGradient": {
+      "lowerBase": "Darkest charcoal steel shin greaves, dark tactical trousers, low-soled dark boots, and 4-panel dark kusazuri hip plates (Value 16-26%).",
+      "midBody": "Smoked dark bronze chestplate, braided hemp-cream waist rope, and short ember red-orange left-shoulder capelet (Value 38-55%).",
+      "upperFocal": "Brightest hemp-cream headband, bright iron forehead flame crest, and heated forge-orange serrated shield rim and cleaver edge (Value 76-95%)."
+    },
+    "areasOfRest": [
+      "Clean unpatterned ember red-orange left-shoulder capelet",
+      "Flat smoked dark bronze chestplate surface",
+      "Dark charcoal steel fitted combat trousers and greaves"
+    ],
+    "detailDensityZones": [
+      "Hemp-cream forehead headband with iron flame crest and rear tails",
+      "Braided cream waist rope square knot and 4-plate kusazuri skirt",
+      "Hexagonal Blaze Buckler with heated serrated edges and broad Ember Cleaver"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Full neutral A-pose front elevation (Z+): short reddish-brown wolf-cut hair, hemp-cream forehead headband with iron flame emblem, two crimson war-paint marks on character's left cheek, smoked bronze chestplate, angular iron pauldron on character's right shoulder (viewer's left), short red-orange capelet over character's left shoulder (viewer's right), braided cream waist rope knot over 4 dark kusazuri plates, dark trousers and greaves; character's right hand (viewer's left) holds the Ember Cleaver angled cleanly downward-outward away from the right leg, while character's left forearm (viewer's right) wears the hexagonal Blaze Buckler angled cleanly outward without blocking the torso.",
+      "back": "Full neutral A-pose back elevation (Z-): rear wolf-cut hair, knotted hemp-cream headband tails hanging cleanly down the nape, back drape of the short red-orange capelet over character's left shoulder (viewer's left), rear iron pauldron on character's right shoulder (viewer's right), braided waist rope and rear kusazuri plates, Blaze Buckler outer/inner edge on character's left forearm (viewer's left), Ember Cleaver held cleanly in character's right hand (viewer's right).",
+      "left": "Character's left profile (X-): two crimson cheek marks visible, short red-orange capelet draping to elbow, hexagonal Blaze Buckler strapped flush to outer left forearm showing embossed bronze flame emblem and glowing orange serrated edges, rear headband tails, far-side Ember Cleaver tip visible cleanly clear of the legs.",
+      "right": "Character's right profile (X+): angular charcoal iron right pauldron, heat-resistant dark vambrace, broad-bladed Ember Cleaver held firmly in character's right hand angled cleanly downward-outward showing dark steel spine and heated orange cutting edge, braided cream rope knot profile at waist.",
+      "side": null,
+      "top": "Top-down plan view (Y+): crisp bright hemp-cream headband ring with front flame crest and rear tails, asymmetric red-orange left-shoulder capelet vs iron right pauldron, hexagonal Blaze Buckler silhouette extending cleanly outward on character's left, and broad Ember Cleaver blade extending cleanly outward on character's right.",
+      "bottom": "Bottom-up plan view (Y-): grounded dark boot soles, charcoal trouser undersides, hem of 4 kusazuri hip plates, lower edge of short red-orange capelet on character's left, underside of Blaze Buckler on character's left forearm, and Ember Cleaver pommel/blade underside in character's right hand."
+    },
+    "asymmetryNotes": "Character's RIGHT side (viewer's LEFT in Front view): angular iron shoulder pauldron, clean right cheek, Ember Cleaver gripped in right hand angled downward-outward away from torso. Character's LEFT side (viewer's RIGHT in Front view): two small crimson war-paint marks on left cheek, short elbow-length red-orange shoulder capelet, hexagonal serrated Blaze Buckler strapped to outer left forearm angled outward without blocking chestplate."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Short neatly layered dark reddish-brown wolf-cut hair with short bangs exposing a determined brow, thick hemp-cream linen forehead headband (#EDE5D5) pinned centrally with a small bright-iron flame crest (#B8B5B2) and two short knotted rear tails, warm bronze skin (#C28562), bright red-orange eyes, and two small crimson warrior marks on character's left cheek.",
+    "bodyOrOutfit": "Fitted charcoal-and-smoked-bronze frontline chestplate (#4F3D36), asymmetric elbow-length ember red-orange capelet (#CF4627) with crisp dark trim over character's left shoulder, single rounded-angular charcoal iron pauldron on character's right shoulder, heat-resistant charcoal vambraces, thick braided hemp-cream waist rope tied in a front square knot above 4 layered dark charcoal kusazuri hip plates with subtle dark red trim.",
+    "baseOrFeet": "Snug charcoal steel combat trousers (#252326), fitted charcoal iron shin greaves reaching the ankles, and sturdy low-soled dark brown-black vanguard boots.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Blaze Buckler & Ember Cleaver",
+      "heldHand": "two_handed",
+      "poseStyle": "Dual-wielded cleanly in neutral A-pose without blocking the torso: character's right hand (viewer's left in Front) grips the Ember Cleaver angled ~30 degrees downward-outward clear of the right leg, while character's left forearm (viewer's right in Front) carries the hexagonal Blaze Buckler strapped flush to the outer forearm angled cleanly outward clear of the chestplate and waist rope.",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Side-by-side matched-scale elevation on white background: left shows the symmetrical thick hexagonal charcoal-iron Blaze Buckler (#252326) with central embossed bronze flame emblem (#4F3D36), 6 bright-iron corner rivets (#B8B5B2), and 6 short heated forge-orange serrated rim clusters (#FF841A); right shows the broad-bladed Ember Cleaver upright with dark steel flat, glowing heated orange-to-yellow cutting edge (#FF841A -> #FFF2A6), compact dark bronze guard, and hemp-cream cloth-wrapped grip (#EDE5D5).",
+        "top": "Top-down orthographic plan showing the chamfered hexagonal buckler thickness with rear iron-and-leather forearm straps, alongside the thick tapering dark steel cleaver spine narrowing cleanly to its heated glowing cutting edge.",
+        "side": "Side profile of the Blaze Buckler revealing its subtle outward convexity, protruding heated serrated flame teeth, and rear grip bar plus forearm strap; beside it, the Ember Cleaver profile detailing spine thickness, bronze bolster guard, and cream-wrapped handle."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": true,
+      "name": "Ember Cleave Wave (prop_ember_cleave_wave)",
+      "views": {
+        "front": "Thin horizontal blazing flame-blade arc slightly upturned at the leading lip, glowing spark yellow-white at the sharp leading edge fading into heated forge orange.",
+        "top": "Razor-sharp 140-degree horizontal crescent fire wave parallel to the ground: bright spark yellow-white leading rim (#FFF2A6), heated orange body (#FF841A), and serrated crimson-red trailing edge (#CF4627) shedding short ember sparks.",
+        "side": "Low, sleek horizontal flame-blade profile with subtly upturned cutting tip skimming close to the ground to read immediately as a melee cleave sweep."
+      }
+    },
+    "effect": {
+      "included": true,
+      "name": "Armor-Sunder Shock Ring (vfx_ember_sunder_ring)",
+      "views": {
+        "front": "Low ground-hugging fiery shockwave heat ring launching 3-4 glowing orange-yellow shattered hexagonal armor fragments upward to visually telegraph the Warden 25% armor-shred debuff.",
+        "top": "Ground-level red-orange concussion ring (splashRadius 52) with 8 bright yellow-orange V-shaped radial fissure streaks and a thin outer ring of dark brown dust smoke.",
+        "side": "Compact low ground heatwave burst with bouncing luminous hexagonal armor shards and thin dark dust rim, keeping battlefield visibility unobstructed."
+      }
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Charcoal Steel", "hex": "#252326", "surfaceType": "matte", "usage": "Combat trousers, kusazuri hip plates, shin greaves, buckler and cleaver core metal" },
+    { "role": "rest_mid", "name": "Dark Smoked Bronze", "hex": "#4F3D36", "surfaceType": "metal", "usage": "Frontline chestplate, shoulder trim, vambraces, embossed buckler emblem" },
+    { "role": "rest_highlight", "name": "Hemp Cream", "hex": "#EDE5D5", "surfaceType": "matte", "usage": "Forehead headband, braided waist rope, cleaver handle wrap" },
+    { "role": "primary", "name": "Ember Red-Orange", "hex": "#CF4627", "surfaceType": "matte", "usage": "Asymmetric short left-shoulder capelet, cheek war-paint, outer flame trails" },
+    { "role": "metal", "name": "Bright Iron", "hex": "#B8B5B2", "surfaceType": "metal", "usage": "Forehead flame crest, hexagonal buckler corner rivets" },
+    { "role": "skin", "name": "Warm Bronze", "hex": "#C28562", "surfaceType": "matte", "usage": "Face, neck, exposed upper arms" },
+    { "role": "emissive_accent", "name": "Heated Forge Orange", "hex": "#FF841A", "surfaceType": "emissive", "usage": "Serrated buckler edges, heated cleaver cutting edge, cleave wave and shock ring" },
+    { "role": "emissive_core", "name": "Spark Yellow-White", "hex": "#FFF2A6", "surfaceType": "emissive", "usage": "Razor leading edge of cleave wave, armor-sunder fissure tips" }
+  ],
+  "variants": [
+    {
+      "tierId": "1star",
+      "title": "Base Pyro Warden",
+      "visualEscalationSummary": "Clean 1g vanguard baseline with hemp-cream headband, single-layer red-orange left capelet, rounded right iron pauldron, 4-plate kusazuri, and dual 1-star weapons: Blaze Buckler & Ember Cleaver."
+    },
+    {
+      "tierId": "2star",
+      "title": "Pyro Vanguard Elite",
+      "visualEscalationSummary": "Upgrades to forged iron forehead armor guard with larger bronze-steel flame crest, 2-tier layered red-orange capelet with burnished bronze clasp (#B8783A), 2-tier angular horned iron right pauldron with forged steel trim (#CFCBC6), segmented bronze chestplate, heavier spiked vambraces, 3-tier riveted kusazuri, bronze-capped greaves, and upgraded 2-star weapons: Reinforced Blaze Buckler (wider beveled steel-trimmed hex rim, sharper heated serrations) & Tempered Ember Cleaver (thicker fuller-grooved blade with forged bronze handguard)."
+    },
+    {
+      "tierId": "3star",
+      "title": "Unyielding Crimson Flame Apex",
+      "visualEscalationSummary": "Crown-tier vanguard featuring a blazing white-gold forehead flame crown (#FFF9D6/#FFD84D), burning headband energy wisps, glowing amber-gold eyes (#FFC436), luminous molten rune seams (#FF7A14) carved across segmented chestplate, horned pauldron, spiked vambraces, kusazuri, and greaves, gilded gold-iron armor trim (#E6B85C), glowing fiery ember aura rimming the 2-tier capelet, and apex 3-star weapons: Apex Sun-Blaze Buckler (gilded hex frame, molten rune face, solid white-gold flame teeth) & Solar Ember Cleaver (molten rune fuller, blazing white-gold edge, gilded flame guard)."
+    }
+  ],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, flat 2D cel-shading, zero perspective distortion, pure white #FFFFFF background, dashed technical alignment guides",
+    "sheetPlan": [
+      "weapon_3view.jpg (1-star 3-view Front/Top/Side standalone Blaze Buckler & Ember Cleaver — generate FIRST)",
+      "character_6view.jpg (1-star 6-view Front/Left/Back/Right/Top/Bottom armed Ember holding Blaze Buckler on left arm and Ember Cleaver in right hand)",
+      "weapon_2star_3view.jpg (2-star 3-view Front/Top/Side standalone Reinforced Blaze Buckler & Tempered Ember Cleaver — generate FIRST)",
+      "character_2star_6view.jpg (2-star 6-view Front/Left/Back/Right/Top/Bottom armed 2-star Ember holding 2-star buckler and cleaver)",
+      "weapon_3star_3view.jpg (3-star 3-view Front/Top/Side standalone Apex Sun-Blaze Buckler & Solar Ember Cleaver — generate FIRST)",
+      "character_3star_6view.jpg (3-star 6-view Front/Left/Back/Right/Top/Bottom armed 3-star Ember holding 3-star buckler and cleaver)",
+      "projectile_3view.jpg (existing 1-star 3-view Ember Cleave Wave)",
+      "effect_3view.jpg (existing 1-star 3-view Armor-Sunder Shock Ring)",
+      "projectile_2star_3view.jpg (existing 2-star 3-view Dual-Edged Cleave Wave)",
+      "effect_2star_3view.jpg (existing 2-star 3-view Double-Ring Armor-Sunder Burst)",
+      "projectile_3star_3view.jpg (existing 3-star 3-view Apex Blazing Sun-Crescent Twin Slash)",
+      "effect_3star_3view.jpg (existing 3-star 3-view Grand Molten Sunder Nova)"
+    ]
+  }
+}

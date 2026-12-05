@@ -38,12 +38,18 @@
 
 ## 3. Vũ khí
 
-- **Tên & Kiểu dáng:** **Đại Bác Dung Nham (Magma Siege Cannon)** — khẩu pháo cầm tay cỡ đại (dài bằng 2/3 chiều cao cơ thể, đường kính nòng lớn), vác ngang hông phải bằng cả hai tay.
+- **Tên & Kiểu dáng:** **Đại Bác Dung Nham (`Magma Siege Cannon`)** — khẩu pháo cầm tay cỡ đại (dài bằng 2/3 chiều cao cơ thể, đường kính nòng lớn), có cả tay cầm chính ở đuôi và tay nắm phụ trên thân để vác ngang hông phải khi giao chiến.
 - **Cấu trúc chi tiết:**
-  - *Thân nòng:* Khối **lăng trụ bát giác** dày bằng gang đen nứt rãnh phát sáng dung nham cam bên trong, bó chặt bằng 2 vòng đai đồng thau đinh tán lớn.
-  - *Miệng nòng:* Loe rộng tạo hình **hàm thú/đầu rồng sắt góc cạnh**, lòng nòng rực sáng cam vàng.
-  - *Báng & Chi tiết kỹ thuật:* Tay cầm chính ở đuôi pháo + tay nắm phụ trên thân, hai bên đuôi nòng có 2 van xả hơi ngắn hình ống.
-- **Gắn kết & Tư thế:** Gắn vào khớp `weapon` (hai tay giữ chắc ngang hông; pha `windup` lấy đà nghiêng thân về sau, pha `strike` giật lùi mạnh theo lực pháo).
+  - *Thân nòng:* Khối **lăng trụ bát giác** dày bằng gang đen (`#454246` / `#1F1D1E`) nứt rãnh phát sáng dung nham cam (`#FF6E14`) bên trong, bó chặt bằng 2 vòng đai đồng thau (`#B87A3D`) đinh tán lớn.
+  - *Miệng nòng:* Loe rộng tạo hình **hàm thú/đầu rồng sắt góc cạnh**, lòng nòng rực sáng cam vàng (`#FF6E14` → `#FFEE88`).
+  - *Báng & Chi tiết kỹ thuật:* Tay cầm chính chắc chắn ở đuôi pháo + tay nắm phụ trên thân nòng (cho tay trái đỡ lực khi bắn), hai bên đuôi nòng có 2 van xả hơi ngắn hình ống.
+- **Thiết kế 3 góc chiếu vũ khí 1★ (`weapon_3view.jpg` — `Front / Top / Side`, sinh TRƯỚC nhân vật):**
+  - **Front / Elevation:** Mặt nhìn thẳng vào miệng nòng đại bác: khối **bát giác dày** đối xứng với viền hàm thú/đầu rồng gang sắt góc cạnh ôm quanh lòng nòng tối sâu rực sáng lõi dung nham vàng cam (`#FFEE88` / `#FF6E14`), hai đai đồng đinh tán nhô nhẹ ở vòng ngoài và cặp van xả hơi ngắn lộ đối xứng hai bên hông đuôi pháo.
+  - **Top / Plan:** Góc chiếu từ đỉnh thân pháo nằm ngang (mũi hướng phải): thấy rõ bề mặt vát 8 cạnh của thân nòng gang đen có các rãnh nứt dung nham phát sáng, 2 vòng đai đồng thau đinh tán bọc ngang, tay nắm phụ gắn lệch trên sống nòng, hàm rồng loe rộng ở đầu nòng và 2 ống van xả đối xứng ở đuôi pháo.
+  - **Side / Profile:** Góc nghiêng toàn thân đại bác (mũi hướng phải): thể hiện trọn vẹn tỷ lệ dài-to uy lực của khối nòng bát giác, đầu hàm thú loe góc cạnh, 2 vòng đai đồng thau, các khe nứt dung nham dọc hông nòng, tay nắm phụ phía trên, van xả hơi phía sau và tay cầm chính kiểu báng súng hạng nặng phía dưới đuôi pháo.
+- **Tư thế cầm vũ khí trên Turnaround 6 góc (`heldHand: "right"`, `poseStyle`):**
+  - *Quy ước Trái/Phải & Chống che thân trong A-pose:* Trong sheet turnaround 6 góc, **tay phải nhân vật (bên TRÁI ảnh Front)** dùng găng tay sắt nắm chặt quai cầm chính của **Đại Bác Dung Nham**, giữ khẩu pháo chếch dọc xuống dưới–ra ngoài gọn gàng dọc bên ngoài hông & đùi phải (miệng nòng hướng chếch xuống ngoài, hoàn toàn tách khỏi giáp ngực lò rèn 3 khe, tạp dề da nâu đen và chân phải). **Tay trái nhân vật (bên PHẢI ảnh Front)** duỗi mở vạm vỡ ở tư thế A-pose để lộ trọn vẹn giáp ngực và bắp tay.
+  - *Tư thế chiến đấu:* Gắn vào khớp `weapon` bên hông phải; khi vào hoạt ảnh bắn (`windup` / `strike`), tay trái nắm tay nắm phụ phía trên để kìm lực giật pháo hai tay.
 
 ---
 
@@ -82,11 +88,14 @@
 
 ---
 
-## 7. Checklist Input Tạo hình (Turnaround Prompt Notes)
+## 7. Checklist Input Tạo hình (Turnaround Prompt Notes — Weapon-First)
 
-- **Sheet 1 — Character (`6-View Orthographic Turnaround`):** `FRONT (Z+)`, `LEFT (X-)`, `BACK (Z-)`, `RIGHT (X+)`, `TOP (Y+)`, `BOTTOM (Y-)`; dáng A-pose vạm vỡ rộng vai (tỉ lệ rộng hơn Ignis ~20%), bình dung nham sau lưng phải thể hiện rõ ở `LEFT`, `BACK`, `RIGHT`, `TOP`.
-- **Sheet 2 — Weapon & Projectile (`3-View Orthographic Sheet`):** Đại Bác Dung Nham (nòng bát giác) và Đạn Pháo Đá Dung Nham.
-- **Sheet 3 — Impact Effect (`3-View Orthographic Sheet`):** Hố Nổ Dung Nham kèm các khối đá núi lửa văng lên.
+- **Quy ước Bất đối xứng (Asymmetry Lock):**
+  - *Bên PHẢI nhân vật (bên TRÁI ảnh `FRONT`):* Khuyên đồng tròn đơn ở tai phải, ống dẫn dung nham bọc lưới kim loại nối từ bình lưng xuống hông phải (1★), và **tay phải cầm Đại Bác Dung Nham** hạ chếch dọc gọn bên ngoài hông phải trong dáng A-pose (hoàn toàn không vắt ngang che giáp ngực lò rèn hay tạp dề da).
+  - *Bên TRÁI nhân vật (bên PHẢI ảnh `FRONT`):* Cánh tay trái vạm vỡ đeo găng sắt chịu nhiệt duỗi mở tự nhiên trong A-pose.
+- **Sheet Vũ khí 3 góc (`3-View Orthographic`, sinh TRƯỚC từng bậc sao):** `weapon_3view.jpg` (1★), `weapon_2star_3view.jpg` (2★), `weapon_3star_3view.jpg` (3★) — đủ 3 góc `Front (Elevation)`, `Top (Plan)`, `Side (Profile)` cho Đại Bác Dung Nham từng bậc sao.
+- **Sheet Nhân vật 6 góc có vũ khí (`6-View Orthographic Turnaround`):** `character_6view.jpg` (1★), `character_2star_6view.jpg` (2★), `character_3star_6view.jpg` (3★) — đủ 6 góc `Front (Z+)`, `Left (X-)`, `Back (Z-)`, `Right (X+)`, `Top (Y+)`, `Bottom (Y-)`; dáng A-pose vạm vỡ rộng vai (tỉ lệ rộng hơn Ignis ~20%), tay phải cầm đúng khẩu Đại Bác tương ứng từng bậc sao tách khỏi thân, bình dung nham (1★) / cụm bình đôi (2★) / lò phản ứng 3 lõi (3★) sau lưng thể hiện rõ ở `Left`, `Back`, `Right`, `Top`.
+- **Sheet Projectile & Effect 3 góc (đã có):** `projectile_3view.jpg` / `projectile_2star_3view.jpg` / `projectile_3star_3view.jpg` (Đạn Pháo Đá Dung Nham / Lồng Sắt / Thiên Thạch) và `effect_3view.jpg` / `effect_2star_3view.jpg` / `effect_3star_3view.jpg` (Hố Nổ Dung Nham).
 
 ---
 
@@ -108,7 +117,12 @@
 - **Găng tay, Tạp dề & Chân:** Vẫn giữ bắp tay cơ bắp rám nắng nhưng nâng cấp đôi găng bảo hộ thành **găng tay chiến đấu bọc sắt dày có khớp gù gai sắt (heavier spiked knuckle gauntlets)** viền đồng ở cổ tay và mu bàn tay. Tạp dề da nâu than đậm được đóng thêm **viền khung đồng rèn** ở mép dưới và góc, kết hợp hai mảnh giáp hông dày hơn và **giáp bảo vệ đầu gối bằng gang viền đồng (forged knee plates)** trên nền quần đen than và bốt mũi thép gia cường.
 
 ### 8.3. Vũ khí
-- **Tên & Kiểu dáng:** **Đại Bác Công Thành Dung Nham 2★ (Heavy Siege Magma Cannon)** — nòng bát giác dày và dài hơn bản 1★, gia cố thêm 3 đai đồng thau đinh tán cỡ lớn, thêm lá chắn nhiệt nhỏ phía trên tay cầm và 2 cặp van xả áp kép dọc hai bên thân nòng phát ánh lửa cam đỏ. Miệng nòng chạm khắc hàm rồng gang-đồng rộng và sắc bén hơn.
+- **Tên & Kiểu dáng:** **Đại Bác Công Thành Dung Nham 2★ (`Heavy Siege Magma Cannon`)** — nòng bát giác dày và dài hơn bản 1★, gia cố thêm 3 đai đồng thau đinh tán cỡ lớn (`#C9893C`), thêm lá chắn nhiệt nhỏ bằng gang-đồng (`#35333A`) phía trên tay cầm và 2 cặp van xả áp kép dọc hai bên thân nòng phát ánh lửa cam đỏ (`#FF841F`). Miệng nòng chạm khắc hàm rồng gang-đồng rộng và sắc bén hơn.
+- **Thiết kế 3 góc chiếu vũ khí 2★ (`weapon_2star_3view.jpg` — `Front / Top / Side`, sinh TRƯỚC `character_2star_6view.jpg`):**
+  - **Front / Elevation:** Miệng nòng bát giác mở rộng với bộ hàm rồng điêu khắc bằng gang thép `#35333A` viền đồng rèn `#C9893C` sắc nhọn hơn bản 1★, lòng nòng rực sáng cam vàng (`#FFEE88` / `#FF841F`), lộ rõ lá chắn nhiệt phía trên và 2 cặp van xả áp kép hai bên hông nòng.
+  - **Top / Plan:** Thân nòng bát giác dài và dày hơn với 3 vòng đai đồng đinh tán đều nhau, khe nứt dung nham phát sáng dọc sống nòng, lá chắn nhiệt góc cạnh phía trên tay nắm phụ và 2 cặp ống xả áp xếp song song hai bên đuôi pháo.
+  - **Side / Profile:** Hiện rõ tỷ lệ công thành đồ sộ: miệng hàm rồng vươn rộng phía trước, 3 đai đồng thau đinh tán, 2 cặp van xả áp phụt ánh lửa cam đỏ, lá chắn nhiệt bọc trên tay nắm phụ và tay cầm báng đuôi bọc gang-đồng dày chắc.
+- **Tư thế cầm vũ khí 2★ (`heldHand: "right"`, `poseStyle`):** **Tay phải nhân vật (bên TRÁI ảnh Front)** mang găng gai sắt nắm chặt tay cầm chính của **Đại Bác Công Thành Dung Nham 2★**, giữ thân pháo chếch dọc gọn bên ngoài hông & chân phải trong dáng A-pose (để lộ hoàn toàn giáp ngực lò rèn, áo khoác viền đồng và tạp dề khung đồng); tay trái duỗi mở tự nhiên bên hông trái.
 
 ### 8.4. Projectile 2★ (`prop_vulcan_magma_shell_2star`)
 - **Tên:** **Đạn Pháo Lồng Sắt Dung Nham (Iron-Caged Molten Mortar Shell)**
@@ -150,7 +164,12 @@
 - **Găng tay, Tạp dề & Chân:** Đôi găng sắt gai khớp nâng cấp thành găng chiến tôn đen-vàng rèn với **các mạch dung nham phát sáng chạy dọc mu bàn tay và cổ tay**; tạp dề da cháy nạm viền vàng rèn có **đường chỉ khe sáng dung nham chạy dọc mép ngoài**; giáp gối gang-vàng rèn có lõi khe sáng nhỏ trên nền quần và bốt bọc thép đen obsidian vững chắc.
 
 ### 9.3. Vũ khí
-- **Tên & Kiểu dáng:** **Thiên Thạch Hỏa Sơn Pháo 3★ (Cataclysmic Magma Core Siege Cannon)** — phiên bản tối thượng với thân nòng bát giác bằng obsidian-gang đen nứt mạch dung nham toàn thân, bó bằng 3 đai vàng rèn phát sáng trắng nóng ở mép. Lòng nòng và hàm rồng vàng-đen ở miệng pháo chứa buồng phản ứng lõi mặt trời thu nhỏ bùng vầng quang nhiệt vàng trắng rực rỡ.
+- **Tên & Kiểu dáng:** **Thiên Thạch Hỏa Sơn Pháo 3★ (`Cataclysmic Magma Core Siege Cannon`)** — phiên bản tối thượng với thân nòng bát giác bằng obsidian-gang đen (`#161417`) nứt mạch dung nham toàn thân (`#FF7A1A`), bó bằng 3 đai vàng rèn (`#E5AE3C`) phát sáng trắng nóng ở mép (`#FFF6B8`). Lòng nòng và hàm rồng vàng-đen ở miệng pháo chứa buồng phản ứng lõi mặt trời thu nhỏ bùng vầng quang nhiệt vàng trắng rực rỡ.
+- **Thiết kế 3 góc chiếu vũ khí 3★ (`weapon_3star_3view.jpg` — `Front / Top / Side`, sinh TRƯỚC `character_3star_6view.jpg`):**
+  - **Front / Elevation:** Miệng đại bác bát giác khổng lồ với bộ hàm rồng obsidian nạm vàng rèn sắc lẹm, chính giữa lòng nòng là buồng lõi mặt trời thu nhỏ chói lòa trắng vàng (`#FFF6B8`), bao ngoài là 3 tầng đai vàng rèn tỏa ánh sáng nóng và 2 cặp ống xả nhiệt bùng vầng quang cam vàng hai bên.
+  - **Top / Plan:** Nòng bát giác đen obsidian dày nặng chằng chịt mạch nứt dung nham phát sáng, 3 vòng đai vàng rèn nung trắng nóng ở gờ cạnh, buồng phản ứng lõi sáng lộ khe trên sống nòng, lá chắn nhiệt mạ vàng và cụm ống xả nhiệt đôi rực cháy hai bên đuôi.
+  - **Side / Profile:** Thể hiện trọn vẹn khối đại bác tối thượng: đầu hàm rồng obsidian-vàng rèn mở rộng, thân nòng khắc mạch dung nham sáng rực, 3 đai vàng rèn đinh tán, lá chắn nhiệt mạ vàng phía trên tay nắm phụ, ống xả nhiệt rực sáng và tay cầm báng đuôi bọc giáp vàng-đen vững chắc.
+- **Tư thế cầm vũ khí 3★ (`heldHand: "right"`, `poseStyle`):** **Tay phải nhân vật (bên TRÁI ảnh Front)** mang găng chiến tôn đen-vàng nắm chặt **Thiên Thạch Hỏa Sơn Pháo 3★**, giữ thân pháo hạ chếch dọc gọn bên ngoài hông & đùi phải trong dáng A-pose (hoàn toàn không che chắn mạch dung nham phát sáng trên giáp ngực, tạp dề viền vàng hay cầu vai mạ vàng); tay trái duỗi mở tự nhiên bên hông trái.
 
 ### 9.4. Projectile 3★ (`prop_vulcan_magma_shell_3star`)
 - **Tên:** **Thiên Thạch Lõi Dung Nham Đại Hồng Thủy (Apex Cataclysmic Magma Core Meteor)**

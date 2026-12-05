@@ -1,0 +1,213 @@
+Source-URL: https://web.dev/articles/accessible-tap-targets
+Fetched: 2026-12-05T07:00:06+00:00
+
+Skip to main content
+Resources
+Web Platform
+Dive into the web platform, at your pace.
+HTML
+CSS
+JavaScript
+User experience
+Learn how to build better user experiences.
+Performance
+Accessibility
+Identity
+Learn
+Get up to speed on web development.
+Learn HTML
+Learn CSS
+Learn JavaScript
+Learn AI
+Learn Performance
+Learn Accessibility
+More courses
+Additional resources
+Explore content collections, patterns, and more.
+AI and the web
+Explore
+PageSpeed Insights
+Podcasts & shows
+Developer Newsletter
+About web.dev
+Discover
+Baseline
+How to use Baseline
+Blog
+Case Studies
+/
+English
+Deutsch
+Español
+Español – América Latina
+Français
+Indonesia
+Italiano
+Polski
+Português – Brasil
+Tiếng Việt
+Türkçe
+Русский
+עברית
+العربيّة
+فارسی
+हिंदी
+বাংলা
+ภาษาไทย
+中文 – 简体
+中文 – 繁體
+日本語
+한국어
+Sign in
+Resources
+Resources
+More
+Discover
+Baseline
+How to use Baseline
+Blog
+Case Studies
+What is accessibility?
+Suppport keyboard usability
+Keyboard access fundamentals
+Control focus with tabindex
+Style focus
+Understand semantics and screen reader support
+Semantics and screen readers
+Headings and landmarks
+Labels and text alternatives
+Design accessible sites
+Accessible tap targets
+Color and contrast accessibility
+Accessible responsive design
+Content reordering
+Hear from community experts
+Meet Melanie Sumner
+Meet Olutimilehin Olushuyi
+Meet Elisa Bandy
+Meet Albert Kim
+Web Platform
+HTML
+CSS
+JavaScript
+User experience
+Performance
+Accessibility
+Identity
+Learn
+Learn HTML
+Learn CSS
+Learn JavaScript
+Learn AI
+Learn Performance
+Learn Accessibility
+More courses
+Additional resources
+AI and the web
+Explore
+PageSpeed Insights
+Podcasts & shows
+Developer Newsletter
+About web.dev
+Modern Web Guidance is now stable! Upgrade your coding agents with expert-vetted web development best practices. Read the announcement.
+web.dev
+Resources
+Accessible tap targets
+Stay organized with collections
+Save and categorize content based on your preferences.
+Dave Gash
+Meggin Kearney
+Patrick H. Lauke
+Rachel Andrew
+Technical Writer
+Rob Dodson
+When your design is displayed on a mobile device, make sure that interactive
+elements, such as buttons or links, are large enough and have enough
+space around them. This makes it easier for users to press without
+accidentally overlapping onto other elements. This benefits all users,
+but is especially helpful for anyone with a motor impairment.
+A minimum recommended touch target size is around 48 device independent pixels
+on a site with a properly set mobile viewport.
+For example, while an icon may only have a width and height of 24px,
+you can use additional padding to bring the tap target size up to 48px.
+The 48x48 pixel area corresponds to around 9mm,
+which is about the size of a person's finger pad area.
+Touch targets should also be spaced about 8 pixels apart, horizontally and
+vertically, so that a user's finger pressing on one tap target does not
+inadvertently touch another tap target.
+Test your touch targets
+If your target is text and you have used relative values such as em or rem
+to size the text and any padding, you can use developer tools
+to check that the computed value of that area is large enough.
+Inspect the link. In Chrome DevTools switch to the
+Computed pane
+where you can inspect the various parts of the box and see what pixel size
+they resolve to. In Firefox DevTools there is a Layout Panel.
+In that Panel you get the actual size of the inspected element.
+Detect touchscreen with media queries
+Instead of testing for viewport dimensions and guessing small dimensions that
+are likely to be phones or tablets, there are more robust ways to adapt
+your design based on actual device capabilities.
+With media queries, we can detect whether a user's primary input is touchscreen
+(pointer) and if any of the detected inputs is a touchscreen (any-pointer).
+The pointer and any-pointer features return fine or coarse.
+A fine pointer indicates the user has a mouse or trackpad. This is still true if
+the mouse is connected by Bluetooth to a phone or tablet. A coarse pointer
+indicates a touchscreen, which can be any size or type of device.
+If you add a media query to increase the touch target, test for a coarse pointer
+so you can increase the tap targets for all touchscreen users, no matter
+what device they're using.
+.container a {
+padding: .2em;
+}
+@media (any-pointer: coarse) {
+.container a {
+padding: .8em;
+}
+}
+Find out more about interaction media features, such as pointer, in
+Responsive web design basics.
+Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License, and code samples are licensed under the Apache 2.0 License. For details, see the Google Developers Site Policies. Java is a registered trademark of Oracle and/or its affiliates.
+Last updated 2020-03-31 UTC.
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2020-03-31 UTC."],[],[]]
+web.dev
+web.dev
+We want to help you build beautiful, accessible, fast, and secure websites that work cross-browser, and for all of your users. This site is our home for content to help you on that journey, written by members of the Chrome team, and external experts.
+Contribute
+File a bug
+See open issues
+Related Content
+Chrome for Developers
+Chromium updates
+Case studies
+Podcasts & shows
+Follow
+@ChromiumDev on X
+YouTube
+Chrome for Developers on LinkedIn
+RSS
+Terms
+Privacy
+Manage cookies
+English
+Deutsch
+Español
+Español – América Latina
+Français
+Indonesia
+Italiano
+Polski
+Português – Brasil
+Tiếng Việt
+Türkçe
+Русский
+עברית
+العربيّة
+فارسی
+हिंदी
+বাংলা
+ภาษาไทย
+中文 – 简体
+中文 – 繁體
+日本語
+한국어

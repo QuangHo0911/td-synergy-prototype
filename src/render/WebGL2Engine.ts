@@ -35,7 +35,7 @@ export class WebGL2Engine {
 
   constructor(options: WebGL2EngineOptions) {
     this.container = options.container;
-    this.maxPixelRatio = options.maxPixelRatio ?? 2;
+    this.maxPixelRatio = Math.min(options.maxPixelRatio ?? 1.5, 1.5);
 
     this.canvas = document.createElement('canvas');
     this.canvas.style.position = 'absolute';

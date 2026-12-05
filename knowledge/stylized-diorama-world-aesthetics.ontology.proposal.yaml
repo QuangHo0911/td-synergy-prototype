@@ -1,0 +1,50 @@
+# ontology.proposal.yaml: copy approved additions into knowledge/stylized-diorama-world-aesthetics/ontology.yaml only after owner approval
+pack:
+  root: knowledge/stylized-diorama-world-aesthetics
+  topic: "Stylized 3D Isometric Diorama Lighting, Water, Multi-Biome Terrain & Miniature Aesthetics (Three.js WebGL2)"
+  question: "Which Three.js WebGL2 lighting/AO rigs, stylized clay/matte PBR materials, depth-faded shoreline ocean & waterfall shaders, multi-biome diorama composition rules, and camera/post-processing pipelines recreate a Clash-style miniature 3D island diorama at 60 FPS in Synergy TD?"
+  target_library: "Three.js ^0.187.0 (WebGL2, PMREMGenerator, EffectComposer, UnrealBloomPass, GTAOPass/SSAOPass, BokehPass, InstancedMesh, ShaderMaterial)"
+  documents:
+    - id: diorama-lighting-ao-and-color-grading
+      object_type: guide
+      focus: "Warm directional sun + cool-sky hemisphere/IBL bounce (tinted shadows, never muddy black), soft shadow filtering (PCFSoft/VSM), contact & screen-space ambient occlusion (GTAO/SSAO/vertex AO) for miniature depth, AgX vs ACESFilmic tone mapping, and selective emissive bloom for lava/crystals/magic accents"
+    - id: stylized-water-shoreline-and-waterfall-shaders
+      object_type: guide
+      focus: "Stylized coastal ocean and river shaders in WebGL2: depth-buffer shallow-water sand transmission to deep teal absorption, animated shoreline foam rings, specular ripple highlights, and scrolling UV waterfall/lava cascades with stylized mist/steam particles"
+    - id: chunky-silhouette-biomes-and-landmark-composition
+      object_type: guide
+      focus: "Stylized miniature diorama art direction: chunky beveled silhouettes, 60-30-10 color/value hierarchy (hero landmarks vs terrain vs teal ocean framing), multi-biome island terracing (Meadow, Frozen Peak, Lava Volcano, Electro Citadel) connected by bridges/paths/waterways, and puff-cluster instanced foliage"
+    - id: isometric-camera-tilt-shift-and-mobile-60fps-budget
+      object_type: guide
+      focus: "Miniature toy-scale camera framing (low-FOV telephoto 25-35 deg or orthographic high-angle 45-55 deg), subtle tilt-shift Depth of Field cost/benefit, draw-call batching (InstancedMesh & merged static island chunks), and 60 FPS desktop/mobile WebGL2 budgets"
+    - id: synergy-td-diorama-lookdev-architecture
+      object_type: decision-record
+      focus: "Concrete look-dev and rendering pipeline decisions applying verified diorama techniques to Synergy TD (src/render/WebGL2Engine.ts, src/render/VoxelStage.ts, src/render/VoxelAssetLibrary.ts, and the 4 Biomes / 10 Maps in docs/level-design-10-maps.md)"
+
+object_types:
+  visual-pillar:
+    folder: entities
+    properties:
+      - { name: layer, type: enum, values: [lighting-ao, water-fx, material-biome, camera-post] }
+
+link_types:
+  - { link_type: about, from: [sourced-document, claim], to: [entity, visual-pillar], cardinality: many-to-many }
+
+entities:
+  - { id: stylized-diorama-lighting-ao, object_type: visual-pillar, layer: lighting-ao }
+  - { id: selective-emissive-bloom, object_type: visual-pillar, layer: lighting-ao }
+  - { id: depth-faded-stylized-water, object_type: visual-pillar, layer: water-fx }
+  - { id: chunky-multi-biome-composition, object_type: visual-pillar, layer: material-biome }
+  - { id: telephoto-tilt-shift-framing, object_type: visual-pillar, layer: camera-post }
+
+applicability:
+  version_applicability: applicable
+  version_reason: "Directly targets Three.js ^0.187.0 (installed in package.json) WebGL2 rendering, shadow maps, PMREM IBL, post-processing passes (EffectComposer, UnrealBloomPass, GTAOPass/SSAOPass, BokehPass), and ShaderMaterial/InstancedMesh APIs."
+  execution_applicability: applicable
+  execution_reason: "Includes first-party local verification runs (K run exec) inspecting installed Three.js ^0.187.0 exports/addons and Synergy TD's current src/render/WebGL2Engine.ts & VoxelStage.ts setup alongside independent published graphics sources."
+
+rationale:
+  - visual-pillar entity type: The 5 visual pillars that produce the reference Clash-style miniature island aesthetic (sun+cool-bounce lighting with contact AO, selective emissive bloom, depth-faded shoreline water & cascades, chunky multi-biome silhouette composition, and telephoto tilt-shift framing) are shared across 2+ documents; canonical entity ids let agents query claims across guides and the Synergy TD decision-record via `about`.
+  - layer enum (lighting-ao | water-fx | material-biome | camera-post): lets agents filter diorama techniques by graphics/art pipeline layer without free-text drift.
+  - 5 focused documents: decomposes the uploaded reference's visual polish into 4 orthogonal engineering/art guides plus 1 Synergy TD decision-record so every module answers one clear question and stays independently reviewable.
+  - costs: adds 1 entity folder rule (`entities/`), 1 enum property (`layer`) required on every `visual-pillar` object, and `about` links from documents/claims.

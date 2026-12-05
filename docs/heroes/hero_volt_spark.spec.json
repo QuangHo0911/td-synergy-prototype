@@ -1,0 +1,131 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "hero_volt_spark",
+    "displayName": "Spark — Little Volt Apprentice Mage (Tiểu Pháp Sư Lôi)",
+    "category": "character",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "hero_volt_spark.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Neo-Eastern fantasy cel-shaded 2D orthographic sheet, voxel-ready",
+    "silhouetteSummary": "Compact, energetic young volt mage (~88% standard hero height) instantly readable from top-down by a wide-brimmed arcane-indigo wizard hat whose tip bends twice into a crisp zigzag lightning bolt, a jagged lightning-hemmed amber-yellow & cream short poncho, an oversized ivory neck bow, and a brass Y-forked Spark Wand crackling with electric arcs.",
+    "valueGradient": {
+      "lowerBase": "Dark brown-violet short ankle boots, dark knee socks with subtle asymmetric gold stripes, and deep storm-violet puffy shorts grounded at the base (Value 16-28%).",
+      "midBody": "Arcane-indigo puffed-sleeve mage shirt and warm amber-volt yellow jagged poncho (Value 45-65%).",
+      "upperFocal": "Bright parchment-ivory talisman neck bow, spiky static-charged straw-blonde hair tufts, gold hat band with paper talisman on the zigzag wizard hat, and white-gold arc crackling between the brass wand forks (Value 80-98%)."
+    },
+    "areasOfRest": [
+      "Smooth parchment-cream upper shoulder yoke and clean amber-yellow poncho surfaces",
+      "Clean matte arcane-indigo main cone planes of the zigzag wizard hat",
+      "Simple dark storm-violet puffy academy shorts"
+    ],
+    "detailDensityZones": [
+      "2-segment zigzag lightning wizard hat tip, brass-gold band, and white paper talisman",
+      "Static-spiked straw-blonde side hair tufts and large bright yellow eyes",
+      "Oversized parchment-ivory gold-trimmed neck bow under the chin",
+      "Brass wrist charging rings on fingerless dark gloves",
+      "Brass Y-forked Spark Wand crackling with white-gold lightning in the right hand"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Full A-pose front elevation: petite lively proportions, arcane-indigo wizard hat with 2-segment zigzag lightning crown bending asymmetrically and gold band with single white paper talisman, static-spiked blonde hair tufts at temples, joyful bright yellow eyes, large parchment-ivory gold-trimmed neck bow, cream-yoked amber-yellow short poncho with bold lightning-jagged hem, arcane-indigo puffed sleeves, fingerless dark gloves with twin brass charging rings, dark puffy shorts, knee socks with slightly higher gold stripes on character's left leg (viewer's right), short buckled dark boots; Forked Spark Wand held cleanly in character's right hand (viewer's left) angled slightly outward clear of poncho and leg.",
+      "back": "Full A-pose back elevation: full back view of the zigzag lightning wizard hat crown and brim, smooth amber-yellow & cream jagged poncho back, dark puffy shorts, asymmetric knee-sock stripes, short boots, open left hand on viewer's left, and Forked Spark Wand gripped cleanly in character's right hand on viewer's right.",
+      "left": "Character's left profile: side angle of the bent zigzag wizard hat tip and wide brim, side hair tuft, jagged poncho silhouette, puffed sleeve and open fingerless gloved left hand, higher twin gold stripes on left knee sock, and far-side wand tip clear of the body.",
+      "right": "Character's right profile: side angle of the zigzag hat crown with gold band & paper talisman, jagged poncho profile, Forked Spark Wand held cleanly in profile in character's right hand showing its spiraled brass-wire shaft and glowing Y-fork head, slightly lower gold stripes on right knee sock, and short boot.",
+      "top": "Top-down plan view (Y+): unmistakable wide arcane-indigo hat brim topped by the 2-segment zigzag lightning hat spire and gold band, bright cream-and-amber jagged poncho ring beneath, and brass Y-forked Spark Wand extending cleanly outward on character's right side.",
+      "bottom": "Bottom-up plan view (Y-): small flat dark boot soles, underside of dark puffy shorts and jagged amber poncho teeth, underside of wide arcane-indigo hat brim, and bottom profile of wand gripped in character's right hand."
+    },
+    "asymmetryNotes": "Character's RIGHT side (viewer's LEFT in Front view): grips the Forked Spark Wand cleanly outward-clear of torso and poncho; right knee sock has slightly lower twin dark-gold stripes. Character's LEFT side (viewer's RIGHT in Front view): open fingerless gloved left hand; left knee sock has slightly higher twin dark-gold stripes; the 2-segment zigzag wizard hat tip kinks asymmetrically for dynamic silhouette readability (in 2★/3★ the brass lightning-wing clasp sits offset on front-right of hat brim)."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Short bright straw-blonde hair (#E8B224) with faint violet roots, bursting out into playful static-spiked side tufts under the brim; wide-brimmed arcane-indigo (#3E315C) wizard hat whose tall spire folds sharply twice into a 2-segment zigzag lightning bolt, belted with a gold-brass band (#C79A3B) holding a single parchment-ivory (#F5EFE0) paper talisman; warm fair skin (#F0CEB8), mischievous grin, and big sparkling electric-lemon (#FFE838) eyes.",
+    "bodyOrOutfit": "Short waist-length zigzag-hemmed amber-volt yellow (#E8B224) poncho with a clean parchment-ivory (#F5EFE0) upper shoulder yoke; arcane-indigo (#3E315C) puffed-sleeve mage shirt underneath; oversized parchment-ivory talisman neck bow with gold trim under the chin; deep storm-violet (#221B33) fingerless gloves paired with twin thin brass (#C79A3B) static-charging wrist rings.",
+    "baseOrFeet": "Deep storm-violet (#221B33) academy puffy shorts, dark knee-high socks with 2 subtle dark-gold asymmetric stripes (slightly higher on character's left leg), and dark charcoal-brown short ankle boots with brass buckles.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Forked Spark Wand (Đũa Phép Chạc Sét)",
+      "heldHand": "right",
+      "poseStyle": "A-pose armed stance without torso occlusion: Forked Spark Wand gripped cleanly in character's right hand (viewer's left in Front view), held angled slightly outward beside the right hip/shoulder clear of the zigzag poncho, ivory neck bow, and legs; character's left hand remains open and relaxed.",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Upright wand facing straight forward showing the symmetrical angular Y-shaped Polished Brass (#C79A3B) forked head bridged by a bright crackling white-gold & electric-lemon (#FFFEE0/#FFE838) lightning arc between the two prong tips, dark storm-violet (#221B33) wood shaft wrapped in a thin spiral brass conductive wire, and a round brass pommel bead at the bottom.",
+        "top": "Top-down crown view showing the wide Y-forked brass prongs opening cleanly left-to-right, the blazing white-yellow lightning arc spanning the center gap, and the circular dark wood shaft & brass collar directly beneath.",
+        "side": "Edge-on profile showing the slender tapered dark shaft wrapped with spiral brass wire, round brass pommel bead, and the crisp angular profile of the front brass prong overlapping the rear prong with the glowing spark arc at the tip."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": true,
+      "name": "Tia Chớp Gãy Khúc (prop_spark_zip_bolt)",
+      "views": {
+        "front": "Compact razor-sharp 4-point diamond light tip with blinding white-gold core (#FFFEE0) and tidy electric-lemon (#FFE838) halo.",
+        "top": "Crisp 3-segment angular zigzag lightning bolt pointing right, accompanied by 2 tiny floating diamond electric sparks flanking its mid-section.",
+        "side": "Sleek compact 3-segment zigzag energy bolt profile aligned with top view, flanked by crisp floating diamond sparks."
+      }
+    },
+    "effect": {
+      "included": true,
+      "name": "Té Sét Tĩnh Điện (vfx_spark_static_pop)",
+      "views": {
+        "front": "Crisp smoke-free spherical star pop with white-gold flash core (#FFFEE0), 5-6 short jagged electric-lemon lightning branches with subtle violet tips, and 3-4 tiny square spark cubes popping outward.",
+        "top": "Compact radial burst of 5-6 short sharp zigzag lightning forks radiating evenly from a bright white-gold flash center.",
+        "side": "Clean geometric static starburst matching front elevation with crisp angular sparks and zero heavy smoke."
+      }
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Deep Storm Violet", "hex": "#221B33", "surfaceType": "matte", "usage": "Puffy shorts, fingerless gloves, knee socks, short boots, wand wood shaft" },
+    { "role": "rest_mid", "name": "Arcane Indigo", "hex": "#3E315C", "surfaceType": "matte", "usage": "Zigzag lightning wizard hat and puffed-sleeve inner mage shirt" },
+    { "role": "rest_highlight", "name": "Parchment Ivory", "hex": "#F5EFE0", "surfaceType": "matte", "usage": "Oversized neck bow, hat talisman paper, upper poncho shoulder yoke" },
+    { "role": "primary", "name": "Amber Volt Yellow", "hex": "#E8B224", "surfaceType": "matte", "usage": "Jagged short poncho body and static-spiked straw-blonde hair" },
+    { "role": "metal", "name": "Polished Brass", "hex": "#C79A3B", "surfaceType": "metal", "usage": "Wand Y-fork crown, spiral wand wire, wrist charging rings, hat band, boot buckles" },
+    { "role": "skin", "name": "Bright Warm Fair", "hex": "#F0CEB8", "surfaceType": "matte", "usage": "Face, neck, exposed fingers" },
+    { "role": "emissive_accent", "name": "Electric Lemon", "hex": "#FFE838", "surfaceType": "emissive", "usage": "Wand fork lightning arc, zip bolt projectile, static pop branches, eyes" },
+    { "role": "emissive_core", "name": "White-Gold Spark", "hex": "#FFFEE0", "surfaceType": "emissive", "usage": "Wand arc center, bolt core, static pop impact flash" }
+  ],
+  "variants": [
+    {
+      "tierId": "1star",
+      "title": "Tiểu Pháp Sư Lôi (Base Volt Apprentice)",
+      "visualEscalationSummary": "Baseline 2-segment zigzag wizard hat with single talisman, single-tier jagged amber poncho, knee socks & short boots, armed with 1★ Forked Spark Wand (single brass Y-fork & spiral wire)."
+    },
+    {
+      "tierId": "2star",
+      "title": "Lôi Thuật Học Sĩ (Arc Scholar)",
+      "visualEscalationSummary": "Upgrades to 15%-wider gold-trimmed zigzag hat with forge-brass (#D4A43C) lightning-wing clasp and twin flowing ivory talisman ribbons, double-tier jagged mage mantle (amber outer + indigo under-layer) with brass shoulder clasps, richer twin-tail talisman neck sash, brass-armored fingerless gauntlets with glowing wrist rings, pleated shorts with split mage coattails, knee-high brass-plated boots, armed with 2★ Twin-Forked Arc Wand (15% longer double-helix brass shaft, lightning pommel, double-Y winged fork cradling a brass focus ring with yellow-violet #8B5CF6 arcs)."
+    },
+    {
+      "tierId": "3star",
+      "title": "Tiểu Lôi Thánh (Apex Little Volt Saint)",
+      "visualEscalationSummary": "Ascends with luminous white-gold lightning runes (#FFF36B/#FFFFFF) glowing directly along the hat spire, brim, talisman ribbons, double-tier mantle zigzag edges, and neck sash crystal; floating tri-spark electric star halo orbiting the hat tip; celestial gilded gold (#FFD54F) shoulder wings, gauntlets, and boot knee armor; live crackling lemon & arcane-violet (#A855F7) arcs dancing around wrists and mantle hem; armed with 3★ Apex Tri-Spark Scepter (gilded ribbed shaft with gold-violet energy helices, 3-prong 120-degree gilded crown cradling a floating luminous rune ring and blazing white-gold star orb)."
+    }
+  ],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, flat 2D cel-shading, zero perspective distortion, dashed technical alignment guides on pure white #FFFFFF background",
+    "sheetPlan": [
+      "weapon_3view.jpg (1★ 3-view Front/Top/Side standalone Forked Spark Wand — generate FIRST)",
+      "character_6view.jpg (1★ 6-view Front/Left/Back/Right/Top/Bottom armed Spark holding weapon_3view in right hand)",
+      "weapon_2star_3view.jpg (2★ 3-view Front/Top/Side standalone Twin-Forked Arc Wand — generate FIRST)",
+      "character_2star_6view.jpg (2★ 6-view Front/Left/Back/Right/Top/Bottom armed Spark 2★ holding weapon_2star_3view in right hand)",
+      "weapon_3star_3view.jpg (3★ 3-view Front/Top/Side standalone Apex Tri-Spark Scepter — generate FIRST)",
+      "character_3star_6view.jpg (3★ 6-view Front/Left/Back/Right/Top/Bottom armed Spark 3★ holding weapon_3star_3view in right hand)",
+      "projectile_3view.jpg (existing 1★ 3-view Tia Chớp Gãy Khúc)",
+      "projectile_2star_3view.jpg (existing 2★ 3-view Phi Tiêu Sét Song Ngạnh)",
+      "projectile_3star_3view.jpg (existing 3★ 3-view Sao Chổi Tam Lôi Cực Hạn)",
+      "effect_3view.jpg (existing 1★ 3-view Té Sét Tĩnh Điện)",
+      "effect_2star_3view.jpg (existing 2★ 3-view Bùng Nổ Sao Tĩnh Điện)",
+      "effect_3star_3view.jpg (existing 3★ 3-view Siêu Tân Tinh Bão Tĩnh Điện)"
+    ]
+  }
+}

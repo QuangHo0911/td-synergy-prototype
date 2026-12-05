@@ -1,0 +1,47 @@
+{
+  "$contract": "orthographic-sheet-bundle-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "enemy_swarm",
+    "displayName": "Bầy Đàn — Voxel Thorn Crawler",
+    "category": "creature",
+    "outputDir": "/Users/apple/game-builder/assets/references/enemy_swarm",
+    "lastUpdated": "2026-12-05"
+  },
+  "sourceSpec": {
+    "markdownPath": "/Users/apple/game-builder/docs/specs/enemy_swarm.md",
+    "specManifestPath": "/Users/apple/game-builder/docs/specs/enemy_swarm.spec.json"
+  },
+  "weaponCoupling": {
+    "hasHandheldWeapon": false,
+    "heldHand": null,
+    "weaponFirstOrderFollowed": false
+  },
+  "sheets": [
+    {
+      "sheetId": "enemy_swarm_creature",
+      "kind": "creature",
+      "tierId": "base",
+      "viewTier": "6_view_orthographic",
+      "viewsVerified": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "imagePath": "/Users/apple/game-builder/assets/references/enemy_swarm/character_6view.jpg",
+      "weaponEmbedded": false,
+      "referencedWeaponSheetId": null,
+      "inspectedViaReadFile": true,
+      "auditStatus": "PASS_WITH_CAVEATS",
+      "auditNotes": "Clean pure #FFFFFF 6-view orthographic turnaround with all 6 views (FRONT, LEFT, RIGHT, BACK, TOP, BOTTOM) accurately labeled directly underneath each view, crisp acid-emerald hide and 5 pale mint dorsal spines. Minor caveats: top-left title ends with ] instead of ), and BOTTOM paws show 4 claws vs 3 in spec."
+    }
+  ],
+  "visualAudit": {
+    "allSheetsInspected": true,
+    "pureWhiteBackgroundVerified": true,
+    "summary": "6-view orthographic creature sheet verified via read_file on pure white background; minor title bracket punctuation and bottom-view claw count caveat documented."
+  }
+}

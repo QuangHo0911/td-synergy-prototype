@@ -1,0 +1,129 @@
+{
+  "$contract": "object-visual-spec-output-contract",
+  "$version": "1.0.0",
+  "meta": {
+    "objectId": "hero_frost_kael",
+    "displayName": "Kael — Frost Sapper Artillery Engineer",
+    "category": "character",
+    "symmetryMode": "asymmetric",
+    "rotationVisibility": "full_360",
+    "markdownPath": "hero_frost_kael.md",
+    "lastUpdated": "2026-12-05"
+  },
+  "artDirection": {
+    "artStyle": "Stylized Neo-Eastern fantasy cel-shaded 2D orthographic sheet, voxel-ready",
+    "silhouetteSummary": "Compact, sturdy young winter sapper (1g) instantly readable from top-down via a round aviator-engineer winter cap with glowing hexagonal cyan goggles pushed onto his brow, a boxy glacier-snow white shoulder yoke parka, a rectangular back-mounted cryo-tank backpack, and a chunky hexagonal Frost-Shard Mortar held cleanly at his right side.",
+    "valueGradient": {
+      "lowerBase": "Deep arctic-slate insulated snow trousers and thick lug-soled dark snow boots grounded firmly at the base (Value 16-28%).",
+      "midBody": "Winter teal-blue boxy puffer parka crossed by a frostbitten-leather chest bandolier carrying 2 mini ice bombs, paired with a cold steel-grey cryo-tank pack (Value 42-60%).",
+      "upperFocal": "Glacier-snow white shoulder yoke and neck gaiter, bright fur-trimmed earflaps, glowing cryo-cyan hexagonal goggles, and frosted 6-spike mortar muzzle (Value 78-96%)."
+    },
+    "areasOfRest": [
+      "Clean deep arctic-slate insulated snow pants and dark boot uppers",
+      "Broad glacier-snow white shoulder yoke panels and matte cold steel-grey hexagonal mortar barrel flats"
+    ],
+    "detailDensityZones": [
+      "Winter engineer cap with fur earflaps and glowing hexagonal cyan goggles on forehead",
+      "Diagonal chest bandolier with 2 clamped mini ice bombs and back-mounted cylindrical cryo-tank pack",
+      "Hexagonal Frost-Shard Mortar with pressure gauge and 6-spike frosted muzzle held in right hand"
+    ]
+  },
+  "viewCoverage": {
+    "viewTier": "6_view_orthographic",
+    "projectionType": "orthographic",
+    "requiredViews": ["front", "back", "left", "right", "top", "bottom"],
+    "views": {
+      "front": "Full A-pose compact sturdy front elevation: winter aviator cap with fur-trimmed earflaps and silver-framed hexagonal glowing cyan goggles on forehead, thick snow-white neck gaiter, boxy winter teal-blue parka with bright white shoulder yoke, frostbitten-leather bandolier running from character's left shoulder to right hip holding 2 mini ice bombs, deep arctic-slate snow pants and lug-soled snow boots; Frost-Shard Mortar gripped cleanly by its tactical carry handle in character's right hand (viewer's left) low at his right side without blocking the torso or bandolier.",
+      "back": "Full A-pose back elevation: back of winter cap and messy navy hair tufts, white shoulder yoke, vertical rectangular cold steel-grey metal backpack housing a central cylindrical cryo-tank with 2 glowing cyan horizontal indicator slits, snow trousers, and Frost-Shard Mortar held cleanly at character's right side (viewer's right).",
+      "left": "Character's left profile: fur-trimmed left cap earflap, leather bandolier strap over left shoulder, side profile of rectangular cryo-tank backpack on back, and relaxed dark insulated left glove.",
+      "right": "Character's right profile: character's right gloved hand holding the Frost-Shard Mortar clearly in side profile showing its chunky hexagonal steel barrel, side cyan pressure gauge, 2 riveted silver bands, rubber breech cap, and 6-spike frosted muzzle, with the cryo-tank pack visible behind his back.",
+      "top": "Top-down plan view (Y+): round engineer cap crown with protruding glowing cyan goggle lenses at front, crisp boxy glacier-snow white shoulder yoke, top cap of the rectangular cryo-tank pack behind shoulders, and hexagonal Frost-Shard Mortar barrel extending cleanly beside character's right hip.",
+      "bottom": "Bottom-up plan view (Y-): flat thick serrated dark snow-boot soles, undersides of wide snow trousers, bottom plate of the cryo-tank backpack at rear, and underside of the hexagonal mortar barrel on character's right."
+    },
+    "asymmetryNotes": "Character's RIGHT side (viewer's LEFT in Front): lower end of diagonal chest bandolier anchoring at right hip, right gloved hand gripping the tactical carry handle of the Frost-Shard Mortar held low beside the right thigh completely clear of the torso. Character's LEFT side (viewer's RIGHT in Front): upper bandolier anchor over left shoulder, relaxed open left glove in A-pose."
+  },
+  "anatomyOrStructure": {
+    "headOrTop": "Short messy dark-navy hair peeking beneath a cold steel-grey winter engineer/aviator cap with snow-fur earflaps; silver-framed goggles with two glowing hexagonal cryo-cyan lenses pushed onto the forehead; upbeat young rosy-cool-fair face with bright blue eyes and a thick white-grey knit neck gaiter covering the chin.",
+    "bodyOrOutfit": "Waist-length boxy insulated explorer parka (winter teal-blue lower body, large glacier-snow white shoulder yoke and collar), thick frostbitten-leather bandolier running from left shoulder to right hip clamping 2 mini frost bombs in silver rings, heavy dark arctic-slate insulated gloves with silver knuckle plates, and a back-mounted rectangular steel-grey artillery pack holding a central cylindrical cryo-tank with 2 horizontal cyan light slits.",
+    "baseOrFeet": "Medium-wide deep arctic-slate insulated snow trousers tucked into chunky mid-calf dark lug-soled snow boots with brushed-silver trim.",
+    "handheldWeapon": {
+      "hasHandheldWeapon": true,
+      "weaponName": "Frost-Shard Mortar",
+      "heldHand": "right",
+      "poseStyle": "Gripped cleanly by its top/side tactical carry handle in character's right hand (viewer's left in Front), held low beside the right thigh angled slightly downward-outward in A-pose so the boxy parka, diagonal 2-bomb bandolier, and torso remain 100% unobstructed (cradled two-handed at 35 degrees in combat firing animations).",
+      "weaponSheetRequired": true,
+      "weaponViews": {
+        "front": "Head-on elevation into the chunky hexagonal matte steel-grey mortar bore rimmed with a rugged frosted collar of 6 short protruding cryo-cyan and white crystal spikes, glowing icy bore interior, 2 riveted brushed-silver barrel bands, side round cyan pressure gauge, and top-side dark rubberized carry handle.",
+        "top": "Top-down plan (muzzle pointing right) showing the compact wide hexagonal steel barrel, 2 riveted silver clamping bands, ergonomic top carry handle, protruding side pressure gauge, rounded dark-rubber breech cap at left, and 6-spike frosted muzzle collar at right.",
+        "side": "Side profile (muzzle pointing right) showcasing the stocky 1g handheld mortar proportions, glowing circular cyan pressure gauge mounted on the barrel flank, rugged dark-rubber top carry handle and lower grip lug, rear rubber recoil breech cap with vent valve, and jagged 6-spike frosted muzzle crown."
+      }
+    }
+  },
+  "companionAssets": {
+    "projectile": {
+      "included": true,
+      "name": "Hailstone Spike Bomb (prop_kael_hailstone_bomb)",
+      "views": {
+        "front": "Rugged hexagonal winter teal-blue ice sphere bound by a central cold steel-grey iron band with 4 silver rivets and 6 sharp white-cyan ice spikes radiating evenly like a naval cryo mine.",
+        "top": "Compact spiked cryo bomb moving right with symmetrical steel collar and thin icy-white mist trail carrying 3-4 tiny detached ice chips.",
+        "side": "Chunky spiked ice-mine profile matching top elevation with riveted equatorial steel band and trailing cold vapor wake."
+      }
+    },
+    "effect": {
+      "included": true,
+      "name": "Frost Shard Burst (vfx_kael_shard_burst)",
+      "views": {
+        "front": "Explosive upward 45-degree spray of 8-10 sharp triangular/prismatic ice shards erupting from a blazing ice-spark-white core and rolling low white-cyan snow dust ring.",
+        "top": "Spiky star-shaped radial ice-shard detonation zone (splashRadius 56) with bright white-cyan center flash, jagged blue-white spikes radiating evenly, and a crisp outer snow-mist ring.",
+        "side": "Dynamic 45-degree diagonal burst of razor ice shards launching skyward above a bright ground flash and compact rolling frost cloud."
+      }
+    }
+  },
+  "colorPalette": [
+    { "role": "rest_base", "name": "Deep Arctic Slate", "hex": "#1E2835", "surfaceType": "matte", "usage": "Snow trousers, lug-soled boots, navy hair, insulated gloves, mortar breech cap" },
+    { "role": "rest_mid", "name": "Cold Steel Grey", "hex": "#4E6073", "surfaceType": "metal", "usage": "Mortar hexagonal barrel, cryo-tank backpack housing, winter engineer cap" },
+    { "role": "secondary", "name": "Frostbitten Leather", "hex": "#5E534F", "surfaceType": "matte", "usage": "Diagonal chest bandolier and backpack straps" },
+    { "role": "rest_highlight", "name": "Glacier Snow", "hex": "#EAF2F8", "surfaceType": "matte", "usage": "Parka boxy shoulder yoke, neck gaiter, earflap fur" },
+    { "role": "primary", "name": "Winter Teal-Blue", "hex": "#2D89C8", "surfaceType": "matte", "usage": "Lower parka body and hailstone bomb core" },
+    { "role": "metal", "name": "Brushed Silver", "hex": "#BFD0DE", "surfaceType": "metal", "usage": "Goggle rims, mortar barrel bands, bomb clamps, boot trim" },
+    { "role": "skin", "name": "Rosy Cool Fair", "hex": "#E2C2B5", "surfaceType": "matte", "usage": "Face and nose" },
+    { "role": "emissive_accent", "name": "Cryo Cyan", "hex": "#4AD8FF", "surfaceType": "emissive", "usage": "Hexagonal goggle lenses, cryo-tank slits, pressure gauge, muzzle and bomb spikes" },
+    { "role": "emissive_core", "name": "Ice Spark White", "hex": "#E6FAFF", "surfaceType": "emissive", "usage": "Shard burst center flash and bright crystal spike tips" }
+  ],
+  "variants": [
+    {
+      "tierId": "1star",
+      "title": "Base Frost Sapper",
+      "visualEscalationSummary": "Baseline aviator cap with hexagonal cyan goggles, boxy white-yoke parka, single bandolier with 2 mini ice bombs, single-cylinder cryo-tank backpack, wielding Frost-Shard Mortar in right hand."
+    },
+    {
+      "tierId": "2star",
+      "title": "Cryo Bombardier Sapper (Công Binh Băng Pháo)",
+      "visualEscalationSummary": "Upgrades to steel-armored engineer helm (#3A4C5E) with riveted crest and reinforced glowing dual-lens goggles (#6BE4FF), wider sculpted frosted-armor-white shoulder plates (#D8E6F2), double leather chest bandolier carrying 3 steel-caged mini bombs, steel-armored gauntlets, hexagonal knee guards, steel-capped boots, twin-cylinder cryo-tank backpack with top pressure gauge, and Reinforced Frost-Shard Mortar (heavier barrel with 3 longitudinal silver brace rails, twin side pressure gauges, glowing cooling vents, and 8 larger razor ice muzzle spikes)."
+    },
+    {
+      "tierId": "3star",
+      "title": "Grand Glacial Artificer (Đại Công Sư Băng Hà)",
+      "visualEscalationSummary": "Apex platinum-silver (#E4EFF7) and pale frost-gold (#E8D092) armored helm with glowing rear ice-crystal vents and radiant visor-goggles (#7AEBFF/#F0FCFF), luminous cyan hexagonal frost-circuit conduits across white armor pauldrons, parka seams, gauntlets, and armored shin guards, 3 glowing overcharged chest bombs, Overcharged Triple-Core Cryo-Reactor Backpack emitting light plumes and 3-4 floating coolant ice shards, wielding Overcharged Glacial Nova Mortar (oversized platinum-and-gold armored hexagonal barrel with glowing cryo circuit conduits, floating crystalline gyro ring around muzzle, and 8 radiant razor ice blades)."
+    }
+  ],
+  "turnaroundPromptBrief": {
+    "backgroundHex": "#FFFFFF",
+    "aspectRatio": "16:9",
+    "renderingStyle": "Crisp dark ink outlines, flat 2D cel-shading, zero perspective distortion, dashed technical alignment guides",
+    "sheetPlan": [
+      "weapon_3view.jpg (1-star 3-view Front/Top/Side standalone Frost-Shard Mortar — generate FIRST)",
+      "character_6view.jpg (1-star 6-view Front/Left/Back/Right/Top/Bottom armed Kael holding Frost-Shard Mortar in right hand)",
+      "weapon_2star_3view.jpg (2-star 3-view Front/Top/Side standalone Reinforced Frost-Shard Mortar — generate FIRST)",
+      "character_2star_6view.jpg (2-star 6-view Front/Left/Back/Right/Top/Bottom armed 2-star Kael holding Reinforced Frost-Shard Mortar in right hand)",
+      "weapon_3star_3view.jpg (3-star 3-view Front/Top/Side standalone Overcharged Glacial Nova Mortar — generate FIRST)",
+      "character_3star_6view.jpg (3-star 6-view Front/Left/Back/Right/Top/Bottom armed 3-star Kael holding Overcharged Glacial Nova Mortar in right hand)",
+      "projectile_3view.jpg (1-star 3-view Front/Top/Side Hailstone Spike Bomb)",
+      "projectile_2star_3view.jpg (2-star 3-view Front/Top/Side Reinforced Iron-Caged 8-Spike Hailstone Cluster Bomb)",
+      "projectile_3star_3view.jpg (3-star 3-view Front/Top/Side Apex Cryo-Cluster Nova Shell)",
+      "effect_3view.jpg (1-star 3-view Front/Top/Side Frost Shard Burst)",
+      "effect_2star_3view.jpg (2-star 3-view Front/Top/Side Jagged Multi-Ring Ice-Shard Detonation)",
+      "effect_3star_3view.jpg (3-star 3-view Front/Top/Side Grand Glacial Shatter Supernova)"
+    ]
+  }
+}
